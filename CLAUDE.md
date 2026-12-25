@@ -1,0 +1,100 @@
+# Discographies
+
+One folder per artist. Each has `images/` (phone photos of the discography pages in a CD box set book, added by Peter)
+and `index.html` (built by Claude: one self-contained page, no dependencies, no build step).
+
+Done: `red_simpson` (one book, 175 entries), `johnny_cash` (three books, 490 entries), `chet_atkins` (two books, 340 entries),
+`johnny_horton` (one book, 291 entries), `carl_smith` (one book, 143 entries).
+On GitHub: `pkeane/discographies` (public). The photos in `*/images/` are in `.gitignore`: local only, never commit them.
+Commit and push after adding an artist. Add new artists to the "Done" line
+and to `index.html` in this folder (static page, one link per artist, sorted by last name).
+
+When Peter names a new artist, the photos are in `<artist>/images/`. Do the whole process below without asking for a plan review.
+
+## Process
+
+1. **Read the photos.** They are about 4 MB each. Make 2000px copies in the scratchpad (`sips -Z 2000 in.JPG --out out.JPG`)
+   and Read every one. Never modify `images/`. Expect duplicate shots, pages split across two photos, and several books per artist.
+2. **Zoom where needed.** Crop from the full-size originals for curved pages, small print and anything ambiguous.
+   Pillow is not installed system-wide: use a venv in the scratchpad, and `ImageOps.exif_transpose` before cropping.
+   On tilted pages the release columns do not line up with the titles. Match them by order and by the slope of the
+   heading line, not by height in the photo.
+3. **Pick a template.** Copy the page that is the closer fit, then replace the title, meta description, header text,
+   data block, `ALIAS`, `label()` and Notes view.
+   - `red_simpson`: one book, one CD set, `disc/track` in the last field.
+   - `johnny_cash`: also handles part headings, two master numbers, EPs, several CD sets, repeated entry numbers, blank writers.
+     Use this one if unsure.
+4. **Transcribe** into the data block (format below).
+5. **Look up album titles** if the book gives only numbers. Record the source of each in Notes. If none is confirmed, show the number alone.
+6. **Run the checks** (below), then look at the page.
+7. **Report**: what was covered, what was checked and how, probable misprints, titles not found, what was not verified.
+
+## Data format
+
+Plain text in `<script type="text/plain" id="data">`, one record per line, fields separated by `|`.
+The comment above the block in each page is the reference for that page. Johnny Cash version:
+
+    H|heading|short label                                    starts a part (optional)
+    S|date|times or session number|studio, place|producer(s)
+    P|Name: role/role; Name: role
+    O|overdub session heading|overdub personnel
+    T|number|masters|title|writers|45s and EPs|LPs|CDs
+    N|note printed in the book
+    E|note added by the editor (Claude)
+    A|LP or CD number|album title                            (end of file)
+
+- Several values in one field: separate with `; `. Writers: separate with ` - `.
+- In `red_simpson` the last T field is only `disc/track`, and there is no H record.
+- N and E lines go right after the track or session they refer to. E notes are also listed in the Notes view automatically,
+  linked to the track before them, so an E line must follow a T line in the same session.
+- Write uncertain credits as printed: `poss. Name: role`, `Name: role?`. The People view marks them "possible".
+- Unissued items: keep the book's wording (`unissued`, `unissued/lost`). The code tests for those words.
+
+## Transcription rules
+
+- Follow the book's spelling, including variants and likely errors. Change capitals to upper and lower case and fix obvious spacing only.
+- Do not silently correct misprints. Keep the printed value and add an E note with the evidence.
+  Exception: Red Simpson no. 107 shows the corrected 45 number, with an E note giving the printed one.
+- Keep asterisks on titles and in personnel; they tie titles to notes and overdubs.
+- Blank writer or release in the book: leave the field blank.
+- Nothing goes in from memory. Facts come from the book or from a named, linked source.
+- Merging name variants in the People view is an assumption. List every merge in `ALIAS`; the Notes view prints it.
+
+## Checks
+
+Write a short script for these. Each has either found a book misprint or confirmed the transcription.
+
+- Every record has the right number of fields.
+- Entry numbers: list gaps and repeats.
+- Singles: list any that do not have two titles. Most exceptions are real (other side is by someone else or outside the period);
+  some are misprints (Cash: Sun 331 and Sun 355).
+- Albums: count tracks per LP. 11 or 12 is usual for LPs of this period; an odd count means check the photo.
+- Master numbers: list places where they do not run in order.
+- CD positions: list repeats and gaps, and compare with an independent track list if there is one
+  (Wikipedia raw text: `https://en.wikipedia.org/w/index.php?action=raw&title=...`).
+- Page: render each view with headless Chrome (`--headless=new --dump-dom "file://...#sessions"`), then check that no
+  internal link is broken and that "undefined" does not appear in the `<main>` output. Read through the Songs and People lists for bad grouping.
+- Take screenshots at about 1100px and 500px wide. Screenshots of deep links (`#sessions/s60`) come out blank in headless Chrome;
+  that is the tool, not the page. To see a particular row, use a temporary copy with the search box pre-filled.
+
+Run fetches and renders in parallel.
+
+## Sources for album titles
+
+- bsnpubs.com: label discographies. Columbia LPs by number: `https://www.bsnpubs.com/columbia/columbia12/columbia1200.html` (1300, 1400, ...).
+- bsnpubs.com RCA: PDFs by number range, plus Camden and others, listed at `https://www.bsnpubs.com/rca/rca/`. Needs a browser User-Agent; read with `pdftotext -layout`.
+- 45worlds: `https://mail.45worlds.com/vinyl/album/<number>`. curl gets nothing back; the pages show up in WebSearch results.
+- Bear Family dealer sheets: `https://www.bear-family.de/dealer_pdf/bcd<number>_e.pdf` (read with `pdftotext -layout`). Track lists by disc,
+  titles separated by bullets; a good check of CD positions. Not tried for every set.
+- bear-family.com: Bear Family LPs (BFX) and CDs (BCD). The product pages also have track lists, useful for checking CD positions
+  (long titles are split over two lines there, which shifts the numbers).
+- bsnpubs.com Harmony: `https://www.bsnpubs.com/columbia/harmony/harmony7300.html` (7000, 7100, ... 7500, 9500).
+- Praguefrank's country discographies (`countrydiscoghraphy2.blogspot.com`, `countrydiscography.blogspot.com`): master numbers, singles and
+  album track lists. Often uses the Bear Family book as a source, so agreement is not independent.
+- Wikipedia: artist and label discographies.
+
+## Page
+
+Views: Sessions, Singles, Albums, CDs, Songs A–Z, People, Notes. All are built from the data block by the script at the bottom of the page.
+The Notes view must state: the books and pages used, period covered, what the book excludes, outside sources with links,
+how to read an entry, name merges, and discrepancies.
