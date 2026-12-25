@@ -4,7 +4,8 @@ One folder per artist. Each has `images/` (phone photos of the discography pages
 and `index.html` (built by Claude: one self-contained page, no dependencies, no build step).
 
 Done: `red_simpson` (one book, 175 entries), `johnny_cash` (three books, 490 entries), `chet_atkins` (two books, 340 entries),
-`johnny_horton` (one book, 291 entries), `carl_smith` (one book, 143 entries).
+`johnny_horton` (one book, 291 entries), `carl_smith` (one book, 143 entries),
+`ray_price` (one book, 287 entries).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
@@ -91,6 +92,8 @@ Run fetches and renders in parallel.
 - bsnpubs.com Harmony: `https://www.bsnpubs.com/columbia/harmony/harmony7300.html` (7000, 7100, ... 7500, 9500).
 - Praguefrank's country discographies (`countrydiscoghraphy2.blogspot.com`, `countrydiscography.blogspot.com`): master numbers, singles and
   album track lists. Often uses the Bear Family book as a source, so agreement is not independent.
+  To find an artist's page, use the blog search: `http://countrydiscoghraphy2.blogspot.com/search?q=%22ray+price%22`.
+- MusicBrainz: track lists of CD sets by disc, as JSON: `https://musicbrainz.org/ws/2/release/<id>?inc=recordings&fmt=json`.
 - Wikipedia: artist and label discographies.
 
 ## Page
