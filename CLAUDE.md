@@ -5,7 +5,7 @@ and `index.html` (built by Claude: one self-contained page, no dependencies, no 
 
 Done: `red_simpson` (one book, 175 entries), `johnny_cash` (three books, 490 entries), `chet_atkins` (two books, 340 entries),
 `johnny_horton` (one book, 291 entries), `carl_smith` (one book, 143 entries).
-On GitHub: `pkeane/discographies` (public). The photos in `*/images/` are in `.gitignore`: local only, never commit them.
+On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
 
