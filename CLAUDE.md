@@ -45,6 +45,10 @@ On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` a
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
 
+`credits/index.html` names the people who compiled the discographies, by person and by artist. Both lists are built from its data block.
+For each new artist add an A line and one B line per book, with the names as printed (title page of the discography, or "Discography" in the book's
+credits; not the author of the biography). Add other forms of a person's name to `ALIAS` there. If the photos do not show the names, ask Peter.
+
 When Peter names a new artist, the photos are in `<artist>/images/`. Do the whole process below without asking for a plan review.
 
 ## Process
