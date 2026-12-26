@@ -29,7 +29,9 @@ built from `lefty_frizzell`),
 `jimmy_martin` (one book, 146 entries; DL and DL7 numbers combined in the Albums view by `side()`; signs * # + tie titles to credits; `songKey()` keeps the two
 songs called "Homesick" apart; the book itself lists the LP titles; built from `tennessee_ernie_ford`),
 `rose_maddox` (two books, 208 entries: nos. 01–96 Columbia, with the Maddox Brothers and Rose, and 001–111 and 009A Capitol; the books have no CD positions,
-so they are from MusicBrainz, matched by title; the second S field holds the artist name used or the session number; built from `jimmy_martin`).
+so they are from MusicBrainz, matched by title; the second S field holds the artist name used or the session number; built from `jimmy_martin`),
+`bobby_bare` (one book, 139 entries: nos. 1–138 and one printed 00; only the recordings on the CD set, not all of 1972–1983; engineers are at the end of the
+personnel; a producer field with two names is split at " & "; `side()` treats "PB-10037" and "PB 10037" as one number; built from `rose_maddox`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
