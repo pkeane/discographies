@@ -6,7 +6,8 @@ and `index.html` (built by Claude: one self-contained page, no dependencies, no 
 Done: `red_simpson` (one book, 175 entries), `johnny_cash` (three books, 490 entries), `chet_atkins` (two books, 340 entries),
 `johnny_horton` (one book, 291 entries), `carl_smith` (one book, 143 entries),
 `ray_price` (one book, 287 entries),
-`eddy_arnold` (two books, 146 entries; the second book is a single CD with only its own 25 titles, and both number from 001).
+`eddy_arnold` (two books, 146 entries; the second book is a single CD with only its own 25 titles, and both number from 001),
+`hank_williams` (539 entries, from an appendix in a biography, not a CD book: no entry numbers, one column of first issues, no CD positions).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
@@ -26,6 +27,8 @@ When Peter names a new artist, the photos are in `<artist>/images/`. Do the whol
    - `red_simpson`: one book, one CD set, `disc/track` in the last field.
    - `johnny_cash`: also handles part headings, two master numbers, EPs, several CD sets, repeated entry numbers, blank writers.
      Use this one if unsure.
+   - `hank_williams`: no entry numbers in the book (running numbers added), one Albums view for LPs and CDs, and B records
+     for radio shows within one session.
 4. **Transcribe** into the data block (format below).
 5. **Look up album titles** if the book gives only numbers. Record the source of each in Notes. If none is confirmed, show the number alone.
 6. **Run the checks** (below), then look at the page.
@@ -96,6 +99,9 @@ Run fetches and renders in parallel.
   To find an artist's page, use the blog search: `http://countrydiscoghraphy2.blogspot.com/search?q=%22ray+price%22`.
 - MusicBrainz: track lists of CD sets by disc, as JSON: `https://musicbrainz.org/ws/2/release/<id>?inc=recordings&fmt=json`.
 - Wikipedia: artist and label discographies.
+- jazzdiscography.com: Hank Williams sessions with all issues (`curl --http1.1`).
+- If the source is an ordinary book, search for a distinctive phrase from it: its text may be online, which identifies the book
+  and allows a line-by-line check of the transcription. Worked for Hank Williams.
 
 ## Page
 
