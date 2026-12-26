@@ -8,7 +8,8 @@ Done: `red_simpson` (one book, 175 entries), `johnny_cash` (three books, 490 ent
 `ray_price` (one book, 287 entries),
 `eddy_arnold` (two books, 146 entries; the second book is a single CD with only its own 25 titles, and both number from 001),
 `hank_williams` (539 entries, from an appendix in a biography, not a CD book: no entry numbers, one column of first issues, no CD positions),
-`skeets_mcdonald` (one book, 143 entries).
+`skeets_mcdonald` (one book, 143 entries),
+`jerry_lee_lewis` (Smash/Mercury only, 542 entries; an LP-era Bear Family discography: no CDs, so no CD field or view; several O records per session allowed; track timings in the book left out).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
@@ -63,6 +64,7 @@ The comment above the block in each page is the reference for that page. Johnny 
   Exception: Red Simpson no. 107 shows the corrected 45 number, with an E note giving the printed one.
 - Keep asterisks on titles and in personnel; they tie titles to notes and overdubs.
 - Blank writer or release in the book: leave the field blank.
+- Leave out what the other pages do not have, such as track timings.
 - Nothing goes in from memory. Facts come from the book or from a named, linked source.
 - Merging name variants in the People view is an assumption. List every merge in `ALIAS`; the Notes view prints it.
 
