@@ -40,7 +40,10 @@ built from `bobby_bare`),
 `eddie_noack` (two books, 148 entries: nos. 1–118 with A numbers and three demos printed 00, and 1–24, so numbers repeat; the second set is a single CD, so its
 positions have no disc number; `side()` joins "Del-Rio" and "Del Rio"; dealer sheets agree on CD positions; built from `george_jones`),
 `merle_travis` (one book, 156 entries: nos. 1–141, with A numbers and 10 printed 000 that are not on the CDs; the book has no CD positions, so they are from
-MusicBrainz, matched by title and order; "Ca" added to Capitol single numbers; built from `eddie_noack`).
+MusicBrainz, matched by title and order; "Ca" added to Capitol single numbers; built from `eddie_noack`),
+`uncle_dave_macon` (one book, 324 entries: nos. 1–220, live shows and home recordings 1–64, and 40 numbered 0 that are not by Macon; no producers; the last T field
+is the artist credit in the book's letters (UDM, SH, ...); `_12_` in a master number marks digits underlined in the book; a title with no CD shows "lost" (red in the book) or,
+if numbered 0, "not by Macon" (blue in the book); dealer sheet agrees on CD positions; built from `merle_travis`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
