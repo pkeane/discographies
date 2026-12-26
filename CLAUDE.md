@@ -11,7 +11,8 @@ Done: `red_simpson` (one book, 175 entries), `johnny_cash` (three books, 490 ent
 `skeets_mcdonald` (one book, 143 entries),
 `jerry_lee_lewis` (Smash/Mercury only, 542 entries; an LP-era Bear Family discography: no CDs, so no CD field or view; several O records per session allowed; track timings in the book left out),
 `hank_thompson` (two books, 602 entries; both number from 1; several O records per session allowed; T/ST/DT numbers combined in the Albums view),
-`tommy_collins` (one book, 148 entries; no CD positions in the book).
+`tommy_collins` (one book, 148 entries; no CD positions in the book),
+`wynn_stewart` (one book, 288 entries; a second part, Demos, numbers from 01).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
