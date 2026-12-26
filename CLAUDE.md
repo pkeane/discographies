@@ -38,7 +38,9 @@ a Discs view takes the place of Singles and Albums; nos. 1–151 are not in this
 Artists single numbers; `SIDE` and `side()` group the different spellings of LP and EP numbers; dealer sheets were found for all four sets and agree on CD positions;
 built from `bobby_bare`),
 `eddie_noack` (two books, 148 entries: nos. 1–118 with A numbers and three demos printed 00, and 1–24, so numbers repeat; the second set is a single CD, so its
-positions have no disc number; `side()` joins "Del-Rio" and "Del Rio"; dealer sheets agree on CD positions; built from `george_jones`).
+positions have no disc number; `side()` joins "Del-Rio" and "Del Rio"; dealer sheets agree on CD positions; built from `george_jones`),
+`merle_travis` (one book, 156 entries: nos. 1–141, with A numbers and 10 printed 000 that are not on the CDs; the book has no CD positions, so they are from
+MusicBrainz, matched by title and order; "Ca" added to Capitol single numbers; built from `eddie_noack`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
