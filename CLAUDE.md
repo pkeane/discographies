@@ -17,7 +17,10 @@ Done: `red_simpson` (one book, 175 entries), `johnny_cash` (three books, 490 ent
 `blue_sky_boys` (one book, 126 entries; no CD positions in the book, so no CD field or view; built from `jerry_lee_lewis`),
 `red_foley` (one book, 187 entries; no LPs in the book, so the LP field holds World transcription discs; built from `eddie_cochran`; the People code also lists groups and the members named in brackets),
 `floyd_tillman` (one book, 173 entries; the book has one LP/CD column, split here; A and B sides of a single are grouped by `side()`; built from `red_foley`),
-`gene_vincent` (one book, 226 entries; demos numbered separately in the book are Demo 1–7; T 1342 mono and ST 1342 stereo are separate albums; `setOf()` gives the CD number; built from `floyd_tillman`).
+`gene_vincent` (one book, 226 entries; demos numbered separately in the book are Demo 1–7; T 1342 mono and ST 1342 stereo are separate albums; `setOf()` gives the CD number; built from `floyd_tillman`),
+`rich_r_tone` (a label, not an artist: one book, 382 entries, 93 artists, one H per artist; no entry numbers in the book, so running numbers added;
+side and control-number fields; no LPs, so a Records view and an Artists view in place of Singles and Albums; the book's long notes are given as short
+summaries in other words, not copied; the book's release date list was not photographed; built from `gene_vincent`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
