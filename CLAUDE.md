@@ -25,7 +25,9 @@ summaries in other words, not copied; the book's release date list was not photo
 CD positions, so they are from MusicBrainz, matched by order and title; `SAME` lists titles put together in Songs A–Z; built from `floyd_tillman`),
 `tennessee_ernie_ford` (one book, 262 entries: nos. 1–259, 198A and two printed 0; the last T field `sacred` marks titles printed in red in the book, which
 are not in the CD set; the producer field also holds `Arrangement: name`; "Capitol" left out of single numbers; `side()` groups the EP number spellings;
-built from `lefty_frizzell`).
+built from `lefty_frizzell`),
+`jimmy_martin` (one book, 146 entries; DL and DL7 numbers combined in the Albums view by `side()`; signs * # + tie titles to credits; `songKey()` keeps the two
+songs called "Homesick" apart; the book itself lists the LP titles; built from `tennessee_ernie_ford`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
