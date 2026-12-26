@@ -105,6 +105,7 @@ Run fetches and renders in parallel.
 
 ## Page
 
+The header starts with a link back to the main page (`../index.html`).
 Views: Sessions, Singles, Albums, CDs, Songs A–Z, People, Notes. All are built from the data block by the script at the bottom of the page.
 The Notes view must state: the books and pages used, period covered, what the book excludes, outside sources with links,
 how to read an entry, name merges, and discrepancies.
