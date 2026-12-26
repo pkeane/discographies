@@ -9,7 +9,8 @@ Done: `red_simpson` (one book, 175 entries), `johnny_cash` (three books, 490 ent
 `eddy_arnold` (two books, 146 entries; the second book is a single CD with only its own 25 titles, and both number from 001),
 `hank_williams` (539 entries, from an appendix in a biography, not a CD book: no entry numbers, one column of first issues, no CD positions),
 `skeets_mcdonald` (one book, 143 entries),
-`jerry_lee_lewis` (Smash/Mercury only, 542 entries; an LP-era Bear Family discography: no CDs, so no CD field or view; several O records per session allowed; track timings in the book left out).
+`jerry_lee_lewis` (Smash/Mercury only, 542 entries; an LP-era Bear Family discography: no CDs, so no CD field or view; several O records per session allowed; track timings in the book left out),
+`hank_thompson` (two books, 602 entries; both number from 1; several O records per session allowed; T/ST/DT numbers combined in the Albums view).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
@@ -91,6 +92,7 @@ Run fetches and renders in parallel.
 
 - bsnpubs.com: label discographies. Columbia LPs by number: `https://www.bsnpubs.com/columbia/columbia12/columbia1200.html` (1300, 1400, ...).
 - bsnpubs.com RCA: PDFs by number range, plus Camden and others, listed at `https://www.bsnpubs.com/rca/rca/`. Needs a browser User-Agent; read with `pdftotext -layout`.
+- bsnpubs.com Capitol LPs 600-2999, with track lists: `https://mail.bsnpubs.com/capitol/previews/600-2999.pdf` (read with `pdftotext -layout`).
 - 45worlds: `https://mail.45worlds.com/vinyl/album/<number>`. curl gets nothing back; the pages show up in WebSearch results.
 - Bear Family dealer sheets: `https://www.bear-family.de/dealer_pdf/bcd<number>_e.pdf` (read with `pdftotext -layout`). Track lists by disc,
   titles separated by bullets; a good check of CD positions. Not tried for every set.
