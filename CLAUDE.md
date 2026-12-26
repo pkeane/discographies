@@ -33,7 +33,10 @@ so they are from MusicBrainz, matched by title; the second S field holds the art
 `bobby_bare` (one book, 139 entries: nos. 1–138 and one printed 00; only the recordings on the CD set, not all of 1972–1983; engineers are at the end of the
 personnel; a producer field with two names is split at " & "; `side()` treats "PB-10037" and "PB 10037" as one number; built from `rose_maddox`),
 `sons_of_the_pioneers` (one book, 121 entries, nos. 152–272: Standard Radio transcriptions only; no singles, LPs or master numbers, so T has five fields and
-a Discs view takes the place of Singles and Albums; nos. 1–151 are not in this book; built from `bobby_bare`).
+a Discs view takes the place of Singles and Albums; nos. 1–151 are not in this book; built from `bobby_bare`),
+`george_jones` (four books, 645 entries: Starday/Mercury nos. 1–175, United Artists 1–151, Musicor 1–160 and 161–291, so numbers repeat; "UA" added to United
+Artists single numbers; `SIDE` and `side()` group the different spellings of LP and EP numbers; dealer sheets were found for all four sets and agree on CD positions;
+built from `bobby_bare`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
@@ -125,6 +128,8 @@ Run fetches and renders in parallel.
 - Praguefrank's country discographies (`countrydiscoghraphy2.blogspot.com`, `countrydiscography.blogspot.com`): master numbers, singles and
   album track lists. Often uses the Bear Family book as a source, so agreement is not independent.
   To find an artist's page, use the blog search: `http://countrydiscoghraphy2.blogspot.com/search?q=%22ray+price%22`.
+- bsnpubs.com also has Starday (`/starday/stardaystory.html`), Musicor (`/ua/musicorstory.html`) and United Artists (`/ua/uamain3000-6000.pdf`), with track lists.
+- microgroove.jp: Mercury and Wing LPs by number: `https://microgroove.jp/mercury/20600-20699.shtml`, `Wing-12100.shtml`.
 - MusicBrainz: track lists of CD sets by disc, as JSON: `https://musicbrainz.org/ws/2/release/<id>?inc=recordings&fmt=json`.
 - Wikipedia: artist and label discographies.
 - jazzdiscography.com: Hank Williams sessions with all issues (`curl --http1.1`).
