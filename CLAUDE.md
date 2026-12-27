@@ -74,7 +74,8 @@ When Peter names a new artist, the photos are in `<artist>/images/`. Do the whol
    Pillow is not installed system-wide: use a venv in the scratchpad, and `ImageOps.exif_transpose` before cropping.
    On tilted pages the release columns do not line up with the titles. Match them by order and by the slope of the
    heading line, not by height in the photo.
-3. **Pick a template.** Copy the page that is the closer fit, then replace the title, meta description, header text,
+3. **Pick a template.** Copy the page that is the closest fit (the Done list says what is special about each; `flatt_and_scruggs` for one book,
+   `george_jones` or `everly_brothers` for several, are more recent than the three below), then replace the title, meta description, header text,
    data block, `ALIAS`, `label()` and Notes view.
    - `red_simpson`: one book, one CD set, `disc/track` in the last field.
    - `johnny_cash`: also handles part headings, two master numbers, EPs, several CD sets, repeated entry numbers, blank writers.
@@ -85,6 +86,26 @@ When Peter names a new artist, the photos are in `<artist>/images/`. Do the whol
 5. **Look up album titles** if the book gives only numbers. Record the source of each in Notes. If none is confirmed, show the number alone.
 6. **Run the checks** (below), then look at the page.
 7. **Report**: what was covered, what was checked and how, probable misprints, titles not found, what was not verified.
+
+If Peter adds photos to an artist that is already done, see what they are first. If they are another book, add its entries to the existing page
+as a new H part, and update the header text, Notes, `index.html`, `credits/index.html` and the artist's item in the Done line.
+
+## Tools and working rules
+
+`tools/` has the scripts used for each artist. OUT is a folder in the scratchpad; photos.py and crop.py need Pillow (venv).
+
+- `photos.py OUT <artist>/images/*.JPG`: upright 2000px and full-size copies. `crop.py OUT 3968:x0,y0,x1,y1`: close-ups, in percent.
+- `python3 -I text.py page.html`: a saved web page as plain text.
+- `render.sh <artist> OUT`: all views as HTML and screenshots, then `check_page.py` (broken links, "undefined", people, grouped songs).
+- For each artist, also write a script that builds the data block from a compact transcription and runs the data checks, and one that makes the
+  page from the template by text replacements, each asserting that the old text occurs exactly once.
+- Data checks, album titles and web comparisons change with each book, so there is no shared script for them.
+- Commit with files staged by name, never `git add -A`: photos have been staged by mistake that way. After pushing, compare the live page with the local file.
+- Some books have photos of contracts with Social Security numbers and home addresses. Never transcribe or mention them.
+- Bash here is version 3.2: use quoted heredocs (`<<'EOF'`).
+
+Open, optional: Uncle Dave Macon disc 9 track 20 title; order of Merle Travis disc 1 tracks 15–20; Sons of the Pioneers nos. 1–151 (in the set
+*Songs Of The Prairie*); Rich-R-Tone release date list; Everly Brothers *Classic* disc 3 radio shows and demos.
 
 ## Data format
 
@@ -130,10 +151,11 @@ Write a short script for these. Each has either found a book misprint or confirm
 - Master numbers: list places where they do not run in order.
 - CD positions: list repeats and gaps, and compare with an independent track list if there is one
   (Wikipedia raw text: `https://en.wikipedia.org/w/index.php?action=raw&title=...`).
-- Page: render each view with headless Chrome (`--headless=new --dump-dom "file://...#sessions"`), then check that no
+- Page: render each view with `tools/render.sh`, which uses headless Chrome (`--headless=new --dump-dom "file://...#sessions"`), then check that no
   internal link is broken and that "undefined" does not appear in the `<main>` output. Read through the Songs and People lists for bad grouping.
 - Take screenshots at about 1100px and 500px wide. Screenshots of deep links (`#sessions/s60`) come out blank in headless Chrome;
-  that is the tool, not the page. To see a particular row, use a temporary copy with the search box pre-filled.
+  that is the tool, not the page. To check a particular row, look in the `.dom` file
+  (a pre-filled search box does not work: the page clears it on load).
 
 Run fetches and renders in parallel.
 
