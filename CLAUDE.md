@@ -104,7 +104,7 @@ as a new H part, and update the header text, Notes, `index.html`, `credits/index
 - Some books have photos of contracts with Social Security numbers and home addresses. Never transcribe or mention them.
 - Bash here is version 3.2: use quoted heredocs (`<<'EOF'`).
 
-Open, optional: Uncle Dave Macon disc 9 track 20 title; order of Merle Travis disc 1 tracks 15–20; Sons of the Pioneers nos. 1–151 (in the set
+Open, optional: order of Merle Travis disc 1 tracks 15–20; Sons of the Pioneers nos. 1–151 (in the set
 *Songs Of The Prairie*); Rich-R-Tone release date list; Everly Brothers *Classic* disc 3 radio shows and demos.
 
 ## Data format
