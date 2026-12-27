@@ -63,7 +63,10 @@ Peter owns BCD 15529 and BCD 15606 without the booklets, so do not ask for photo
 `marty_robbins` (a web list, 96 entries: only the 97 tracks of *Under Western Skies* BCD 15646, not all recordings; data and numbers from Praguefrank, so numbers have gaps; CD positions from photos of the CD cases, songwriters
 from MusicBrainz; `side()` joins three misprinted numbers; Peter owns the set without the booklet, so do not ask for photos of it; built from `flatt_and_scruggs`),
 `louvin_brothers` (a web list, 249 entries: all 220 tracks of *Close Harmony* BCD 15561 and 28 radio titles; data and numbers from Praguefrank, radio titles with five digits, no. 162A added; CD positions from photos of the CD cases;
-songwriters from MusicBrainz, Wikipedia and other pages here, many blank; Peter owns the set without the booklet, so do not ask for photos of it; built from `marty_robbins`).
+songwriters from MusicBrainz, Wikipedia and other pages here, many blank; Peter owns the set without the booklet, so do not ask for photos of it; built from `marty_robbins`),
+`ernest_tubb` (four books, 662 entries: nos. 001–211, then 025–261 over two books, then 001–180, so numbers repeat; nos. 001–024 of the second book repeat 188–211 of the first and are entered once, with E notes; the second and third books
+have no CD positions, so they are from MusicBrainz; World transcription numbers are in the LP field, and only the discs are in the Albums view; `side()` joins "DL7 4046" and "DL 74046"; not in the photographed pages: BCD 15853 disc 8 tracks 17–28
+and BCD 15688 disc 5 tracks 21–29, sessions of December 1960; built from `george_jones`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
