@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rich-R-Tone and Folk Star Discography, 1946–1954</title>
-<meta name="description" content="Session discography of the Rich-R-Tone and Folk Star labels, 1946–1954, by artist: dates, places, personnel, control numbers, 78s, CD positions and songwriters.">
+<meta name="description" content="Session discography of the Rich-R-Tone and Folk Star labels, 1946–1954, by artist: dates, places, personnel, control numbers, 78s, release dates, CD positions and songwriters.">
 <style>
 :root{--bg:#e8ecee;--card:#f8f9f9;--ink:#1b2024;--soft:#525c64;--blue:#1f5138;--rule:#b48a45;--line:#ccd3d7;--red:#a3211d;--hit:#fff0b8;color-scheme:light}
 @media(prefers-color-scheme:dark){:root{--bg:#15191d;--card:#1d2328;--ink:#e6eaec;--soft:#a3aeb6;--blue:#93d0ae;--rule:#94733c;--line:#343d44;--red:#f08a80;--hit:#4c4015;color-scheme:dark}}
@@ -57,9 +57,18 @@ ol.list,ul.list{list-style:none;margin:.6rem 0 0;padding:0}
 .rows>*{padding:.5rem 1rem;border-top:1px solid var(--line)}
 .rows>*:first-child{border-top:0}
 summary{cursor:pointer}
+.dt{width:100%;border-collapse:collapse;background:var(--card);margin:.6rem 0 2rem;font-size:.95rem}
+.dt th,.dt td{text-align:left;vertical-align:top;padding:.35rem .7rem;border-top:1px solid var(--line)}
+.dt thead th{color:var(--soft);border-top:0}
+.dt td[data-l="Pressing plant"]{white-space:nowrap}
 .prose{max-width:70ch}
 .prose h2{margin:1.6rem 0 .4rem}
 @media(max-width:760px){
+ .dt thead{display:none}
+ .dt tr{display:block;border-top:1px solid var(--line);padding:.4rem .7rem}
+ .dt td{display:block;border:0;padding:0}
+ .dt td:empty{display:none}
+ .dt td[data-l]::before{content:attr(data-l) " ";color:var(--soft)}
  .t{grid-template-columns:2.6rem minmax(0,1fr)}
  .t.head{display:none}
  .t>div:nth-child(n+3){grid-column:2}
@@ -75,7 +84,7 @@ summary{cursor:pointer}
 <header><div class="wrap">
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Rich-R-Tone and Folk Star</h1>
-<p>Label discography, 1946–1954, arranged by artist: the labels of Hobart Stanton, with related issues on other labels. Recording sessions, personnel, control numbers, 78s, CD positions and songwriters.</p>
+<p>Label discography, 1946–1954, arranged by artist: the labels of Hobart Stanton, with related issues on other labels. Recording sessions, personnel, control numbers, 78s, release dates, CD positions and songwriters.</p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -92,13 +101,17 @@ T|running number (not in the book)|side|control numbers (;)|title|numbers and le
      BCD 17549-1/3 = disc 1, track 3. Writers: - = the book prints (-); blank = no writer line
 N|summary of a note in the book
 E|note added by this page's editor
+At the end, the release date list:
+G|heading of a series
+R|record|artist as printed|year|pressing plant date|Billboard dates|note|artist on this page (only if two artists share the number)
+O|artist signed, no record known|Billboard date|label
 -->
 <script type="text/plain" id="data">
 H|Bill Alford
 S|1951 or 1952|Unknown location|
 P|Bill Alford: guitar, lead vocal; ?: electric guitar; ?: fiddle; ?: Sock guitar; ?: bass
-T|1|A|1299|I Don't Know Why||Bill Alford|RRT 1006|BCD 17549-5/19
-T|2|B|1397|The Worried Blues||-|RRT 1006|BCD 17549-5/20
+T|1|A|1299|I Don't Know Why||Bill Alford|RRT 1006|BCD 17549-5/17
+T|2|B|1397|The Worried Blues||-|RRT 1006|BCD 17549-5/18
 N|The record number suggests a 1951 release, but Billboard of April 5, 1952 reports Bill Alford as just signed.
 H|George Allen
 S|1948|Unknown location|
@@ -162,11 +175,13 @@ H|Bassett Quartet
 S|poss. 1953|Unknown location|
 P|Personnel unknown
 T|25|A|1000-A|Jubilee||-|FS 1000|BCD 17549-12/5
+E|The label discography names Oliver Bronson as writer.
 T|26|B|1000-B|I'm Not Ashamed Of Jesus||-|FS 1000-B; FS 1001-A|BCD 17549-12/6
 T|27|B|1001-B|The Road To Life And Death||-|FS 1001-A; FS 1001-B|BCD 17549-12/7
 E|FS 1001-A is printed for this title and for no. 26. By the book’s note, side A is no. 26.
 T|28|A|1002-A|Amazing Grace||-|FS 1002|BCD 17549-12/8
 T|29|B|1002-B|Salvation, Oh The Joyful Sound||-|FS 1002|BCD 17549-12/9
+E|The label discography names Chapin as writer.
 T|30|A|1003-A|Bound For Canaan||Rev. John Leland|FS 1003|BCD 17549-12/10
 T|31|B|1003-B|The Promised Land||Samuel Stennet|FS 1003|BCD 17549-12/11
 T|32|A|1004-A|Wondrous Love||-|FS 1004|BCD 17549-12/12
@@ -204,8 +219,8 @@ N|Keith Buck's brother Leon may play steel guitar or bass.
 H|Byrd Brothers
 S|ca. September 1950|WPUV station, Pulaski, VA|Byrd Brothers (Gene & Glenn)
 P|Vivian 'Gene' Byrd: guitar, lead vocal; Glenn Byrd: mandolin, tenor vocal
-T|48|A|4774|Payday In Heaven||Byrd Brothers|FS 601|BCD 17549-9/25
-T|49|B|2662|Hold Fast To The Right||-|FS 601|BCD 17549-9/26
+T|48|A|4774|Payday In Heaven||Byrd Brothers|FS 601|BCD 17549-9/27
+T|49|B|2662|Hold Fast To The Right||-|FS 601|BCD 17549-9/28
 N|Billboard of October 14, 1950 reports the signing of the Byrd Brothers.
 H|Everett Callahan
 S|Early-to-mid 1951|Unknown location|
@@ -237,17 +252,17 @@ T|59|B|1405|A Beautiful Life|2|-|RRT 1014|BCD 17549-6/2
 H|Christian Crusaders Quartet
 S|ca. early 1951|Unknown location|Christian Crusaders Quartet (Sacred Singing With Piano)
 P|poss. Bill Allison: vocal; poss. Oscar Fox: vocal; poss. Steve Spaller: vocal; poss. Clyde Street: vocal; ?: piano
-T|60|A|4800|I Want To Be Ready||-|RRT 1005|BCD 17549-5/17
-T|61|B|2687|Bound For The Kingdom||-|RRT 1005|BCD 17549-5/18
+T|60|A|4800|I Want To Be Ready||-|RRT 1005|BCD 17549-5/15
+T|61|B|2687|Bound For The Kingdom||-|RRT 1005|BCD 17549-5/16
 E|4800 and 2687 are in the Folk Star sequence, between FS 625 (4799 and 2686) and FS 628. RRT 1004 has 1297 and 1395. The book does not explain this.
 N|There were several quartets with this name. The singers are taken from July 1938 issues of the Johnson City Chronicle.
 H|Church Brothers
 S|late 1950|WJHL station, Johnson City, TN|Church Brothers And Their Hillbilly Ramblers
 P|Bill Church: guitar, lead vocal (A); Ralph Church: mandolin, tenor vocal (B); Ward Eller: guitar, lead vocal (C), baritone vocal (D); Johnny Nelson: banjo (1); Edwin Church: fiddle (2), bass vocal (E); Ralph Pennington: bass (3)
 T|62||1211|No One To Love Me|1-2-3-A-B-D|Drusilla Adams - Bill Church|Blue Ridge 609-A|
-T|63|A|1302|I'm Lonely For You|1-2-3-A|Bill Church|RRT 1009|BCD 17549-5/21
+T|63|A|1302|I'm Lonely For You|1-2-3-A|Bill Church|RRT 1009|BCD 17549-5/19
 T|64|A|1310|I Know My Name Will Be Called Up There|A-B-D-E|Drusilla Adams - Bill Church|RRT 1017|BCD 17549-6/9
-T|65|B|1400|A Sweeter Love Than Yours I'll Never Know|1-2-3-A-B|Drusilla Adams - Bill Church|RRT 1009|BCD 17549-5/22
+T|65|B|1400|A Sweeter Love Than Yours I'll Never Know|1-2-3-A-B|Drusilla Adams - Bill Church|RRT 1009|BCD 17549-5/20
 T|66|B|1408|We'll Meet Up There|A-B-D-E|Drusilla Adams - Bill Church|RRT 1017|BCD 17549-6/10
 T|67||1717|You're Still The Rose Of My Heart|1-2-3-C|Drusilla Adams - Bill Church|Blue Ridge 609-B|
 N|Produced by the songwriter Drusilla Adams and her father Noah. Billboard of December 16, 1950 reports a five-year contract with Rich-R-Tone, so the session was earlier. In October or November 1951 the Adamses, who had started Blue Ridge, traded four Jim Eanes masters for the two unreleased masters 1211 and 1717.
@@ -262,8 +277,8 @@ N|Billboard of November 24, 1951 reports the session as just cut. Ward Eller was
 H|Stoney Cooper & Wilma Lee
 S|April to July 1947|WWNC station, Asheville, NC|Stoney Cooper And His Clinch Mountain Boys (415); Stoney Cooper And Wilma Lee (417); Stoney Cooper And His Clinch Mountain Clan With Wilma Lee (452)
 P|Dale 'Stoney' Cooper: fiddle (1), lead vocal (A); Wilma Lee Cooper: guitar, lead vocal (B), tenor vocal (C); Bill Carver: mandolin (2), steel guitar (3); Scotty McGinnis: accordion (4); Abner 'Ab' Cole: bass (5), baritone vocal (D)
-T|73|B|3124|Wicked Path Of Sin|2-A-C-D|Bill Monroe|RRT 415|BCD 17549-2/10
-E|The book prints RRT 415, which has two other sides. RRT 417 is likely: the label credit line has 417, RRT 417 has no other B side in the book, and Charley Pennell’s Wilma Lee & Stoney Cooper listing (linked in Notes) gives 417.
+T|73|B|3124|Wicked Path Of Sin|2-A-C-D|Bill Monroe|RRT 417|BCD 17549-2/10
+E|The book prints RRT 415 for this title in both discographies, but RRT 415 has two other sides. The label discography lists it under the heading 417, the label credit line has 417, and Charley Pennell’s Wilma Lee & Stoney Cooper listing (linked in Notes) gives 417.
 T|74|B|3130|What Good Will It Do|3-4-5-A|Luther|RRT 452; RRT 406 refused|BCD 17549-3/28
 T|75|A|4131|The Girl In The Blue Velvet Band|3-4-5-B|Cliff Carlisle|RRT 452; RRT 406 refused|BCD 17549-3/27
 T|76|A|7106|The Little Rosewood Casket|3-4-5-A-C|Arr. Cole|RRT 415|BCD 17549-2/5
@@ -344,9 +359,9 @@ S|ca. September or October 1951|WPAQ station, Mount Airy, NC|Smilin' Jim Eanes A
 P|Jim Eanes: guitar, lead vocal (A); Roy Russell: fiddle; Hubert Davis: banjo; Benny Jarrell: bass
 T|115|A|1338|I Took Her By Her Little Brown Hand|A|Arthur Smith|RRT 1046|BCD 17549-7/23
 E|The control number is printed 1338 in the list and 1138 in the book's note.
-T|116|B|1351|Blue Yodel No. 1|A|-|RRT 1058|BCD 17549-8/17
-T|117|A|1450|Florida Blues (Instrumental Breakdown)||Arthur Smith|RRT 1058|BCD 17549-8/18
-E|By the order of the neighboring records, 1351 belongs to side A and 1450 to side B, so the sides of RRT 1058 may be exchanged here. The CD has Blue Yodel No. 1 first.
+T|116|A|1351|Blue Yodel No. 1|A|-|RRT 1058|BCD 17549-8/17
+T|117|B|1450|Florida Blues (Instrumental Breakdown)||Arthur Smith|RRT 1058|BCD 17549-8/18
+E|The session discography has the sides of RRT 1058 the other way round: Blue Yodel No. 1 as B and Florida Blues as A. The label discography and the label shown in it have them as here.
 T|118|||Tomorrow May Be Different|A||Blue Ridge unissued|
 T|119|||Down Among The Budded Roses|A||Blue Ridge unissued|
 T|120|||Beaver Creek Breakdown|||Blue Ridge unissued|
@@ -408,12 +423,12 @@ T|143|||Lonely Tombs||-|unissued|BCD 17549-4/3
 N|Possibly more unknown tracks. This one survives on acetate and, by the Palda files, was never planned for release. A newspaper of November 16, 1946 says Jimmy Anderson also played mandolin.
 S|1947 to 1949|poss. WOPI station, Bristol, VA|
 P|Gladwyn 'Jim' Hall: guitar, lead vocal; others unknown
-T|144||3105|This World's Unfair|||RRT 426 unissued|
-T|145||3114|I Want To Be Alone|||RRT 438 unissued|
-T|146||4105|The Barn Dance Stomp|||RRT 426 unissued|
-T|147||4117|I've Cried And Cried|||RRT 438 unissued|
-T|148||9303|I'll Wear A White Flower For You|||RRT 429 unissued|
-T|149||9306|Lights In The Valley|||RRT 429 unissued|
+T|144|B|3105|This World's Unfair|||RRT 426 unissued|
+T|145|B|3114|I Want To Be Alone|||RRT 438 unissued|
+T|146|A|4105|The Barn Dance Stomp|||RRT 426 unissued|
+T|147|A|4117|I've Cried And Cried|||RRT 438 unissued|
+T|148|A|9303|I'll Wear A White Flower For You|||RRT 429 unissued|
+T|149|B|9306|Lights In The Valley|||RRT 429 unissued|
 N|The masters are lost. Some or all of these may be from the previous session.
 H|Smiling Jack Hamlett
 S|ca. late 1950|Marion, VA|Smiling Jack Hamlett And His Tennessee Partners
@@ -478,14 +493,15 @@ E|The same control numbers are printed for FS 510 by the Tennessee Valley Boys. 
 H|Frank Hunter
 S|March or April 1951|WVCG station, Coral Gables, FL|Frank Hunter And His Country Boys
 P|Frank Hunter: guitar, lead vocal; Vassar Clements: fiddle; Jimmy Morgan: steel guitar; 'Happy' Harold Thaxton: bass
-T|174|A|1305|Time Don't Mean Much Anymore||Frank Hunter|RRT 1012|BCD 17549-5/25
-T|175|B|1404|Two Can't Win - One Must Lose||Frank Hunter|RRT 1012|BCD 17549-5/26
+T|174|A|1305|Time Don't Mean Much Anymore||Frank Hunter|RRT 1012|BCD 17549-5/23
+T|175|B|1404|Two Can't Win - One Must Lose||Frank Hunter|RRT 1012|BCD 17549-5/24
 N|Control number 1404 is also that of RRT 1013-B; it is probably a mistake for 1403. Billboard of April 21, 1951 reports Stanton's return from sessions in Florida.
 S|Summer 1952|Castle Studio, Tulane Hotel, Nashville, TN|Frank Hunter And His Black Mountain Boys
 P|Frank Hunter: guitar, lead vocal; Gene Christian: fiddle, tenor vocal (A); Pee Wee Buttrey: banjo; Junior Huskey: bass
 T|176|A|1341|Our Love Isn't Legal||McDonald - Collins - Edelin - Hall|RRT 1049|BCD 17549-7/27
 T|177|A|1349|Tennessee Boy||Hunter - Christian|RRT 1049*|BCD 17549-7/29
 T|178|B|1440|Long Time No See|A|Tommy Scott|RRT 1049; RRT 1049*|BCD 17549-7/28
+E|The book disagrees on RRT 1049* (Tennessee Boy). The session discography says it had white labels and was replaced by RRT 1049 with yellow labels. The label discography says RRT 1049* had the yellow labels and replaced RRT 1049.
 N|Three more unknown tracks. RRT 1049* (white label) was soon withdrawn for copyright reasons and replaced by RRT 1049 (yellow label). Billboard of August 2, 1952 names Hunter as the label's latest artist.
 H|Jimmy Hutell
 S|ca. fall 1949|Unknown location|Jimmy Hutell (The 13 Year Old Wonder Boy)
@@ -530,8 +546,8 @@ T|199|B|1374|Goodbye Boogie||Hobart Stanton|RRT 702|BCD 17549-5/4
 N|Billboard of October 1, 1949 reports Johnson playing around Cincinnati, with Dusty Rose, Guy Pealer and Sterling Simpson in the band.
 S|ca. 1951|poss. Fidelity Studio, Cincinnati, OH|Buffalo Johnson
 P|Wayne 'Buffalo' Johnson: guitar, lead vocal (A); Joe Elliot: electric guitar; Guy 'Toby' Pealer: steel guitar; ?: bass
-T|200|A|1306|Let's Live A Little (Before We Say Goodbye)||Coletharpe|RRT 1013|BCD 17549-5/27
-T|201|B|1404|You Sure Look Lonesome (In That Corner)||Erwin King - Arnold Helton|RRT 1013|BCD 17549-5/28
+T|200|A|1306|Let's Live A Little (Before We Say Goodbye)||Coletharpe|RRT 1013|BCD 17549-5/25
+T|201|B|1404|You Sure Look Lonesome (In That Corner)||Erwin King - Arnold Helton|RRT 1013|BCD 17549-5/26
 S|1951|poss. Fidelity Studio, Cincinnati, OH|Buffalo Johnson
 P|Wayne 'Buffalo' Johnson: guitar, lead vocal (A); Joe Elliot: electric guitar; Guy 'Toby' Pealer: steel guitar; ?: guitar; ?: bass
 T|202|A|1309|No Love No More|A|Stanton - Johnson|RRT 1016|BCD 17549-6/5
@@ -568,6 +584,11 @@ T|217|B||Green On The Green|||RRT 475|
 T|218|A|476-A|Old Skibereen||-|RRT 476|BCD 17549-4/28
 T|219|B|476-B|If I Were A Blackbird||-|RRT 476|BCD 17549-4/29
 N|Probably leased. No copy of RRT 475 has been found. The date is a guess.
+H|Leslie Keith
+S|No session listed|Only in the label discography|
+P|Personnel not given
+T|383|A|4107|Black Mountain Blues|||RRT 428 unissued|
+T|384|B|3103|Two Finger Rag|||RRT 428 unissued|
 H|Ked Killen
 S|1953|WTCW station, Whitesburg, KY|Ked Killen With The Bright Brothers Band
 P|Ked Killen: guitar, lead vocal; Tom Bright: fiddle; Harold Bright: electric guitar; Denby Bright: bass
@@ -595,8 +616,9 @@ H|Ernest Martin
 S|Early 1949|poss. WOPI station, Bristol, VA|Ernest Martin (The Gospel Singer) And His Kentucky Mountain Boys
 P|Ernest Martin: guitar, lead vocal; Roy McQueen: fiddle; Jesse Martin: steel guitar
 T|232|A|3118|God's Long Distance Telephone||E.C. Martin|RRT 408|BCD 17549-1/19
+E|The label discography has the title as God's Long Distance Phone. The label shown there reads “Gods' Long Distance Phone”.
 T|233|A|6900|Got To Humble Down||E.C. Martin|RRT 407|BCD 17549-1/17
-T|234||7104|Heaven's Highway 66||E.C. Martin|RRT 406|BCD 17549-1/16
+T|234|B|7104|Heaven's Highway 66||E.C. Martin|RRT 406|BCD 17549-1/16
 T|235|A|7102|Where The Flowers Of God Shall Bloom||E.C. Martin|RRT 406|BCD 17549-1/15
 T|236|B|7181|My Vine Covered Cabin On The Hill||E.C. Martin|RRT 407|BCD 17549-1/18
 T|237|B|7203|Treasurers On High||E.C. Martin|RRT 408|BCD 17549-1/20
@@ -606,6 +628,7 @@ S|ca. mid-1949|poss. WIP station, Philadelphia, PA|Mac McGuire And His Harmony R
 P|Raphnel 'Mac' McGuire: lead vocal; Howard 'Howdy' Gilbert: fiddle (1), poss. percussion (2), harmony vocal (A); Danny Cedrone: electric guitar; ?: harmony vocal (B); Larry Wayne: accordion; poss. Dottie McGuire: bass
 T|238|A|456-A|Mule Train|2|-|RRT 456|BCD 17549-4/8
 T|239|B|456-B|Ten Pretty Flowers (To My Girl In Tennessee)|1-A-B|-|RRT 456|BCD 17549-4/9
+E|The label discography and Bear Family’s data sheet have “Gal” in place of “Girl”.
 N|Probably leased. The date is a guess. The sound and instruments are like those on McGuire's own Quaker label, so these may be from the same session as some of those records.
 H|H. McInturff
 S|ca. 1951|Unknown location|
@@ -673,14 +696,14 @@ T|262|B|2670|Somebody Else That Loves You||Hobart Stanton|FS 609|BCD 17549-10/12
 T|263|A|4782|No Help Wanted Today|1-2|Jeanette Poff - Estel Scarborough|FS 609|BCD 17549-10/11
 S|ca. mid-1951|Unknown location (different session)|
 P|Texas Slim Owenby: guitar, lead vocal; ?: electric guitar; ?: steel guitar; ?: bass
-T|264|A|1304|You Gotta Eat Sometime||Floyd Compton|RRT 1011|BCD 17549-5/23
-T|265|B|1402|Look What You've Gone And Done To Me||Hobart Stanton|RRT 1011|BCD 17549-5/24
+T|264|A|1304|You Gotta Eat Sometime||Floyd Compton|RRT 1011|BCD 17549-5/21
+T|265|B|1402|Look What You've Gone And Done To Me||Hobart Stanton|RRT 1011|BCD 17549-5/22
 N|Billboard of June 23, 1951 reports that Owenby (spelled Owensby) recorded for Rich-R-Tone, probably at this session.
 H|Buster Pack
 S|Late 1950|Unknown location|Buster Pack And His Lonesome Pine Boys
 P|Buster Pack: guitar, lead vocal; Kyle Smith: electric guitar, baritone vocal (A); ?: fiddle; ?: bass, tenor vocal (B)
-T|266|A|1297|A Wife To Love And A Horse To Plow||Buster Pack - Kyle Smith|RRT 1004|BCD 17549-5/15
-T|267|B|1395|Honey Won't You Tell Me Please|A-B|Buster Pack - Kyle Smith|RRT 1004|BCD 17549-5/16
+T|266|A|1297|A Wife To Love And A Horse To Plow||Buster Pack - Kyle Smith|RRT 1004|BCD 17549-5/13
+T|267|B|1395|Honey Won't You Tell Me Please|A-B|Buster Pack - Kyle Smith|RRT 1004|BCD 17549-5/14
 N|Billboard of December 16, 1950 reports the signing.
 S|Summer 1952|poss. WLSI station, Pikeville, KY|Buster Pack And His Lonesome Pine Boys
 P|Buster Pack: guitar, lead vocal; Elster 'Red' Ratliff: mandolin, baritone vocal (A); Curtis 'Red' Cooke: banjo; Jimmie Farmer: fiddle, tenor vocal (B); Kyle Smith: electric guitar; Blake Stiltner: bass
@@ -693,6 +716,12 @@ T|273|B|1442|I'm Waiting 'Neath The Pine||Pack|RRT 1051|BCD 17549-8/4
 T|274|B|1443|In The Land Of Peace And Love|B|B. Pack - K. Smith|RRT 1052|BCD 17549-8/6
 T|275|B|1444|Cherished Memories|A-B|Pack|RRT 1053|BCD 17549-8/8
 N|Billboard of October 11, 1952 lists the group among the label's fall releases.
+S|No session listed|Only in the label discography|Buster Pack And His Lonesome Pine Boys
+P|Personnel not given
+T|385|A|1300|Indian Boogie||Pack - Smith|RRT 1007 unissued|
+T|386|B|1398|When It Rains Love - It Pours||Buster Pack|RRT 1007 unissued|
+E|“Unissued” is from the release date list, which has “prob. unissued”.
+N|The only evidence for this record is unused labels. A different take of Indian Boogie came out later as RRT 1051, so this record was probably cancelled.
 H|Curley Parker & Pee Wee Lambert
 S|August 1952|poss. WHTN station, Huntington, WV|Pee Wee Lambert & Curley Parker With Their Pine Ridge Boys
 P|Pee Wee Lambert: mandolin, lead vocal (A), tenor vocal (B); Curley Parker: guitar, lead vocal (C); Scott Hatfield: banjo; Paul Wright: fiddle
@@ -704,7 +733,7 @@ S|October 1949 to January 1950|Unknown location|
 P|Otis Parker: guitar, lead vocal; ?: steel guitar; ?: sock guitar; ?: trumpet (1); ?: bass
 T|278|A|4138|Bugle Call From Heaven|1|S.J. Shook|RRT 462|BCD 17549-4/20
 T|279|B|3136|Merci Beaucoup, Mon Ami||Otis Parker|RRT 462|BCD 17549-4/21
-N|Bugle Call From Heaven was first released by William Moore's Country Cousins on Acme in September 1949, so this session is later.
+N|Bugle Call From Heaven was first released by William Moore's Country Cousins on Acme in September 1949, so this session is later. RRT 462 also came out on Holiday 109, made at the same pressing plant.
 H|Payne Family Quartet
 S|Late 1949|poss. WWNC station, Asheville, NC|Payne Family Quartette
 P|Elma June Payne: guitar, vocal; Freda Maxine Payne: vocal; Norma Jeanne Payne: vocal; Bruce Ernest Payne: bass vocal
@@ -713,29 +742,37 @@ T|281|B|520-B|Highway To Glory Land||-|FS 520|BCD 17549-9/18
 N|Billboard of February 25, 1950 reports the signing by Folk Star.
 S|ca. spring 1950|poss. WWNC station, Asheville, NC|Payne Family Quartette
 P|Elma June Payne: guitar, vocal; Freda Maxine Payne: vocal; Norma Jeanne Payne: vocal; Bruce Ernest Payne: bass vocal
-T|282|A|FS-530A|My Lord's Been A' Walking||-|FS 530|BCD 17549-9/19
-T|283|B|FS-530B|The Sweetest Song I Know||-|FS 530|BCD 17549-9/20
-T|284|A|FS-535 A|Somebody Called My Name||Mrs. J.W. Payne|FS 535|BCD 17549-9/21
-T|285|B|FS-535 B|Tune In On Heaven||B.F. Fulmer|FS 535|BCD 17549-9/22
+T|282|A|FS-530A|My Lord's Been A' Walking||-|FS 530|BCD 17549-9/21
+T|283|B|FS-530B|The Sweetest Song I Know||-|FS 530|BCD 17549-9/22
+T|284|A|FS-535 A|Somebody Called My Name||Mrs. J.W. Payne|FS 535|BCD 17549-9/23
+T|285|B|FS-535 B|Tune In On Heaven||B.F. Fulmer|FS 535|BCD 17549-9/24
 N|These may be from the previous session.
 S|ca. summer or fall 1950|poss. WWNC station, Asheville, NC|The Payne Sisters
 P|Elma June Payne: guitar, vocal; Freda Maxine Payne: vocal; Norma Jeanne Payne: vocal
-T|286|A|4775|The Glory Special||Mrs. J.W. Payne|FS 502|BCD 17549-10/1
-T|287|B|2663|The Love Of Jesus||Pack - Smith|FS 502|BCD 17549-10/2
-E|FS 602 is likely: the control numbers fall between those of FS 601 (4774 and 2662) and FS 603 (4776 and 2664), and the book has no FS 602.
+T|286|A|4775|The Glory Special||Mrs. J.W. Payne|FS 602|BCD 17549-10/1
+T|287|B|2663|The Love Of Jesus||Pack - Smith|FS 602|BCD 17549-10/2
+E|The session discography prints FS 502 for both titles. The labels shown in the book, the heading in the label discography and the release date list have 602.
 S|ca. early 1951|poss. WWNC station, Asheville, NC|Payne Family Quartette
 P|Elma June Payne: guitar, vocal; Freda Maxine Payne: vocal; Norma Jeanne Payne: vocal; Bruce Ernest Payne: bass vocal
-T|288|A|1298|There Is Glory In My Soul||A.H. Elliot|FS 540|BCD 17549-9/23
-T|289|B|1396|Sing To The World||James R. Haney|FS 540|BCD 17549-9/24
+T|288|A|1298|There Is Glory In My Soul||A.H. Elliot|FS 540|BCD 17549-9/25
+T|289|B|1396|Sing To The World||James R. Haney|FS 540|BCD 17549-9/26
+E|The label discography has the title as Sing To The Lord.
 S|1952|poss. WWNC station, Asheville, NC|The Payne Family Quartet
 P|Elma June Payne: guitar, vocal; Freda Maxine Payne: vocal; Norma Jeanne Payne: vocal; Bruce Ernest Payne: bass vocal
 T|290|A|1325|He'll Lead You Through The Pilgrim Land||Payne|RRT 1033|BCD 17549-7/3
 T|291|B|1424|I'm Just A Stranger Here||Brumley|RRT 1033|BCD 17549-7/4
+H|Hattie Pennington
+S|No session listed|Only in the label discography|
+P|Hattie Pennington: vocal; ?: organ
+T|387|A|4801|Starlight Waltz||-|FS 627 not found|
+T|388|B|2688|Answer To Missing In Action||Hattie Pennington|FS 627 not found|
+N|The only evidence for this record is unused labels.
 H|Jimmy Renfro
 S|ca. late 1951|poss. WJHL station, Johnson City, TN|Jimmy Renfro And His Memory Valley Boys
 P|Jimmy Renfro: guitar, lead vocal (A), tenor vocal (B); Vernon Filler: guitar, lead vocal (C), tenor vocal (D); Jess Miller: harmonica, high baritone vocal (E); poss. Clyde Rigsby: banjo; Roy Vanover: bass
-T|292||1320|The Life We Live|B-C-E|Jimmy Renfro|RRT 1027|BCD 17549-6/23
+T|292|A|1320|The Life We Live|B-C-E|Jimmy Renfro|RRT 1027|BCD 17549-6/23
 T|293|B|1418|I'd Die For The Red, White And Blue|A-D|-|RRT 1027|BCD 17549-6/24
+E|The label discography and the label shown in it have I'll Die, not I'd Die.
 N|The band was on WETB, Johnson City from March 1949 to at least spring 1950 and on WJHL from January 1952. The author thinks WJHL more likely. A shop advertisement of January 23, 1952 lists RRT 1027 as just received.
 S|Early February 1952|WJHL station, Johnson City, TN|Jimmy Renfro And His Memory Valley Boys
 P|Jimmy Renfro: guitar, lead vocal; poss. Clyde Rigsby: banjo; ?: fiddle; ?: Dobro; ?: piano
@@ -768,6 +805,7 @@ H|Sauceman Brothers
 S|Early 1948|WOPI station, Bristol, VA|J.P. Sauceman
 P|J.P. Sauceman: lead vocal, poss. guitar (inaudible); Carl Sauceman: guitar; Guy 'Toby' Pealer: steel guitar; ?: bass
 T|304|A|9750|Day Dreaming In Sorrow||J.P. & Carl Sauceman|RRT 419|BCD 17549-2/13
+E|The label discography and the label shown in it name J.P. Sauceman alone as writer.
 T|305|B|9765|You Told Me Your Love Was True||J.P. & Carl Sauceman|RRT 419|BCD 17549-2/14
 N|Dated from the Saucemans' first songbook, which was printed in late 1947 or after and does not call the song recorded. Carl Sauceman said Jim Stanton suggested Buffalo Johnson's steel guitarist, and also named the fiddler Walter Haynes, but no fiddle is heard.
 S|ca. early 1948|poss. WOPI station, Bristol, VA|(Carl Sauceman)
@@ -825,8 +863,8 @@ N|The control numbers run in order, so the titles are probably from one session.
 H|George Simerly
 S|Late 1950 or January 1951|Unknown location|George Simerly And His Tennesseans
 P|George Simerly: mandolin, lead vocal; Charles Simerly: guitar, tenor vocal (A); Gary Simerly: steel guitar; ?: fiddle; Culley Simerly: bass
-T|330|A|1296|Why Does The Army Need My Daddy||George Simerly|RRT 1003|BCD 17549-5/13
-T|331|B|1394|It Happens Every Day|A|George Simerly|RRT 1003|BCD 17549-5/14
+T|330|A|1296|Why Does The Army Need My Daddy||George Simerly|RRT 1003|BCD 17549-5/11
+T|331|B|1394|It Happens Every Day|A|George Simerly|RRT 1003|BCD 17549-5/12
 N|Billboard of December 16, 1950 reports the signing.
 H|The Singing Miner
 S|Summer 1949|WLSI, Pikeville, KY|The Singing Miner (George Davis)
@@ -834,6 +872,13 @@ P|George S. Davis: guitar, lead vocal; Dickie ?: electric guitar; Eugene 'Gene' 
 T|332|A|4132|Coal Miners Boogie||Geo. Davis|RRT 453|BCD 17549-4/4
 T|333|B|3131|When Kentucky Didn't Have Any Union Men||Geo. Davis|RRT 453|BCD 17549-4/5
 N|Billboard of September 3, 1949 reports the signing.
+H|Clarence Smith
+S|No session listed|Only in the label discography|Clarence Smith And His Roaming Cowboys
+P|Clarence Smith: vocal
+T|389|A|6231|I Do Believe||Smith|FS 645 not found|
+T|390|B|6232|Would You Like To Have A Broken Heart||Smith|FS 645 not found|
+E|The label discography prints no status for this record. “Not found” is added here because of the book’s note.
+N|The only evidence for this record is unused labels.
 H|The Southern Ramblers
 S|Early-to-mid 1951|Unknown location|Lois Price And The Southern Ramblers With Eddie Dee
 P|Eddie Dee: guitar, lead vocal; Lois Price: tenor vocal; Aubrey Burnseed: electric guitar
@@ -851,10 +896,16 @@ T|339|B|1435|I'm Sorry Now||-|RRT 1044|BCD 17549-7/20
 H|Southern Sacred Quartette
 S|Early 1950|Unknown location|
 P|?: vocal; ?: vocal; ?: vocal; ?: vocal; ?: piano (1)
-T|340|A|????|Longing And My Hearts Desire|1|-|FS 525|BCD 17549-9/19
-T|341|B|????|On The Battlefield||-|FS 525|BCD 17549-9/20
-E|Disc 9, tracks 19 and 20 are also printed for the Payne Family Quartet’s FS 530. Bear Family’s data sheet has the Southern Sacred Quartette there and the Paynes at 21 and 22.
+T|340|A|525-A|Longing And My Hearts Desire|1|-|FS 525|BCD 17549-9/19
+T|341|B|525-B|On The Battlefield||-|FS 525|BCD 17549-9/20
+E|The session discography prints “????” for both control numbers. The label discography has 525-A and 525-B.
 N|Billboard of February 25, 1950 reports the signing by Folk Star, under the name Southern Gospel Singers.
+H|The Southerneers Quartet
+S|No session listed|Only in the label discography|
+P|Personnel not given; ?: piano
+T|391|A|4790|Do Right And Come Smiling Through||Terry Pillow|FS 616 not found|
+T|392|B|2677|I Can Hear The Harbor Bells||Terry Pillow|FS 616 not found|
+N|The only evidence for this record is unused labels.
 H|The Stanley Brothers
 S|Mid-1947|WOPI station, Bristol, VA|The Stanley Brothers (420); The Stanley Brothers (Carter And Ralph) (466)
 P|Carter Stanley: guitar, lead vocal; Ralph Stanley: banjo (1), tenor vocal (A), baritone vocal (B); Pee Wee Lambert: mandolin, tenor vocal (C); Leslie Keith: fiddle (2); Ray Lambert: bass (3), bass vocal (D)
@@ -890,6 +941,7 @@ S|1951|WOPI station, Bristol, VA|Cecil Surratt And His West Virginia Ramblers
 P|Cecil Surratt: guitar, lead vocal; Lonnie Parsley: mandolin, baritone vocal (A); Raymond Johnston: fiddle; Archie Day: tenor vocal; Cute Hall: bass
 T|358|A|1352|The Bright Crystal Sea||Surratt|RRT 1059|BCD 17549-8/19
 T|359|B|1451|Where Will You Spend Eternity?|A|Serratt|RRT 1059|BCD 17549-8/20
+E|The label discography has the writer as Surratt.
 N|On some copies “Ramblers” is crossed out and replaced by “Mountain Boys”.
 H|Kid Tanner
 S|Early-to-mid 1951|Unknown location|Kid Tanner & His Swing Crew
@@ -917,8 +969,8 @@ N|No copy has been found.
 H|Bill Ward
 S|December 1950 or January 1951|Unknown location|
 P|Bill Ward: guitar, lead vocal; ?: steel guitar; ?: bass
-T|368|A|1306|Too Many Tears||Bill Ward|RRT 1002|BCD 17549-5/11
-T|369|B|1404|Trouble||Bill Ward|RRT 1002|BCD 17549-5/12
+T|368|A|1306|Too Many Tears||Bill Ward|RRT 1002|BCD 17549-5/9
+T|369|B|1404|Trouble||Bill Ward|RRT 1002|BCD 17549-5/10
 E|The control numbers 1306 and 1404 are also printed for Buffalo Johnson's RRT 1013. RRT 1003 has 1296 and 1394, so 1295 and 1393 would fit the sequence. The book skips disc 5, tracks 9 and 10; Bear Family’s data sheet has these two titles there.
 N|Billboard of December 16, 1950 reports the signing.
 H|Jack Watson
@@ -959,6 +1011,229 @@ S|1947|Unknown location|
 P|Personnel unknown
 T|382||????|Rain And Tide||-|RRT unissued|BCD 17549-4/2
 N|Survives on an acetate that does not name the artist. By the Palda files it was never planned for release. The song is better known as Noah.
+G|Rich-R-Tone 300 series
+R|RRT 398|Cecil Gill|1949|1949/04/05|1949/06/18 (ARR)|Reissue of Silver Star 101
+G|Rich-R-Tone 400 series
+R|RRT 400|Jim Hall|1947|1947/02/27||
+R|RRT 401|Buffalo Johnson|1946|1946/12/20||
+R|RRT 402|Jim Hall|1947|1947/02/27|1947/05/17 (ARR)|
+R|RRT 403|Buffalo Johnson|1947|1947/02/27||
+R|RRT 404|The Mulkey Brothers|1947|1947/02/27|1947/05/29 (ARR)|
+R|RRT 405|Buffalo Johnson|1947|1947/08/10|1947/07/19 (ARR); 1947/10/18 (ad)|
+R|RRT 406|Stoney Cooper||||Refused assignment, issued as 452|Stoney Cooper & Wilma Lee
+R|RRT 406|Ernest Martin|1949|1949/05/03|1949/06/18 (ARR)||Ernest Martin
+R|RRT 407|The Mulkey Brothers||||Refused assignment, unissued|The Mulkey Brothers
+R|RRT 407|Ernest Martin|1949|1949/07/12|1949/12/10 (ARR)||Ernest Martin
+R|RRT 408|Buffalo Johnson||||Refused assignment, unissued|Buffalo Johnson
+R|RRT 408|Ernest Martin|1949|1949/07/12|||Ernest Martin
+R|RRT 409|Buffalo Johnson|1948|1947/12/29|1948/08/07 (ARR)|
+R|RRT 410|Larry Godsey|1947|1947/09/08|1947/07/12 (ARR)|
+R|RRT 411|Larry Godsey|1947|1947/09/08|1947/07/12 (ARR)|
+R|RRT 412|Ramblin' Tommy Scott|1949|1949/05/03|1949/06/18 (ARR); 1949/06/25 (review)|
+R|RRT 413|George Allen|1948|1948/09/10|1948/09/25 (ARR)|
+R|RRT 414|Stanley Brothers||||Refused assignment, issued as 466
+R|RRT 415|Stoney Cooper|1948|1947/12/29|1948/01/03 (ARR)|
+R|RRT 416|Leon Beaver|1947|1947/12/29|1947/12/20 (ARR)|
+R|RRT 417|Stoney Cooper|1948|1947/12/29|1948/09/25 (ARR)|Probably released in Sept/Oct 1948
+R|RRT 418|The Stanley Brothers|1948|1948/09/10|1948/09/25 (ARR)|
+R|RRT 419|J. P. Sauceman|1948|1948/09/10|1948/10/02 (ARR)|
+R|RRT 420|The Stanley Brothers|1947|1947/12/29|1947/12/27 (ARR)|
+R|RRT 421|The Bailey Brothers|1949|1949/03/15|1949/06/18 (ARR)|
+R|RRT 422|Curley King|1948|1948/11/15|1948/11/05 (ARR)|
+R|RRT 423|The Stanley Brothers|1948|1948/04/17|1948/03/27 (ARR)|
+R|RRT 424|Stoney Cooper|1948|1948/03/23|1948/03/27 (ARR)|
+R|RRT 425|Carl Sauceman||||Refused assignment, unissued|Sauceman Brothers
+R|RRT 425|Blue Friday|1949|1949/10/02|1949/12/31 (ARR); 1949/12/24 (review)||Blue Friday & Daniel Boone Ramblers
+R|RRT 426|Jim Hall||||Unissued
+R|RRT 427|The Dixie Sweethearts|1949|1949/04/10|1949/04/27 (ARR); 1949/06/25 (ARR)|
+R|RRT 428|Leslie Keith||||Unissued
+R|RRT 429|Jim Hall||||Unissued
+R|RRT 430|Buffalo Johnson||||Unissued
+R|RRT 431|George Allen|1948|1948/09/10|1948/07/21 (ARR)|Reissue of Carolina Troubador 101/102
+R|RRT 432|Carl Sauceman||||Unissued
+R|RRT 433|Curley King|1949|1949/03/20|1949/04/02 (ARR)|
+R|RRT 434|Buffalo Johnson||||Unissued
+R|RRT 435|The Stanley Brothers|1949|1949/03/20|1949/04/02 (ARR)|
+R|RRT 436|Carl Sauceman||||Unissued
+R|RRT 437|Carl Sauceman||||Unissued
+R|RRT 438|Jim Hall||||Unissued
+R|RRT 439|The Dixie Sweethearts|1949|1949/04/10|1949/06/25 (ARR)|
+R|RRT 440|Crusaders Quartet|1949|1949/05/16|1949/06/18 (ARR); 1949/07/02 (review)|
+R|RRT 441|Crusaders Quartet|1949|1949/05/16|1949/06/18 (ARR); 1949/07/02 (review)|
+R|RRT 442|Stoney Cooper||||Refused assignment, unissued|Stoney Cooper & Wilma Lee
+R|RRT 442|Buffalo Johnson|1949||1949/06/25 (ARR)|Prob. issued, no copy located|Buffalo Johnson
+R|RRT 443|Carl Sauceman|1949|1949/05/16|1949/04/02 (ARR); 1949/04/15 (ad)|
+R|RRT 444|The Mullins Family|1949|1949/05/16|1949/06/18 (ARR); 1949/07/02 (review)|
+R|RRT 445|Stoney Cooper||||Unissued
+R|RRT 446|The Bailey Brothers|1949|1949/04/01|1949/04/30 (ARR); 1949/05/07 (review)|
+R|RRT 447|Curly King||||Unissued
+R|RRT 448|The Bailey Brothers||||Unissued
+R|RRT 449|The Bailey Brothers|1950|1950/08/30|1950/10/21 (ARR); 1950/12/09 (review)|
+R|RRT 450|The Bailey Brothers||1949/09/05||Cancelled, unissued
+R|RRT 451|Shorty Morris|1949|1949/05/07|1949/06/25 (ARR); 1949/07/02 (review)|
+R|RRT 452|Stoney Cooper|1949|1949/08/10|1949/12/24 (review)|
+R|RRT 453|The Singing Miner|1949|1949/09/03|1949/09/03 (ARR)|
+R|RRT 454|Shorty Morris|1949|1949/11/01|1949/11/19 (ARR); 1949/12/24 (review)|
+R|RRT 455|Al Hendershot||1949/11/27||Cancelled, issued as 461
+R|RRT 456|Mac McGuire|1949|1949/10/29|1949/10/19 (ARR); 1949/12/24 (review)|
+R|RRT 457|Sauceman Brothers|1950|1950/02/28|1950/10/21 (ARR)|
+R|RRT 458|Buffalo Johnson||1950/02/28||Prob. cancelled, no copy located
+R|RRT 459|Hardin Bros. Quartette|1950|1950/03/02||
+R|RRT 460|Peter William Julian|1950||1950/01/21 (review)|
+R|RRT 461|Hardin Bros. Quartette|1950|1950/03/02||
+R|RRT 461*|Al Hendershot|1950|||Released ca. early 1950, Speciality series
+R|RRT 462|Otis Parker|1950|1950/02/28||
+R|RRT 463|The Blue Mountain Boys|1950|1950/02/28||
+R|RRT 464|Jack Lane|1950|1950/02/25|1950/10/21 (ARR)|Released ca. October 1950
+R|RRT 465|Unknown||||
+R|RRT 466|The Stanley Brothers|1950|1950/02/28||
+R|RRT 475|Peter William Julian|1950||1950/04/08 (ARR)|
+R|RRT 476|Peter William Julian|1950||1950/04/29 (review)|
+G|Folk Star 500 series
+R|FS 500|Cumberland Valley Girls|1949||1949/11/26 (ARR)|
+R|FS 505|Q.D. Holly|1949||1949/12/10 (ARR); 1949/12/17 (review)|
+R|FS 510|Tennessee Valley Boys|1949||1949/11/19; 1949/12/17 (review)|
+R|FS 515|Jimmy Hutsell|1949|||Released ca. late 1949 or early 1950
+R|FS 520|Payne Family Quartette|1949|1949/11/05||
+R|FS 525|Southern Sacred Quartette|1950||1950/02/04 (ARR)|
+R|FS 530|Payne Family Quartette|1950|||Released ca. early-to-mid 1950
+R|FS 535|Payne Family Quartet|1950|1950/06/26||
+R|FS 540|The Payne Family Quartet|1951|1951/04/24||1951/07/07 (ARR)
+G|Folk Star 600 series
+R|FS 601|Byrd Brothers|1950||1950/10/21 (ARR)|
+R|FS 602|The Payne Sisters|1950||1950/10/21 (ARR)|
+R|FS 603|Everett Callahan|1951||1951/07/14 (ARR, review)|Released fall 1950 or 1951
+R|FS 604|Jerry and Peggy|1950||1951/07/14 (ARR, review)|Released fall 1950 (via newspaper)
+R|FS 605|Jimmy Flanary|1951|||
+R|FS 606|Lawrence Durham|1951|||
+R|FS 607|The Sunset Westerners|1951||1951/08/04 (ARR)|
+R|FS 608|Unknown||||
+R|FS 609|Texas Slim Owenby|1951||1951/07/14 (ARR)|
+R|FS 610|Gene Summers|1951|||No copy located
+R|FS 611|Mello-Tone Quartette|1951|||
+R|FS 612|Harold Andrews|1951|||
+R|FS 613|Glen Neaves|1951|||
+R|FS 614|Speedy Morris|1951|||
+R|FS 615|The Harvey Family|1951|||Released 1951 or 1952
+R|FS 616|The Southerneers Quartet|1952|||
+R|FS 617|Unknown||||
+R|FS 618|Lois Price|1952|||Released 1951 or 1952
+R|RRT 619|Emerson Leigh|1952||1952/08/02 (ARR)|Rich-R-Tone label
+R|FS 620|Unknown||||
+R|FS 621|The Harvey Family|1952|||
+R|FS 622|The Four Tones|1952|||
+R|FS 623|"Skeets" Rigsby|1952|||
+R|FS 624|Hugh Lee Ott|1952|||
+R|FS 625|Guiding Light Quartet|1952|||
+R|FS 626|Unknown||||
+R|FS 627|Hattie Pennington|1952|||
+R|FS 628|Scotty and Tar Heel Rubye|1952|||
+R|FS 629|Unknown||||
+R|FS 630|Keith Buck|1952|||
+R|FS 631|Jones Creek Quartet|1952|||Released 1952 or 1953
+R|FS 632|Jones Creek Quartet|1952|||Released 1952 or 1953
+R|FS 633|Raymond Webb|1953|||
+R|FS 634|The Harvey Family|1953|||Released ca. late 1953
+R|FS 645|Clarence Smith|1953|||
+R|FS 650|The Shivel Family|1953|||Released late 1953 or 1954
+R|FS 655|Shivel Girls Trio|1953|||Released late 1953 or 1954
+G|Rich-R-Tone 700 series
+R|RRT 701|Sauceman Brothers|1950|1950/04/11|1950/04/29 (ARR)|
+R|RRT 702|Buffalo Johnson|1950|1950/04/11|1950/05/06 (ARR)|
+R|RRT 703|Lloyd Haynes|1950|1950/04/11|1950/04/22 (ARR)|
+G|Rich-R-Tone 800 series
+R|RRT 801|Happy Gospel Singers|1950|||Released ca. late 1950 or early 1951
+R|RRT 802|Kid Tanner|1951||1951/07/07 (ARR, review)|
+G|Rich-R-Tone 900 series (various label names)
+R|Eureka 901|Buffalo Johnson/Don Daye Quintette|1952|||Eureka, released ca. 1952
+R|Champion 902|The Caudill Family|1954|||Champion, released 1954
+G|Rich-R-Tone 1000 series
+R|RRT 1001|Cowboy Dallas Turner|1951||1951/08/04 (ARR); 1951/07/28 (review)|No copy located
+R|RRT 1002|Bill Ward|1951||1951/02/24 (ARR); 1951/02/17 (review)|
+R|RRT 1003|George Simerly|1951||1951/02/17 (ARR, review)|
+R|RRT 1004|Buster Pack|1951||1951/02/17 (ARR)|
+R|RRT 1005|Christian Crusaders Quartet|1951|||Released 1951
+R|RRT 1006|Bill Alford|1952|||Poss. released 1952 (Billboard mention, April 1952)
+R|RRT 1007|Buster Pack||||From unused label, prob. unissued
+R|FS 1007|Parrell Kent Barnhart|1951|||No copy located, Folk Star label|Parrel Kent Barnhart
+R|RRT 1008|Unknown||||
+R|RRT 1009|The Church Brothers|1951|||Released ca. summer 1951
+R|RRT 1010|Unknown||||
+R|RRT 1011|Texas Slim Owenby|1951||1951/09/29 (ARR)|
+R|RRT 1012|Frank Hunter|1951|||Released ca. summer 1951
+R|RRT 1013|Buffalo Johnson|1951|||Released summer or fall 1951
+R|RRT 1014|Cecil And Wyona|1951||1951/09/29 (ARR)|Released summer or fall 1951
+R|RRT 1015|Smiling Jack Hamlett|1951|||Released summer or fall 1951
+R|RRT 1016|Buffalo Johnson|1951||1951/09/29 (ARR)|
+R|RRT 1017|The Church Brothers|1951||1951/09/29 (ARR)|
+R|RRT 1018|Unknown||||
+R|RRT 1019|Buffalo Johnson/Church Bros.|1951|||Released ca. December 1951
+R|RRT 1020|Unknown||||
+R|RRT 1021|The Southern Ramblers|1951||1951/09/29 (ARR)|
+R|RRT 1022|Wanda Wolfe|1951||1951/09/29 (ARR)|
+R|RRT 1023|H. McInturff|||1951/09/29 (ARR)|Poss. cancelled, unissued|H. McInturff
+R|RRT 1023|Buffalo Johnson|1951||||Buffalo Johnson
+R|RRT 1024|Unknown||||
+R|RRT 1025|Jack Watson|1951||1951/09/29 (ARR)|
+R|RRT 1026|Larry Dean|1951|||Released late 1951 or 1952
+R|RRT 1027|Jimmy Renfro|1951|||Released late 1951 or 1952
+R|RRT 1028|Unknown||||
+R|RRT 1029|Unknown||||
+R|RRT 1030|Little David|1952||1952/08/02 (ARR); 1952/08/16 (review)|
+R|RRT 1031|Martha Carson|1952||1952/07/21 (ARR)|
+R|RRT 1032|Bob Harman|1952|||
+R|RRT 1033|The Payne Family Quartet|1952||1952/08/02 (ARR); 1952/09/06 (review)|
+R|RRT 1034|Unknown||||
+R|RRT 1035|Charlie Duke and Band|1952|||
+R|RRT 1036|Jimmy Renfro|1952|||
+R|RRT 1037|Rocky Mountain Boys|1952|||
+R|RRT 1038|Unknown||||
+R|RRT 1039|Larry Dean|1952|||
+R|RRT 1040|Unknown||||
+R|RRT 1041|Freeman Barnett|1952||1952/07/19 (ARR)|
+R|RRT 1042|Moon Mullins|1952|||
+R|RRT 1043|Larry Dean|1952||1952/08/02 (ARR); 1952/08/16 (review)|
+R|RRT 1044|The Souther Ramblers|1952||1952/08/02 (ARR)|
+R|RRT 1045|Hal Andrews|1952||1952/08/02 (ARR); 1952/09/06 (review)|
+R|RRT 1046|Jim Eanes|1952||1952/08/16 (ARR)|
+R|RRT 1047|Unknown||||
+R|RRT 1048|Johnny Russell|1952|||
+R|RRT 1049|Frank Hunter|1952|||Released summer or fall 1952
+R|RRT 1049*|Frank Hunter|1952|||Released summer or fall 1952
+R|RRT 1050|Buster Pack|1952|||Released October or November 1952
+R|RRT 1051|Buster Pack|1952|||Released October or November 1952
+R|RRT 1052|Buster Pack|1952|||Released October or November 1952
+R|RRT 1053|Buster Pack|1952|||Released October or November 1952
+R|RRT 1054|Pee Wee Lambert|1952|||Released October or November 1952
+R|RRT 1055|The Stanley Brothers|1952|||Released December 1952 or early 1953
+R|RRT 1056|The Stanley Brothers|1952|||Released December 1952 or early 1953
+R|RRT 1057|Smokey Drew|1953||1953/05/16 (review)|
+R|RRT 1058|Jim Eanes|1953||1953/05/16 (review)|
+R|RRT 1059|Cecil Surratt|1953||1953/05/16 (review)|
+R|RRT 1060|Jimmy Hayes|1953|||
+R|RRT 1061|Scotty And Tarheel Rubye|1953|||
+R|RRT 1062|Sam Frazier|1953|||Released ca. May 1953 (via newspaper)
+R|RRT 1063|Raymond Webb|1953|||Released ca. 1953
+R|RRT 1064|Ked Killen|1953|||Released ca. 1953
+R|RRT 1065|Ked Killen|1953|||Released ca. 1953
+R|RRT 1066|Unknown||||
+R|RRT 1067|Larry Williams|1953|||Released ca. 1953
+G|Folk Star 1000 series
+R|FS 1000|Bassett Quartet|1953|||Released poss. 1953 (B-53 on label)
+R|FS 1001|Bassett Quartet|1953|||Released poss. 1953 (B-53 on label)
+R|FS 1002|Bassett Quartet|1953|||Released poss. 1953 (B-53 on label)
+R|FS 1003|Bassett Quartet|1953|||Released poss. 1953 (B-53 on label)
+R|FS 1004|Bassett Quartet|1953|||Released poss. 1953 (B-53 on label)
+R|FS 1005|Bassett Quartet|1953|||Released poss. 1953 (B-53 on label)
+R|FS 1006|Bassett Quartet|1953|||Released poss. 1953 (B-53 on label)
+R|FS 1007|Bassett Quartet|1953|||Released poss. 1953 (B-53 on label)|Bassett Quartet
+O|Jimmy Arnold|1949/05/21|Rich-R-Tone
+O|Verlyn Mays|1949/09/03|Folk Star
+O|Charley & Mary Renfro|1950/04/29|Rich-R-Tone
+O|Rupert McClendon|1950/04/29|Folk Star
+O|Estel Lee|1950/10/14|
+O|Marvin Lacy & Tune Twisters|1951/04/21|Rich-R-Tone
+O|Don Ridgeway & Country Cousins|1952/03/15|Rich-R-Tone
 </script>
 
 <script>
@@ -968,7 +1243,7 @@ const ALIAS = {
 };
 // CD number without disc and track
 const setOf = c => c.replace(/-\d+\/\d+$/,"");
-const VIEWS = {sessions:"Sessions", artists:"Artists", records:"Records", box:"CDs", songs:"Songs A–Z", people:"People", notes:"Notes"};
+const VIEWS = {sessions:"Sessions", artists:"Artists", records:"Records", dates:"Release dates", box:"CDs", songs:"Songs A–Z", people:"People", notes:"Notes"};
 
 const $ = s => document.querySelector(s);
 const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;")
@@ -983,12 +1258,15 @@ const plural = (n,w) => `${n} ${w}${n === 1 ? "" : "s"}`;
 
 // ---- parse ----
 let artist = "";
-const sessions = [], tracks = [];
+const sessions = [], tracks = [], dateList = [], orphans = [];
 for (const line of $("#data").textContent.trim().split("\n")) {
   const [k, ...f] = line.split("|"), s = sessions[sessions.length-1];
   if (k === "H") artist = f[0];
   else if (k === "S") sessions.push({artist, id:"s"+(sessions.length+1), date:f[0], place:f[1], credit:f[2], pers:"", items:[]});
   else if (k === "P") s.pers = f[0];
+  else if (k === "G") dateList.push({name:f[0], rs:[]});
+  else if (k === "R") dateList[dateList.length-1].rs.push({no:f[0], artist:f[1], year:f[2], plant:f[3], bb:f[4], note:f[5], who:f[6]});
+  else if (k === "O") orphans.push(f);
   else if (k === "T") {
     const t = {kind:"T", id:"t"+f[0], no:f[0], side:f[1], master:f[2], title:f[3], code:f[4], writers:f[5] && f[5] !== "-" ? f[5].split(" - ") : [], recs:split(f[6]), cds:split(f[7]), s};
     s.items.push(t); tracks.push(t);
@@ -1015,6 +1293,18 @@ const records = (() => {
   for (const r of m.values()) r.ts.sort((a,b) => (a.side||"Z").localeCompare(b.side||"Z"));
   return [...m.values()].sort((a,b) => (rank(a)||9) - (rank(b)||9) || a.no.localeCompare(b.no, "en", {numeric:true}));
 })();
+
+// Release date list: match each line to the titles on this page by record number
+const MONTHS = "January February March April May June July August September October November December".split(" ");
+const day = x => x.replace(/(\d{4})\/(\d\d)\/(\d\d)/g, (_,y,m,d) => `${MONTHS[m-1]} ${+d}, ${y}`);
+const bare = n => recNo(n.replace(/ (unissued|refused)$/,""));
+for (const g of dateList) for (const r of g.rs) {
+  r.t = tracks.find(t => t.recs.some(n => bare(n) === r.no) && (!r.who || t.s.artist === r.who));
+  const n = r.t && r.t.recs.find(n => bare(n) === r.no);
+  const rec = n && issued(n) && records.find(x => x.id === recId(n, r.t));
+  if (rec) { rec.date = r; r.href = "records/" + rec.id; } else if (r.t) r.href = "sessions/" + r.t.id;
+}
+const dateText = r => `<b>${/^released/i.test(r.note) ? esc(r.note) : "Released ca. " + r.year}</b>${r.plant ? `. Pressing plant: ${day(r.plant)}` : ""}${r.bb ? `. Billboard: ${day(r.bb)}` : ""}${r.note && !/^released/i.test(r.note) ? `. ${esc(day(r.note))}` : ""}`;
 
 function people() {
   const m = new Map();
@@ -1080,14 +1370,21 @@ const render = {
   artists(q) {
     const m = new Map();
     for (const s of sessions) if (!q || norm(s.artist + " " + s.credit).includes(q)) m.set(s.artist, [...(m.get(s.artist)||[]), s]);
-    return `<p class="status">${plural(m.size,"artist")}, in the order of the book.</p>` + (m.size ? `<div class="rows">${[...m].map(([a,ss]) => { const ts = ss.flatMap(s => s.items.filter(i => i.kind === "T")); return `<div>${link("sessions", ss[0].id, esc(a))} <span class="w">${recorded(ts)}. ${plural(ss.length,"session")}, ${plural(ts.length,"title")}</span></div>`; }).join("")}</div>` : none);
+    return `<p class="status">${plural(m.size,"artist")}, in the order of the book; four are only in the label discography.</p>` + (m.size ? `<div class="rows">${[...m].map(([a,ss]) => { const ts = ss.flatMap(s => s.items.filter(i => i.kind === "T")); return `<div>${link("sessions", ss[0].id, esc(a))} <span class="w">${recorded(ts)}. ${plural(ss.length,"session")}, ${plural(ts.length,"title")}</span></div>`; }).join("")}</div>` : none);
   },
   records(q) {
     const hit = records.filter(r => !q || norm(r.no + " " + r.artist).includes(q) || r.ts.some(x => trackText(x.t).includes(q)));
-    return `<p class="status">${plural(hit.length,"record")}: Rich-R-Tone (RRT), Folk Star (FS), then other labels. Unissued records are only in the Sessions view. Release dates are not given in the photographed pages.</p><div class="grid">` +
+    return `<p class="status">${plural(hit.length,"record")}: Rich-R-Tone (RRT), Folk Star (FS), then other labels. Unissued records are only in the Sessions view. ARR = Billboard’s Advance Record Releases.</p><div class="grid">` +
       hit.map(r => `<section class="card" id="records/${r.id}"><h2>${esc(r.no)}</h2>
-<p class="sub">${esc(r.artist)}</p><p class="sub">Recorded ${recorded(r.ts.map(x => x.t))}${r.lost ? ". No copy found" : ""}${r.prob ? ". Probably issued; no copy found" : ""}${r.ts.length === 1 ? ". Only one title is listed in the source." : ""}</p>
+<p class="sub">${esc(r.artist)}</p><p class="sub">Recorded ${recorded(r.ts.map(x => x.t)).replace("date unknown","at an unknown date")}${r.lost ? ". No copy found" : ""}${r.prob ? ". Probably issued; no copy found" : ""}${r.ts.length === 1 ? ". Only one title is listed in the source." : ""}</p>${r.date ? `<p class="sub">${dateText(r.date)}</p>` : ""}
 <ol class="list">${r.ts.map(({t,side}) => li(side || "–", t, t.writers.join(" - "))).join("")}</ol></section>`).join("") + `</div>` + (hit.length ? "" : none);
+  },
+  dates(q) {
+    const hit = r => !q || norm([r.no, r.artist, r.year, day(r.plant), day(r.bb), r.note].join(" ")).includes(q);
+    const gs = dateList.map(g => ({name:g.name, rs:g.rs.filter(hit)})).filter(g => g.rs.length), os = orphans.filter(o => !q || norm(o.join(" ") + " " + day(o[1])).includes(q));
+    return `<p class="status">${plural(gs.reduce((n,g) => n + g.rs.length, 0),"line")} in the book’s release date list, in order of record number. The year is the book’s estimate. ARR = Billboard’s Advance Record Releases; if a record is there more than once, the book gives the latest.</p>` +
+      gs.map(g => `<h2>${esc(g.name)}</h2><table class="dt"><thead><tr><th>Year</th><th>Record</th><th>Artist</th><th>Pressing plant files</th><th>Billboard</th><th>Notes</th></tr></thead><tbody>${g.rs.map(r => `<tr><td>${r.year}</td><td>${r.href ? `<a href="#${r.href}">${esc(r.no)}</a>` : esc(r.no)}</td><td>${esc(r.artist)}</td><td data-l="Pressing plant">${day(r.plant)}</td><td data-l="Billboard">${day(r.bb)}</td><td>${esc(day(r.note))}</td></tr>`).join("")}</tbody></table>`).join("") +
+      (os.length ? `<h2>Artists signed, no record known</h2><p class="sub">Billboard reported that Stanton had signed these artists, but no record has been found. The book also names Mel Klous: the Hastings Daily Tribune of January 16, 1952 announced a Rich-R-Tone record of Glamorous Sue and Chattanooga Choo Choo.</p><table class="dt"><thead><tr><th>Artist</th><th>Billboard</th><th>Label</th></tr></thead><tbody>${os.map(o => `<tr><td>${esc(o[0])}</td><td data-l="Billboard">${day(o[1])}</td><td>${o[2]}</td></tr>`).join("")}</tbody></table>` : gs.length ? "" : none);
   },
   box(q) {
     const g = new Map();
@@ -1095,7 +1392,7 @@ const render = {
       const [, disc, n] = c.match(/-(\d+)\/(\d+)$/);
       g.set(+disc, [...(g.get(+disc)||[]), {t, n:+n}]);
     }
-    return `<p class="status">The Bear Family set BCD 17549, twelve CDs. Track numbers are as printed in the discography; discs 5 and 9 have errors, see Notes.</p><div class="grid">` +
+    return `<p class="status">The Bear Family set BCD 17549, twelve CDs. Two errors in the session discography, on discs 5 and 9, are corrected; see Notes.</p><div class="grid">` +
       [...g].sort((a,b) => a[0] - b[0]).map(([d,ts]) => `<section class="card"><h2>Disc ${d}</h2><ol class="list">${ts.sort((a,b) => a.n - b.n).map(({t,n}) => li(n, t, t.s.artist).replace("<li>", `<li id="box/${t.id}">`)).join("")}</ol></section>`).join("") + `</div>` + (g.size ? "" : none);
   },
   songs(q) {
@@ -1112,12 +1409,13 @@ const render = {
       (ws.length ? `<div class="rows">${ws.map(w => `<details><summary><b>${esc(w.name)}</b> <span class="w">${plural(w.n,"title")}</span></summary><ol class="list">${w.ts.map(t => li(t.no, t, t.s.artist)).join("")}</ol></details>`).join("")}</div>` : none);
   },
   notes: () => `<div class="prose"><h2>Source</h2>
-<p>Session data is transcribed from photographs of the “Rich-R-Tone Session Discography” by Matteo Ringressi, pages 66–83 of the book in the Bear Family set <i>The Rich-R-Tone/Folk Star Story: Appalachia On Record 1946–1954</i> (BCD 17549, twelve CDs, 2025). Release dates are in a separate list in the book, which was not photographed, so they are not given here.</p>
+<p>Session data is transcribed from photographs of the “Rich-R-Tone Session Discography” by Matteo Ringressi, pages 66–83 of the book in the Bear Family set <i>The Rich-R-Tone/Folk Star Story: Appalachia On Record 1946–1954</i> (BCD 17549, twelve CDs, 2025).</p>
+<p>Two more lists by Ringressi in the same book were used. The “Release Dates Master List” starts on page 58 and is given in the Release dates view. The “Label Discography”, from page 85, lists the same records by number. It was used to check this page, and it adds ten titles that are not in the session discography (nos. 383–392).</p>
 <p>The book covers sessions from fall 1946 to 1954 for Rich-R-Tone and Folk Star. It also has titles on Silver Star, Carolina Troubadour, Athenian, Blue Ridge, Champion and Eureka, unissued titles, and records of which no copy has been found.</p>
 <p>The author says that no documents of the period survive for any Rich-R-Tone session. The musicians are identified by listening, from publications of the time and from research by the author and others, and many details are uncertain.</p>
 <h2>What is changed here</h2>
 <ul><li>The book’s notes are not copied. Each “Note” on this page is a short summary in other words. The book’s notes have more evidence and detail.</li>
-<li>The book has no entry numbers. The numbers in the first column are added here.</li>
+<li>The book has no entry numbers. The numbers in the first column are added here. Nos. 383–392 were added later and are placed by artist, so they are out of order.</li>
 <li>Track timings are left out, and so are asterisks that only point to a note.</li>
 <li>Where the book prints “(-)” for the writer, or has no writer line, the space is blank.</li></ul>
 <h2>Reading the entries</h2>
@@ -1127,12 +1425,17 @@ const render = {
 <p>Titles, names and credits follow the book’s spelling, including Philosphy, Treasurers On High, Cheerokee, Rythm, Parrel and Parrell, and John Williama.</p>
 <p>Songs A–Z groups titles by ignoring bracketed text, a leading “The” or “A”, hyphens, and the difference between “-ing” and “-in’”. Titles that match may be different songs. In the People view, one printed name is taken as one person, and these printed names are combined, which is an assumption: ${Object.entries(ALIAS).map(([a,b]) => `${esc(a)} = ${esc(b)}`).join("; ")}.</p>
 <h2>Checks</h2>
-<p>All CD positions were compared with <a href="https://www.bear-family.de/dealer_pdf/bcd17549_e.pdf">Bear Family’s data sheet</a>. Both have 317 tracks. They agree except on two discs:</p>
-<ul><li>Disc 5: the book skips tracks 9 and 10. From Bill Ward (5/11 in the book, track 9 on the sheet) to the end of the disc, the book’s numbers are two higher than the sheet’s.</li>
-<li>Disc 9: the book uses 19 and 20 twice. On the sheet the Southern Sacred Quartette has 19 and 20. The Payne Family’s FS 530, FS 535 and FS 540 and the Byrd Brothers are at 21–28, two higher than in the book.</li></ul>
-<p>The positions shown are the book’s. They were not checked against the discs. The sheet has two titles in other wording: The Lonely Tomb (book Lonely Tombs) and Ten Pretty Flowers (To My Gal In Tennessee) (book Girl).</p>
+<p>Side, control number and CD position of 354 sides in the label discography were compared with the session discography. All differences found are on this page: as corrections here, or in the list of discrepancies below.</p>
+<p>CD positions were also compared with <a href="https://www.bear-family.de/dealer_pdf/bcd17549_e.pdf">Bear Family’s data sheet</a>. Both have 317 tracks. The session discography has wrong numbers on two discs. The label discography and the data sheet agree with each other, and their numbers are used here:</p>
+<ul><li>Disc 5: the session discography skips tracks 9 and 10, so from Bill Ward to the end of the disc its numbers are two too high (5/11 for 5/9, and so on).</li>
+<li>Disc 9: the session discography uses 19 and 20 twice, so for the Payne Family’s FS 530, FS 535 and FS 540 and the Byrd Brothers its numbers are two too low (9/19 for 9/21, and so on).</li></ul>
+<p>The positions were not checked against the discs. The data sheet has The Lonely Tomb for the book’s Lonely Tombs.</p>
+<p>Sides that the session discography leaves out were added from the label discography: RRT 406-B, 426, 429, 438 and 1027-A. For the refused RRT 406 by Stoney Cooper the label discography gives control numbers 7102 and 7104, which were then used for Ernest Martin. Small differences in spelling between the two lists, such as Tear Drops, Slow Poke, Looking, Walkin’, Caanan, Cherokee, Flannary and Merci Bea Coup, are not marked.</p>
+<h2>Release dates</h2>
+<p>“Pressing plant” is the date in the files of Palda, the pressing plant. No such files are known for the 1000 series. A Billboard listing can be earlier than the pressing plant date, as for RRT 405, 410, 411, 416, 420, 422, 423, 431, 443 and 456.</p>
+<p>All but seven of the Billboard dates are Saturdays. The exceptions may be misprints: RRT 404 (May 29, 1947), 422 (November 5, 1948), 427 (April 27, 1949), 431 (July 21, 1948), 443 (April 15, 1949), 456 (October 19, 1949) and 1031 (July 21, 1952). For FS 540 the Billboard date is printed in the notes column. The asterisk that the list puts on 1007 for Parrell Kent Barnhart’s record is left out, because that record is Folk Star 1007.</p>
 <p>The record number of Wicked Path Of Sin was compared with <a href="https://www.ibiblio.org/hillwilliam/BGdiscography/sessions/WilmaLeeStoneyCooperSessions.php">Charley Pennell’s Wilma Lee &amp; Stoney Cooper session list</a>. The other entries were not compared with an outside source.</p>
-<p>These numbers do not appear in the book: RRT 399, 428, 455, 465, 467–474, 1007, 1008, 1010, 1018, 1020, 1024, 1028, 1029, 1034, 1038, 1040, 1047 and 1066; FS 602, 608, 616, 617, 619 (issued as RRT 619), 620, 626, 627 and 629. The book does not say whether they were used. The Folk Star numbers from 500 to 540 go up in fives, apart from FS 502, which is probably a misprint.</p>
+<p>The label discography and the release date list have “unknown” for RRT 465, 1008, 1010, 1018, 1020, 1024, 1028, 1029, 1034, 1038, 1040, 1047 and 1066, and for FS 608, 617, 620, 626 and 629. RRT 399 and 467–474 are not mentioned. The Folk Star numbers from 500 to 540 go up in fives. The label discography says that there is no evidence of numbers between FS 634 and FS 645.</p>
 <h2>Control numbers printed more than once</h2>
 <p>Some of these were given to a planned record and used again when it was canceled. Others may be misprints.</p>
 <ul>${(() => { const m = new Map(); for (const t of tracks) for (const c of split(t.master)) if (c !== "????") m.set(c, [...(m.get(c)||[]), t]); return [...m].filter(([,ts]) => ts.length > 1).sort((a,b) => a[0].localeCompare(b[0], "en", {numeric:true})).map(([c,ts]) => `<li>${c}: ${ts.map(t => `${link("sessions", t.id, esc(cleanTitle(t)))} (${esc(t.recs.join(", "))})`).join("; ")}</li>`).join(""); })()}</ul>

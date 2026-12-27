@@ -18,9 +18,10 @@ Done: `red_simpson` (one book, 175 entries), `johnny_cash` (three books, 490 ent
 `red_foley` (one book, 187 entries; no LPs in the book, so the LP field holds World transcription discs; built from `eddie_cochran`; the People code also lists groups and the members named in brackets),
 `floyd_tillman` (one book, 173 entries; the book has one LP/CD column, split here; A and B sides of a single are grouped by `side()`; built from `red_foley`),
 `gene_vincent` (one book, 226 entries; demos numbered separately in the book are Demo 1–7; T 1342 mono and ST 1342 stereo are separate albums; `setOf()` gives the CD number; built from `floyd_tillman`),
-`rich_r_tone` (a label, not an artist: one book, 382 entries, 93 artists, one H per artist; no entry numbers in the book, so running numbers added;
+`rich_r_tone` (a label, not an artist: one book, 392 entries, 97 artists, one H per artist; no entry numbers in the book, so running numbers added;
 side and control-number fields; no LPs, so a Records view and an Artists view in place of Singles and Albums; the book's long notes are given as short
-summaries in other words, not copied; the book's release date list was not photographed; built from `gene_vincent`),
+summaries in other words, not copied; G, R and O records at the end hold the book's release date list, shown in the Release dates view;
+nos. 383–392 are only in the book's label discography, which was also used to correct CD positions; built from `gene_vincent`),
 `lefty_frizzell` (one book, 336 entries: nos. 1–244, three rehearsal titles printed 000, A numbers, and demos and transcriptions numbered D and R here; the book has no
 CD positions, so they are from MusicBrainz, matched by order and title; `SAME` lists titles put together in Songs A–Z; built from `floyd_tillman`),
 `tennessee_ernie_ford` (two books, 284 entries: nos. 1–259, 198A and two printed 0, then 01–22 from the single CD BCD 17541, whose positions have no disc number; the last T field `sacred` marks titles printed in red in the book, which
@@ -105,7 +106,7 @@ as a new H part, and update the header text, Notes, `index.html`, `credits/index
 - Bash here is version 3.2: use quoted heredocs (`<<'EOF'`).
 
 Open, optional: Sons of the Pioneers nos. 1–151 (in the set
-*Songs Of The Prairie*); Rich-R-Tone release date list; Everly Brothers *Classic* disc 3 radio shows and demos.
+*Songs Of The Prairie*); Everly Brothers *Classic* disc 3 radio shows and demos.
 
 ## Data format
 
