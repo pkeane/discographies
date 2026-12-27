@@ -33,8 +33,9 @@ songs called "Homesick" apart; the book itself lists the LP titles; built from `
 so they are from MusicBrainz, matched by title; the second S field holds the artist name used or the session number; built from `jimmy_martin`),
 `bobby_bare` (one book, 139 entries: nos. 1–138 and one printed 00; only the recordings on the CD set, not all of 1972–1983; engineers are at the end of the
 personnel; a producer field with two names is split at " & "; `side()` treats "PB-10037" and "PB 10037" as one number; built from `rose_maddox`),
-`sons_of_the_pioneers` (one book, 121 entries, nos. 152–272: Standard Radio transcriptions only; no singles, LPs or master numbers, so T has five fields and
-a Discs view takes the place of Singles and Albums; nos. 1–151 are not in this book; built from `bobby_bare`),
+`sons_of_the_pioneers` (two books, 241 entries: nos. 152–272, Standard Radio transcriptions, and 001–106 with A and B takes, RCA Victor and Coral 1945–1954; nos. 1–151 are in
+neither book. The second book was read from small, blurred web images in `images/`, checked against Praguefrank and MusicBrainz; CD positions of that set are from MusicBrainz. "Vi" added to
+single numbers; the transcription disc is in the singles field and has a Discs view; names printed without a part are kept without one; built from `everly_brothers`),
 `george_jones` (four books, 645 entries: Starday/Mercury nos. 1–175, United Artists 1–151, Musicor 1–160 and 161–291, so numbers repeat; "UA" added to United
 Artists single numbers; `SIDE` and `side()` group the different spellings of LP and EP numbers; dealer sheets were found for all four sets and agree on CD positions;
 built from `bobby_bare`),
