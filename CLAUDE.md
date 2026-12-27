@@ -23,7 +23,7 @@ side and control-number fields; no LPs, so a Records view and an Artists view in
 summaries in other words, not copied; the book's release date list was not photographed; built from `gene_vincent`),
 `lefty_frizzell` (one book, 336 entries: nos. 1–244, three rehearsal titles printed 000, A numbers, and demos and transcriptions numbered D and R here; the book has no
 CD positions, so they are from MusicBrainz, matched by order and title; `SAME` lists titles put together in Songs A–Z; built from `floyd_tillman`),
-`tennessee_ernie_ford` (one book, 262 entries: nos. 1–259, 198A and two printed 0; the last T field `sacred` marks titles printed in red in the book, which
+`tennessee_ernie_ford` (two books, 284 entries: nos. 1–259, 198A and two printed 0, then 01–22 from the single CD BCD 17541, whose positions have no disc number; the last T field `sacred` marks titles printed in red in the book, which
 are not in the CD set; the producer field also holds `Arrangement: name`; "Capitol" left out of single numbers; `side()` groups the EP number spellings;
 built from `lefty_frizzell`),
 `jimmy_martin` (one book, 146 entries; DL and DL7 numbers combined in the Albums view by `side()`; signs * # + tie titles to credits; `songKey()` keeps the two
