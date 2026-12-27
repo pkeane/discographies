@@ -74,9 +74,9 @@ soundtrack and P1 for the puzzle record; releases completed from the same source
 `merle_haggard` (three books, 484 entries: nos. 1–464 with letters and one 000, running on from the first book to the second; the third book prints the second's discography again, so its entries are entered once;
 CD positions of BCD 15744 and BCD 15740 are from MusicBrainz, the others are in the books and agree with the dealer sheets; BCD 15740 is a single CD, so its positions have no disc number; sessions by the band have "The Strangers" in the second S field;
 "Cap" and "ST" added to numbers; built from `ernest_tubb`),
-`charley_pride` (a web list, 689 entries: all of Praguefrank's part 1, nos. 001–607, with five-digit numbers for live shows and "(2)" added to two numbers used twice; releases completed from part 2; the photos are cases and credits of
-three BGO two-CD sets, which give CD positions and songwriters' surnames for twelve LPs but no session data; other CD positions from part 2 and MusicBrainz; other songwriters from MusicBrainz and Wikipedia, 116 blank; CD numbers are written "BGOCD 1185: 1/3";
-`APART` keeps two pairs of songs with the same title apart; built from `jimmie_rodgers`).
+`charley_pride` (a web list, 490 entries: Praguefrank's part 1 up to 1986, nos. 001–424j; the recordings after RCA, from 1987 on, were removed at Peter's request, do not add them again; with five-digit numbers for live shows and "(2)" added to two numbers used twice; releases completed from part 2; the photos are cases and credits of
+three BGO two-CD sets, which give CD positions and songwriters' surnames for twelve LPs but no session data; other CD positions from part 2 and MusicBrainz; other songwriters from MusicBrainz and Wikipedia, 58 blank; CD numbers are written "BGOCD 1185: 1/3";
+built from `jimmie_rodgers`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
