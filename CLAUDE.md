@@ -53,9 +53,10 @@ again, so each recording is entered once under its number in the second book, wi
 the end of the personnel; dealer sheets for 16511 and 16791 and the Bear Family web page for 15618 agree on CD positions; built from `george_jones`),
 `flatt_and_scruggs` (one book, 112 entries; the book has no CD positions, so they are from the Bear Family web page, which leaves out the first track of each disc; the book gives only
 the first LP of each title; "Mer" and "Co" added to single numbers; `side()` joins two misprinted numbers to the right ones; built from `merle_travis`),
-`bill_monroe` (two books, 286 entries: nos. 1–117 with A–E takes, Monroe Brothers, Victor and Columbia, and 1–109 Decca, so numbers repeat; the first book prints 117 three times and has no 84A or 95A;
+`bill_monroe` (two books and a web list, 515 entries: nos. 1–117 with A–E takes, Monroe Brothers, Victor and Columbia, and 1–109 Decca, so numbers repeat; the first book prints 117 three times and has no 84A or 95A;
 the last T field is the vocal parts, Decca only; CK 52478 is grouped with C2K 52478 in the CDs view; no dealer sheets, but deaddisc.com agrees on all CD positions; compared with the ibiblio
-session list `https://www.ibiblio.org/hillwilliam/BGdiscography/sessions/BillMonroeSessions.php`, which has other bluegrass artists too; built from `everly_brothers`),
+session list `https://www.ibiblio.org/hillwilliam/BGdiscography/sessions/BillMonroeSessions.php`, which has other bluegrass artists too; nos. W001–W229, 1959–1979, are from that list, joined by master number to its album records (`?v=fullrecord&albumid=N`), with CD positions from photos of the CD cases;
+Peter owns BCD 15529 and BCD 15606 without the booklets, so do not ask for photos of them; built from `everly_brothers`),
 `roy_acuff` (one booklet, 57 entries: Capitol, Decca and MGM only; no CD positions in the booklet, so they are from the Bear Family web page, which leaves out the first track of each disc;
 "T 617/T 1870" and "E 3707/E 4044" are split into two LPs; built from `flatt_and_scruggs`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
