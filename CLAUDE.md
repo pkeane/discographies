@@ -81,7 +81,9 @@ built from `jimmie_rodgers`),
 sessions by the band have "The Buckaroos" in the second S field;
 CD positions may be ranges, "BCD 16855-7/13-21"; "Cap" added to numbers; built from `merle_haggard`),
 `loretta_lynn` (web sources only, no photos, 615 entries: Praguefrank's part 1, nos. 001–622, 1960–1987; Peter asked for the main recording career only, so later recordings and live recordings are left out; releases completed from part 2; songwriters mostly from
-Wikipedia's album pages, 32 blank; CD positions of the three-CD set MCAD3-11070 from MusicBrainz and of the 1964–1965 Tubb duets from `ernest_tubb`; X1 is an LP title missing from the sessions; most other CDs left out; built from `charley_pride`).
+Wikipedia's album pages, 32 blank; CD positions of the three-CD set MCAD3-11070 from MusicBrainz and of the 1964–1965 Tubb duets from `ernest_tubb`; X1 is an LP title missing from the sessions; most other CDs left out; built from `charley_pride`),
+`kitty_wells` (web sources only, no photos, 520 entries: Praguefrank's part 1, nos. 001–512 with 157a–157h, 1949–1976; main recording career only, so recordings from 1979 on, radio shows and most reissues are left out; releases completed from part 2; CD positions of
+BCD 15638 from MusicBrainz; songwriters from Wikipedia, MusicBrainz and Deezer, 116 blank; nos. 389 and 421 kept apart in Songs A–Z by `songKey()`; built from `loretta_lynn`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
@@ -203,6 +205,7 @@ Run fetches and renders in parallel.
 - microgroove.jp: Mercury and Wing LPs by number: `https://microgroove.jp/mercury/20600-20699.shtml`, `Wing-12100.shtml`.
 - MusicBrainz: track lists of CD sets by disc, as JSON: `https://musicbrainz.org/ws/2/release/<id>?inc=recordings&fmt=json`.
 - Wikipedia: artist and label discographies.
+- Deezer: album pages (`https://www.deezer.com/en/album/<id>`; ids from `https://api.deezer.com/artist/<id>/albums`) have composer credits in the page data (`SNG_CONTRIBUTORS`). Some credits are of other songs with the same title, so use them last.
 - bsnpubs.com Warner Bros.: `https://www.bsnpubs.com/warner/warner/warner1200.html` (1200, 1400, 1600, 1800); Cadence: `/cadence/cadence.html`. A full browser User-Agent and an Accept header are needed.
 - jazzdiscography.com: Hank Williams sessions with all issues (`curl --http1.1`).
 - If the source is an ordinary book, search for a distinctive phrase from it: its text may be online, which identifies the book
