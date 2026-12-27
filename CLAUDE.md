@@ -79,7 +79,9 @@ three BGO two-CD sets, which give CD positions and songwriters' surnames for twe
 built from `jimmie_rodgers`),
 `buck_owens` (three books, 621 entries: nos. 1–587 with letters, running on from book to book; nos. 127, 128 and 340 are in two books and are entered once; dealer sheets agree on CD positions except nos. 38A and 127;
 sessions by the band have "The Buckaroos" in the second S field;
-CD positions may be ranges, "BCD 16855-7/13-21"; "Cap" added to numbers; built from `merle_haggard`).
+CD positions may be ranges, "BCD 16855-7/13-21"; "Cap" added to numbers; built from `merle_haggard`),
+`loretta_lynn` (web sources only, no photos, 615 entries: Praguefrank's part 1, nos. 001–622, 1960–1987; Peter asked for the main recording career only, so later recordings and live recordings are left out; releases completed from part 2; songwriters mostly from
+Wikipedia's album pages, 32 blank; CD positions of the three-CD set MCAD3-11070 from MusicBrainz and of the 1964–1965 Tubb duets from `ernest_tubb`; X1 is an LP title missing from the sessions; most other CDs left out; built from `charley_pride`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
