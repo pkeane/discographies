@@ -107,8 +107,8 @@ as a new H part, and update the header text, Notes, `index.html`, `credits/index
 - Bash here is version 3.2: use quoted heredocs (`<<'EOF'`).
 
 Open, optional: dates and personnel of Sons of the Pioneers nos. 1–151 (perhaps in the book of
-*Songs Of The Prairie*); details of the Everly Brothers *Classic* disc 3 radio shows and demos
-(on a page of the book that has not been photographed).
+*Songs Of The Prairie*). Closed: the Everly Brothers *Classic* disc 3 radio shows and demos; Peter confirmed that the book
+has no discographical data after page 37.
 
 ## Data format
 
