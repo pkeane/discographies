@@ -48,7 +48,9 @@ if numbered 0, "not by Macon" (blue in the book); dealer sheet agrees on CD posi
 record; `side()` joins small press runs under one number; the book gives LPs mostly for takes not on 78s; no dealer sheet, but MusicBrainz agrees on all CD positions; built from `merle_travis`),
 `everly_brothers` (three books, 480 entries: Columbia/Cadence nos. 01–44, Warner Bros. 1–196, and 162–373, so numbers repeat; the third book lists the sessions of March–November 1965
 again, so each recording is entered once under its number in the second book, with the third book's number in an E note; "WB" and "RCA" added to single numbers; engineers, supervisors and arrangers are at
-the end of the personnel; dealer sheets for 16511 and 16791 and the Bear Family web page for 15618 agree on CD positions; built from `george_jones`).
+the end of the personnel; dealer sheets for 16511 and 16791 and the Bear Family web page for 15618 agree on CD positions; built from `george_jones`),
+`flatt_and_scruggs` (one book, 112 entries; the book has no CD positions, so they are from the Bear Family web page, which leaves out the first track of each disc; the book gives only
+the first LP of each title; "Mer" and "Co" added to single numbers; `side()` joins two misprinted numbers to the right ones; built from `merle_travis`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
