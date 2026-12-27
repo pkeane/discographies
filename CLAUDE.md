@@ -47,7 +47,7 @@ is the artist credit in the book's letters (UDM, SH, ...); `_12_` in a master nu
 if numbered 0, "not by Macon" (blue in the book); dealer sheet agrees on CD positions; built from `merle_travis`),
 `bob_wills` (one book, 344 entries: nos. 1–251 with A and B takes, six printed 000, and airchecks 1–5; the last T field is the vocal credit; "Co 37701/20280" is kept as one
 record; `side()` joins small press runs under one number; the book gives LPs mostly for takes not on 78s; no dealer sheet, but MusicBrainz agrees on all CD positions; built from `merle_travis`),
-`everly_brothers` (three books, 480 entries: Columbia/Cadence nos. 01–44, Warner Bros. 1–196, and 162–373, so numbers repeat; the third book lists the sessions of March–November 1965
+`everly_brothers` (three books, 496 entries: Columbia/Cadence nos. 01–44, radio shows and demos numbered R1–R12 and D1–D4 here (titles only, from the CD case), Warner Bros. 1–196, and 162–373, so numbers repeat; the third book lists the sessions of March–November 1965
 again, so each recording is entered once under its number in the second book, with the third book's number in an E note; "WB" and "RCA" added to single numbers; engineers, supervisors and arrangers are at
 the end of the personnel; dealer sheets for 16511 and 16791 and the Bear Family web page for 15618 agree on CD positions; built from `george_jones`),
 `flatt_and_scruggs` (one book, 112 entries; the book has no CD positions, so they are from the Bear Family web page, which leaves out the first track of each disc; the book gives only
@@ -106,7 +106,8 @@ as a new H part, and update the header text, Notes, `index.html`, `credits/index
 - Bash here is version 3.2: use quoted heredocs (`<<'EOF'`).
 
 Open, optional: Sons of the Pioneers nos. 1–151 (in the set
-*Songs Of The Prairie*); Everly Brothers *Classic* disc 3 radio shows and demos.
+*Songs Of The Prairie*); details of the Everly Brothers *Classic* disc 3 radio shows and demos
+(on a page of the book that has not been photographed).
 
 ## Data format
 
