@@ -51,8 +51,9 @@ record; `side()` joins small press runs under one number; the book gives LPs mos
 `everly_brothers` (three books, 496 entries: Columbia/Cadence nos. 01–44, radio shows and demos numbered R1–R12 and D1–D4 here (titles only, from the CD case), Warner Bros. 1–196, and 162–373, so numbers repeat; the third book lists the sessions of March–November 1965
 again, so each recording is entered once under its number in the second book, with the third book's number in an E note; "WB" and "RCA" added to single numbers; engineers, supervisors and arrangers are at
 the end of the personnel; dealer sheets for 16511 and 16791 and the Bear Family web page for 15618 agree on CD positions; built from `george_jones`),
-`flatt_and_scruggs` (one book, 112 entries; the book has no CD positions, so they are from the Bear Family web page, which leaves out the first track of each disc; the book gives only
-the first LP of each title; "Mer" and "Co" added to single numbers; `side()` joins two misprinted numbers to the right ones; built from `merle_travis`),
+`flatt_and_scruggs` (one book and a web list, 420 entries; the book has no CD positions, so they are from the Bear Family web page, which leaves out the first track of each disc; the book gives only
+the first LP of each title; "Mer" and "Co" added to single numbers; `side()` joins two misprinted numbers to the right ones; nos. W001–W308, August 1959–1969, are from the ibiblio list (see `bill_monroe`), with CD positions from photos of the CD cases;
+Peter owns BCD 15559 and BCD 15879 without the booklets, so do not ask for photos of them; built from `merle_travis`),
 `bill_monroe` (two books and a web list, 515 entries: nos. 1–117 with A–E takes, Monroe Brothers, Victor and Columbia, and 1–109 Decca, so numbers repeat; the first book prints 117 three times and has no 84A or 95A;
 the last T field is the vocal parts, Decca only; CK 52478 is grouped with C2K 52478 in the CDs view; no dealer sheets, but deaddisc.com agrees on all CD positions; compared with the ibiblio
 session list `https://www.ibiblio.org/hillwilliam/BGdiscography/sessions/BillMonroeSessions.php`, which has other bluegrass artists too; nos. W001–W229, 1959–1979, are from that list, joined by master number to its album records (`?v=fullrecord&albumid=N`), with CD positions from photos of the CD cases;
