@@ -33,8 +33,8 @@ songs called "Homesick" apart; the book itself lists the LP titles; built from `
 so they are from MusicBrainz, matched by title; the second S field holds the artist name used or the session number; built from `jimmy_martin`),
 `bobby_bare` (one book, 139 entries: nos. 1–138 and one printed 00; only the recordings on the CD set, not all of 1972–1983; engineers are at the end of the
 personnel; a producer field with two names is split at " & "; `side()` treats "PB-10037" and "PB 10037" as one number; built from `rose_maddox`),
-`sons_of_the_pioneers` (two books, 241 entries: nos. 152–272, Standard Radio transcriptions, and 001–106 with A and B takes, RCA Victor and Coral 1945–1954; nos. 1–151 are in
-neither book. The second book was read from small, blurred web images in `images/`, checked against Praguefrank and MusicBrainz; CD positions of that set are from MusicBrainz. "Vi" added to
+`sons_of_the_pioneers` (two books and a web list, 392 entries: nos. 1–272, Standard Radio transcriptions, and 001–106 with A and B takes, RCA Victor and Coral 1945–1954; nos. 1–151 are from
+the Tumbleweed Trail Project list, with the lead singer in an extra last T field and CD positions from MusicBrainz; the book of that set, *Songs Of The Prairie* BCD 15710, has not been seen. The second book was read from small, blurred web images in `images/`, checked against Praguefrank and MusicBrainz; CD positions of that set are from MusicBrainz. "Vi" added to
 single numbers; the transcription disc is in the singles field and has a Discs view; names printed without a part are kept without one; built from `everly_brothers`),
 `george_jones` (four books, 645 entries: Starday/Mercury nos. 1–175, United Artists 1–151, Musicor 1–160 and 161–291, so numbers repeat; "UA" added to United
 Artists single numbers; `SIDE` and `side()` group the different spellings of LP and EP numbers; dealer sheets were found for all four sets and agree on CD positions;
@@ -106,7 +106,7 @@ as a new H part, and update the header text, Notes, `index.html`, `credits/index
 - Some books have photos of contracts with Social Security numbers and home addresses. Never transcribe or mention them.
 - Bash here is version 3.2: use quoted heredocs (`<<'EOF'`).
 
-Open, optional: Sons of the Pioneers nos. 1–151 (in the set
+Open, optional: dates and personnel of Sons of the Pioneers nos. 1–151 (perhaps in the book of
 *Songs Of The Prairie*); details of the Everly Brothers *Classic* disc 3 radio shows and demos
 (on a page of the book that has not been photographed).
 
