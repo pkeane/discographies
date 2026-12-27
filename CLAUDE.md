@@ -45,7 +45,10 @@ MusicBrainz, matched by title and order; "Ca" added to Capitol single numbers; b
 is the artist credit in the book's letters (UDM, SH, ...); `_12_` in a master number marks digits underlined in the book; a title with no CD shows "lost" (red in the book) or,
 if numbered 0, "not by Macon" (blue in the book); dealer sheet agrees on CD positions; built from `merle_travis`),
 `bob_wills` (one book, 344 entries: nos. 1–251 with A and B takes, six printed 000, and airchecks 1–5; the last T field is the vocal credit; "Co 37701/20280" is kept as one
-record; `side()` joins small press runs under one number; the book gives LPs mostly for takes not on 78s; no dealer sheet, but MusicBrainz agrees on all CD positions; built from `merle_travis`).
+record; `side()` joins small press runs under one number; the book gives LPs mostly for takes not on 78s; no dealer sheet, but MusicBrainz agrees on all CD positions; built from `merle_travis`),
+`everly_brothers` (three books, 480 entries: Columbia/Cadence nos. 01–44, Warner Bros. 1–196, and 162–373, so numbers repeat; the third book lists the sessions of March–November 1965
+again, so each recording is entered once under its number in the second book, with the third book's number in an E note; "WB" and "RCA" added to single numbers; engineers, supervisors and arrangers are at
+the end of the personnel; dealer sheets for 16511 and 16791 and the Bear Family web page for 15618 agree on CD positions; built from `george_jones`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
@@ -145,6 +148,7 @@ Run fetches and renders in parallel.
 - microgroove.jp: Mercury and Wing LPs by number: `https://microgroove.jp/mercury/20600-20699.shtml`, `Wing-12100.shtml`.
 - MusicBrainz: track lists of CD sets by disc, as JSON: `https://musicbrainz.org/ws/2/release/<id>?inc=recordings&fmt=json`.
 - Wikipedia: artist and label discographies.
+- bsnpubs.com Warner Bros.: `https://www.bsnpubs.com/warner/warner/warner1200.html` (1200, 1400, 1600, 1800); Cadence: `/cadence/cadence.html`. A full browser User-Agent and an Accept header are needed.
 - jazzdiscography.com: Hank Williams sessions with all issues (`curl --http1.1`).
 - If the source is an ordinary book, search for a distinctive phrase from it: its text may be online, which identifies the book
   and allows a line-by-line check of the transcription. Worked for Hank Williams.
