@@ -76,7 +76,10 @@ CD positions of BCD 15744 and BCD 15740 are from MusicBrainz, the others are in 
 "Cap" and "ST" added to numbers; built from `ernest_tubb`),
 `charley_pride` (a web list, 480 entries: Praguefrank's part 1 up to 1986, nos. 001–424; the 1986 Brook Benton tribute and the recordings after RCA, from 1987 on, were removed at Peter's request, do not add them again; with five-digit numbers for live shows and "(2)" added to two numbers used twice; releases completed from part 2; the photos are cases and credits of
 three BGO two-CD sets, which give CD positions and songwriters' surnames for twelve LPs but no session data; other CD positions from part 2 and MusicBrainz; other songwriters from MusicBrainz and Wikipedia, 57 blank; CD numbers are written "BGOCD 1185: 1/3";
-built from `jimmie_rodgers`).
+built from `jimmie_rodgers`),
+`buck_owens` (three books, 621 entries: nos. 1–587 with letters, running on from book to book; nos. 127, 128 and 340 are in two books and are entered once; dealer sheets agree on CD positions except no. 127;
+nos. 38–41 are from Praguefrank, the dealer sheet and Wikipedia, because the photo of that page, IMG_4236, is out of focus; sessions by the band have "The Buckaroos" in the second S field;
+CD positions may be ranges, "BCD 16855-7/13-21"; "Cap" added to numbers; built from `merle_haggard`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
