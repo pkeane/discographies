@@ -61,7 +61,9 @@ Peter owns BCD 15529 and BCD 15606 without the booklets, so do not ask for photo
 `roy_acuff` (one booklet, 57 entries: Capitol, Decca and MGM only; no CD positions in the booklet, so they are from the Bear Family web page, which leaves out the first track of each disc;
 "T 617/T 1870" and "E 3707/E 4044" are split into two LPs; built from `flatt_and_scruggs`),
 `marty_robbins` (a web list, 96 entries: only the 97 tracks of *Under Western Skies* BCD 15646, not all recordings; data and numbers from Praguefrank, so numbers have gaps; CD positions from photos of the CD cases, songwriters
-from MusicBrainz; `side()` joins three misprinted numbers; Peter owns the set without the booklet, so do not ask for photos of it; built from `flatt_and_scruggs`).
+from MusicBrainz; `side()` joins three misprinted numbers; Peter owns the set without the booklet, so do not ask for photos of it; built from `flatt_and_scruggs`),
+`louvin_brothers` (a web list, 249 entries: all 220 tracks of *Close Harmony* BCD 15561 and 28 radio titles; data and numbers from Praguefrank, radio titles with five digits, no. 162A added; CD positions from photos of the CD cases;
+songwriters from MusicBrainz, Wikipedia and other pages here, many blank; Peter owns the set without the booklet, so do not ask for photos of it; built from `marty_robbins`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
