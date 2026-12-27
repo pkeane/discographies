@@ -59,7 +59,9 @@ the last T field is the vocal parts, Decca only; CK 52478 is grouped with C2K 52
 session list `https://www.ibiblio.org/hillwilliam/BGdiscography/sessions/BillMonroeSessions.php`, which has other bluegrass artists too; nos. W001–W229, 1959–1979, are from that list, joined by master number to its album records (`?v=fullrecord&albumid=N`), with CD positions from photos of the CD cases;
 Peter owns BCD 15529 and BCD 15606 without the booklets, so do not ask for photos of them; built from `everly_brothers`),
 `roy_acuff` (one booklet, 57 entries: Capitol, Decca and MGM only; no CD positions in the booklet, so they are from the Bear Family web page, which leaves out the first track of each disc;
-"T 617/T 1870" and "E 3707/E 4044" are split into two LPs; built from `flatt_and_scruggs`).
+"T 617/T 1870" and "E 3707/E 4044" are split into two LPs; built from `flatt_and_scruggs`),
+`marty_robbins` (a web list, 96 entries: only the 97 tracks of *Under Western Skies* BCD 15646, not all recordings; data and numbers from Praguefrank, so numbers have gaps; CD positions from photos of the CD cases, songwriters
+from MusicBrainz; `side()` joins three misprinted numbers; Peter owns the set without the booklet, so do not ask for photos of it; built from `flatt_and_scruggs`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
