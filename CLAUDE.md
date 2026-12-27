@@ -66,7 +66,9 @@ from MusicBrainz; `side()` joins three misprinted numbers; Peter owns the set wi
 songwriters from MusicBrainz, Wikipedia and other pages here, many blank; Peter owns the set without the booklet, so do not ask for photos of it; built from `marty_robbins`),
 `ernest_tubb` (four books, 683 entries: nos. 001–211, then 025–270 over two books, then 001–180, so numbers repeat; nos. 001–024 of the second book repeat 188–211 of the first and are entered once, with E notes; the second and third books
 have no CD positions, so they are from MusicBrainz; World transcription numbers are in the LP field, and only the discs are in the Albums view; `side()` joins "DL7 4046" and "DL 74046"; D1–D12, BCD 15853 disc 8 tracks 17–28, are demos not in the book's discography (Peter checked), with titles from the CD case;
-built from `george_jones`).
+built from `george_jones`),
+`carter_family` (a web list, 319 entries: all 307 tracks of *In The Shadow Of Clinch Mountain* BCD 15865; data and numbers from Praguefrank, with A numbers for alternates, R1–R16 for a 1936 radio transcription and C1–C19 for disc 12 added; CD positions from photos of the CD cases;
+78 numbers completed from honkingduck.com, and wrong ones corrected with the printed value in an E note; songwriters from MusicBrainz and deaddisc.com, which has surnames only; Peter owns the set without the booklet, so do not ask for photos of it; built from `louvin_brothers`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
