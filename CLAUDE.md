@@ -68,7 +68,9 @@ songwriters from MusicBrainz, Wikipedia and other pages here, many blank; Peter 
 have no CD positions, so they are from MusicBrainz; World transcription numbers are in the LP field, and only the discs are in the Albums view; `side()` joins "DL7 4046" and "DL 74046"; D1–D12, BCD 15853 disc 8 tracks 17–28, are demos not in the book's discography (Peter checked), with titles from the CD case;
 built from `george_jones`),
 `carter_family` (a web list, 319 entries: all 307 tracks of *In The Shadow Of Clinch Mountain* BCD 15865; data and numbers from Praguefrank, with A numbers for alternates, R1–R16 for a 1936 radio transcription and C1–C19 for disc 12 added; CD positions from photos of the CD cases;
-78 numbers completed from honkingduck.com, and wrong ones corrected with the printed value in an E note; songwriters from MusicBrainz and deaddisc.com, which has surnames only; Peter owns the set without the booklet, so do not ask for photos of it; built from `louvin_brothers`).
+78 numbers completed from honkingduck.com, and wrong ones corrected with the printed value in an E note; songwriters from MusicBrainz and deaddisc.com, which has surnames only; Peter owns the set without the booklet, so do not ask for photos of it; built from `louvin_brothers`),
+`jimmie_rodgers` (a web list, 183 entries: all tracks of the eight Rounder CDs 1056–1063, from photos of the CD cases, and of *The Singing Brakeman* BCD 15540, from MusicBrainz; data and numbers from Praguefrank, with letters added for other takes, F1 for the film
+soundtrack and P1 for the puzzle record; releases completed from the same source's lists of singles, EPs and albums and from honkingduck.com; wrong numbers corrected with the printed value in an E note; built from `louvin_brothers`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
