@@ -8,6 +8,7 @@ TOP_MUSICIANS, TOP_STUDIOS = 100, 25          # ties at the end are included
 SINGERS = {'Gordon Stoker', 'Louis Nunley', 'Millie Kirkham', 'Neal Matthews', 'Hoyt Hawkins', 'Bill Wright', 'Ray Walker', 'Dottie Dillard',
            'Anita Kerr', 'Anna Patricia Williams', 'Bonnie Owens'}   # left out of the musicians (Peter); the groups are listed
 ALSO = ['Zeke Turner', 'Zeb Turner']           # "also of interest": below the cutoff, chosen by Peter
+ALSO_STUDIOS = ['E. T. Herzog Studio']
 
 def slug(t): return re.sub(r'[^a-z0-9]+', '-', t.lower().replace("'", '')).strip('-')
 
@@ -45,6 +46,7 @@ def main():
         if m[0]['studio']: by_studio[m[0]['studio']].append(m)
     sure = lambda k: sum(any(s['studio_sure'] for s in m) for m in by_studio[k])
     top_studios = cut(sorted(by_studio, key=lambda k: (-sure(k), k)), sure, TOP_STUDIOS)
+    also_studios = [k for k in ALSO_STUDIOS if k not in top_studios]
 
     when = lambda m: (m[0]['sort'], m[0]['folder'], int(m[0]['id'][1:]))
     def years(ms):
@@ -67,7 +69,7 @@ def main():
                 for r in role.split('/'):
                     k = next((k for k, pat in PLAYS if re.search(pat, r, re.I)), None)
                     if k: plays[k] += 1
-            rows.append(session(m, s) + [short(s['place']), slug(s['studio']) if s['studio'] in top_studios else '',
+            rows.append(session(m, s) + [short(s['place']), slug(s['studio']) if s['studio'] in top_studios + also_studios else '',
                                          (0 if certain else 1) + (2 if over else 0)])
         assert n == R[name][0], (name, n, R[name])
         most = [k for k, c in plays.most_common(3) if c >= .1 * sum(plays.values())]
@@ -79,13 +81,13 @@ def main():
         ms = sorted(by_studio[name], key=when); n = sure(name)
         rows = [session(m, m[0]) + [m[0]['place'], '', 0 if any(s['studio_sure'] for s in m) else 1] for m in ms]
         return dict(id=slug(name), name=name, sub=next(p for k, p, _ in studios if k == name), n=n, poss=len(ms) - n, years=years(ms),
-                    rows=rows, forms=[], own=[], group=False, also=False)
+                    rows=rows, forms=[], own=[], group=False, also=name in also_studios)
 
     facts = dict(SESSIONS=f'{len(members):,}', PAGES=str(len({s['folder'] for s in S})), LAST=str(R[musicians[-1]][0]), NMUS=str(len(musicians)),
                  NSTU=str(len(top_studios)), LASTSTU=str(sure(top_studios[-1])), SAME=str(len(S) - len(members)),
-                 NOPLACE=f"{sum(not m[0]['place'] or not m[0]['studio'] for m in members.values()):,}")
+                 NOPLACE=f"{sum(m[0]['studio'] not in top_studios + also_studios for m in members.values()):,}")
     template = open(f'{ROOT}/tools/combined.html', encoding='utf-8').read()
-    for folder, data in (('musicians', [person(k) for k in musicians + groups + also]), ('studios', [studio(k) for k in top_studios])):
+    for folder, data in (('musicians', [person(k) for k in musicians + groups + also]), ('studios', [studio(k) for k in top_studios + also_studios])):
         html = template
         for part in ('musicians', 'studios'):                      # keep only the parts for this page
             html = re.sub(rf'<!--{part}-->(.*?)<!--/{part}-->\n?', (lambda m: m[1]) if part == folder else '', html, flags=re.S)

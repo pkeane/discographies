@@ -1,5 +1,10 @@
 # Studios for the combined page. One line per studio: name shown | place | parts of the printed text, separated by "; "
 # A dated part (1957-11..1965-03: text) counts only for sessions in those months. The first line that fits is used.
+# A line that starts with + places a session whose source names no studio: +name|page|date or session number|sure or possible
++E. T. Herzog Studio|flatt_and_scruggs|Session# K 24|sure
++E. T. Herzog Studio|flatt_and_scruggs|Session# K 25|possible
++E. T. Herzog Studio|flatt_and_scruggs|c. April-May 1949|possible
+E. T. Herzog Studio|Cincinnati|Herzog
 Bradley / Columbia, 804 16th Avenue South|Nashville|804 16th; 34 Music Square East; Columbia Studio, Nashville; Columbia Studio A, Nashville; Columbia Studio B, Nashville
 Bradley's Barn|Mount Juliet, Tennessee|Bradley's Barn
 RCA Victor, McGavock Street|Nashville|1525 McGavock; 1954-01..1957-10: RCA Victor Studio, Nashville

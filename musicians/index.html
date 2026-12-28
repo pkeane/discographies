@@ -1654,8 +1654,8 @@ entries, one per line; rows: [number of the session, counted from 0; 1 = possibl
 [[["red_foley","Red Foley","s19"]],"August 12, 1947",1947,"Castle Studio at the Tulane Hotel, Nashville, Tennessee","castle-studio-tulane-hotel"],
 [[["red_foley","Red Foley","s20"]],"August 14, 1947",1947,"Castle Studio at the Tulane Hotel, Nashville, Tennessee","castle-studio-tulane-hotel"],
 [[["louvin_brothers","Louvin Brothers","s1"]],"December 18, 1947",1947,"Castle Studio, The Tulane Hotel, Nashville, Tennessee","castle-studio-tulane-hotel"],
-[[["hank_williams","Hank Williams","s11"]],"December 22, 1948",1948,"E. T. Herzog Studio, Cincinnati",""],
-[[["hank_williams","Hank Williams","s23"]],"August 30, 1949",1949,"E. T. Herzog Studio, Cincinnati, Ohio",""],
+[[["hank_williams","Hank Williams","s11"]],"December 22, 1948",1948,"E. T. Herzog Studio, Cincinnati","e-t-herzog-studio"],
+[[["hank_williams","Hank Williams","s23"]],"August 30, 1949",1949,"E. T. Herzog Studio, Cincinnati, Ohio","e-t-herzog-studio"],
 [[["louvin_brothers","Louvin Brothers","s4"]],"August 5, 1951",1951,"Castle Studio, The Tulane Hotel, Nashville, Tennessee","castle-studio-tulane-hotel"],
 [[["kitty_wells","Kitty Wells","s16"]],"December 17, 1955",1955,"Bradley Studio, Nashville, Tennessee","bradley-columbia-804-16th-avenue-south"],
 [[["bill_monroe","Bill Monroe","s42"]],"April 20, 1957",1957,"Bradley Film & Recording, Nashville, Tennessee","bradley-columbia-804-16th-avenue-south"],
@@ -2819,7 +2819,7 @@ const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 const count = d => `${d.n} session${d.n === 1 ? "" : "s"}${d.poss ? `, and ${d.poss} possible` : ""}`;
 const last = n => n.replace(/ (Jr\.|III)$/, "").split(" ").at(-1) + " " + n;
 const list = (ds, ranked) => `<table><tr>${ranked ? '<th class="n"></th>' : ""}<th>${STUDIOS ? "Studio" : "Name"}</th><th class="wide"></th><th class="wide">Years</th><th class="n">Sessions</th></tr>${
-  ds.map((d, i) => `<tr>${ranked ? `<td class="n soft">${ds.findIndex(x => x.n === d.n) + 1}</td>` : ""}<td><a href="#${d.id}">${esc(d.name)}</a></td><td class="wide soft">${esc(d.sub)}</td><td class="wide">${d.years}</td><td class="n">${d.n}</td></tr>`).join("")}</table>`;
+  ds.map((d, i) => `<tr>${ranked ? `<td class="n soft">${ds.findIndex(x => x.n === d.n) + 1}</td>` : ""}<td><a href="#${d.id}">${esc(d.name)}</a></td><td class="wide soft">${esc(d.sub)}</td><td class="wide" style="white-space:nowrap">${d.years}</td><td class="n">${d.n}</td></tr>`).join("")}</table>`;
 const lists = sort => {
   const by = ds => sort ? [...ds].sort((a, b) => STUDIOS ? a.name.localeCompare(b.name) : last(a.name).localeCompare(last(b.name))) : ds;
   const more = (title, ds) => ds.length ? `<h2 class="more">${title}</h2>${list(by(ds), false)}` : "";

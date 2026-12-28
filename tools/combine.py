@@ -34,7 +34,8 @@ def load():
         for f in forms.split('; '):
             assert f not in form, f'{f}: listed twice'
             form[f] = name
-    studios = [(n, p, parts.split('; ')) for n, p, parts in lines('studios.txt')]
+    given = {(f[1], f[2]): (f[0][1:], f[3] == 'sure') for f in lines('studios.txt') if f[0][0] == '+'}
+    studios = [(f[0], f[1], f[2].split('; ')) for f in lines('studios.txt') if f[0][0] != '+']
     left = collections.defaultdict(list)
     for s in S:
         s['day'] = day(s['date']); s['sort'] = order(s['date']); s['people'] = {}
@@ -52,6 +53,9 @@ def load():
                 if (t and t[1] <= ym <= t[2] and t[3] in s['place']) or (not t and part in s['place']): s['studio'] = n; break
             if s['studio']: break
         s['studio_sure'] = not UNSURE.search(s['place']) and ' or ' not in s['place']
+        for k in (s['date'], s['num']):
+            if (s['folder'], k) in given: s['studio'], s['studio_sure'] = given.pop((s['folder'], k))
+    assert not given, given
     # the same session on two pages: same full date, same studio and a title in common
     key = lambda t: re.sub(r'[^a-z0-9]', '', re.sub(r'\(.*?\)|\[.*?\]', '', t.lower()))
     by = collections.defaultdict(list)

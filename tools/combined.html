@@ -76,10 +76,12 @@ entries, one per line; rows: [number of the session, counted from 0; 1 = possibl
 <!--studios--><h2>Which studios are listed</h2>
 <p>The studios with the most sessions, down to {{LASTSTU}}. {{NOPLACE}} sessions are at other places, or at a place that is not known or is given only as a town.</p>
 <p>“Possible” marks a studio printed as possible or probable, or with a choice of places. These are listed but not counted.</p>
+<p>“Also of interest” lists studios with fewer sessions, chosen by hand.</p>
 <h2>Names and addresses</h2>
 <p>The sources name a studio in many ways, so studios are put together by address. The name in each row is as printed.</p>
 <p>804 16th Avenue South was the Bradley studio and later Columbia’s, and the street was renamed Music Square East in 1975 (<a href="https://en.wikipedia.org/wiki/Quonset_Hut_Studio">Wikipedia</a>).</p>
 <p>RCA Victor in Nashville used 1525 McGavock Street until 1957, then the building on Hawkins Street that became <a href="https://en.wikipedia.org/wiki/RCA_Studio_B">Studio B</a>. <a href="https://en.wikipedia.org/wiki/RCA_Studio_A">Studio A</a>, next to it on 17th Avenue South (later Music Square West), opened on March 29, 1965. Sessions with no address are placed by date: to October 1957, to March 1965, and later. After March 1965 some sessions listed under 17th Avenue South may have been in Studio B. Later users of 30 Music Square West, Sound Masters and Music City Music Hall, are included there.</p>
+<p>E. T. Herzog Studio, 811 Race Street, Cincinnati, includes three sessions of Flatt &amp; Scruggs for which the source gives only “Cincinnati, Ohio”. One is counted, as a <a href="https://www.loc.gov/static/programs/national-recording-preservation-board/documents/FoggyMtBreakdown2.pdf">Library of Congress essay</a> names the studio; the other two are marked possible. See the Notes of the <a href="../flatt_and_scruggs/index.html#notes">Flatt &amp; Scruggs</a> page.</p>
 <p>RCA Victor, Hollywood, puts together sessions at more than one address, as most have none. For RCA Victor in New York, sessions without an address are included with 155 East 24th Street.</p><!--/studios-->
 <h2>Order</h2>
 <p>Sessions with only a month or year are placed at the start of it, and “Spring”, “late 1955” and the like by an approximate month. Sessions with no year, or only a decade, are at the end.</p>
@@ -92,7 +94,7 @@ const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 const count = d => `${d.n} session${d.n === 1 ? "" : "s"}${d.poss ? `, and ${d.poss} possible` : ""}`;
 const last = n => n.replace(/ (Jr\.|III)$/, "").split(" ").at(-1) + " " + n;
 const list = (ds, ranked) => `<table><tr>${ranked ? '<th class="n"></th>' : ""}<th>${STUDIOS ? "Studio" : "Name"}</th><th class="wide"></th><th class="wide">Years</th><th class="n">Sessions</th></tr>${
-  ds.map((d, i) => `<tr>${ranked ? `<td class="n soft">${ds.findIndex(x => x.n === d.n) + 1}</td>` : ""}<td><a href="#${d.id}">${esc(d.name)}</a></td><td class="wide soft">${esc(d.sub)}</td><td class="wide">${d.years}</td><td class="n">${d.n}</td></tr>`).join("")}</table>`;
+  ds.map((d, i) => `<tr>${ranked ? `<td class="n soft">${ds.findIndex(x => x.n === d.n) + 1}</td>` : ""}<td><a href="#${d.id}">${esc(d.name)}</a></td><td class="wide soft">${esc(d.sub)}</td><td class="wide" style="white-space:nowrap">${d.years}</td><td class="n">${d.n}</td></tr>`).join("")}</table>`;
 const lists = sort => {
   const by = ds => sort ? [...ds].sort((a, b) => STUDIOS ? a.name.localeCompare(b.name) : last(a.name).localeCompare(last(b.name))) : ds;
   const more = (title, ds) => ds.length ? `<h2 class="more">${title}</h2>${list(by(ds), false)}` : "";
