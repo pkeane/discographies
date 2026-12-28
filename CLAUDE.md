@@ -89,7 +89,10 @@ from the Johnny Paycheck and Justin Tubb lists, X5 an LP title missing from the 
 from Wikipedia, Deezer and sessiondays.com, 43 blank; built from `kitty_wells`),
 `hank_snow` (web sources only, no photos, 546 entries: the three *Singing Ranger* sets BCD 15426, 15476 and 15502 as Peter asked, so Volume 4 and the recordings before 1949 are left out; data and numbers from Praguefrank, nos. 099–618, then only the later titles that are on Volume 3;
 000 and five-digit numbers are the list's own; `*` ties a master number to a release; releases completed and corrected from part 2, with E notes; CD positions from MusicBrainz; which of two versions is on nos. 140, 330, 398 and 425 is inferred;
-`side()` joins 20-4xxx/5xxx with 47-; songwriters from Deezer, Wikipedia, MusicBrainz and other pages here, 132 blank; built from `roger_miller`).
+`side()` joins 20-4xxx/5xxx with 47-; songwriters from Deezer, Wikipedia, MusicBrainz and other pages here, 132 blank; built from `roger_miller`),
+`jerry_reed` (a web list and four BGO booklets, 484 entries: Praguefrank's nos. 001–477, 1955–1986; Peter asked for the main recording career only, so later recordings, the 1984 re-recordings (nos. 437–448) and TV shows are left out; the photos are cases and credits of four
+BGO two-CD sets, which give CD positions and songwriters' surnames for sixteen LPs but no session data; other CD positions from MusicBrainz; other songwriters from Deezer, Wikipedia and other pages here, 114 blank; releases completed and corrected from part 2, with E notes;
+061a, B01 and B02 are numbers added here; Ralph Gallant is Larrie Londin; CD numbers are written "BGOCD 1267: 1/2"; built from `hank_snow`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
