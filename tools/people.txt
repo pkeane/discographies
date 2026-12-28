@@ -161,6 +161,7 @@ Fred Carter Jr.||Fred Carter Jr.; Fred Carter; Fred F. Carter, Jr; Fred Carter, 
 =The Statler Brothers||Statler Brothers; The Statler Brothers
 =Kurland Strings||Shelly Kurland Strings; The Sheldon Kurland Strings; Sheldon Kurland Strings; The Shelly Kurland Strings
 !Junior Huskey|hank_thompson|1979
+!Bob Moore|webb_pierce|1953
 !Tommy Williams|hank_thompson|1946
 !Jerry Shook|hank_snow|1952
 Billy Grammer||Billy Grammer
