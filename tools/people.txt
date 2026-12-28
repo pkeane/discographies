@@ -12,14 +12,14 @@ Bob Moore||Bob L. Moore; Bob Moore; Bob moore
 Hargus Robbins||Hargus Robbins; Hargus M. 'Pig' Robbins; Hargus 'Pig' Robbins; Hargus Pig Robbins; Hargus Robins
 Ray Edenton||Ray Edenton; Raymond Q. 'Ray' Edenton; Ray Q. Edenton; Raymond Q. 'Ray' Edenton, Jr; John Lee Raymond Q. 'Ray' Edenton, Jr
 Floyd Cramer||Floyd Cramer
-Junior Huskey||Junior Huskey; Roy M. 'Junior' Huskey, Jr; Roy M. 'Junior' Huskey, Jr.; Roy M. 'Junior' Huskey; Roy M. 'Junior' Huskey Jr.
+Junior Huskey||Roy Huskey Jr; Junior Huskey; Roy M. 'Junior' Huskey, Jr; Roy M. 'Junior' Huskey, Jr.; Roy M. 'Junior' Huskey; Roy M. 'Junior' Huskey Jr.
 Jack Shook||Jack Shook; Loren Otis 'Jack' Shook; Otis Loren 'Jack' Shook
 Jerry Shook||Jerry W. Shook; Jerry Shook
 Pete Wade||Pete Wade; Herman B. 'Pete' Wade; Herman Bland 'Pete' Wade; Herman Wade; Hermann B. 'Pete' Wade
 Jack Drake||Jack Drake
 Pete Drake||Pete Drake; Pete L. Rodis Drake; Mordis 'Pete' Drake; Pete F. Drake
 Roy Nichols||Roy Ernest Nichols; Roy Nichols; Roy E. Nichols
-Tommy Jackson||Thomas Lee 'Tommy' Jackson, Jr; Tommy Jackson; Thomas Lee 'Tommy' Jackson; Thomas 'Tommy' Jackson; Thomas Lee Jackson, Jr.; Thomas L. Jackson, Jr.; Thomas Lee 'Tommy' Jackson Jr.
+Tommy Jackson||Tommy Jackson Jr; Tommy Jacson; Thomas Lee 'Tommy' Jackson, Jr; Tommy Jackson; Thomas Lee 'Tommy' Jackson; Thomas 'Tommy' Jackson; Thomas Lee Jackson, Jr.; Thomas L. Jackson, Jr.; Thomas Lee 'Tommy' Jackson Jr.
 Shot Jackson||Shot Jackson; Harold B. 'Shot' Jackson
 Joe Zinkan||Joseph S. Zinkan; Joseph Zinkan; Joseph H. Zinkan; Joe Zinkan; Joseph S. 'Joe' Zinkan
 Johnny Gimble||Johnny Gimble; John P. 'Johnny' Gimble
@@ -154,7 +154,7 @@ Anna Patricia Williams||Anna Patricia Williams; Ann Patricia Williams
 Johnny Meeks||Johnny Thomas Meeks; Johnny Meeks
 Fred Carter Jr.||Fred Carter Jr.; Fred Carter; Fred F. Carter, Jr; Fred Carter, Jr; Fred Carter, Jr.; Eddie Cochran and Fred Carter
 =The Jordanaires||The Jordanaires; Jordanaires
-=Anita Kerr Singers||Anita Kerr Singers; The Anita Kerr Singers; members of the Anita Kerr Singers
+=Anita Kerr Singers||The Anita Kerr Quartet; Anita Kerr Singers; The Anita Kerr Singers; members of the Anita Kerr Singers
 =Nashville Edition||Nashville Edition
 =The Glaser Brothers||Glaser Brothers; The Glaser Brothers
 =Carter Family|carter_family|Carter Family; The Carter Family
@@ -163,5 +163,10 @@ Fred Carter Jr.||Fred Carter Jr.; Fred Carter; Fred F. Carter, Jr; Fred Carter, 
 !Junior Huskey|hank_thompson|1979
 !Tommy Williams|hank_thompson|1946
 !Jerry Shook|hank_snow|1952
+Billy Grammer||Billy Grammer
+Billy Robinson||Billy Robinson
+Cecil Brower||Cecil Brower; Cecil L. Brower
+Bud Isaacs||Bud Isaacs; 'Bud' Isaacs
+Sonny Burnette||Sonny Burnette; Basil 'Sonny' Burnette
 Zeke Turner||Zeke Turner; James C. 'Zeke Turner' Grisham; James C. 'Zeke Turner' Grishaw
 Zeb Turner||Zeb Turner; William Edward 'Zeb Turner' Grisham; William Edward 'Zeb Turner' Grishaw
