@@ -108,6 +108,7 @@ P|Merle Travis: vocal/lead guitar; Marshall Louis 'Grandpa' Jones: vocal*/guitar
 T|005|K 1784|What Will I Do|||KLP 847; KLP 1006|BCD 15637-1/5
 T|006|K 1786|So Long, Farewell, Goodbye*||King unissued||BCD 15637-1/6
 N|Master number K 1785 is used for Grandpa Jones; K 1784 is edited on KLP 1006.
+E|The book names no studio in Cincinnati, and no source was found that does. E. T. Herzog’s studio is unlikely, as histories of it say it opened in 1945. Praguefrank’s list for Grandpa Jones dates K 1785 and K 1787 to summer 1944; the book has January 1944 for K 1784 and K 1786. See Notes.
 S|October 6, 1944|session #66|Hollywood, California|
 P|Wesley L. Tuttle: vocal/guitar/leader; Merle Travis: vocal/lead guitar; Charles Emery Linville: fiddle
 T|007|405-4A|God Put A Rainbow In The Clouds*|Rev. Andrew Jenkins|Ca 57-40233||BCD 15637-1/7
@@ -591,6 +592,8 @@ ${s.place ? `<p class="place">${esc(s.place)}</p>` : ""}${s.prod ? `<p class="su
 <li>Singles: no. 054 is on Capitol 15264 (book 15263).</li>
 <li><i>The Waltz You Saved For Me</i> (no. 115): the issued recording is a remake of December 28, 1954, and the one of January 30, 1953 was not issued at the time. The book lists only the 1953 recording, as issued on EAP 1-650 and T 650.</li>
 <li>LPs: JM 6040 also has <i>What A Shame</i> and <i>Leave My Honey Bee Alone</i>, which have no LP in the book.</li></ul>
+<h2>The Cincinnati session of January 1944</h2>
+<p>For nos. 005 and 006 the book gives only “Cincinnati, Ohio”. No source was found that names the studio. E. T. Herzog’s studio opened in 1945 according to <a href="https://homeofthehits.blogspot.com/2013/04">Home of the Hits</a> and <a href="https://www.zeroto180.org/the-pre-nashville-a-team-at-cincinnatis-herzog-studios/">Zero to 180</a>. Home of the Hits also says that <a href="http://homeofthehits.blogspot.com/2011/05/tour-of-king-records.html">King recorded some acts in Herzog’s home studio</a> before that, without names or dates. <a href="http://countrydiscoghraphy2.blogspot.com/2015/07/grandpa-jones.html">Praguefrank’s list for Grandpa Jones</a> has K 1775–K 1783 in January 1944, and K 1785 and K 1787, with Travis, in summer 1944, both in Cincinnati and without a studio.</p>
 <h2>Discrepancies in the source</h2>
 <ul>${sessions.flatMap(s => s.items.map((i,n) => i.kind === "E" ? `<li>${link("sessions", s.items.slice(0,n).reverse().find(x => x.kind === "T").id, "No. " + s.items.slice(0,n).reverse().find(x => x.kind === "T").no + " (" + s.date + ")")}: ${esc(i.text)}</li>` : "")).join("")}</ul></div>`
 };
