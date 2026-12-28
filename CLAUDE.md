@@ -86,7 +86,10 @@ Wikipedia's album pages, 32 blank; CD positions of the three-CD set MCAD3-11070 
 BCD 15638 from MusicBrainz; songwriters from Wikipedia, MusicBrainz and Deezer, 116 blank; nos. 389 and 421 kept apart in Songs A–Z by `songKey()`; built from `loretta_lynn`),
 `roger_miller` (two single-CD booklets and a web list, 312 entries: nos. 1–17, Starday and Decca, BCD 16760, and 1–21, RCA Victor, BCD 15477, so numbers repeat; from 1964 on nos. 039–318 of Praguefrank's list, with 131 twice and five-digit numbers for demos; X1–X4 are duets of 1958
 from the Johnny Paycheck and Justin Tubb lists, X5 an LP title missing from the sessions; the 1985 re-recordings, nos. 287–308, and live recordings are left out; the LP numbers of RCA nos. 7 and 11 are corrected with E notes; CD positions, also of three Mercury sets, from MusicBrainz; songwriters
-from Wikipedia, Deezer and sessiondays.com, 43 blank; built from `kitty_wells`).
+from Wikipedia, Deezer and sessiondays.com, 43 blank; built from `kitty_wells`),
+`hank_snow` (web sources only, no photos, 546 entries: the three *Singing Ranger* sets BCD 15426, 15476 and 15502 as Peter asked, so Volume 4 and the recordings before 1949 are left out; data and numbers from Praguefrank, nos. 099–618, then only the later titles that are on Volume 3;
+000 and five-digit numbers are the list's own; `*` ties a master number to a release; releases completed and corrected from part 2, with E notes; CD positions from MusicBrainz; which of two versions is on nos. 140, 330, 398 and 425 is inferred;
+`side()` joins 20-4xxx/5xxx with 47-; songwriters from Deezer, Wikipedia, MusicBrainz and other pages here, 132 blank; built from `roger_miller`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
