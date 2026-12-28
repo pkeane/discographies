@@ -83,7 +83,10 @@ CD positions may be ranges, "BCD 16855-7/13-21"; "Cap" added to numbers; built f
 `loretta_lynn` (web sources only, no photos, 615 entries: Praguefrank's part 1, nos. 001–622, 1960–1987; Peter asked for the main recording career only, so later recordings and live recordings are left out; releases completed from part 2; songwriters mostly from
 Wikipedia's album pages, 32 blank; CD positions of the three-CD set MCAD3-11070 from MusicBrainz and of the 1964–1965 Tubb duets from `ernest_tubb`; X1 is an LP title missing from the sessions; most other CDs left out; built from `charley_pride`),
 `kitty_wells` (web sources only, no photos, 520 entries: Praguefrank's part 1, nos. 001–512 with 157a–157h, 1949–1976; main recording career only, so recordings from 1979 on, radio shows and most reissues are left out; releases completed from part 2; CD positions of
-BCD 15638 from MusicBrainz; songwriters from Wikipedia, MusicBrainz and Deezer, 116 blank; nos. 389 and 421 kept apart in Songs A–Z by `songKey()`; built from `loretta_lynn`).
+BCD 15638 from MusicBrainz; songwriters from Wikipedia, MusicBrainz and Deezer, 116 blank; nos. 389 and 421 kept apart in Songs A–Z by `songKey()`; built from `loretta_lynn`),
+`roger_miller` (two single-CD booklets and a web list, 312 entries: nos. 1–17, Starday and Decca, BCD 16760, and 1–21, RCA Victor, BCD 15477, so numbers repeat; from 1964 on nos. 039–318 of Praguefrank's list, with 131 twice and five-digit numbers for demos; X1–X4 are duets of 1958
+from the Johnny Paycheck and Justin Tubb lists, X5 an LP title missing from the sessions; the 1985 re-recordings, nos. 287–308, and live recordings are left out; the LP numbers of RCA nos. 7 and 11 are corrected with E notes; CD positions, also of three Mercury sets, from MusicBrainz; songwriters
+from Wikipedia, Deezer and sessiondays.com, 43 blank; built from `kitty_wells`).
 On GitHub: `pkeane/discographies` (public), served by GitHub Pages from `main` at https://pkeane.github.io/discographies/. The photos in `*/images/` are in `.gitignore`: local only, never commit them.
 Commit and push after adding an artist. Add new artists to the "Done" line
 and to `index.html` in this folder (static page, one link per artist, sorted by last name).
