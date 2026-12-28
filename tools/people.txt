@@ -163,3 +163,5 @@ Fred Carter Jr.||Fred Carter Jr.; Fred Carter; Fred F. Carter, Jr; Fred Carter, 
 !Junior Huskey|hank_thompson|1979
 !Tommy Williams|hank_thompson|1946
 !Jerry Shook|hank_snow|1952
+Zeke Turner||Zeke Turner; James C. 'Zeke Turner' Grisham; James C. 'Zeke Turner' Grishaw
+Zeb Turner||Zeb Turner; William Edward 'Zeb Turner' Grisham; William Edward 'Zeb Turner' Grishaw
