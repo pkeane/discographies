@@ -67,6 +67,7 @@ entries, one per line; rows: [number of the session, counted from 0; 1 = possibl
 <!--musicians--><h2>Who is listed</h2>
 <p>Musicians with sessions on at least three of the discographies, down to {{LAST}} sessions. Sessions on a musician’s own page are not counted, except for Chet Atkins, Jerry Reed, Merle Travis, Speedy West and Jimmy Bryant, whose own sessions are. Jerry Reed’s include 31 for which the source lists no musicians. Credits as leader, arranger, producer or engineer only are not counted.</p>
 <p>Backing singers are left out. Groups are listed separately, by the same rules. Most credits of a group do not name its members.</p>
+<p>“Also of interest” lists musicians with fewer sessions, chosen by hand.</p>
 <p>“Possible” marks a credit printed as possible or probable, or with a choice of names (“A or B”). These are listed but not counted. “Overdub” marks a musician who is named only for an overdub, which was often made on another date.</p>
 <h2>Names</h2>
 <p>The sources spell names in many ways. The forms put together as one person are listed with each musician. This is an assumption, made by comparing names, instruments, years and pages.</p>
@@ -94,8 +95,8 @@ const list = (ds, ranked) => `<table><tr>${ranked ? '<th class="n"></th>' : ""}<
   ds.map((d, i) => `<tr>${ranked ? `<td class="n soft">${ds.findIndex(x => x.n === d.n) + 1}</td>` : ""}<td><a href="#${d.id}">${esc(d.name)}</a></td><td class="wide soft">${esc(d.sub)}</td><td class="wide">${d.years}</td><td class="n">${d.n}</td></tr>`).join("")}</table>`;
 const lists = sort => {
   const by = ds => sort ? [...ds].sort((a, b) => STUDIOS ? a.name.localeCompare(b.name) : last(a.name).localeCompare(last(b.name))) : ds;
-  const groups = data.filter(d => d.group);
-  return list(by(data.filter(d => !d.group)), !sort) + (groups.length ? `<h2 class="more">Groups</h2>${list(by(groups), false)}` : "");
+  const more = (title, ds) => ds.length ? `<h2 class="more">${title}</h2>${list(by(ds), false)}` : "";
+  return list(by(data.filter(d => !d.group && !d.also)), !sort) + more("Groups", data.filter(d => d.group)) + more("Also of interest", data.filter(d => d.also));
 };
 const TAG = ["", "possible", "overdub", "possible, overdub"];
 const page = ([folder, , id]) => `../${folder}/index.html#sessions/${id}`;

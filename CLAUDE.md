@@ -109,7 +109,7 @@ credits; not the author of the biography). Add other forms of a person's name to
 Both are written by `python3 tools/build_combined.py` from the data blocks (`tools/extract.py`, `tools/combine.py`), the page template `tools/combined.html`, and two files kept by hand:
 `tools/people.txt` (printed forms of each name) and `tools/studios.txt` (parts of the printed place). Never edit the two pages directly. Run the script after any change to a discography,
 as the links use the position of a session on its page. For a new artist, first add the new printed forms: `python3 tools/combine.py` shows the ranking, the same session on two pages, and places not used.
-Decided by Peter: musicians on 3 or more discographies, own page not counted except for Chet Atkins, Jerry Reed, Merle Travis, Speedy West and Jimmy Bryant; backing singers left out, groups listed separately; possible credits
+Decided by Peter: musicians on 3 or more discographies, own page not counted except for Chet Atkins, Jerry Reed, Merle Travis, Speedy West and Jimmy Bryant; backing singers left out, groups listed separately; players below the cutoff that Peter names go in `ALSO` in `build_combined.py` ("Also of interest"); possible credits
 listed but not counted; a session on two pages counted once; one entry per studio address; Jerry Hubbard is Jerry Reed;
 the Johnny Johnson with Bill Monroe in 1973 is not the one with Ernest Tubb and Flatt & Scruggs.
 

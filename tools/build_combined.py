@@ -7,6 +7,7 @@ from extract import ROOT, people
 TOP_MUSICIANS, TOP_STUDIOS = 100, 25          # ties at the end are included
 SINGERS = {'Gordon Stoker', 'Louis Nunley', 'Millie Kirkham', 'Neal Matthews', 'Hoyt Hawkins', 'Bill Wright', 'Ray Walker', 'Dottie Dillard',
            'Anita Kerr', 'Anna Patricia Williams', 'Bonnie Owens'}   # left out of the musicians (Peter); the groups are listed
+ALSO = ['Zeke Turner', 'Zeb Turner']           # "also of interest": below the cutoff, chosen by Peter
 
 def slug(t): return re.sub(r'[^a-z0-9]+', '-', t.lower().replace("'", '')).strip('-')
 
@@ -34,6 +35,8 @@ def main():
     order = sorted((k for k in R if R[k][1] >= 3 and k not in SINGERS), key=lambda k: (-R[k][0], k))
     musicians = cut([k for k in order if k not in group], lambda k: R[k][0], TOP_MUSICIANS)
     groups = [k for k in order if k in group and R[k][0] >= R[musicians[-1]][0]]
+
+    also = sorted((k for k in ALSO if k not in musicians), key=lambda k: -R[k][0])
 
     members = collections.defaultdict(list)                       # one session, on one or more pages
     for s in S: members[id(s['same'])].append(s)
@@ -69,20 +72,20 @@ def main():
         assert n == R[name][0], (name, n, R[name])
         most = [k for k, c in plays.most_common(3) if c >= .1 * sum(plays.values())]
         return dict(id=slug(name), name=name, sub='group' if name in group else ', '.join(most), n=n, poss=len(rows) - n, years=years(ms),
-                    rows=rows, group=name in group, forms=[f for f in form if form[f] == name and f != name],
+                    rows=rows, group=name in group, also=name in also, forms=[f for f in form if form[f] == name and f != name],
                     own=[[f, next(s['artist'] for s in S if s['folder'] == f)] for f in sorted(own[name])])
 
     def studio(name):
         ms = sorted(by_studio[name], key=when); n = sure(name)
         rows = [session(m, m[0]) + [m[0]['place'], '', 0 if any(s['studio_sure'] for s in m) else 1] for m in ms]
         return dict(id=slug(name), name=name, sub=next(p for k, p, _ in studios if k == name), n=n, poss=len(ms) - n, years=years(ms),
-                    rows=rows, forms=[], own=[], group=False)
+                    rows=rows, forms=[], own=[], group=False, also=False)
 
     facts = dict(SESSIONS=f'{len(members):,}', PAGES=str(len({s['folder'] for s in S})), LAST=str(R[musicians[-1]][0]), NMUS=str(len(musicians)),
                  NSTU=str(len(top_studios)), LASTSTU=str(sure(top_studios[-1])), SAME=str(len(S) - len(members)),
                  NOPLACE=f"{sum(not m[0]['place'] or not m[0]['studio'] for m in members.values()):,}")
     template = open(f'{ROOT}/tools/combined.html', encoding='utf-8').read()
-    for folder, data in (('musicians', [person(k) for k in musicians + groups]), ('studios', [studio(k) for k in top_studios])):
+    for folder, data in (('musicians', [person(k) for k in musicians + groups + also]), ('studios', [studio(k) for k in top_studios])):
         html = template
         for part in ('musicians', 'studios'):                      # keep only the parts for this page
             html = re.sub(rf'<!--{part}-->(.*?)<!--/{part}-->\n?', (lambda m: m[1]) if part == folder else '', html, flags=re.S)
