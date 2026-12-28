@@ -1,5 +1,5 @@
 # Musicians for the combined page. One line per person: name shown | own page(s), not counted | printed forms, separated by "; "
-# Chet Atkins, Jerry Reed, Speedy West and Jimmy Bryant have no own page here on purpose: their own sessions count (Peter).
+# Chet Atkins, Jerry Reed, Merle Travis, Speedy West and Jimmy Bryant have no own page here on purpose: their own sessions count (Peter).
 # A line that starts with = is a group. Every printed form listed here was taken as the same person; that is an assumption.
 # A line that starts with ! takes out credits that are probably another person: !name|page|year
 # A line that starts with + counts all sessions of that page, also where the source lists no musicians: +name|page|
@@ -119,7 +119,7 @@ Al Bruneau||Al Bruneau; Al 'Al Bruno' Bruneau; Albert Bruneau; Al Bruno
 Doug Kirkham||Douglas G. Kirkham; Douglas G. 'Doug' Kirkham; Douglas Kirkham; Douglas S. Kirkham
 Peaches Price||Helen 'Peaches' Price; Helen L. 'Peaches' Price-Johnson
 Chet Atkins||Chester B. 'Chet' Atkins; Chet Atkins; Chet Atrkins
-Merle Travis|merle_travis|Merle Travis
+Merle Travis||Merle Travis
 Jerry Reed||Jerry Reed; Jrry Reed; Jerry Hubbard; Jerry Reed Hubbard
 Roger Miller|roger_miller|Roger Miller
 Wynn Stewart|wynn_stewart|Wynn Stewart

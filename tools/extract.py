@@ -7,8 +7,8 @@ def credits(text):
     out = []
     for part in text.split(';'):
         if part.strip():
-            name, _, role = part.partition(':')
-            out.append((name.strip(), role.strip()))
+            *group, name, role = part.split(': ') if ': ' in part else (part.strip().rstrip(':'), '')
+            out += [(g.strip(), '') for g in group] + [(name.strip(), role.strip())]     # 'Group: Name: role'
     return out
 
 def sessions():
