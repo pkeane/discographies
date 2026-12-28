@@ -111,18 +111,21 @@ T|005|2607|Baby Blue Eyes|Jim Eanes|Mer 6200|MG 20542|BCD 15472-1/5
 T|006|2608|Bouquet In Heaven*|Flatt|Mer 6200|MG 20773|BCD 15472-1/6
 T|007|2609|Down The Road|Flatt - Scruggs|Mer 6211|MG 20358|BCD 15472-1/7
 T|008|2610|Why Don't You Tell Me So*|Flatt|Mer 6211|MG 20773|BCD 15472-1/8
+E|The book gives only “Cincinnati, Ohio”. The studio was probably E. T. Herzog’s: a Cincinnati–Dayton bluegrass history site and Herzog Music say the group’s 1948 and 1949 Cincinnati sessions were there. No source was found that names the studio for this session in particular, and both also put the first four titles in Cincinnati, where the book has Knoxville.
 S|December 11, 1949|Session# K 24|Cincinnati, Ohio|
 P|Lester Flatt: lead vocal/guitar; Earl Scruggs: banjo; John Ray 'Curly' Seckler: tenor vocal*/mandolin; Benny Sims: fiddle; Howard Watts: string bass
 T|009|2662|I'll Never Shed Another Tear*|Flatt|Mer 6230; EP1-4034|MG 20542|BCD 15472-1/9
 T|010|2663|No Mother Or Dad*|Flatt - Curly Seckler|Mer 6247|MG 20773|BCD 15472-1/10
 T|011|2664|Is It Too Late Now?|Flatt|Mer 6268|MG 20542|BCD 15472-1/11
 T|012|2665|Foggy Mountain Breakdown (instr.)|Scruggs|Mer 6247; Mer 72739; EP1-4034|MG 20358|BCD 15472-1/12
+E|The book gives only “Cincinnati, Ohio”. The Library of Congress essay on this recording names the E. T. Herzog Studio, December 11, 1949.
 S|December 11, 1949|Session# K 25|Cincinnati, Ohio|
 P|Lester Flatt: lead vocal/guitar; Earl Scruggs: baritone vocal**/banjo/guitar**; John Ray 'Curly' Seckler: tenor vocal***/mandolin*; Benny Sims: fiddle*; Howard Watts: bass vocal**/string bass*
 T|013|2666|I'll Be Going To Heaven Sometime**/***|Howard Watts|Mer 6230|MG 20773|BCD 15472-1/13
 T|014|2667|So Happy I'll Be**/***|Flatt - Scruggs|Mer 6268|MG 20542|BCD 15472-1/14
 T|015|2668|My Little Girl In Tennessee*/***|Flatt|Mer 6287|MG 20773|BCD 15472-1/15
 T|016|2669|I'll Never Love Another*|Flatt|Mer 6287|MG 20542|BCD 15472-1/16
+E|The book gives only “Cincinnati, Ohio”. The studio was probably E. T. Herzog’s, as for no. 012, recorded the same day.
 S|October 20, 1950|Session# K 71|Radio Station WDAE, Tampa, Florida|
 P|Lester Flatt: lead vocal/guitar; Earl Scruggs: baritone vocal**/banjo/guitar*; John Ray 'Curly' Seckler: tenor vocal**/mandolin; Benny Sims: bass vocal**/fiddle/string bass; Jody Rainwater: string bass/mandolin
 T|017|7057|Doin' My Time|Jimmie Skinner|Mer 6333|MG 20358|BCD 15472-1/17
@@ -987,6 +990,8 @@ ${s.place ? `<p class="place">${esc(s.place)}</p>` : ""}${s.prod ? `<p class="su
 <li>April 26, 1958: also Culley Holt, guitar.</li>
 <li>Single of nos. 082 and 083: 21561 in the list of singles, 21562 in the session (book 21562).</li>
 <li>LPs of 1978 and later on County (CCS) and Rounder (SS) are given for titles that have no LP in the book: CCS 101 for nos. 030, 033, 036, 040, 044, 053 and 058; CCS 102 for no. 090; SS 05 for nos. 031, 032, 048, 067 and 072; SS 08 for nos. 034, 037 and 046.</li></ul>
+<h2>The studio in Cincinnati, 1949</h2>
+<p>The book names no studio for nos. 005–016. Sources for the E. T. Herzog Studio: Brian Bader’s <a href="https://www.loc.gov/static/programs/national-recording-preservation-board/documents/FoggyMtBreakdown2.pdf">essay on “Foggy Mountain Breakdown”</a> for the Library of Congress (no. 012); <a href="http://cindaybluegrass.wikidot.com/flatt-and-scruggs">Cincinnati-Dayton Ohio Bluegrass Heritage</a> and <a href="https://herzogmusic.com/shop-talk-blog/2019/11/16/flatt-amp-scruggs-tribute-dec-14">Herzog Music</a> (all the Cincinnati sessions, in nearly the same words, so they are not independent). The place in the entries is left as printed.</p>
 <h2>Discrepancies in the sources</h2>
 <ul>${sessions.flatMap(s => s.items.map((i,n) => i.kind === "E" ? `<li>${link("sessions", s.items.slice(0,n).reverse().find(x => x.kind === "T").id, "No. " + s.items.slice(0,n).reverse().find(x => x.kind === "T").no + " (" + s.date + ")")}: ${esc(i.text)}</li>` : "")).join("")}</ul></div>`
 };
