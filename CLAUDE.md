@@ -103,6 +103,13 @@ and to `index.html` in this folder (static page, one link per artist, sorted by 
 For each new artist add an A line and one B line per book, with the names as printed (title page of the discography, or "Discography" in the book's
 credits; not the author of the biography). Add other forms of a person's name to `ALIAS` there. If the photos do not show the names, ask Peter.
 
+`musicians/index.html` and `studios/index.html` combine the sessions of all discographies: about 100 musicians and 25 studios (more with ties), each with its sessions by date and links to them.
+Both are written by `python3 tools/build_combined.py` from the data blocks (`tools/extract.py`, `tools/combine.py`), the page template `tools/combined.html`, and two files kept by hand:
+`tools/people.txt` (printed forms of each name) and `tools/studios.txt` (parts of the printed place). Never edit the two pages directly. Run the script after any change to a discography,
+as the links use the position of a session on its page. For a new artist, first add the new printed forms: `python3 tools/combine.py` shows the ranking, the same session on two pages, and places not used.
+Decided by Peter: musicians on 3 or more discographies, own page not counted except for Chet Atkins, Jerry Reed, Speedy West and Jimmy Bryant; backing singers left out, groups listed separately; possible credits
+listed but not counted; a session on two pages counted once; one entry per studio address; Jerry Hubbard is Jerry Reed.
+
 When Peter names a new artist, the photos are in `<artist>/images/`. Do the whole process below without asking for a plan review.
 
 ## Process

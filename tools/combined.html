@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><!--musicians-->Session musicians<!--/musicians--><!--studios-->Studios<!--/studios--> – Discographies</title>
+<style>
+:root{--bg:#e8ecee;--card:#f8f9f9;--ink:#1b2024;--soft:#525c64;--blue:#1c3c80;--rule:#b48a45;--line:#ccd3d7;--red:#a3211d;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#15191d;--card:#1d2328;--ink:#e6eaec;--soft:#a3aeb6;--blue:#9dbbf5;--rule:#94733c;--line:#343d44;--red:#f08a80;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-padding-top:4.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Avenir Next",Avenir,"Segoe UI",Roboto,sans-serif}
+a{color:var(--blue);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--rule);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+header{background:#1c3c80;color:#fff;padding:2.2rem 0 1.8rem;border-bottom:5px solid #a3211d}
+h1,h2,nav{font-family:"Avenir Next Condensed","Arial Narrow","Roboto Condensed","Segoe UI",sans-serif}
+h1{margin:0;font-size:clamp(2.3rem,7vw,3.7rem);line-height:1;font-weight:800}
+header p{margin:.6rem 0 0;color:#dbe4f7;max-width:62ch}
+header .home{margin:0 0 .7rem}
+header a{color:#fff}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:.7rem 0}
+nav{display:flex;gap:.2rem;overflow-x:auto;font-size:1.08rem;font-weight:600}
+nav a{padding:.3rem .65rem;border-radius:4px;text-decoration:none;white-space:nowrap}
+nav a[aria-current]{background:#1c3c80;color:#fff}
+main.wrap{padding-top:1.2rem;padding-bottom:4rem;min-height:70vh}
+h2{margin:0;font-size:1.7rem;line-height:1.2}
+h2.more{margin:2rem 0 0;font-size:1.4rem}
+.sub{color:var(--soft);margin:.2rem 0 1rem;max-width:75ch}
+.years{display:flex;flex-wrap:wrap;gap:.1rem .9rem;margin:0 0 1rem}
+details{margin:0 0 1rem;color:var(--soft);max-width:85ch}
+summary{cursor:pointer}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);margin:.6rem 0 1.5rem}
+th,td{text-align:left;vertical-align:top;padding:.42rem .8rem;border-top:1px solid var(--line)}
+th{font-size:.85rem;font-weight:500;color:var(--soft);border-top:0}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;width:1%;white-space:nowrap}
+td.d{white-space:nowrap}
+.soft{color:var(--soft)}
+.tag{color:var(--red);font-size:.88rem}
+.prose{max-width:70ch}
+.prose h2{margin:1.6rem 0 .4rem;font-size:1.4rem;color:var(--blue)}
+@media(max-width:600px){th,td{padding:.4rem .5rem}td.d{white-space:normal}.wide{display:none}}
+@media print{.bar{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<p class="home"><a href="../index.html">← All discographies</a></p>
+<!--musicians--><h1>Session musicians</h1>
+<p>The {{NMUS}} musicians on the most sessions in the {{PAGES}} discographies here, with their sessions in order of date. See also <a href="../studios/index.html">Studios</a>.</p><!--/musicians-->
+<!--studios--><h1>Studios</h1>
+<p>The {{NSTU}} studios with the most sessions in the {{PAGES}} discographies here, with their sessions in order of date. See also <a href="../musicians/index.html">Session musicians</a>.</p><!--/studios-->
+</div></header>
+<div class="bar"><div class="wrap"><nav><a href="#top">By sessions</a><a href="#names">By name</a><a href="#notes">Notes</a></nav></div></div>
+<main class="wrap"></main>
+<!-- Written by tools/build_combined.py: change people.txt or studios.txt and run it again, do not edit here.
+sessions, one per line: [[folder, artist, session id], ...the same session on other pages], date, year (0 = none), place, studio id
+entries, one per line; rows: [number of the session, counted from 0; 1 = possible, 2 = overdub, 3 = both] -->
+<script type="application/json" id="combined">
+{{DATA}}
+</script>
+<template id="notes"><div class="prose">
+<h2>What is counted</h2>
+<p>These lists are made from the session data of the {{PAGES}} discographies on this site: {{SESSIONS}} sessions. They show who and what is in these discographies, not all the sessions a musician played or a studio held. The dates, names and places come from the sources of each discography, named in its Notes.</p>
+<p>A date links to the session on the page of the discography. {{SAME}} sessions are on more than one page, such as duets. They were found by date, studio and a title in common, are counted once, and have a link for each artist.</p>
+<!--musicians--><h2>Who is listed</h2>
+<p>Musicians with sessions on at least three of the discographies, down to {{LAST}} sessions. Sessions on a musician’s own page are not counted, except for Chet Atkins, Jerry Reed, Speedy West and Jimmy Bryant, whose own sessions are. Jerry Reed’s include 31 for which the source lists no musicians. Credits as leader, arranger, producer or engineer only are not counted.</p>
+<p>Backing singers are left out. Groups are listed separately, by the same rules. Most credits of a group do not name its members.</p>
+<p>“Possible” marks a credit printed as possible or probable, or with a choice of names (“A or B”). These are listed but not counted. “Overdub” marks a musician who is named only for an overdub, which was often made on another date.</p>
+<h2>Names</h2>
+<p>The sources spell names in many ways. The forms put together as one person are listed with each musician. This is an assumption, made by comparing names, instruments, years and pages.</p>
+<p>Three sets of credits were taken to be other people and left out: Junior Huskey with Hank Thompson in 1979, probably his son <a href="https://en.wikipedia.org/wiki/Roy_Huskey_Jr.">Roy Huskey Jr.</a>; Tommy Williams, bass, with Hank Thompson in 1946; and Jerry Shook with Hank Snow in 1952, probably a misprint for Jack Shook.</p>
+<p>The instruments are the ones most often printed. Dobro is counted as steel guitar and violin as fiddle.</p><!--/musicians-->
+<!--studios--><h2>Which studios are listed</h2>
+<p>The studios with the most sessions, down to {{LASTSTU}}. {{NOPLACE}} sessions are at other places, or at a place that is not known or is given only as a town.</p>
+<p>“Possible” marks a studio printed as possible or probable, or with a choice of places. These are listed but not counted.</p>
+<h2>Names and addresses</h2>
+<p>The sources name a studio in many ways, so studios are put together by address. The name in each row is as printed.</p>
+<p>804 16th Avenue South was the Bradley studio and later Columbia’s, and the street was renamed Music Square East in 1975 (<a href="https://en.wikipedia.org/wiki/Quonset_Hut_Studio">Wikipedia</a>).</p>
+<p>RCA Victor in Nashville used 1525 McGavock Street until 1957, then the building on Hawkins Street that became <a href="https://en.wikipedia.org/wiki/RCA_Studio_B">Studio B</a>. <a href="https://en.wikipedia.org/wiki/RCA_Studio_A">Studio A</a>, next to it on 17th Avenue South (later Music Square West), opened on March 29, 1965. Sessions with no address are placed by date: to October 1957, to March 1965, and later. After March 1965 some sessions listed under 17th Avenue South may have been in Studio B. Later users of 30 Music Square West, Sound Masters and Music City Music Hall, are included there.</p>
+<p>RCA Victor, Hollywood, puts together sessions at more than one address, as most have none. For RCA Victor in New York, sessions without an address are included with 155 East 24th Street.</p><!--/studios-->
+<h2>Order</h2>
+<p>Sessions with only a month or year are placed at the start of it, and “Spring”, “late 1955” and the like by an approximate month. Sessions with no year, or only a decade, are at the end.</p>
+</div></template>
+<script>
+const {sessions, entries: data} = JSON.parse(document.getElementById("combined").textContent), main = document.querySelector("main");
+const <!--musicians-->STUDIOS = false<!--/musicians--><!--studios-->STUDIOS = true<!--/studios-->;
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/(^|[ (])'/g, "$1‘").replace(/'/g, "’");
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const count = d => `${d.n} session${d.n === 1 ? "" : "s"}${d.poss ? `, and ${d.poss} possible` : ""}`;
+const last = n => n.replace(/ (Jr\.|III)$/, "").split(" ").at(-1) + " " + n;
+const list = (ds, ranked) => `<table><tr>${ranked ? '<th class="n"></th>' : ""}<th>${STUDIOS ? "Studio" : "Name"}</th><th class="wide"></th><th class="wide">Years</th><th class="n">Sessions</th></tr>${
+  ds.map((d, i) => `<tr>${ranked ? `<td class="n soft">${ds.findIndex(x => x.n === d.n) + 1}</td>` : ""}<td><a href="#${d.id}">${esc(d.name)}</a></td><td class="wide soft">${esc(d.sub)}</td><td class="wide">${d.years}</td><td class="n">${d.n}</td></tr>`).join("")}</table>`;
+const lists = sort => {
+  const by = ds => sort ? [...ds].sort((a, b) => STUDIOS ? a.name.localeCompare(b.name) : last(a.name).localeCompare(last(b.name))) : ds;
+  const groups = data.filter(d => d.group);
+  return list(by(data.filter(d => !d.group)), !sort) + (groups.length ? `<h2 class="more">Groups</h2>${list(by(groups), false)}` : "");
+};
+const TAG = ["", "possible", "overdub", "possible, overdub"];
+const page = ([folder, , id]) => `../${folder}/index.html#sessions/${id}`;
+function detail(d) {
+  const years = [...new Set(d.rows.map(([n]) => sessions[n][2]))];
+  let year = null;
+  const rows = d.rows.map(([n, tag]) => {
+    const [pages, date, y, place, studio] = sessions[n];
+    const start = y !== year; year = y;
+    const artist = pages.map(p => pages.length > 1 ? `<a href="${page(p)}">${esc(p[1])}</a>` : esc(p[1])).join(", ");
+    const when = `<td class="d"><a href="${page(pages[0])}">${esc(date)}</a>${TAG[tag] ? ` <span class="tag">${TAG[tag]}</span>` : ""}</td>`;
+    const where = `<td>${studio ? `<a href="../studios/index.html#${studio}">${esc(place)}</a>` : esc(place) || '<span class="soft">not given</span>'}</td>`;
+    return `<tr${start ? ` id="${d.id}/${y}"` : ""}>${STUDIOS ? `${when}<td>${artist}</td>${where}` : `<td>${artist}</td>${when}${where}`}</tr>`;
+  }).join("");
+  return `<h2>${esc(d.name)}</h2><p class="sub">${esc(cap(d.sub))}. ${count(d)}, ${d.years}.${
+    d.own.map(([f, n]) => ` Sessions on the page of <a href="../${f}/index.html">${esc(n)}</a> are not listed or counted here.`).join("")}</p>
+${d.forms.length ? `<details><summary>Printed names taken as this ${d.group ? "group" : "person"}: ${d.forms.length + 1}</summary>${[d.name, ...d.forms].map(esc).join("; ")}</details>` : ""}
+${years.length > 4 ? `<p class="years">${years.map(y => `<a href="#${d.id}/${y}">${y || "No year"}</a>`).join("")}</p>` : ""}
+<table><tr>${STUDIOS ? "<th>Date</th><th>Artist</th><th>As printed</th>" : "<th>Artist</th><th>Date</th><th>Studio</th>"}</tr>${rows}</table>`;
+}
+let shown = null;
+function show() {
+  const hash = decodeURIComponent(location.hash.slice(1)) || "top", [id, year] = hash.split("/"), d = data.find(d => d.id === id);
+  if (shown !== id) main.innerHTML = d ? detail(d) : id === "notes" ? document.getElementById("notes").innerHTML : lists(id === "names");
+  const view = d ? "" : ["names", "notes"].includes(id) ? id : "top";
+  document.querySelectorAll("nav a").forEach(a => a.hash === "#" + view ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  const row = year && document.getElementById(hash);
+  if (row) row.scrollIntoView(); else if (shown !== null && shown !== id) scrollTo(0, 0);
+  shown = id;
+}
+addEventListener("hashchange", show);
+show();
+</script>
+</body>
+</html>

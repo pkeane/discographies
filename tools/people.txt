@@ -1,0 +1,165 @@
+# Musicians for the combined page. One line per person: name shown | own page(s), not counted | printed forms, separated by "; "
+# Chet Atkins, Jerry Reed, Speedy West and Jimmy Bryant have no own page here on purpose: their own sessions count (Peter).
+# A line that starts with = is a group. Every printed form listed here was taken as the same person; that is an assumption.
+# A line that starts with ! takes out credits that are probably another person: !name|page|year
+# A line that starts with + counts all sessions of that page, also where the source lists no musicians: +name|page|
++Jerry Reed|jerry_reed|
+Buddy Harman||Murrey M. 'Buddy' Harman, Jr; Buddy Harman; Murray M. 'Buddy' Harman, Jr; Murray M. 'Buddy' Harman, Jr.; Murrey M. 'Buddy' Harman, Jr.; Murrey 'Buddy' Harman; Murray M. 'Buddy' Harman Jr.; Murrey M. 'Buddy' Harman; Murray M. 'Buddy' Harman; Murrey M. 'Buddy' Harman, jr; Murray 'Buddy' Harman; Marray M. 'Buddy' Harman, Jr.; Buddy Harnab
+Grady Martin||Thomas Grady Martin; Grady Martin; Grady Thomas Martin
+Harold Bradley||Harold Ray Bradley; Harold Bradley
+Owen Bradley||Owen Bradley; William Owen Bradley
+Bob Moore||Bob L. Moore; Bob Moore; Bob moore
+Hargus Robbins||Hargus Robbins; Hargus M. 'Pig' Robbins; Hargus 'Pig' Robbins; Hargus Pig Robbins; Hargus Robins
+Ray Edenton||Ray Edenton; Raymond Q. 'Ray' Edenton; Ray Q. Edenton; Raymond Q. 'Ray' Edenton, Jr; John Lee Raymond Q. 'Ray' Edenton, Jr
+Floyd Cramer||Floyd Cramer
+Junior Huskey||Junior Huskey; Roy M. 'Junior' Huskey, Jr; Roy M. 'Junior' Huskey, Jr.; Roy M. 'Junior' Huskey; Roy M. 'Junior' Huskey Jr.
+Jack Shook||Jack Shook; Loren Otis 'Jack' Shook; Otis Loren 'Jack' Shook
+Jerry Shook||Jerry W. Shook; Jerry Shook
+Pete Wade||Pete Wade; Herman B. 'Pete' Wade; Herman Bland 'Pete' Wade; Herman Wade; Hermann B. 'Pete' Wade
+Jack Drake||Jack Drake
+Pete Drake||Pete Drake; Pete L. Rodis Drake; Mordis 'Pete' Drake; Pete F. Drake
+Roy Nichols||Roy Ernest Nichols; Roy Nichols; Roy E. Nichols
+Tommy Jackson||Thomas Lee 'Tommy' Jackson, Jr; Tommy Jackson; Thomas Lee 'Tommy' Jackson; Thomas 'Tommy' Jackson; Thomas Lee Jackson, Jr.; Thomas L. Jackson, Jr.; Thomas Lee 'Tommy' Jackson Jr.
+Shot Jackson||Shot Jackson; Harold B. 'Shot' Jackson
+Joe Zinkan||Joseph S. Zinkan; Joseph Zinkan; Joseph H. Zinkan; Joe Zinkan; Joseph S. 'Joe' Zinkan
+Johnny Gimble||Johnny Gimble; John P. 'Johnny' Gimble
+Buddy Emmons||Buddy Gene Emmons; Gene 'Buddy' Emmons; Buddy Emmons; Buddy G. Emmons; 'Buddy' Emmons
+Buddy Spicher||Norman Keith 'Buddy' Spicher; Buddy Spicher
+Charlie McCoy||Charlie McCoy; Charles R. 'Charlie' McCoy; Charles Ray 'Charlie' McCoy; Charles R. McCoy; harlie Mcoy
+Hank Garland||Walter L. 'Hank' 'Sugarfoot' Garland; Walter 'Hank' 'Sugarfoot' Garland; Hank Garland; Walter L. 'Hank' Garland; Walter 'Hank' Garland; Walter Hank 'Sugarfoot' Garland; Hank 'Sugarfoot' Garland; Hank Gardland
+Marvin Hughes||Marvin Hughes; Marvin H. Hughes
+Henry Strzelecki||Henry Strzelecki; Henry P. Strzelecki; Henry Strezelcki; Henry Strezelecki
+George French||George French, Jr.; George French, Jr; George French Jr.
+Ernie Newton||Ernie Newton; Ernest 'Ernie' Newton; Ernest F. 'Ernie' Newton
+Jerry Smith||Jerry D. Smith; Jerry Smith
+Velma Smith||Velma Smith; Velma E. Williams Smith; Velma Williams Smith
+Chip Young||Jerry 'Chip Young' Stembridge; Chip Young; Jerry Stembridge; Jery 'Chip Young' Stembridge; Jerry Atembridge
+Bob Morris||Robert D. 'Bob' Morris; Robert 'Bob' Morris; Bob Morris; Robert D. Morris
+Hal Rugg||Hal Rugg; Harald 'Hal' Rugg
+Ralph Mooney||Ralph Eugene Mooney; Ralph E. Mooney; Ralph Mooney
+Billy Liebert||William Edward 'Billy' Liebert; Billy Liebert; William 'Billy' Liebert; Edward 'Billy' Liebert; William E. Liebert
+Jerry Kennedy||Jerry Glenn Kennedy; Jerry Kennedy; Jerry G. Kennedy
+Leon Rhodes||Leon Rhodes
+Lloyd Green||Lloyd Green; Lloyd Lamar Green; Lloyd L. Green; Lloyyd Green
+Lightnin' Chance||Lightnin Chance; Floyd T. 'Lightnin' Chance; Floyd T. 'Lightnin'' Chance; Floyd Taylor 'Lightnin'' Chance; Floyd 'Lightning' Chance; Floyd T. Chance; Lightnin' Chance; Floyd 'Lightnin'' Chance; Floyd D. 'Lightnin'' Chance
+Jerry Carrigan||Jerry Carrigan; Jerry K. Carrigan
+Bill Pursell||William Whitney 'Bill' Pursell; William Whitney Pursell; William Pursell; William Whitley Pursell; Bill Pursell; William W. Pursell; William Purcell; William W. Purcell
+Harold Hensley||Harold Glenn Hensley; Harold Glen Hensley; Harold Hensley
+Jelly Sanders||J. R. 'Jelly' Sanders; J.R. 'Jelly' Sanders; Jelly Sanders
+Lewis Talley||Lewis Augustus Talley; Lewis Talley; Lewis A. Talley; Lewis Augustis Talley; Augustus Lewis Talley
+Billy Byrd||Billy Byrd; William L. 'Billy' Byrd; Billy Bird
+Jerry Byrd||Jerry Byrd; Gerald 'Jerry' Byrd; Jerry L. Byrd
+Speedy West||Wesley Webb 'Speedy' West; Speedy West; Wesley 'Speedy' West
+Jimmy Bryant||Ivy J. 'Jimmy' Bryant; Jimmy Bryant; Ivy J. 'Jimmie' Bryant; Ivy 'Jimmy' Bryant
+Paul Yandell||Paul Yandell; Paul T. Yandell
+James Burton||James E. Burton; James Burton
+Billy Sanford||Billy R. Sanford; Billy Sanford; Bill Sanford
+Willie Ackerman||William Ackerman; William Paul 'Willie' Ackerman; Willie Ackerman; William Paul Ackerman; William P. 'Willie' Ackerman; William P. Ackerman
+Billy Strange||William Everett 'Billy' Strange; Billy Strange; William E. 'Billy' Strange; Bily Strange
+Glen Campbell||Glen Campbell
+Buck Owens|buck_owens|Alvis Edgar 'Buck' Owens, Jr.; Alvis E. 'Buck' Owens; Alvis 'Buck' Owens; Alvin E. 'Buck' Owens; Buck Owens
+Bonnie Owens||Bonnie Owens; Bonnie C. Owens
+Earl Ball||Earl P. 'Poole' Ball; Earl P. Ball; Earl P. Ball, Jr; Earl Ball
+Don Helms||Don Helms; Donald H. 'Don' Helms; Donald Helms; Donald 'Don' Helms
+Jimmy Capps||Jimmy Capps; James D. 'Jimmy' Capps; James D. Capps; James Capps; James 'Jimmy' Capps; Jimmy Caps
+Farris Coursey||Farris Coursey
+Jimmy Pruett||James Alexander 'Jimmy' Pruett; Jimmy Pruett; James A. 'Jimmy' Pruett; James 'Jimmy' Pruett
+Sammy Pruett||Samuel K. Pruett; Sammy Pruett; Samuel Pruett; Samuel 'Sammy' Pruett; Samuel K. 'Sammy' Pruett
+Eddie Kirk||Edward M. 'Eddie' Kirk; Eddie M. Kirk; Eddie Kirk
+Dave Kirby||David Carroll Kirby; David 'Dave' C. Kirby; Dave Kirby; David C. 'Dave' Kirby; David C. Kirby; David Kirby
+Joe Maphis||Otis W. 'Joe' Maphis; Otis William 'Joe' Maphis; Otis 'Joe' Maphis; Joseph 'Joe' Maphis
+Roy Harte||Roy Harte
+Larrie Londin||Ralph Gallant; Ralph 'Larrie Londin' Gallant; Larrie Londin; Ralph 'Larry London' Gallant; Ralph 'Larrie London' Gallant; Larrie 'Ralph Gallant' London; Larrie Landin
+Jimmy Isbell||Jimmy Isbell; James Isbell; James C. Isbell; James Carlisle Isbell; Jim Isbell
+David Briggs||David Briggs; David Paul Briggs
+Allen Williams||Allen J. Williams; Allen J. 'Al' Williams; Al Williams; Allan J. Williams; Allen Williams
+Tommy Williams||Tommy Williams; Thomas Williams; Thomas M. 'Tommy' Williams
+Pee Wee Adams||Marion Z. 'Pee Wee' Adams; Marion 'Pee Wee' Adams; Marion Z. Adams; Pee Wee Adams; Marian Adams
+Red Wooten||Lawrence B. 'Red' Wooten; Lawrence B. Wooten; Red Wooten; Lawrence B. 'Red' Wootten
+Jim Pierce||Robert Jim Pierce; 'Gentleman' Jim Pierce; Jim Pierce
+Charles Grean||Charles R. Grean; Charles Grean
+Wayne Moss||Wayne Moss
+Curly Chalker||Harold Lee 'Curly' Chalker; Harold L. 'Curly' Chalker; Harold L. 'Curley' Chalker
+Jim Gordon||James Beck 'Jim' Gordon; James Beck Gordon
+Billy Armstrong||William Russell 'Billy' Armstrong; Billy Armstrong; William Armstrong
+Joe Talbot||Joseph Talbot III; Joe Talbot
+Jimmy Day||James Clayton 'Jimmy' Day; Jimmy Day
+Johnny Christopher||Johnny Christopher; John Lee Christopher, Jr.; John Lee Christopher, Jr; John Christopher; John Lee Christoper; John Lee Christoper, Jr
+Chubby Wise||Chubby Wise; Robert 'Chubby' Wise; Robert Russell 'Chubby' Wise; Chubby Wide
+Tommy Vaden||Tommy Vaden; Henry Newton 'Tommy' Vaden; Tommy Waden
+Bobby Wood||Bobby R. Wood; Bobby Wood
+Bobby Thompson||Bobby Thompson; Robert C. 'Bobby' Thompson; Robert C. Thompson; Bob Thompson; Robert 'Bob' Thompson; Robert Thompson
+Tommy Allsup||Tommy D. Allsup; Tommy Allsup; Thomas D. 'Tommy' Alsup
+Dale Potter||Dale Potter
+Howard Watts||Howard Watts; Howard Staton 'Cedric Rainwater' Watts; Howard 'Cedric Rainwater' Watts; Howard S. 'Cedric Rainwater' Watts
+Glen D. Hardin||Glen D. Hardin
+Louis Innis||Louis Innis; Louis T. Innis
+Larry Butler||Larry L. Butler; Larry Butler
+Farrell Morris||Farrell Morris; Ferrell Morris; Richard Farrell Morris
+Dickie Harris||Dickie Harris
+Muddy Berry||Milton Curtis 'Muddy' Berry; Muddy Berry; Milton C. 'Muddy' Berry; M.C. 'Muddy' Berry; M. C. 'Muddy' Berry
+Gordon Terry||Gordon Terry; Gordon H. Terry; Gordon N. Terry
+Jerry Rivers||Jerry Rivers
+Herb Remington||Herb Remington; Herbert L. 'Herb' Remington; Herbert R. 'Herb' Remington
+Cliffie Stone||Cliffie Stone (Clifford G. Snyder); Cliffie Stone; Clifford H. 'Cliffie Stone' Snyder
+Billy Mize||William Robert 'Billy' Mize; Robert William 'Billy' Mize; Billy Mize
+Shorty Lavender||Grover Coyle 'Shorty' Lavender; Grover 'Shorty' Lavender; Grover C. 'Shorty' Lavender; Shorty Lavender; Grover C. Lavender
+Tommy Collins|tommy_collins|Tommy Collins; Leonard R. 'Tommy Collins' Sipes; Leonard Sipes
+Eddie Hill||Eddie Hill; Edward 'Eddie' Hill; 'Eddie' Hill
+Reggie Young||Reggie Young; Reggie G. Young
+Walter Haynes||Walter Haynes; Walter R. Haynes
+Fuzzy Owen||Charles Lee 'Fuzzy' Owen; Charles 'Fuzzy' Owen
+Earl Palmer||Earl Palmer; Earl Cyril Palmer Jr.; Earl Cyril Palmer, Jr
+Mike Leech||Mike Leech; Mike Leach; Michael A. Leech
+Larry Knechtel||Lawrence 'Larry' Knechtel; Larry Knechtel
+Buddy Killen||Buddy Killen; William Doyce 'Buddy' Killen; William D. 'Buddy' Killen
+Brenton Banks||Brenton Bolden Banks; Brenton B. Banks
+Johnny Sibert||John Neil 'Johnny' Sibert; Johnny Sibert; John Siebert
+Al Bruneau||Al Bruneau; Al 'Al Bruno' Bruneau; Albert Bruneau; Al Bruno
+Doug Kirkham||Douglas G. Kirkham; Douglas G. 'Doug' Kirkham; Douglas Kirkham; Douglas S. Kirkham
+Peaches Price||Helen 'Peaches' Price; Helen L. 'Peaches' Price-Johnson
+Chet Atkins||Chester B. 'Chet' Atkins; Chet Atkins; Chet Atrkins
+Merle Travis|merle_travis|Merle Travis
+Jerry Reed||Jerry Reed; Jrry Reed; Jerry Hubbard; Jerry Reed Hubbard
+Roger Miller|roger_miller|Roger Miller
+Wynn Stewart|wynn_stewart|Wynn Stewart
+Skeets McDonald|skeets_mcdonald|Enos 'Skeets' McDonald
+Red Simpson|red_simpson|Red Simpson; Joe Cecil 'Red' Simpson; Joe 'Red' Simpson
+Eddie Cochran|eddie_cochran|Eddie Cochran; Edward R. 'Eddie' Cochran; Edward 'Eddie' Ray Cochran; Edward Ray Cochran
+Hank Thompson|hank_thompson|Hank Thompson
+Merle Haggard|merle_haggard|Merle Haggard
+Ernest Tubb|ernest_tubb|Ernest Tubb
+Red Foley|red_foley|Red Foley; 'Red Foley
+Johnny Cash|johnny_cash|Johnny Cash
+George Jones|george_jones|George Jones
+Maybelle Carter|carter_family|Maybelle Carter; Mother Maybelle Carter; Mother Maybelle; 'Mother' Maybelle Carter
+Anita Carter||Anita Carter
+Earl Scruggs|flatt_and_scruggs|Earl Scruggs
+Lester Flatt|flatt_and_scruggs|Lester Flatt
+Bill Monroe|bill_monroe|Bill Monroe
+Marty Robbins|marty_robbins|Marty Robbins
+Norman Hamlet||Norman D. Hamlet; Norman Daniel Hamlet; Norman D. Hamlett
+Don Rich||Donald Eugene 'Don Rich' Ulrich; Donald 'Don Rich' Eugene Ulrich; Don Rich; Donald Eugene Ulrich
+Jack Greene||Jack H. 'Jack' Greene; Jack Greene
+Gordon Stoker||Hugh Gordon Stoker; Gordon Stoker
+Hoyt Hawkins||Hoyt H. Hawkins; Hoyt Hawkins
+Neal Matthews||Neal Matthews, Jr.; Neal Matthews, Jr; Neil Matthews; Neal Matthews Jr.; Neal Matthews, jr; Nel Matthews
+Ray Walker||Raymond C. Walker; Ray Walker; Raymond C. Walker Jr.
+Millie Kirkham||Mildred Kirkham; Mildred 'Millie' Kirkham; Millie Kirkham; Mildred 'Millie' Kirham
+Louis Nunley||Louis D. Nunley; Louis Dean Nunley; Louis Nunley
+Dottie Dillard||Dorothy Ann Dillard; Dorothy Ann 'Dottie' Dillard; Dorothy Dillard; Dottie Dillard
+Bill Wright||William Guilford Wright, Jr; William Guilford Wright; William G. Wright, Jr.; William Guilford Wright Jr.; William Guilford Wright, jr; Gil Wright
+Anita Kerr||Anita Kerr
+Anna Patricia Williams||Anna Patricia Williams; Ann Patricia Williams
+Johnny Meeks||Johnny Thomas Meeks; Johnny Meeks
+Fred Carter Jr.||Fred Carter Jr.; Fred Carter; Fred F. Carter, Jr; Fred Carter, Jr; Fred Carter, Jr.; Eddie Cochran and Fred Carter
+=The Jordanaires||The Jordanaires; Jordanaires
+=Anita Kerr Singers||Anita Kerr Singers; The Anita Kerr Singers; members of the Anita Kerr Singers
+=Nashville Edition||Nashville Edition
+=The Glaser Brothers||Glaser Brothers; The Glaser Brothers
+=Carter Family|carter_family|Carter Family; The Carter Family
+=The Statler Brothers||Statler Brothers; The Statler Brothers
+=Kurland Strings||Shelly Kurland Strings; The Sheldon Kurland Strings; Sheldon Kurland Strings; The Shelly Kurland Strings
+!Junior Huskey|hank_thompson|1979
+!Tommy Williams|hank_thompson|1946
+!Jerry Shook|hank_snow|1952

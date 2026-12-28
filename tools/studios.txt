@@ -1,0 +1,37 @@
+# Studios for the combined page. One line per studio: name shown | place | parts of the printed text, separated by "; "
+# A dated part (1957-11..1965-03: text) counts only for sessions in those months. The first line that fits is used.
+Bradley / Columbia, 804 16th Avenue South|Nashville|804 16th; 34 Music Square East; Columbia Studio, Nashville; Columbia Studio A, Nashville; Columbia Studio B, Nashville
+Bradley's Barn|Mount Juliet, Tennessee|Bradley's Barn
+RCA Victor, McGavock Street|Nashville|1525 McGavock; 1954-01..1957-10: RCA Victor Studio, Nashville
+RCA Victor, Hawkins Street (Studio B)|Nashville|1610 Hawkins; 1611 Hawkins; RCA Victor Studio B, 806 17th; 1957-11..1965-03: RCA Victor Studio, Nashville; 1957-11..1965-03: 806 17th
+RCA Victor, 17th Avenue South / 30 Music Square West|Nashville|800 17th; 806 17th; 30 Music Sq; 1965-04..1977-12: RCA Victor Studio, Nashville; 1965-04..1977-12: RCA Victor Recording Studios, Nashville; Music City Music Hall
+Castle Studio, Tulane Hotel|Nashville|Castle Studio
+Brown Radio Productions|Nashville|Brown Radio
+Thomas Productions|Nashville|Thomas Productions
+Mercury Custom Recording Studio|Nashville|1512 Hawkins; Mercury Studio, Nashville
+Jack Clement Recording Studios|Nashville|Jack Clement; Jacks Tracks; Sound Emporium
+US Recording Studio|Nashville|US Recording
+Soundshop|Nashville|1307 Division
+Sam Phillips / Fred Foster, 319 7th Avenue North|Nashville|319 7th; Fred Foster; Sam Phillips Studio, Nashville
+Monument Studio|Nashville|Monument
+Woodland Sound Studio|Nashville|Woodland
+Young Un' Sound|Murfreesboro / Nashville|Young Un'; Young'un
+Sun Studio, 706 Union Avenue|Memphis|706 Union
+Capitol, 5515 Melrose Avenue|Hollywood|5515 Melrose
+Capitol Tower|Hollywood|1750 N; 1750 Vine; 1710 North Vine
+Radio Recorders, 7000 Santa Monica Boulevard|Hollywood|7000 Santa Monica
+Gold Star, 6252 Santa Monica Boulevard|Hollywood|6252 Santa Monica
+United Recording, 6050 Sunset Boulevard|Hollywood|6050 Sunset; United Recording Corporation, Studio
+Western Recorders, 6000 Sunset Boulevard|Hollywood|6000 Sunset
+Elektra Sound Studios|Los Angeles|Elektra
+RCA Victor, Hollywood|Hollywood|RCA Victor Studio, Hollywood; RCA Victor Studio 1, Hollywood; RCA Victor Studio 2, Hollywood; RCA Victor, Studio B, Hollywood; 6363 Sunset
+Columbia, Sunset Boulevard|Hollywood|6121 Sunset; Columbia Studio, Sunset; Columbia Recording Studio, Sunset; Columbia Recording Studio, Hollywood
+Buck Owens Studios|Bakersfield|Buck Owens Studio
+Gold Star, Brock Street|Houston|5628 Brock
+Jim Beck Studio|Dallas|Jim Beck
+RCA Victor, 155 East 24th Street|New York|155 E; RCA Studio 1, New York; RCA Studio 2, New York; RCA Studio, New York; RCA Victor Studio 1, New York; RCA Victor Studio, New York
+Victor, Trinity Baptist Church|Camden, New Jersey|Trinity Baptist
+Ripcord Studio|Vancouver, Washington|Ripcord
+WOPI|Bristol, Virginia|WOPI
+Vocalion, New York|New York|Vocalion
+Brunswick Warehouse|Dallas|Brunswick Warehouse
