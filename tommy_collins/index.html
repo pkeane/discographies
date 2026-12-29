@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Tommy Collins</h1>
 <p>Discography, 1951–1968: Morgan, Capitol, Tower and Columbia. Recording sessions, personnel, master numbers, 78 rpm, 45 rpm and LP releases, and songwriters.</p>
+<p><a href="tommy_collins.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -93,6 +94,7 @@ T|number|masters (;)|title|writers|45s and EPs (;)|LPs (;)|CDs (;)
 N|note printed in the book
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 S|1951||Oklahoma City, Oklahoma|
@@ -352,6 +354,14 @@ A|CS 9310|The Dynamic Tommy Collins
 A|CS 9578|Tommy Collins On Tour
 A|BCD 15577|Leonard
 A|BCD 15624|That'll Flat Git It! Vol. 3
+L|Cap|Capitol
+L|F, four digits|Capitol single
+L|Co|Columbia
+L|EAP|Capitol EP
+L|T, ST|Capitol LP
+L|DT, T 5021, T 5107|Tower LP
+L|CS|Columbia LP
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -387,6 +397,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

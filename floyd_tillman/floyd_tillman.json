@@ -1,0 +1,4446 @@
+{
+ "title": "Floyd Tillman",
+ "page": "https://pkeane.github.io/discographies/floyd_tillman/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "I Love You So Much It Hurts",
+   "number": "BCD 16415",
+   "period": "1936–1962 and 1981",
+   "compilers": [
+    "Kevin Coffey",
+    "Richard Weize"
+   ],
+   "other_credits": [
+    "with the help of: Andrew Brown; Al Turner; Russ Wapensky"
+   ]
+  }
+ ],
+ "labels": {
+  "Ci": "Cimarron",
+  "Co": "Columbia",
+  "De": "Decca",
+  "St": "Starday",
+  "Vo": "Vocalion",
+  "ARC": "American Record Corporation, numbers used on several of its labels",
+  "20/47-": "RCA Victor single",
+  "HL": "Harmony LP",
+  "HS": "Harmony LP",
+  "KC": "Columbia LP",
+  "FC": "Columbia LP",
+  "LPM": "RCA Victor LP",
+  "SLP": "Starday LP",
+  "BCD": "Bear Family CD",
+  "MCAD": "MCA CD"
+ },
+ "sessions": [
+  {
+   "date": "November 20, 1936",
+   "place": "7th Floor, Gunter Hotel, 207 East Houston, San Antonio, Texas",
+   "producer": "Arthur Satherley & Don Law",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal*/lead guitar#"
+    },
+    {
+     "name": "Herman Standlee",
+     "role": "lead guitar##"
+    },
+    {
+     "name": "Charles W. 'Chuck' Keeshan",
+     "role": "rhythm guitar/vocal+"
+    },
+    {
+     "name": "Russell 'Hezzie' Bryant",
+     "role": "bass"
+    },
+    {
+     "name": "M. 'Gus' Plant",
+     "role": "tenor banjo"
+    },
+    {
+     "name": "Aubrey 'Moon' Mullican",
+     "role": "piano/vocal++"
+    },
+    {
+     "name": "Leonidas 'Leon'/'Pappy' Selph",
+     "role": "vocal**/fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "SA 2538-1"
+     ],
+     "title": "Anything**/##",
+     "writers": [
+      "Leon Selph"
+     ],
+     "singles": [
+      "ARC 70655",
+      "Vo 03526"
+     ],
+     "cds": [
+      "BCD 16415-1/1"
+     ]
+    },
+    {
+     "number": "2",
+     "masters": [
+      "SA 2539-1"
+     ],
+     "title": "Blue Monday*/#",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Vo 03589"
+     ],
+     "cds": [
+      "BCD 16415-1/2"
+     ]
+    },
+    {
+     "number": "3",
+     "masters": [
+      "SA 2540-1"
+     ],
+     "title": "Rhythm In The Air*/#",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "ARC 70472",
+      "Vo 03460"
+     ],
+     "cds": [
+      "BCD 16415-1/3"
+     ]
+    },
+    {
+     "number": "4",
+     "masters": [
+      "SA 2541-2"
+     ],
+     "title": "Swing Baby Swing++/##",
+     "writers": [
+      "Aubrey Mullican"
+     ],
+     "singles": [
+      "ARC 70472",
+      "Vo 03460"
+     ],
+     "cds": [
+      "BCD 16415-1/4"
+     ]
+    },
+    {
+     "number": "5",
+     "masters": [
+      "SA 2542-1"
+     ],
+     "title": "Gimme My Dime Back**/##",
+     "writers": [
+      "Leon Selph"
+     ],
+     "singles": [
+      "ARC 70655",
+      "Vo 03526"
+     ],
+     "cds": [
+      "BCD 16415-1/5"
+     ]
+    },
+    {
+     "number": "6",
+     "masters": [
+      "SA 2543-1"
+     ],
+     "title": "That Old Fashioned Way+/##",
+     "writers": [
+      "Charles Keeshan"
+     ],
+     "singles": [
+      "ARC 70753",
+      "Vo 03558"
+     ],
+     "cds": [
+      "BCD 16415-1/6"
+     ]
+    },
+    {
+     "number": "7",
+     "masters": [
+      "SA 2544-1"
+     ],
+     "title": "Can't Nobody Truck Like Me**/#?",
+     "writers": [
+      "Leon Selph"
+     ],
+     "singles": [
+      "ARC 70366",
+      "Vo 03425"
+     ],
+     "cds": [
+      "BCD 16415-1/7"
+     ]
+    },
+    {
+     "number": "8",
+     "masters": [
+      "SA 2545-1"
+     ],
+     "title": "Take Me Back To West Texas*/#",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "ARC 70753",
+      "Vo 03558"
+     ],
+     "cds": [
+      "BCD 16415-1/8"
+     ]
+    },
+    {
+     "number": "9",
+     "masters": [
+      "SA 2546-2"
+     ],
+     "title": "You're As Pretty As A Picture+/#",
+     "writers": [
+      "John F. Barth"
+     ],
+     "singles": [
+      "Vo 03589"
+     ],
+     "cds": [
+      "BCD 16415-1/9"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "SA 2547-1"
+     ],
+     "title": "Georgia Pines++/##",
+     "singles": [
+      "ARC 70553",
+      "Vo 03481"
+     ],
+     "cds": [
+      "BCD 16415-1/10"
+     ]
+    },
+    {
+     "number": "11",
+     "masters": [
+      "SA 2548-1"
+     ],
+     "title": "Ain't You Kind Of Sorry Now++/##",
+     "writers": [
+      "Aubrey Mullican"
+     ],
+     "cds": [
+      "BCD 16415-1/11"
+     ]
+    },
+    {
+     "number": "11A",
+     "masters": [
+      "SA 2548-2"
+     ],
+     "title": "Ain't You Kind Of Sorry Now++/## (2)",
+     "writers": [
+      "Aubrey Mullican"
+     ],
+     "singles": [
+      "ARC 70553",
+      "Vo 03481"
+     ],
+     "cds": [
+      "BCD 16415-1/12"
+     ]
+    },
+    {
+     "number": "12",
+     "masters": [
+      "SA 2549-2"
+     ],
+     "title": "Whose Honey Are You+/##",
+     "writers": [
+      "Gillespie",
+      "Coots"
+     ],
+     "singles": [
+      "ARC 70366",
+      "Vo 03425"
+     ],
+     "cds": [
+      "BCD 16415-1/13"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "These records were issued as by 'Blue Ridge Playboys.'"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 6, 1939",
+   "place": "Rice Hotel, 917 Texas Avenue, Houston, Texas",
+   "producer": "Dave Kapp",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal*"
+    },
+    {
+     "name": "Leonidas 'Leon'/'Pappy' Selph",
+     "role": "vocal**"
+    },
+    {
+     "name": "Dickie McBride",
+     "role": "guitar"
+    },
+    {
+     "name": "Robert Lee 'Bob' Dunn",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Russell Vernon 'Hezzie' Bryant",
+     "role": "bass"
+    },
+    {
+     "name": "Joe Rogers 'Jo-Jo' Thames",
+     "role": "tenor banjo"
+    },
+    {
+     "name": "Mancel V. Tierney",
+     "role": "piano"
+    },
+    {
+     "name": "Clifton Lafayette 'Cliff' Bruner",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "13",
+     "masters": [
+      "65156-A"
+     ],
+     "title": "What Difference Does It Make*",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5663-A"
+     ],
+     "cds": [
+      "BCD 16415-1/14"
+     ]
+    },
+    {
+     "number": "14",
+     "masters": [
+      "65157-A"
+     ],
+     "title": "Two More Years (And I'll Be Free)*",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5679-A"
+     ],
+     "cds": [
+      "BCD 16415-1/15"
+     ]
+    },
+    {
+     "number": "15",
+     "masters": [
+      "65158-A"
+     ],
+     "title": "A Precious Memory*",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5696-A"
+     ],
+     "cds": [
+      "MCAD 10189",
+      "BCD 16415-1/16"
+     ]
+    },
+    {
+     "number": "16",
+     "masters": [
+      "65159-A"
+     ],
+     "title": "Why Do I Love You*",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5696-B"
+     ],
+     "cds": [
+      "MCAD 10189",
+      "BCD 16415-1/17"
+     ]
+    },
+    {
+     "number": "17",
+     "masters": [
+      "65160-A"
+     ],
+     "title": "Some Day**",
+     "writers": [
+      "Leon Selph"
+     ],
+     "singles": [
+      "De 5663-B"
+     ],
+     "cds": [
+      "BCD 16415-1/18"
+     ]
+    },
+    {
+     "number": "18",
+     "masters": [
+      "65161-B"
+     ],
+     "title": "If You Should Go Away I'd Cry**",
+     "writers": [
+      "Leon Selph"
+     ],
+     "singles": [
+      "De 5679-B"
+     ],
+     "cds": [
+      "BCD 16415-1/19"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The records were issued as by 'Leon Selph and his Blue Ridge Playboys.'"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 29, 1939",
+   "place": "Texas Hotel, 720 Fannin Street or Rice Hotel, 917 Texas Avenue, Houston, Texas",
+   "producer": "Dave Kapp",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal"
+    },
+    {
+     "name": "Dickie McBride",
+     "role": "guitar"
+    },
+    {
+     "name": "Robert Lee 'Bob' Dunn",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Russell Vernon 'Hezzie' Bryant",
+     "role": "bass"
+    },
+    {
+     "name": "Johnny Thames",
+     "role": "tenor banjo (if present)"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "electric mandolin"
+    },
+    {
+     "name": "Aubrey 'Moon' Mullican",
+     "role": "piano"
+    },
+    {
+     "name": "Clifton Lafayette 'Cliff' Bruner",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "19",
+     "masters": [
+      "66325-B"
+     ],
+     "title": "I Didn't Know",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5741-A"
+     ],
+     "cds": [
+      "BCD 16415-1/20"
+     ]
+    },
+    {
+     "number": "20",
+     "masters": [
+      "66326-B"
+     ],
+     "title": "There Must Be Someone For Me",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5783-A"
+     ],
+     "cds": [
+      "BCD 16415-1/21"
+     ]
+    },
+    {
+     "number": "21",
+     "masters": [
+      "66327-A"
+     ],
+     "title": "I'm Always Dreaming Of You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5801-B"
+     ],
+     "cds": [
+      "MCAD 10189",
+      "BCD 16415-1/22"
+     ]
+    },
+    {
+     "number": "22",
+     "masters": [
+      "66328-A"
+     ],
+     "title": "Don't Be Blue",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5741-B"
+     ],
+     "cds": [
+      "MCAD 10189",
+      "BCD 16415-1/23"
+     ]
+    },
+    {
+     "number": "23",
+     "masters": [
+      "66329-A"
+     ],
+     "title": "I Never Felt This Way Before",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5783-B"
+     ],
+     "cds": [
+      "BCD 16415-1/24"
+     ]
+    },
+    {
+     "number": "24",
+     "masters": [
+      "66330-A"
+     ],
+     "title": "Maybe I'll Get By Without You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5801-A"
+     ],
+     "cds": [
+      "MCAD 10189",
+      "BCD 16415-1/25"
+     ]
+    },
+    {
+     "number": "25",
+     "masters": [
+      "66331-A"
+     ],
+     "title": "I'd Settle Down For You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5761-B"
+     ],
+     "cds": [
+      "MCAD 10189",
+      "BCD 16415-1/26"
+     ]
+    },
+    {
+     "number": "26",
+     "masters": [
+      "66332-A"
+     ],
+     "title": "It Had To Be That Way",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5761-A"
+     ],
+     "cds": [
+      "BCD 16415-1/27"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "These records were issued as by 'Floyd Tillman'"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 11, 1940",
+   "place": "Rice Hotel, 917 Texas Avenue, Houston, Texas",
+   "producer": "Dave Kapp",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal*/guitar"
+    },
+    {
+     "name": "Dickie McBride",
+     "role": "vocal**/guitar"
+    },
+    {
+     "name": "John David 'J. D.' Standlee",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Russell Vernon 'Hezzie' Bryant",
+     "role": "bass"
+    },
+    {
+     "name": "Anthony 'Tony' Scanlin",
+     "role": "piano"
+    },
+    {
+     "name": "Grady Hester",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "27",
+     "masters": [
+      "92088-A"
+     ],
+     "title": "I'll Come Back To You*/**",
+     "writers": [
+      "Floyd Tillman",
+      "Jimmie Davis"
+     ],
+     "singles": [
+      "De 5845-A"
+     ],
+     "cds": [
+      "MCAD 10189",
+      "BCD 16415-1/28"
+     ]
+    },
+    {
+     "number": "28",
+     "masters": [
+      "92089-A"
+     ],
+     "title": "Nothing Matters To Me**",
+     "writers": [
+      "Anthony Scanlin"
+     ],
+     "singles": [
+      "De 5879-B"
+     ],
+     "cds": [
+      "BCD 16415-1/29"
+     ]
+    },
+    {
+     "number": "29",
+     "masters": [
+      "92090-A"
+     ],
+     "title": "Daisy Mae*",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5845-B"
+     ],
+     "cds": [
+      "MCAD 10189",
+      "BCD 16415-2/1"
+     ]
+    },
+    {
+     "number": "30",
+     "masters": [
+      "92091-A"
+     ],
+     "title": "Anything That's Part Of You**",
+     "writers": [
+      "Allie Wrubel",
+      "Mort Dixon"
+     ],
+     "singles": [
+      "De 5834-B"
+     ],
+     "cds": [
+      "BCD 16415-2/2"
+     ]
+    },
+    {
+     "number": "31",
+     "masters": [
+      "92092-A"
+     ],
+     "title": "I'm Gonna Change All My Ways*",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5879-A"
+     ],
+     "cds": [
+      "BCD 16415-2/3"
+     ]
+    },
+    {
+     "number": "32",
+     "masters": [
+      "92093-A"
+     ],
+     "title": "Gee! But I Feel Blue**",
+     "writers": [
+      "John Gilroy",
+      "Billy Gaston"
+     ],
+     "singles": [
+      "De 5857-B"
+     ],
+     "cds": [
+      "BCD 16415-2/4"
+     ]
+    },
+    {
+     "number": "33",
+     "masters": [
+      "92094-A"
+     ],
+     "title": "The Mountains Will See Her Face No More*",
+     "writers": [
+      "Will E. Skidmore"
+     ],
+     "singles": [
+      "De 5857-A"
+     ],
+     "cds": [
+      "BCD 16415-2/5"
+     ]
+    },
+    {
+     "number": "34",
+     "masters": [
+      "92095-A"
+     ],
+     "title": "Let's Make Believe We're Sweethearts**",
+     "writers": [
+      "Fred W. Ahlefield",
+      "Joe Marks"
+     ],
+     "singles": [
+      "De 5834-A"
+     ],
+     "cds": [
+      "BCD 16415-2/6"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "These records were issued as by the 'Village Boys'"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 30, 1941",
+   "place": "Sound Recording Studio, 2016-2018 Main Street, Dallas, Texas",
+   "producer": "Dave Kapp",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal (except*)/guitar"
+    },
+    {
+     "name": "Woodrow M. 'Woody' Carter",
+     "role": "lead guitar/fiddle"
+    },
+    {
+     "name": "Ernest 'Deacon' Evans",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Chester 'Chet' Miller",
+     "role": "bass"
+    },
+    {
+     "name": "Howard Oliver",
+     "role": "tenor banjo"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "35",
+     "masters": [
+      "93736-A"
+     ],
+     "title": "It's Been A Long, Long Time",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5982-A"
+     ],
+     "cds": [
+      "MCAD 10189",
+      "BCD 16415-2/7"
+     ]
+    },
+    {
+     "number": "36",
+     "masters": [
+      "93737-A"
+     ],
+     "title": "All Because Of You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5982-B"
+     ],
+     "cds": [
+      "BCD 16415-2/8"
+     ]
+    },
+    {
+     "number": "37",
+     "masters": [
+      "93738-A"
+     ],
+     "title": "I've Learned My Lesson Now",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 5960-B"
+     ],
+     "cds": [
+      "MCAD 10189",
+      "BCD 16415-2/9"
+     ]
+    },
+    {
+     "number": "38",
+     "masters": [
+      "93739-B"
+     ],
+     "title": "They Took The Stars Out Of Heaven",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 6090-A"
+     ],
+     "cds": [
+      "MCAD 10189",
+      "BCD 16415-2/10"
+     ]
+    },
+    {
+     "number": "39",
+     "masters": [
+      "93740-A"
+     ],
+     "title": "Rio Grande*",
+     "writers": [
+      "Woodrow M. Carter"
+     ],
+     "singles": [
+      "De 5960-A"
+     ],
+     "cds": [
+      "MCAD 10189",
+      "BCD 16415-2/11"
+     ]
+    },
+    {
+     "number": "40",
+     "masters": [
+      "93741-A"
+     ],
+     "title": "Why Do You Treat Me This Way",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 6090-B",
+      "De 46102"
+     ],
+     "cds": [
+      "MCAD 10189",
+      "BCD 16415-2/12"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "These records were issued as by 'Floyd Tillman & His Favorite Playboys.'"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 20, 1944",
+   "place": "New York City",
+   "producer": "Dave Kapp",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Vaughn Horton",
+     "role": "steel guitar"
+    },
+    {
+     "name": "with unidentified guitar"
+    },
+    {
+     "name": "bass"
+    },
+    {
+     "name": "piano"
+    },
+    {
+     "name": "clarinet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "41",
+     "masters": [
+      "72003"
+     ],
+     "title": "There's No Use To Try It Anymore",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "cds": [
+      "MCAD 10189",
+      "BCD 16415-2/13"
+     ]
+    },
+    {
+     "number": "42",
+     "masters": [
+      "72004-A"
+     ],
+     "title": "Each Night At Nine",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 6104",
+      "De 46102"
+     ],
+     "cds": [
+      "MCAD 10189",
+      "BCD 16415-2/14"
+     ]
+    },
+    {
+     "number": "43",
+     "masters": [
+      "72005-A"
+     ],
+     "title": "G. I. Blues",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 6104"
+     ],
+     "cds": [
+      "BCD 16415-2/15"
+     ]
+    },
+    {
+     "number": "44",
+     "masters": [
+      "72006"
+     ],
+     "title": "Dreams Won't Let Me Forget You",
+     "writers": [
+      "Floyd Tillman",
+      "Cliff Bruner"
+     ],
+     "cds": [
+      "MCAD 10189",
+      "BCD 16415-2/16"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "These records were issued as by 'Floyd Tillman & His Favorite Playboys.'"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 11, 1946",
+   "details": "09:30-12:30",
+   "place": "CBS Studio (Radio Station KNX), Sunset & Gower, Hollywood",
+   "producer": "Arthur E. Satherley",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "amplified mandolin"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Randall 'Red' Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "45",
+     "masters": [
+      "HCO 1694-1"
+     ],
+     "title": "Drivin' Nails In My Coffin",
+     "writers": [
+      "Jerry Irby"
+     ],
+     "singles": [
+      "Co 36998",
+      "Co 20026"
+     ],
+     "cds": [
+      "BCD 16415-2/17"
+     ]
+    },
+    {
+     "number": "45A",
+     "masters": [
+      "HCO 1694-2"
+     ],
+     "title": "Drivin' Nails In My Coffin",
+     "writers": [
+      "Jerry Irby"
+     ],
+     "albums": [
+      "FC 39996"
+     ],
+     "cds": [
+      "BCD 16415-2/18"
+     ]
+    },
+    {
+     "number": "46",
+     "masters": [
+      "HCO 1695-1"
+     ],
+     "title": "Go Out And Find Somebody New",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 37221",
+      "Co 20097"
+     ],
+     "cds": [
+      "BCD 16415-2/19"
+     ]
+    },
+    {
+     "number": "46A",
+     "masters": [
+      "HCO 1695-2"
+     ],
+     "title": "Go Out And Find Somebody New",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "FC 39996"
+     ],
+     "cds": [
+      "BCD 16415-2/20"
+     ]
+    },
+    {
+     "number": "47",
+     "masters": [
+      "HCO 1696-1"
+     ],
+     "title": "Some Other World",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 36998",
+      "Co 20026"
+     ],
+     "cds": [
+      "BCD 16415-2/21"
+     ]
+    },
+    {
+     "number": "48",
+     "masters": [
+      "HCO 1697-1"
+     ],
+     "title": "Sign On The Dotted Line",
+     "writers": [
+      "Roff"
+     ],
+     "singles": [
+      "Co 37221",
+      "Co 20097"
+     ],
+     "cds": [
+      "BCD 16415-2/22"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 12, 1946",
+   "details": "09:15-12:15",
+   "place": "CBS Studio (Radio Station KNX), Sunset & Gower, Hollywood",
+   "producer": "Arthur E. Satherley",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "amplified mandolin"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Randall 'Red' Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "49",
+     "masters": [
+      "HCO 1700-1"
+     ],
+     "title": "I'm Leaving This Old World Someday",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 37976",
+      "Co 20388"
+     ],
+     "cds": [
+      "BCD 16415-2/23"
+     ]
+    },
+    {
+     "number": "50",
+     "masters": [
+      "HCO 1701-1"
+     ],
+     "title": "The Same Old Blues",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 37826",
+      "Co 20360"
+     ],
+     "cds": [
+      "BCD 16415-2/24"
+     ]
+    },
+    {
+     "number": "51",
+     "masters": [
+      "HCO 1702-1"
+     ],
+     "title": "It's A Cruel, Cruel World For Me",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 37826",
+      "Co 20360"
+     ],
+     "cds": [
+      "BCD 16415-2/25"
+     ]
+    },
+    {
+     "number": "52",
+     "masters": [
+      "HCO 1703-1"
+     ],
+     "title": "The Stars Fell Out Of Heaven",
+     "writers": [
+      "Floyd Tillman",
+      "Lew Frisby"
+     ],
+     "albums": [
+      "FC 39996"
+     ],
+     "cds": [
+      "BCD 16415-2/26"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 25, 1947",
+   "details": "14:30-17:30",
+   "place": "Radio Station WBBM, The Wrigley Building, 410 North Michigan Avenue, Chicago, Illinois",
+   "producer": "Arthur E. Satherley",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/lead guitar"
+    },
+    {
+     "name": "Marge Tillman & Helen Smith",
+     "role": "vocal duet*"
+    },
+    {
+     "name": "Alvie Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "mandolin"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ben McNeil",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "53",
+     "masters": [
+      "CCO 4758-1"
+     ],
+     "title": "Gotta Have Somethin'",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 37393",
+      "Co 20126"
+     ],
+     "cds": [
+      "BCD 16415-2/27"
+     ]
+    },
+    {
+     "number": "54",
+     "masters": [
+      "CCO 4759-1"
+     ],
+     "title": "Sweetheart Darlin'*",
+     "writers": [
+      "Chatterton"
+     ],
+     "singles": [
+      "Co 37393",
+      "Co 20126"
+     ],
+     "cds": [
+      "BCD 16415-2/28"
+     ]
+    },
+    {
+     "number": "55",
+     "masters": [
+      "CCO 4760-1"
+     ],
+     "title": "You Made Me Live, Love And Die",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20581"
+     ],
+     "cds": [
+      "BCD 16415-2/29"
+     ]
+    },
+    {
+     "number": "56",
+     "masters": [
+      "CCO 4761-1"
+     ],
+     "title": "You're Not Worth The Teardrops*",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "cds": [
+      "BCD 16415-3/1"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 25, 1947",
+   "details": "17:30-20:30",
+   "place": "Radio Station WBBM, The Wrigley Building, 410 North Michigan Avenue, Chicago, Illinois",
+   "producer": "Arthur E. Satherley",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/lead guitar"
+    },
+    {
+     "name": "Alvie Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "mandolin"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ben McNeil",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "57",
+     "masters": [
+      "CCO 4762-1"
+     ],
+     "title": "Sentenced To A Life (Without You)",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "FC 39996"
+     ],
+     "cds": [
+      "BCD 16415-3/2"
+     ]
+    },
+    {
+     "number": "58",
+     "masters": [
+      "CCO 4763-1"
+     ],
+     "title": "I'm Checkin' Out On You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "FC 39996"
+     ],
+     "cds": [
+      "BCD 16415-3/3"
+     ]
+    },
+    {
+     "number": "59",
+     "masters": [
+      "CCO 4764-1"
+     ],
+     "title": "There's Blood On The Moon Tonight",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "FC 39996"
+     ],
+     "cds": [
+      "BCD 16415-3/4"
+     ]
+    },
+    {
+     "number": "60",
+     "masters": [
+      "CCO 4765-1"
+     ],
+     "title": "It's Got Me Down",
+     "writers": [
+      "Strong"
+     ],
+     "singles": [
+      "Co 37976",
+      "Co 20388"
+     ],
+     "cds": [
+      "BCD 16415-3/5"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 29, 1947",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue North, Nashville, Tennessee",
+   "producer": "Art Satherley",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "mandolin"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Woodrow M. 'Woody' Carter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "61",
+     "masters": [
+      "NASH 188",
+      "CO 38771"
+     ],
+     "title": "Please Don't Pass Me By",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20496"
+     ],
+     "albums": [
+      "HS 11297"
+     ],
+     "cds": [
+      "BCD 16415-3/6"
+     ]
+    },
+    {
+     "number": "62",
+     "masters": [
+      "NASH 189",
+      "CO 38772"
+     ],
+     "title": "Cold, Cold Woman",
+     "writers": [
+      "Howe Jordan"
+     ],
+     "singles": [
+      "Co 20496"
+     ],
+     "albums": [
+      "HS 11297"
+     ],
+     "cds": [
+      "BCD 16415-3/7"
+     ]
+    },
+    {
+     "number": "63",
+     "masters": [
+      "NASH 190",
+      "CO 38773"
+     ],
+     "title": "I'll Take What I Can Get",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20430"
+     ],
+     "cds": [
+      "BCD 16415-3/8"
+     ]
+    },
+    {
+     "number": "64",
+     "masters": [
+      "NASH 191",
+      "CO 38774"
+     ],
+     "title": "I Love You So Much It Hurts",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20430"
+     ],
+     "albums": [
+      "KC 34334",
+      "FC 39996",
+      "HL 7316"
+     ],
+     "cds": [
+      "BCD 16415-3/9"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 29, 1947",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue North, Nashville, Tennessee",
+   "producer": "Art Satherley",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "mandolin"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Woodrow M. 'Woody' Carter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "65",
+     "masters": [
+      "NASH 192",
+      "CO 38775"
+     ],
+     "title": "Drinking And Thinking",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20532"
+     ],
+     "cds": [
+      "BCD 16415-3/10"
+     ]
+    },
+    {
+     "number": "66",
+     "masters": [
+      "NASH 193",
+      "CO 38776"
+     ],
+     "title": "Gals Are Funny That Way",
+     "writers": [
+      "Floyd Tillman",
+      "Babe Fritsch"
+     ],
+     "singles": [
+      "Co 20532"
+     ],
+     "cds": [
+      "BCD 16415-3/11"
+     ]
+    },
+    {
+     "number": "67",
+     "masters": [
+      "NASH 194",
+      "CO 38739"
+     ],
+     "title": "Houston Waltz",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 38086",
+      "Co 20404"
+     ],
+     "cds": [
+      "BCD 16415-3/12"
+     ]
+    },
+    {
+     "number": "68",
+     "masters": [
+      "NASH 195",
+      "CO 38740"
+     ],
+     "title": "Westphalia Waltz",
+     "writers": [
+      "Cotton Collins"
+     ],
+     "singles": [
+      "Co 38086",
+      "Co 20404"
+     ],
+     "albums": [
+      "FC 39996"
+     ],
+     "cds": [
+      "BCD 16415-3/13"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March-April 1949",
+   "place": "ACA (Audio Company of America) Studio, 612 Westheimer, Houston, Texas",
+   "producer": "Art Satherley",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "John David 'J. D.' Standlee",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "mandolin"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Woodrow M. 'Woody' Carter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    },
+    {
+     "name": "William Holford",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "69",
+     "masters": [
+      "CO 40616"
+     ],
+     "title": "Slipping Around",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20581"
+     ],
+     "albums": [
+      "KC 34334",
+      "FC 39996",
+      "HL 7316"
+     ],
+     "cds": [
+      "BCD 16415-3/14"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 2, 1949",
+   "details": "14:00-17:00",
+   "place": "ACA (Audio Company of America) Studio, 612 Westheimer, Houston, Texas",
+   "producer": "Art Satherley",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Marge 'Little Marge' Tillman",
+     "role": "vocal*"
+    },
+    {
+     "name": "John David 'J. D.' Standlee",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "mandolin"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Woodrow M. 'Woody' Carter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    },
+    {
+     "name": "William Holford",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "70",
+     "masters": [
+      "ACA 1179-1",
+      "CO 41611"
+     ],
+     "title": "This Cold War With You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20615"
+     ],
+     "albums": [
+      "KC 34334",
+      "HL 7316"
+     ],
+     "cds": [
+      "CD 46030",
+      "BCD 16415-3/15"
+     ]
+    },
+    {
+     "number": "71",
+     "masters": [
+      "ACA 1180-1",
+      "CO 41612"
+     ],
+     "title": "I'll Never Slip Around Again",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20615"
+     ],
+     "albums": [
+      "HL 7316"
+     ],
+     "cds": [
+      "BCD 16415-3/16"
+     ]
+    },
+    {
+     "number": "72",
+     "masters": [
+      "ACA 1181-1",
+      "CO 41613"
+     ],
+     "title": "Darling Don't Go*",
+     "writers": [
+      "Leon Payne"
+     ],
+     "singles": [
+      "Co 20642"
+     ],
+     "cds": [
+      "BCD 16415-3/17"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 1949",
+   "place": "ACA (Audio Company of America) Studio, 612 Westheimer, Houston, Texas",
+   "producer": "Art Satherley",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Marge 'Little Marge' Tillman",
+     "role": "vocal*"
+    },
+    {
+     "name": "John David 'J. D.' Standlee",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "mandolin"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Woodrow M. 'Woody' Carter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    },
+    {
+     "name": "William Holford",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "73",
+     "masters": [
+      "CO 41789"
+     ],
+     "title": "Mama, What'll I Do*",
+     "writers": [
+      "Vaughn Horton"
+     ],
+     "singles": [
+      "Co 20642"
+     ],
+     "cds": [
+      "BCD 16415-3/18"
+     ]
+    },
+    {
+     "number": "74",
+     "masters": [
+      "CO 41790"
+     ],
+     "title": "I Gotta Have My Baby Back",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20641",
+      "Co 2-404"
+     ],
+     "albums": [
+      "KC 34334",
+      "HL 7316"
+     ],
+     "cds": [
+      "BCD 16415-3/19"
+     ]
+    },
+    {
+     "number": "75",
+     "masters": [
+      "CO 41799"
+     ],
+     "title": "It Had To Be That Way",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20641",
+      "Co 2-404"
+     ],
+     "albums": [
+      "KC 34334",
+      "HS 11297"
+     ],
+     "cds": [
+      "BCD 16415-3/20"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 1950",
+   "place": "ACA (Audio Company of America) Studio, 612 Westheimer, Houston, Texas",
+   "producer": "Art Satherley",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "John David 'J. D.' Standlee",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "mandolin"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Woodrow M. 'Woody' Carter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    },
+    {
+     "name": "William Holford",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "76",
+     "masters": [
+      "CO 42692-1"
+     ],
+     "title": "I Almost Lost My Mind",
+     "writers": [
+      "Ivory Joe Hunter"
+     ],
+     "singles": [
+      "Co 20673"
+     ],
+     "albums": [
+      "FC 39996"
+     ],
+     "cds": [
+      "BCD 16415-3/21"
+     ]
+    },
+    {
+     "number": "77",
+     "masters": [
+      "CO 42693-1"
+     ],
+     "title": "Precious Memory",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20673"
+     ],
+     "albums": [
+      "HS 11297"
+     ],
+     "cds": [
+      "BCD 16415-3/22"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 24, 1950",
+   "details": "15:45-18:45",
+   "place": "ACA (Audio Company of America) Studio, 612 Westheimer, Houston, Texas",
+   "producer": "Art Satherley",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Marge 'Little Marge' Tillman",
+     "role": "vocal*"
+    },
+    {
+     "name": "John David 'J. D.' Standlee",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "mandolin"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Woodrow M. 'Woody' Carter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano/organ**"
+    },
+    {
+     "name": "William Holford",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "78",
+     "masters": [
+      "ACA 1534",
+      "CO 43041"
+     ],
+     "title": "I Gotta Stop*",
+     "writers": [
+      "Eddie Hazelwood",
+      "Allan Rinehardt"
+     ],
+     "singles": [
+      "Co 20695"
+     ],
+     "cds": [
+      "BCD 16415-3/23"
+     ]
+    },
+    {
+     "number": "79",
+     "masters": [
+      "ACA 1535",
+      "CO 43042"
+     ],
+     "title": "The Little Miracle*/**",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20695"
+     ],
+     "cds": [
+      "BCD 16415-3/24"
+     ]
+    },
+    {
+     "number": "80",
+     "masters": [
+      "ACA 1536",
+      "CO 43043"
+     ],
+     "title": "The Last Straw",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20694"
+     ],
+     "cds": [
+      "BCD 16415-3/25"
+     ]
+    },
+    {
+     "number": "81",
+     "masters": [
+      "ACA 1537",
+      "CO 43044"
+     ],
+     "title": "Just As Long As I Have You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20694"
+     ],
+     "albums": [
+      "HS 11297"
+     ],
+     "cds": [
+      "BCD 16415-3/26"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 18, 1950",
+   "place": "ACA (Audio Company of America) Studio, 5520 Washington, Houston, Texas",
+   "producer": "Art Satherley",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal & overdub vocal/guitar"
+    },
+    {
+     "name": "John David 'J. D.' Standlee",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "mandolin"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Woodrow M. 'Woody' Carter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    },
+    {
+     "name": "William Holford",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "82",
+     "masters": [
+      "RHCO 4175"
+     ],
+     "title": "The Grandest Prize",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20746"
+     ],
+     "cds": [
+      "BCD 16415-3/27"
+     ]
+    },
+    {
+     "number": "83",
+     "masters": [
+      "RHCO 4176"
+     ],
+     "title": "I've Got The Craziest Feeling",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "HL 7316"
+     ],
+     "cds": [
+      "BCD 16415-3/28"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 24, 1950",
+   "place": "ACA (Audio Company of America) Studio, 5520 Washington, Houston, Texas",
+   "producer": "Art Satherley",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "John David 'J. D.' Standlee",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "mandolin"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Woodrow M. 'Woody' Carter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    },
+    {
+     "name": "William Holford",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "84",
+     "masters": [
+      "RHCO 4176-10"
+     ],
+     "title": "I've Got The Craziest Feeling",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20746"
+     ],
+     "cds": [
+      "BCD 16415-4/1"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 14, 1950",
+   "details": "19:00-22:00",
+   "place": "ACA (Audio Company of America) Studio, 5520 Washington, Houston, Texas",
+   "producer": "Art Satherley",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal"
+    },
+    {
+     "name": "Biff Collie & Marge Collie",
+     "role": "duet vocal*"
+    },
+    {
+     "name": "Aubrey Lynn 'Red' Greenhaw",
+     "role": "guitar/harmony vocal**"
+    },
+    {
+     "name": "Herbert L. 'Herb' Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Walter 'Buck' Henson",
+     "role": "bass"
+    },
+    {
+     "name": "Clyde Brewer",
+     "role": "fiddle"
+    },
+    {
+     "name": "Marvin Richard 'Dickie' Jones",
+     "role": "fiddle/harmony vocal**"
+    },
+    {
+     "name": "Loran 'Mitch' Mitchell",
+     "role": "piano"
+    },
+    {
+     "name": "Dickie McBride",
+     "role": "poss. harmony vocal**"
+    },
+    {
+     "name": "William Holford",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "85",
+     "masters": [
+      "ACA 1842",
+      "RHCO 4334"
+     ],
+     "title": "Rose Of Old Monterey**",
+     "writers": [
+      "Wayne Johnston"
+     ],
+     "singles": [
+      "Co 20823"
+     ],
+     "cds": [
+      "BCD 16415-4/2"
+     ]
+    },
+    {
+     "number": "86",
+     "masters": [
+      "ACA 1843",
+      "RHCO 4335"
+     ],
+     "title": "I Don't Care Anymore",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20793"
+     ],
+     "albums": [
+      "HS 11297"
+     ],
+     "cds": [
+      "BCD 16415-4/3"
+     ]
+    },
+    {
+     "number": "87",
+     "masters": [
+      "ACA 1844",
+      "RHCO 4336"
+     ],
+     "title": "Why Are You Blue*",
+     "writers": [
+      "Shelly Lee Alley"
+     ],
+     "singles": [
+      "Co 20776"
+     ],
+     "cds": [
+      "BCD 16415-4/4"
+     ]
+    },
+    {
+     "number": "88",
+     "masters": [
+      "ACA 1845",
+      "RHCO 4337"
+     ],
+     "title": "I Don't Care Who Knows*",
+     "writers": [
+      "Biff Collie"
+     ],
+     "singles": [
+      "Co 20776"
+     ],
+     "cds": [
+      "BCD 16415-4/5"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Despite the exact date and time of recording indicated in Columbia's files, the four tracks above were all cut prior to November 14. ACA 1844-1845 were cut on November 13, while ACA 1842-43 were cut several days prior to that, perhaps November 10 or 11. The four masters that follow (ACA 1846-1849) may have been cut when Columbia's files indicate, but they also may have been cut prior to when they are logged as being cut."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 14, 1950",
+   "details": "23:00-02:00",
+   "place": "ACA (Audio Company of America) Studio, 5520 Washington, Houston, Texas",
+   "producer": "Art Satherley",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal"
+    },
+    {
+     "name": "Aubrey Lynn 'Red' Greenhaw",
+     "role": "guitar/harmony vocal*"
+    },
+    {
+     "name": "Herbert L. 'Herb' Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Walter 'Buck' Henson",
+     "role": "bass"
+    },
+    {
+     "name": "Clyde Brewer",
+     "role": "fiddle"
+    },
+    {
+     "name": "Marvin Richard 'Dickie' Jones",
+     "role": "fiddle/harmony vocal*"
+    },
+    {
+     "name": "Loran 'Mitch' Mitchell",
+     "role": "piano"
+    },
+    {
+     "name": "Dickie McBride",
+     "role": "poss. harmony vocal*"
+    },
+    {
+     "name": "William Holford",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "89",
+     "masters": [
+      "ACA 1846",
+      "RHCO 4338"
+     ],
+     "title": "I'm Falling For You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20771"
+     ],
+     "albums": [
+      "KC 34334"
+     ],
+     "cds": [
+      "BCD 16415-4/6"
+     ]
+    },
+    {
+     "number": "90",
+     "masters": [
+      "ACA 1847",
+      "RHCO 4339"
+     ],
+     "title": "You're That To Me*",
+     "writers": [
+      "McBride",
+      "Jones",
+      "Fritsch"
+     ],
+     "singles": [
+      "Co 20823"
+     ],
+     "cds": [
+      "BCD 16415-4/7"
+     ]
+    },
+    {
+     "number": "91",
+     "masters": [
+      "ACA 1848",
+      "RHCO 4340"
+     ],
+     "title": "Each Night At Nine",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20771"
+     ],
+     "albums": [
+      "FC 39996",
+      "HL 7316"
+     ],
+     "cds": [
+      "BCD 16415-4/8"
+     ]
+    },
+    {
+     "number": "92",
+     "masters": [
+      "ACA 1849",
+      "RHCO 4341"
+     ],
+     "title": "I Love You Just As You Are",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20793"
+     ],
+     "albums": [
+      "KC 34334",
+      "HL 7316"
+     ],
+     "cds": [
+      "BCD 16415-4/9"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 8, 1951",
+   "details": "11:00-14:00",
+   "place": "ACA (Audio Company of America) Studio, 5520 Washington, Houston, Texas",
+   "producer": "Art Satherley",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Herbert L. 'Herb' Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Woodrow M. 'Woody' Carter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    },
+    {
+     "name": "William Holford",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "93",
+     "masters": [
+      "ACA 2004-1",
+      "CO 46863"
+     ],
+     "title": "Guess I'll Be Playing The Field From Now On",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20860"
+     ],
+     "cds": [
+      "BCD 16415-4/10"
+     ]
+    },
+    {
+     "number": "94",
+     "masters": [
+      "ACA 2005-1",
+      "CO 46864"
+     ],
+     "title": "Don't Say You Love Me, Just Show It",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20894"
+     ],
+     "cds": [
+      "BCD 16415-4/11"
+     ]
+    },
+    {
+     "number": "95",
+     "masters": [
+      "ACA 2006-1",
+      "CO 46865"
+     ],
+     "title": "Why Do I Drink",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20860"
+     ],
+     "cds": [
+      "BCD 16415-4/12"
+     ]
+    },
+    {
+     "number": "96",
+     "masters": [
+      "ACA 2007-1",
+      "CO 46866"
+     ],
+     "title": "I'll Still Be Loving You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20894"
+     ],
+     "albums": [
+      "HS 11297"
+     ],
+     "cds": [
+      "BCD 16415-4/13"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 15, 1952",
+   "place": "Floyd Tillman Studio, 310 Robert Lee, Houston, Texas",
+   "personnel": [
+    {
+     "name": "Marge Collie",
+     "role": "vocal"
+    },
+    {
+     "name": "Floyd Tillman",
+     "role": "guitar"
+    },
+    {
+     "name": "Herbert L. 'Herb' Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Woodrow M. 'Woody' Carter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "97",
+     "masters": [
+      "TIL 1",
+      "CO 47876"
+     ],
+     "title": "If I Loved A Liar",
+     "writers": [
+      "Marge Collie",
+      "Jimmie Davis"
+     ],
+     "singles": [
+      "Co 20985"
+     ],
+     "cds": [
+      "BCD 16415-4/14"
+     ]
+    },
+    {
+     "number": "98",
+     "masters": [
+      "TIL 2",
+      "CO 47877"
+     ],
+     "title": "Each Little Thing Reminds Me Of You",
+     "writers": [
+      "Marge Collie"
+     ],
+     "singles": [
+      "Co 20985"
+     ],
+     "cds": [
+      "BCD 16415-4/15"
+     ]
+    },
+    {
+     "number": "99",
+     "masters": [
+      "TIL 3",
+      "CO 47878"
+     ],
+     "title": "I Got A Feller",
+     "cds": [
+      "BCD 16415-4/16"
+     ]
+    },
+    {
+     "number": "100",
+     "masters": [
+      "TIL 4",
+      "CO 47879"
+     ],
+     "title": "Who Cares",
+     "cds": [
+      "BCD 16415-4/17"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This was a Margie Collins session."
+      },
+      {
+       "from": "editor",
+       "text": "\"Margie Collins\" is printed in the note, but \"Marge Collie\" in the personnel and writer credits. Praguefrank lists the session under \"Little Margie Collie\"."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 16, 1952",
+   "details": "10:30-13:30",
+   "place": "Floyd Tillman Studio, 310 Robert Lee, Houston, Texas",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Herbert L. 'Herb' Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "mandolin"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano/organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "101",
+     "masters": [
+      "TIL 5",
+      "CO 47880"
+     ],
+     "title": "Good Bye Tomorrows (Hello Yesterday)",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 21004"
+     ],
+     "cds": [
+      "BCD 16415-4/18"
+     ]
+    },
+    {
+     "number": "102",
+     "masters": [
+      "TIL 6",
+      "CO 47881"
+     ],
+     "title": "Take My Love With You Too",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 20956"
+     ],
+     "cds": [
+      "BCD 16415-4/19"
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "TIL 7",
+      "CO 47882"
+     ],
+     "title": "I Finally Saw The Light",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 21004"
+     ],
+     "albums": [
+      "KC 34334"
+     ],
+     "cds": [
+      "BCD 16415-4/20"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "TIL 8",
+      "CO 47883"
+     ],
+     "title": "It's Over, All Over",
+     "writers": [
+      "Ted Daffan"
+     ],
+     "singles": [
+      "Co 20956"
+     ],
+     "albums": [
+      "HS 11297"
+     ],
+     "cds": [
+      "BCD 16415-4/21"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 1, 1952",
+   "details": "13:00-16:00",
+   "place": "Floyd Tillman Studio, 310 Robert Lee, Houston, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Herbert R. 'Herb' Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "mandolin"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Woodrow M. 'Woody' Carter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "105",
+     "masters": [
+      "TILLMAN 5",
+      "CO 48587"
+     ],
+     "title": "The Worm Has Turned",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 21076"
+     ],
+     "cds": [
+      "BCD 16415-4/22"
+     ]
+    },
+    {
+     "number": "106",
+     "masters": [
+      "TILLMAN 6",
+      "CO 48588"
+     ],
+     "title": "A Small Little Town",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 21076"
+     ],
+     "albums": [
+      "KC 34334"
+     ],
+     "cds": [
+      "BCD 16415-4/23"
+     ]
+    },
+    {
+     "number": "107",
+     "masters": [
+      "TILLMAN 7",
+      "CO 48589"
+     ],
+     "title": "More Than Anything",
+     "writers": [
+      "Biff Collie",
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 21200"
+     ],
+     "cds": [
+      "BCD 16415-4/24"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "TILLMAN 8",
+      "CO 48590"
+     ],
+     "title": "Just One More Time",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 21200"
+     ],
+     "cds": [
+      "BCD 16415-4/25"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 7, 1954",
+   "details": "13:00-16:00",
+   "place": "ACA (Audio Company of America) Studio, 5520 Washington, Houston, Texas",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Herbert R. 'Herb' Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Leo Herbert Raley",
+     "role": "mandolin"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Woodrow M. 'Woody' Carter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Darold Mark Raley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "109",
+     "masters": [
+      "ACA 2744",
+      "CO 50723"
+     ],
+     "title": "I'll Never Be The Same (Without You)",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 21257"
+     ],
+     "albums": [
+      "KC 34334"
+     ],
+     "cds": [
+      "BCD 16415-4/26"
+     ]
+    },
+    {
+     "number": "110",
+     "masters": [
+      "ACA 2745",
+      "CO 50724"
+     ],
+     "title": "Call On Me (And I'll Be There)",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 21257"
+     ],
+     "albums": [
+      "HL 7316"
+     ],
+     "cds": [
+      "BCD 16415-4/27"
+     ]
+    },
+    {
+     "number": "111",
+     "masters": [
+      "ACA 2746",
+      "CO 50725"
+     ],
+     "title": "One More Day, Wasted Away",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 21303"
+     ],
+     "cds": [
+      "BCD 16415-4/28"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "ACA 2747",
+      "CO 50726"
+     ],
+     "title": "Sometime, Somewhere, Somehow",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 21303"
+     ],
+     "cds": [
+      "BCD 16415-4/29"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 10, 1954",
+   "place": "Floyd Tillman Studio, 310 Robert Lee, Houston, Texas",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/lead guitar/guitar"
+    },
+    {
+     "name": "Theron Eugene 'Ted' Daffan",
+     "role": "vocal"
+    },
+    {
+     "name": "Herbert L. 'Herb' Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "113",
+     "masters": [
+      "CO 51841"
+     ],
+     "title": "She's Long Gone",
+     "writers": [
+      "Ted Daffan"
+     ],
+     "singles": [
+      "Co 21372"
+     ],
+     "albums": [
+      "HS 11297"
+     ],
+     "cds": [
+      "BCD 16415-5/1"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 20, 1954",
+   "place": "Floyd Tillman Studio, 310 Robert Lee, Houston, Texas",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/lead & rhythm guitar (overdubbed)"
+    },
+    {
+     "name": "prob. Ralph Claude 'Smitty' Smith",
+     "role": "organ"
+    },
+    {
+     "name": "poss. Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "114",
+     "masters": [
+      "CO 52962"
+     ],
+     "title": "Let's Make Memories Tonight",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Co 21372"
+     ],
+     "albums": [
+      "HL 7316"
+     ],
+     "cds": [
+      "BCD 16415-5/2"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "c. June 1955",
+   "place": "Gold Star Studio/Quinn Recording Co., 3104 Telephone Rd, Houston, Texas",
+   "producer": "Boyd Leisy",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Cameron Hill",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Herbert L. 'Herb' Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Walter 'Buck' Henson",
+     "role": "bass"
+    },
+    {
+     "name": "poss. Bill Kimbrough",
+     "role": "drums"
+    },
+    {
+     "name": "Lewis Lincoln 'Link' Davis",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    },
+    {
+     "name": "Hubert 'Hub' Sutter",
+     "role": "clarinet/saxophone"
+    },
+    {
+     "name": "William Quinn",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "115",
+     "masters": [
+      "GS 1667"
+     ],
+     "title": "Magnolia Garden Waltz",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Nucraft 2026"
+     ],
+     "cds": [
+      "BCD 16415-5/3"
+     ]
+    },
+    {
+     "number": "116",
+     "masters": [
+      "GS 1668"
+     ],
+     "title": "Grasshopper",
+     "writers": [
+      "Link Davis"
+     ],
+     "singles": [
+      "Nucraft 2026"
+     ],
+     "cds": [
+      "BCD 16415-5/4"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Grasshopper was issued as by Link Davis."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1955",
+   "place": "Gold Star Studio/Quinn Recording Co., 3104 Telephone Rd, Houston, Texas",
+   "producer": "Boyd Leisy",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Hubert 'Hub' Sutter",
+     "role": "harmony vocal/clarinet/saxophone"
+    },
+    {
+     "name": "Herbert L. 'Herb' Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "probably Walter 'Buck' Henson",
+     "role": "bass"
+    },
+    {
+     "name": "probably Darrell Newsome or Bill Kimbrough",
+     "role": "drums"
+    },
+    {
+     "name": "Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    },
+    {
+     "name": "Lewis Lincoln 'Link' Davis",
+     "role": "fiddle/vocal*"
+    },
+    {
+     "name": "William Quinn",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "117",
+     "masters": [
+      "1072"
+     ],
+     "title": "Save A Little For Me",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Western 1072",
+      "Sarg 137"
+     ],
+     "cds": [
+      "BCD 16415-5/5"
+     ]
+    },
+    {
+     "number": "118",
+     "title": "Baby, I Just Want You",
+     "writers": [
+      "Cameron Hill",
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Sarg 137"
+     ],
+     "cds": [
+      "BCD 16296/2-14",
+      "BCD 16415-5/6"
+     ]
+    },
+    {
+     "number": "119",
+     "masters": [
+      "1073"
+     ],
+     "title": "Big Houston*",
+     "writers": [
+      "Link Davis"
+     ],
+     "singles": [
+      "Western 1073",
+      "Sarg 136"
+     ],
+     "cds": [
+      "BCD 16415-5/7"
+     ]
+    },
+    {
+     "number": "120",
+     "title": "Cockroach",
+     "writers": [
+      "Link Davis"
+     ],
+     "singles": [
+      "Sarg 136"
+     ],
+     "cds": [
+      "BCD 16415-5/8"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The single Western release (1072/1073) was issued as by Floyd Tillman with Link Davis & The Bayou Billies (1072)/* Link Davis with Floyd Tillman and all the Boys (1073). Sarg 136 & 137 issued as by Link Davis and Floyd Tillman, respectively."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "c. Early 1956",
+   "place": "Daffan Studio, 310 Robert Lee Road, Houston, Texas",
+   "producer": "Ted Daffan",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Lewell C. 'Lew' Frisby",
+     "role": "bass"
+    },
+    {
+     "name": "Theron Eugene 'Ted' Daffan",
+     "role": "baritone ukulele"
+    },
+    {
+     "name": "Pete Burke",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "121",
+     "title": "Heartaches For Gold",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Daffan 103"
+     ],
+     "cds": [
+      "BCD 15878",
+      "BCD 16415-5/9"
+     ]
+    },
+    {
+     "number": "122",
+     "title": "Running Away",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Daffan 103"
+     ],
+     "cds": [
+      "BCD 15878",
+      "BCD 16415-5/10"
+     ]
+    },
+    {
+     "number": "123",
+     "title": "Floyd's Song",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Daffan 113"
+     ],
+     "cds": [
+      "BCD 15878",
+      "BCD 16415-5/11"
+     ]
+    },
+    {
+     "number": "124",
+     "title": "Cold Cold Beer",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Daffan 113"
+     ],
+     "cds": [
+      "BCD 15878",
+      "BCD 16415-5/12"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1956-1957",
+   "place": "probably Houston, Texas",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "prob. Junior Beck",
+     "role": "lead guitar"
+    },
+    {
+     "name": "unidentified",
+     "role": "bass"
+    },
+    {
+     "name": "poss. Ralph Claude 'Smitty' Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "125",
+     "title": "The Record Goes Round And Round",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Pearl 709"
+     ],
+     "cds": [
+      "BCD 16415-5/13"
+     ]
+    },
+    {
+     "number": "126",
+     "title": "My Heart Won't Forget",
+     "writers": [
+      "Dorothy Krenek"
+     ],
+     "singles": [
+      "Pearl 709"
+     ],
+     "cds": [
+      "BCD 16415-5/14"
+     ]
+    },
+    {
+     "number": "127",
+     "masters": [
+      "MJ 1004 A"
+     ],
+     "title": "On You My Life Depends",
+     "writers": [
+      "Dorothy Krenek"
+     ],
+     "singles": [
+      "Major 1004 A"
+     ],
+     "cds": [
+      "BCD 16415-5/15"
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "MJ 1004 B"
+     ],
+     "title": "I'm Free From The Love I Had For You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Major 1004 B"
+     ],
+     "cds": [
+      "BCD 16415-5/16"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Although the Pearl and Major releases appear to date from the Fall of 1957 and Fall of 1958, respectively, Tillman copyrighted his compositions used at this session in December 1955-January 1956 and these recordings may therefore have been done as early as 1955."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 10, 1957",
+   "details": "15:00-18:30",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr, Dorothy Ann 'Dottie' Dillard, Louis Dean Nunley, William Guilford Wright, jr",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "129",
+     "masters": [
+      "H2WB 7357"
+     ],
+     "title": "I Love You So Much It Hurts",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "20/47-7157"
+     ],
+     "albums": [
+      "LPM 1686"
+     ],
+     "cds": [
+      "BCD 16415-5/17"
+     ]
+    },
+    {
+     "number": "130",
+     "masters": [
+      "H2WB 7358"
+     ],
+     "title": "I Gotta Have My Baby Back",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "LPM 1686"
+     ],
+     "cds": [
+      "BCD 16415-5/18"
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "H2WB 7359"
+     ],
+     "title": "It Makes No Difference Now",
+     "writers": [
+      "Floyd Tillman",
+      "Jimmie Davis"
+     ],
+     "albums": [
+      "LPM 1686"
+     ],
+     "cds": [
+      "BCD 16415-5/19"
+     ]
+    },
+    {
+     "number": "132",
+     "masters": [
+      "H2WB 7360"
+     ],
+     "title": "Some Other World",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "LPM 1686"
+     ],
+     "cds": [
+      "BCD 16415-5/20"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 11, 1957",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr, Dorothy Ann 'Dottie' Dillard, Louis Dean Nunley, William Guilford Wright, jr",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "133",
+     "masters": [
+      "H2WB 7361"
+     ],
+     "title": "Slipping Around",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "20/47-7157"
+     ],
+     "albums": [
+      "LPM 1686"
+     ],
+     "cds": [
+      "BCD 16415-5/21"
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "H2WB 7362"
+     ],
+     "title": "This Cold War With You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "LPM 1686"
+     ],
+     "cds": [
+      "BCD 16415-5/22"
+     ]
+    },
+    {
+     "number": "135",
+     "masters": [
+      "H2WB 7363"
+     ],
+     "title": "I've Got The Craziest Feeling",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "LPM 1686"
+     ],
+     "cds": [
+      "BCD 16415-5/23"
+     ]
+    },
+    {
+     "number": "136",
+     "masters": [
+      "H2WB 7364"
+     ],
+     "title": "I'll Keep On Loving You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "LPM 1686"
+     ],
+     "cds": [
+      "BCD 16415-5/24"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 13, 1957",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "137",
+     "masters": [
+      "H2WB 7373"
+     ],
+     "title": "They Took The Stars Out Of Heaven",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "LPM 1686"
+     ],
+     "cds": [
+      "BCD 16415-5/25"
+     ]
+    },
+    {
+     "number": "138",
+     "masters": [
+      "H2WB 7374"
+     ],
+     "title": "Each Night At Nine",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "LPM 1686"
+     ],
+     "cds": [
+      "BCD 16415-5/26"
+     ]
+    },
+    {
+     "number": "139",
+     "masters": [
+      "H2WB 7375"
+     ],
+     "title": "Daisy Mae",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "LPM 1686"
+     ],
+     "cds": [
+      "BCD 16415-5/27"
+     ]
+    },
+    {
+     "number": "140",
+     "masters": [
+      "H2WB 7376"
+     ],
+     "title": "I'll Take What I Can Get",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "LPM 1686"
+     ],
+     "cds": [
+      "BCD 16415-5/28"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 27, 1960",
+   "details": "20:00-23:30",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood 38, California",
+   "producer": "Joe Allison",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Ken Baker",
+     "role": "guitar"
+    },
+    {
+     "name": "Neil Kenneth Levang",
+     "role": "guitar"
+    },
+    {
+     "name": "William K. 'Bill' Pitman",
+     "role": "guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Lawrence B. 'Red' Wootten",
+     "role": "bass"
+    },
+    {
+     "name": "Irving Kluger",
+     "role": "drums"
+    },
+    {
+     "name": "Lionel Lester 'Les' Taylor",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "141",
+     "masters": [
+      "take 14"
+     ],
+     "title": "Lonesome Without The Blues",
+     "writers": [
+      "Joe and Audrey Allison"
+     ],
+     "cds": [
+      "BCD 16415-6/1"
+     ]
+    },
+    {
+     "number": "142",
+     "masters": [
+      "take 7"
+     ],
+     "title": "Life Is Just A School",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "cds": [
+      "BCD 16415-6/2"
+     ]
+    },
+    {
+     "number": "143",
+     "masters": [
+      "take 1"
+     ],
+     "title": "Each Night At Nine",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "cds": [
+      "BCD 16415-6/3"
+     ]
+    },
+    {
+     "number": "144",
+     "masters": [
+      "LB 1136"
+     ],
+     "title": "It Just Tears Me Up",
+     "writers": [
+      "Lawton Williams"
+     ],
+     "singles": [
+      "Liberty 55 280"
+     ],
+     "cds": [
+      "BCD 16415-6/4"
+     ]
+    },
+    {
+     "number": "145",
+     "masters": [
+      "LB 1137"
+     ],
+     "title": "The Song Of Music",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Liberty 55 280"
+     ],
+     "cds": [
+      "BCD 16415-6/5"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 20, 1961",
+   "details": "19:00-22:00",
+   "place": "Liberty Custom Recorders, 1556 La Brea, Los Angeles, California",
+   "producer": "Joe Allison",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal"
+    },
+    {
+     "name": "Roy Howard Lanham",
+     "role": "guitar"
+    },
+    {
+     "name": "Howard Mancel Roberts",
+     "role": "guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Clifford A. Hils",
+     "role": "bass"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Lionel Lester 'Les' Taylor",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "146",
+     "masters": [
+      "LB 1222"
+     ],
+     "title": "The Record Goes Round And Round",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Liberty 55 323"
+     ],
+     "cds": [
+      "BCD 16415-6/6"
+     ]
+    },
+    {
+     "number": "147",
+     "masters": [
+      "LB 1222"
+     ],
+     "title": "Stickin' My Neck Out",
+     "writers": [
+      "Floyd Tillman",
+      "Lawton Williams"
+     ],
+     "cds": [
+      "BCD 16415-6/7"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "LB 1222 is printed for both no. 146 and no. 147. Praguefrank gives it for no. 146 only, with no master number for no. 147."
+      }
+     ]
+    },
+    {
+     "number": "148",
+     "masters": [
+      "LB 1223"
+     ],
+     "title": "Whatever You Do",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Liberty 55 323"
+     ],
+     "cds": [
+      "BCD 16415-6/8"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 13 & 14, 1962",
+   "place": "Sellers Co., 2102 Jackson Street, Dallas, Texas",
+   "producer": "Russell Sims & Don Thompson",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal"
+    },
+    {
+     "name": "Bill Dozier",
+     "role": "guitar"
+    },
+    {
+     "name": "Charles 'Chuck' Jennings",
+     "role": "guitar"
+    },
+    {
+     "name": "Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ken Cobb",
+     "role": "bass"
+    },
+    {
+     "name": "Sol Gamboa",
+     "role": "drums"
+    },
+    {
+     "name": "Keith Coleman",
+     "role": "fiddle"
+    },
+    {
+     "name": "Clarence Cagle",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "149",
+     "title": "Daisy Mae",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Ci 4056"
+     ],
+     "albums": [
+      "CLP 2003",
+      "SLP 310"
+     ],
+     "cds": [
+      "BCD 16415-6/9"
+     ]
+    },
+    {
+     "number": "150",
+     "title": "Two Stubborn People",
+     "writers": [
+      "Les Chambers"
+     ],
+     "albums": [
+      "CLP 2003",
+      "SLP 310"
+     ],
+     "cds": [
+      "BCD 16415-6/10"
+     ]
+    },
+    {
+     "number": "151",
+     "title": "This Cold War With You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "CLP 2003",
+      "SLP 310"
+     ],
+     "cds": [
+      "BCD 16415-6/11"
+     ]
+    },
+    {
+     "number": "152",
+     "title": "Let's Make Memories Tonight",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "Ci 4056"
+     ],
+     "albums": [
+      "CLP 2003",
+      "SLP 310"
+     ],
+     "cds": [
+      "BCD 16415-6/12"
+     ]
+    },
+    {
+     "number": "153",
+     "title": "I'm Still In Love With Every Girl",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "CLP 2003",
+      "SLP 310"
+     ],
+     "cds": [
+      "BCD 16415-6/13"
+     ]
+    },
+    {
+     "number": "154",
+     "title": "Each Night At Nine",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "CLP 2003",
+      "SLP 310"
+     ],
+     "cds": [
+      "BCD 16415-6/14"
+     ]
+    },
+    {
+     "number": "155",
+     "title": "I Love You So Much It Hurts",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "St 45-8011"
+     ],
+     "albums": [
+      "CLP 2003",
+      "SLP 310"
+     ],
+     "cds": [
+      "BCD 16415-6/15"
+     ]
+    },
+    {
+     "number": "156",
+     "title": "When Your Woman Turns Bad",
+     "writers": [
+      "Dub Dickerson"
+     ],
+     "albums": [
+      "CLP 2003",
+      "SLP 310"
+     ],
+     "cds": [
+      "BCD 16415-6/16"
+     ]
+    },
+    {
+     "number": "157",
+     "title": "Mr. Bottle",
+     "writers": [
+      "H. Prestridge"
+     ],
+     "albums": [
+      "CLP 2003",
+      "SLP 310"
+     ],
+     "cds": [
+      "BCD 16415-6/17"
+     ]
+    },
+    {
+     "number": "158",
+     "title": "I Don't Care Anymore",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "CLP 2003",
+      "SLP 310"
+     ],
+     "cds": [
+      "BCD 16415-6/18"
+     ]
+    },
+    {
+     "number": "159",
+     "title": "Empty Glass",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "albums": [
+      "CLP 2003",
+      "SLP 310"
+     ],
+     "cds": [
+      "BCD 16415-6/19"
+     ]
+    },
+    {
+     "number": "160",
+     "title": "Drivin' Nails In My Coffin",
+     "writers": [
+      "Jerry Irby"
+     ],
+     "singles": [
+      "St 45-8011"
+     ],
+     "albums": [
+      "CLP 2003",
+      "SLP 310"
+     ],
+     "cds": [
+      "BCD 16415-6/20"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1980/1981",
+   "place": "Gilley's Recording Studio, Pasadena, Texas",
+   "producer": "Johnny Gimble",
+   "personnel": [
+    {
+     "name": "Floyd Tillman",
+     "role": "vocal"
+    },
+    {
+     "name": "Willie Nelson",
+     "role": "guitar"
+    },
+    {
+     "name": "Herb Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Johnny Gimble",
+     "role": "mandolin/fiddle"
+    },
+    {
+     "name": "Dick Gimble",
+     "role": "bass/guitar"
+    },
+    {
+     "name": "Leo Dolan",
+     "role": "drums"
+    },
+    {
+     "name": "Clyde Brewer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "161",
+     "title": "I Love You So Much It Hurts (& Mickey Gilley)",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "MG 5004"
+     ],
+     "cds": [
+      "BCD 16415-6/21"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "For nos. 161-170 the CD position is printed without the disc number (BCD 16415-21 to BCD 16415-30). It is shown here as disc 6, tracks 21-30, which agrees with Bear Family's track list."
+      }
+     ]
+    },
+    {
+     "number": "162",
+     "title": "One Way Love (& Ernest Tubb)",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "MG 5004"
+     ],
+     "cds": [
+      "BCD 16415-6/22"
+     ]
+    },
+    {
+     "number": "163",
+     "title": "Memories Are All That's Real",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "MG 5004"
+     ],
+     "cds": [
+      "BCD 16415-6/23"
+     ]
+    },
+    {
+     "number": "164",
+     "title": "I Gotta Have My Baby Back (& Merle Haggard & Willie Nelson)",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "MG 5004"
+     ],
+     "cds": [
+      "BCD 16415-6/24"
+     ]
+    },
+    {
+     "number": "165",
+     "title": "I Am Music",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "MG 5004"
+     ],
+     "cds": [
+      "BCD 16415-6/25"
+     ]
+    },
+    {
+     "number": "166",
+     "title": "Slipping Around (& Willie Nelson)",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "MG 5004"
+     ],
+     "cds": [
+      "BCD 16415-6/26"
+     ]
+    },
+    {
+     "number": "167",
+     "title": "Half A House (& Merle Haggard)",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "MG 5004"
+     ],
+     "cds": [
+      "BCD 16415-6/27"
+     ]
+    },
+    {
+     "number": "168",
+     "title": "My Mistake (& Johnny Lee)",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "MG 5004"
+     ],
+     "cds": [
+      "BCD 16415-6/28"
+     ]
+    },
+    {
+     "number": "169",
+     "title": "My Life Was Just A Game",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "MG 5004"
+     ],
+     "cds": [
+      "BCD 16415-6/29"
+     ]
+    },
+    {
+     "number": "170",
+     "title": "The Last Sad Song",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "MG 5004"
+     ],
+     "cds": [
+      "BCD 16415-6/30"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Ernest Tubb's vocal was recorded at Pete's Place, Nashville, Tennessee; Willie Nelson's vocal and guitar & Merle Haggard's vocal were recorded at Pedernales Recording Studio, Spicewood, Texas."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "BCD 16415": "I Love You So Much It Hurts: His Recordings 1936–1962 & 1981",
+  "BCD 15878": "The Daffan Records Story",
+  "BCD 16296": "The Sarg Records Anthology",
+  "MCAD 10189": "Country Music Hall Of Fame",
+  "CD 46030": "Columbia Country Classics, Volume 2: Honky Tonk Heroes",
+  "HL 7316": "Floyd Tillman's Best",
+  "HS 11297": "I'll Still Be Loving You",
+  "KC 34334": "The Best Of Floyd Tillman",
+  "FC 39996": "Floyd Tillman (Columbia Historic Edition)",
+  "LPM 1686": "Floyd Tillman's Greatest",
+  "CLP 2003": "Let's Make Memories",
+  "SLP 310": "Let's Make Memories",
+  "MG 5004": "Floyd Tillman & Friends"
+ }
+}

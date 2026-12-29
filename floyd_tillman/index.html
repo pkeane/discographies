@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Floyd Tillman</h1>
 <p>Discography, 1936–1962 and 1981: Vocalion, Decca, Columbia, RCA Victor, Liberty, Cimarron and smaller labels. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters.</p>
+<p><a href="floyd_tillman.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -94,6 +95,7 @@ T|number|masters (;)|title|writers|singles (;)|LPs (;)|CDs (;)
 N|note printed in the book
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 S|November 20, 1936||7th Floor, Gunter Hotel, 207 East Houston, San Antonio, Texas|Arthur Satherley & Don Law
@@ -375,6 +377,19 @@ A|LPM 1686|Floyd Tillman's Greatest
 A|CLP 2003|Let's Make Memories
 A|SLP 310|Let's Make Memories
 A|MG 5004|Floyd Tillman & Friends
+L|Ci|Cimarron
+L|Co|Columbia
+L|De|Decca
+L|St|Starday
+L|Vo|Vocalion
+L|ARC|American Record Corporation, numbers used on several of its labels
+L|20/47-|RCA Victor single
+L|HL, HS|Harmony LP
+L|KC, FC|Columbia LP
+L|LPM|RCA Victor LP
+L|SLP|Starday LP
+L|BCD|Bear Family CD
+L|MCAD|MCA CD
 </script>
 
 <script>
@@ -413,6 +428,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

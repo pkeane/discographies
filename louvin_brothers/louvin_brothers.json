@@ -1,0 +1,6855 @@
+{
+ "title": "Louvin Brothers",
+ "page": "https://pkeane.github.io/discographies/louvin_brothers/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "The Louvin Brothers, 2nd version",
+   "number": "Praguefrank web list",
+   "period": "1947–1963",
+   "compilers": [
+    "Richard Weize",
+    "Michel Ruppli",
+    "Praguefrank",
+    "Mario Manciotti",
+    "Chris Huskey",
+    "Steve Hathaway",
+    "Dirk Verschaeren",
+    "Henk Scholts",
+    "Thieu Van De Vorst",
+    "David Epstein"
+   ]
+  }
+ ],
+ "labels": {
+  "Ca": "Capitol",
+  "De": "Decca",
+  "EAP": "Capitol EP",
+  "E": "MGM LP",
+  "MGM K": "MGM single",
+  "T": "Capitol LP",
+  "ST": "Capitol LP",
+  "STBB": "Capitol LP",
+  "DT": "Tower LP",
+  "MS": "Metro LP",
+  "JS": "Hilltop or Pickwick LP",
+  "VL": "Vocalion LP",
+  "SS": "Rounder LP",
+  "LP": "Golden Country LP",
+  "REB": "Rebel LP",
+  "CMF": "Country Music Foundation LP",
+  "SDLP": "Sundown LP",
+  "CCLP": "Copper Creek LP",
+  "ECS": "Capitol LP (Japan)",
+  "ACM": "Anthology Of Country Music LP",
+  "CR": "Charly",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "December 18, 1947",
+   "place": "Castle Studio, The Tulane Hotel, 206 8th Avenue North, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Eddie Hill",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Tommy Jackson",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "masters": [
+      "2190"
+     ],
+     "title": "Alabama",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Apollo 202"
+     ],
+     "cds": [
+      "BCD 15561-1/1"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "August 23, 1949",
+   "details": "00:00-03:00",
+   "place": "Castle Studio, The Tulane Hotel, 206 8th Avenue North, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Paul Buskirk",
+     "role": "mandolin"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Eddie Hill",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "002",
+     "masters": [
+      "75187",
+      "NA 2004"
+     ],
+     "title": "Alabama",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "De 9-46187"
+     ],
+     "albums": [
+      "VL 3768",
+      "LP 2214"
+     ],
+     "cds": [
+      "BCD 15561-1/2"
+     ]
+    },
+    {
+     "number": "003",
+     "masters": [
+      "75188",
+      "NA 2005"
+     ],
+     "title": "Seven Year Blues",
+     "writers": [
+      "Eddie Hill",
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "De 9-46187"
+     ],
+     "albums": [
+      "VL 3768",
+      "LP 2214"
+     ],
+     "cds": [
+      "BCD 15561-1/3"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Split session with Bob Price."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "February 20, 1951",
+   "details": "20:00-23:00",
+   "place": "Castle Studio, The Tulane Hotel, 206 8th Avenue North, Nashville, Tennessee",
+   "producer": "Fred Rose",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Chet Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Eddie Hill",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Tommy Jackson",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "004",
+     "masters": [
+      "51-S-6008",
+      "51-XY-204"
+     ],
+     "title": "(I'm Changing The Words To) My Love Song Of You",
+     "singles": [
+      "MGM K 11221"
+     ],
+     "albums": [
+      "E 3426",
+      "MS 598"
+     ],
+     "cds": [
+      "BCD 15561-1/4"
+     ]
+    },
+    {
+     "number": "005",
+     "masters": [
+      "51-S-6009",
+      "51-XY-205"
+     ],
+     "title": "The 'Get Acquainted' Waltz",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "MGM K 11221"
+     ],
+     "albums": [
+      "E 3426",
+      "MS 598"
+     ],
+     "cds": [
+      "BCD 15561-1/5"
+     ]
+    },
+    {
+     "number": "006",
+     "masters": [
+      "51-S-6010",
+      "51-XY-206"
+     ],
+     "title": "Weapon Of Prayer",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "MGM K 10988"
+     ],
+     "albums": [
+      "E 3426",
+      "MS 598"
+     ],
+     "cds": [
+      "BCD 15561-1/6"
+     ]
+    },
+    {
+     "number": "007",
+     "masters": [
+      "51-S-6011",
+      "51-XY-207"
+     ],
+     "title": "They've Got The Church Outnumbered",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "MGM K 10988"
+     ],
+     "albums": [
+      "E 3426",
+      "MS 598"
+     ],
+     "cds": [
+      "BCD 15561-1/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "August 5, 1951",
+   "details": "19:00-22:00",
+   "place": "Castle Studio, The Tulane Hotel, 206 8th Avenue North, Nashville, Tennessee",
+   "producer": "Fred Rose",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Eddie Hill",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Tommy Jackson",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "008",
+     "masters": [
+      "51-S-6100",
+      "51-XY-593"
+     ],
+     "title": "Do You Live What You Preach",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "MGM K 11392"
+     ],
+     "albums": [
+      "E 3426",
+      "MS 598"
+     ],
+     "cds": [
+      "BCD 15561-1/8"
+     ]
+    },
+    {
+     "number": "009",
+     "masters": [
+      "51-S-6101",
+      "51-XY-594"
+     ],
+     "title": "You'll Be Rewarded Over There",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "MGM K 11065"
+     ],
+     "albums": [
+      "E 3426",
+      "MS 598"
+     ],
+     "cds": [
+      "BCD 15561-1/9"
+     ]
+    },
+    {
+     "number": "010",
+     "masters": [
+      "51-S-6102",
+      "51-XY-595"
+     ],
+     "title": "I'll Live With God (To Die No More)",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "MGM K 11392"
+     ],
+     "albums": [
+      "E 3426"
+     ],
+     "cds": [
+      "BCD 15561-1/10"
+     ]
+    },
+    {
+     "number": "011",
+     "masters": [
+      "51-S-6103",
+      "51-XY-596"
+     ],
+     "title": "Robe Of White",
+     "singles": [
+      "MGM K 11065"
+     ],
+     "albums": [
+      "E 3426",
+      "MS 598"
+     ],
+     "cds": [
+      "BCD 15561-1/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "1951",
+   "details": "radio show",
+   "place": "Place unknown",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "01101",
+     "title": "The Gospel Way",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "CMF 009"
+     ]
+    },
+    {
+     "number": "01102",
+     "title": "They've Got The Church Outnumbered",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "CMF 009"
+     ]
+    },
+    {
+     "number": "01103",
+     "title": "You'll Forget",
+     "albums": [
+      "CMF 009"
+     ]
+    },
+    {
+     "number": "01104",
+     "title": "Childish Love",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "CMF 009"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 20, 1952",
+   "details": "14:00-17:00",
+   "place": "Castle Studio, The Tulane Hotel, 206 8th Avenue North, Nashville, Tennessee",
+   "producer": "Fred Rose",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Chet Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Eddie Hill",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Tommy Jackson",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "012",
+     "masters": [
+      "52-S-6043",
+      "52-XY-300"
+     ],
+     "title": "The Great Atomic Power",
+     "writers": [
+      "Buddy Bain",
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "MGM K 11277"
+     ],
+     "albums": [
+      "E 3426",
+      "MS 598"
+     ],
+     "cds": [
+      "BCD 15561-1/12"
+     ]
+    },
+    {
+     "number": "013",
+     "masters": [
+      "52-S-6044",
+      "52-XY-301"
+     ],
+     "title": "Insured Beyond The Grave",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "MGM K 11277"
+     ],
+     "albums": [
+      "E 3426",
+      "MS 598"
+     ],
+     "cds": [
+      "BCD 15561-1/13"
+     ]
+    },
+    {
+     "number": "014",
+     "masters": [
+      "52-S-6045",
+      "52-XY-302"
+     ],
+     "title": "The Gospel Way",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "MGM K 11652"
+     ],
+     "albums": [
+      "E 3426",
+      "MS 598"
+     ],
+     "cds": [
+      "BCD 15561-1/14"
+     ]
+    },
+    {
+     "number": "015",
+     "masters": [
+      "52-S-6046",
+      "52-XY-303"
+     ],
+     "title": "The Sons And Daughters Of God",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "MGM K 11652"
+     ],
+     "albums": [
+      "E 3426"
+     ],
+     "cds": [
+      "BCD 15561-1/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "September 30, 1952",
+   "details": "session 2778",
+   "place": "Castle Studio, The Tulane Hotel, 206 8th Avenue North, Nashville, Tennessee",
+   "producer": "Fred Rose",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Chet Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Eddie Hill",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "016",
+     "masters": [
+      "10693-1"
+     ],
+     "title": "Broad Minded",
+     "singles": [
+      "Ca 2381"
+     ],
+     "albums": [
+      "ACM 5"
+     ],
+     "cds": [
+      "BCD 15561-1/16"
+     ]
+    },
+    {
+     "number": "017",
+     "masters": [
+      "10694-2"
+     ],
+     "title": "The Family Who Prays (Never Shall Part)",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 2296",
+      "EAP1-602",
+      "EAP1-1061"
+     ],
+     "albums": [
+      "T 1061"
+     ],
+     "cds": [
+      "BCD 15561-1/17"
+     ]
+    },
+    {
+     "number": "018",
+     "masters": [
+      "10695-1"
+     ],
+     "title": "I Know What You're Talking About",
+     "singles": [
+      "Ca 2381"
+     ],
+     "albums": [
+      "ACM 5"
+     ],
+     "cds": [
+      "BCD 15561-1/18"
+     ]
+    },
+    {
+     "number": "019",
+     "masters": [
+      "10696-1"
+     ],
+     "title": "Let Us Travel, Travel On",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 2296"
+     ],
+     "cds": [
+      "BCD 15561-1/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "March 23, 1953",
+   "details": "session 2967",
+   "place": "Castle Studio, The Tulane Hotel, 206 8th Avenue North, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Chet Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Eddie Hill",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "020",
+     "masters": [
+      "11272-5"
+     ],
+     "title": "I Love God's Way Of Living",
+     "singles": [
+      "Ca 2612",
+      "EAP1-602"
+     ],
+     "albums": [
+      "ACM 5"
+     ],
+     "cds": [
+      "BCD 15561-1/20"
+     ]
+    },
+    {
+     "number": "021",
+     "masters": [
+      "11273-6"
+     ],
+     "title": "Born Again",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 2510",
+      "EAP1-602",
+      "EAP1-1061"
+     ],
+     "albums": [
+      "T 1061"
+     ],
+     "cds": [
+      "BCD 15561-1/21"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank’s list of EPs has this title on EAP2-1061, not EAP1-1061."
+      }
+     ]
+    },
+    {
+     "number": "022",
+     "masters": [
+      "11274-?"
+     ],
+     "title": "Preach The Gospel",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 2612",
+      "EAP2-1061"
+     ],
+     "albums": [
+      "T 1061"
+     ],
+     "cds": [
+      "BCD 15561-1/22"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "EAP2-1061 is from the list of EPs; the list of sessions leaves it out."
+      }
+     ]
+    },
+    {
+     "number": "023",
+     "masters": [
+      "11275-3"
+     ],
+     "title": "From Mother's Arms To Korea",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 2510"
+     ],
+     "albums": [
+      "ACM 5"
+     ],
+     "cds": [
+      "BCD 15561-1/23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "September 22, 1953",
+   "details": "session 3134",
+   "place": "Castle Studio, The Tulane Hotel, 206 8th Avenue North, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Chet Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Eddie Hill",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "024",
+     "masters": [
+      "11792-6"
+     ],
+     "title": "If We Forget God",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 2852",
+      "EAP1-602",
+      "EAP1-1061"
+     ],
+     "albums": [
+      "T 1061"
+     ],
+     "cds": [
+      "BCD 15561-1/24"
+     ]
+    },
+    {
+     "number": "025",
+     "masters": [
+      "11793-3"
+     ],
+     "title": "Satan And The Saint",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 2965",
+      "EAP2-1061"
+     ],
+     "albums": [
+      "T 1061"
+     ],
+     "cds": [
+      "BCD 15561-1/25"
+     ]
+    },
+    {
+     "number": "026",
+     "masters": [
+      "11794-1"
+     ],
+     "title": "Satan Lied To Me",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 2852",
+      "EAP2-1061"
+     ],
+     "albums": [
+      "T 1061",
+      "ST 11193"
+     ],
+     "cds": [
+      "BCD 15561-1/26"
+     ]
+    },
+    {
+     "number": "027",
+     "masters": [
+      "11795-1"
+     ],
+     "title": "God Bless Her ('Cause She's My Mother)",
+     "singles": [
+      "Ca 2753",
+      "EAP3-1061"
+     ],
+     "albums": [
+      "T 1061"
+     ],
+     "cds": [
+      "BCD 15561-1/27"
+     ]
+    },
+    {
+     "number": "028",
+     "masters": [
+      "11796-6"
+     ],
+     "title": "Last Chance To Pray",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "EAP1-825"
+     ],
+     "albums": [
+      "T 825"
+     ],
+     "cds": [
+      "BCD 15561-1/28"
+     ]
+    },
+    {
+     "number": "029",
+     "masters": [
+      "11797-4"
+     ],
+     "title": "No One To Sing For Me",
+     "singles": [
+      "Ca 2753"
+     ],
+     "albums": [
+      "ACM 5"
+     ],
+     "cds": [
+      "BCD 15561-2/1"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "November 22, 1953",
+   "details": "session 3211",
+   "place": "Castle Studio, The Tulane Hotel, 206 8th Avenue North, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Chet Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Eddie Hill",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "030",
+     "masters": [
+      "12043"
+     ],
+     "title": "Swing Low, Sweet Chariot",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Ca 2965",
+      "EAP1-1061"
+     ],
+     "albums": [
+      "T 1061"
+     ],
+     "cds": [
+      "BCD 15561-2/2"
+     ]
+    },
+    {
+     "number": "031",
+     "masters": [
+      "12044"
+     ],
+     "title": "Nearer My God To Thee",
+     "writers": [
+      "Lowell Mason",
+      "Sarah T. Adams"
+     ],
+     "singles": [
+      "EAP2-825"
+     ],
+     "albums": [
+      "T 825",
+      "ECS 50055"
+     ],
+     "cds": [
+      "BCD 15561-2/3"
+     ]
+    },
+    {
+     "number": "032",
+     "masters": [
+      "12045"
+     ],
+     "title": "Make Him A Soldier",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 3083",
+      "EAP1-1061"
+     ],
+     "albums": [
+      "T 1061",
+      "ST 11193"
+     ],
+     "cds": [
+      "BCD 15561-2/4"
+     ]
+    },
+    {
+     "number": "033",
+     "masters": [
+      "12046"
+     ],
+     "title": "I Can't Say No",
+     "writers": [
+      "Ira Louvin",
+      "Charlie Louvin"
+     ],
+     "singles": [
+      "EAP2-825"
+     ],
+     "albums": [
+      "T 825"
+     ],
+     "cds": [
+      "BCD 15561-2/5"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "January 29, 1955",
+   "details": "session 3657",
+   "place": "Castle Studio, The Tulane Hotel, 206 8th Avenue North, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Chester Reasons",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Eddie Hill",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "034",
+     "masters": [
+      "13434-17"
+     ],
+     "title": "Just Rehearsing",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 3241",
+      "EAP3-1061"
+     ],
+     "albums": [
+      "T 1061",
+      "ST 11193"
+     ],
+     "cds": [
+      "BCD 15561-2/6"
+     ]
+    },
+    {
+     "number": "035",
+     "masters": [
+      "13435-4"
+     ],
+     "title": "Love Thy Neighbor As Thy Self",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 3083",
+      "EAP3-1061"
+     ],
+     "albums": [
+      "T 1061",
+      "ST 11193"
+     ],
+     "cds": [
+      "BCD 15561-2/7"
+     ]
+    },
+    {
+     "number": "036",
+     "masters": [
+      "13436-6"
+     ],
+     "title": "Where Will You Build",
+     "singles": [
+      "Ca 3467"
+     ],
+     "albums": [
+      "JS 6036",
+      "LP 2214"
+     ],
+     "cds": [
+      "BCD 15561-2/8"
+     ]
+    },
+    {
+     "number": "037",
+     "masters": [
+      "13437-18"
+     ],
+     "title": "Pray For Me",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 3241",
+      "EAP3-1061"
+     ],
+     "albums": [
+      "T 1061"
+     ],
+     "cds": [
+      "BCD 15561-2/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "Spring 1955",
+   "details": "radio show",
+   "place": "Place unknown",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "03701",
+     "title": "God Bless Her ('Cause She's My Mother)",
+     "albums": [
+      "CMF 009"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 25, 1955",
+   "details": "session 3759",
+   "place": "Castle Studio, The Tulane Hotel, 206 8th Avenue North, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Chet Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "038",
+     "masters": [
+      "13769-10",
+      "60735"
+     ],
+     "title": "When I Stop Dreaming",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 3177",
+      "EAP1-744"
+     ],
+     "albums": [
+      "DT 5038",
+      "JS 6165",
+      "ECS 50055",
+      "LP 2214",
+      "REB 852"
+     ],
+     "cds": [
+      "BCD 15561-2/10"
+     ]
+    },
+    {
+     "number": "039",
+     "masters": [
+      "13770-20",
+      "60736"
+     ],
+     "title": "Pitfall",
+     "singles": [
+      "Ca 3177",
+      "EAP1-744"
+     ],
+     "albums": [
+      "DT 5038",
+      "REB 852"
+     ],
+     "cds": [
+      "BCD 15561-2/11"
+     ]
+    },
+    {
+     "number": "040",
+     "masters": [
+      "13771-10"
+     ],
+     "title": "Alabama",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "EAP2-769",
+      "EAP3-1106"
+     ],
+     "albums": [
+      "T 769",
+      "T 1106",
+      "SS 12",
+      "ECS 50055"
+     ],
+     "cds": [
+      "BCD 15561-2/12"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "T 1106 and EAP3-1106 are as printed. Alabama is not on T 1106 in Praguefrank’s list of albums or at Both Sides Now."
+      }
+     ]
+    },
+    {
+     "number": "041",
+     "masters": [
+      "13772-9"
+     ],
+     "title": "Memories And Tears",
+     "writers": [
+      "James S. Rule"
+     ],
+     "singles": [
+      "EAP1-1106"
+     ],
+     "albums": [
+      "T 1106",
+      "LP 2214",
+      "REB 852"
+     ],
+     "cds": [
+      "BCD 15561-2/13",
+      "8-37380",
+      "4-99028"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "July 23, 1955",
+   "details": "radio show",
+   "place": "Place unknown",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "04101",
+     "title": "When I Stop Dreaming",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "CMF 009"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "October 29, 1955",
+   "details": "session 3988",
+   "place": "Castle Studio, The Tulane Hotel, 206 8th Avenue North, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "Eddie Hill",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "042",
+     "masters": [
+      "14508-7",
+      "61994"
+     ],
+     "title": "Don't Laugh",
+     "singles": [
+      "Ca 3630"
+     ],
+     "albums": [
+      "DT 5122",
+      "LP 2214",
+      "REB 852"
+     ],
+     "cds": [
+      "BCD 15561-2/14",
+      "7-99879"
+     ]
+    },
+    {
+     "number": "043",
+     "masters": [
+      "14509-14"
+     ],
+     "title": "I Don't Believe You've Met My Baby",
+     "writers": [
+      "Autry Inman"
+     ],
+     "singles": [
+      "Ca 3300",
+      "EAP1-744",
+      "EAP3-1179"
+     ],
+     "albums": [
+      "T 1179",
+      "JS 6036",
+      "STBB 402",
+      "JS 6165",
+      "ECS 50055",
+      "LP 2214",
+      "SDLP 044"
+     ],
+     "cds": [
+      "BCD 15561-2/15",
+      "7-96834",
+      "8-98669"
+     ]
+    },
+    {
+     "number": "047",
+     "masters": [
+      "14510-11"
+     ],
+     "title": "Childish Love",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 3413"
+     ],
+     "albums": [
+      "T 1547",
+      "REB 852"
+     ],
+     "cds": [
+      "BCD 15561-2/16"
+     ]
+    },
+    {
+     "number": "048",
+     "masters": [
+      "14511-15",
+      "61989"
+     ],
+     "title": "In The Middle Of Nowhere",
+     "singles": [
+      "Ca 3300",
+      "EAP1-744"
+     ],
+     "albums": [
+      "DT 5122",
+      "JS 6036"
+     ],
+     "cds": [
+      "BCD 15561-2/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "November 26, 1955",
+   "details": "radio show",
+   "place": "Place unknown",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "04801",
+     "title": "Just Rehearsing",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "CMF 009"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "February 18, 1956",
+   "details": "radio show",
+   "place": "Place unknown",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "04802",
+     "title": "If We Forget God",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "CMF 009"
+     ]
+    },
+    {
+     "number": "04803",
+     "title": "I Don't Believe You've Met My Baby",
+     "writers": [
+      "Autry Inman"
+     ],
+     "albums": [
+      "CMF 009"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "March 25, 1956",
+   "details": "session 4260",
+   "place": "Music City Recordings, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "049",
+     "masters": [
+      "15189-6",
+      "61992"
+     ],
+     "title": "Hoping That You're Hoping",
+     "singles": [
+      "Ca 3413"
+     ],
+     "albums": [
+      "DT 5122",
+      "JS 6036",
+      "JS 6165",
+      "SDLP 044",
+      "ECS 50055"
+     ],
+     "cds": [
+      "BCD 15561-2/18",
+      "7-99879",
+      "CDEMS 1492"
+     ]
+    },
+    {
+     "number": "050",
+     "masters": [
+      "15190-?"
+     ],
+     "title": "The First One To Love You",
+     "writers": [
+      "Helen Carter"
+     ],
+     "singles": [
+      "Ca 3715"
+     ],
+     "albums": [
+      "T 1385"
+     ],
+     "cds": [
+      "BCD 15561-2/19"
+     ]
+    },
+    {
+     "number": "051",
+     "masters": [
+      "15191-6",
+      "61991"
+     ],
+     "title": "I Cried After You Left",
+     "singles": [
+      "Ca 4941"
+     ],
+     "albums": [
+      "DT 5122",
+      "JS 6036"
+     ],
+     "cds": [
+      "BCD 15561-2/20"
+     ]
+    },
+    {
+     "number": "052",
+     "masters": [
+      "15192-5"
+     ],
+     "title": "That's All He's Asking Of Me",
+     "singles": [
+      "Ca 3467"
+     ],
+     "albums": [
+      "ACM 5"
+     ],
+     "cds": [
+      "BCD 15561-2/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "April 29, 1956",
+   "details": "live, radio show",
+   "place": "New River Ranch, Maryland",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "05201",
+     "title": "Born Again",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "CCLP 0105"
+     ]
+    },
+    {
+     "number": "05202",
+     "title": "When I Stop Dreaming",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "CCLP 0105"
+     ]
+    },
+    {
+     "number": "05203",
+     "title": "Comedy",
+     "albums": [
+      "CCLP 0105"
+     ]
+    },
+    {
+     "number": "05204",
+     "title": "In The Jailhouse Now",
+     "albums": [
+      "CCLP 0105"
+     ]
+    },
+    {
+     "number": "05205",
+     "title": "The Family Who Prays (Never Shall Part)",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "CCLP 0105"
+     ]
+    },
+    {
+     "number": "05206",
+     "title": "Is That You, Myrtle?",
+     "albums": [
+      "CCLP 0105"
+     ]
+    },
+    {
+     "number": "05207",
+     "title": "God Bless Her ('Cause She's My Mother)",
+     "albums": [
+      "CCLP 0105"
+     ]
+    },
+    {
+     "number": "05208",
+     "title": "I Don't Believe You've Met My Baby",
+     "writers": [
+      "Autry Inman"
+     ],
+     "albums": [
+      "CCLP 0105"
+     ]
+    },
+    {
+     "number": "05209",
+     "title": "Childish Love",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "CCLP 0105"
+     ]
+    },
+    {
+     "number": "05210",
+     "title": "Just Rehearsing",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "CCLP 0105"
+     ]
+    },
+    {
+     "number": "05211",
+     "title": "Where No One Stands Alone",
+     "albums": [
+      "CCLP 0105"
+     ]
+    },
+    {
+     "number": "05212",
+     "title": "Guitar Instrumental",
+     "albums": [
+      "CCLP 0105"
+     ]
+    },
+    {
+     "number": "05213",
+     "title": "There's A Hole In The Bottom Of The Sea",
+     "albums": [
+      "CCLP 0105"
+     ]
+    },
+    {
+     "number": "05214",
+     "title": "Listen To The Mockingbird",
+     "albums": [
+      "CCLP 0105"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 2, 1956",
+   "details": "session 4266",
+   "place": "Music City Recordings, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "George McCormick",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "053",
+     "masters": [
+      "15213"
+     ],
+     "title": "I'll Be All Smiles Tonight",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "EAP1-769"
+     ],
+     "albums": [
+      "T 769",
+      "SS 12"
+     ],
+     "cds": [
+      "BCD 15561-2/22",
+      "8-37380"
+     ]
+    },
+    {
+     "number": "054",
+     "masters": [
+      "15214"
+     ],
+     "title": "In The Pines",
+     "writers": [
+      "traditional",
+      "Alan Riggs"
+     ],
+     "singles": [
+      "EAP3-769"
+     ],
+     "albums": [
+      "T 769",
+      "SS 12"
+     ],
+     "cds": [
+      "BCD 15561-2/23",
+      "8-37380"
+     ]
+    },
+    {
+     "number": "055",
+     "masters": [
+      "15215"
+     ],
+     "title": "What Is Home Without Love",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-769"
+     ],
+     "albums": [
+      "T 769",
+      "SS 12"
+     ],
+     "cds": [
+      "BCD 15561-2/24",
+      "8-37380"
+     ]
+    },
+    {
+     "number": "056",
+     "masters": [
+      "15216"
+     ],
+     "title": "Mary Of The Wild Moor",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-769"
+     ],
+     "albums": [
+      "T 769",
+      "SS 12"
+     ],
+     "cds": [
+      "BCD 15561-2/25",
+      "8-37380"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank’s list of EPs has this title on EAP2-769, not EAP3-769."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 3, 1956",
+   "details": "session 4267",
+   "place": "Music City Recordings, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "George McCormick",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "057",
+     "masters": [
+      "15212"
+     ],
+     "title": "Knoxville Girl",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Ca 4117",
+      "EAP3-769"
+     ],
+     "albums": [
+      "T 769",
+      "JS 6165",
+      "SDLP 044"
+     ],
+     "cds": [
+      "BCD 15561-2/26",
+      "7-99880",
+      "CDEMS 1492",
+      "8-37380"
+     ]
+    },
+    {
+     "number": "058",
+     "masters": [
+      "15217"
+     ],
+     "title": "Kentucky",
+     "writers": [
+      "Karl Davis"
+     ],
+     "singles": [
+      "EAP1-769"
+     ],
+     "albums": [
+      "T 769",
+      "SS 12"
+     ],
+     "cds": [
+      "BCD 15561-2/27",
+      "CDEMS 1492",
+      "8-37380"
+     ]
+    },
+    {
+     "number": "059",
+     "masters": [
+      "15218"
+     ],
+     "title": "Katie Dear",
+     "writers": [
+      "William Bolick"
+     ],
+     "singles": [
+      "EAP1-769"
+     ],
+     "albums": [
+      "T 769",
+      "SS 12"
+     ],
+     "cds": [
+      "BCD 15561-2/28",
+      "CDEMS 1492",
+      "8-37380"
+     ]
+    },
+    {
+     "number": "060",
+     "masters": [
+      "15219"
+     ],
+     "title": "My Brother's Will",
+     "writers": [
+      "Ken Nelson"
+     ],
+     "singles": [
+      "EAP1-769"
+     ],
+     "albums": [
+      "T 769",
+      "SS 12"
+     ],
+     "cds": [
+      "BCD 15561-3/1",
+      "8-37380"
+     ]
+    },
+    {
+     "number": "061",
+     "masters": [
+      "15220"
+     ],
+     "title": "Take The News To Mother",
+     "writers": [
+      "Walter Callahan",
+      "Homer Callahan",
+      "W. R. Caloway"
+     ],
+     "singles": [
+      "EAP3-769"
+     ],
+     "albums": [
+      "T 769",
+      "SS 12"
+     ],
+     "cds": [
+      "BCD 15561-3/2",
+      "8-37380"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 4, 1956",
+   "details": "session 4268",
+   "place": "Music City Recordings, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "George McCormick",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "062",
+     "masters": [
+      "15221"
+     ],
+     "title": "Let Her Go, God Bless Her",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-769"
+     ],
+     "albums": [
+      "T 769",
+      "SS 12"
+     ],
+     "cds": [
+      "BCD 15561-3/3",
+      "8-37380"
+     ]
+    },
+    {
+     "number": "063",
+     "masters": [
+      "15222"
+     ],
+     "title": "A Tiny Broken Heart",
+     "writers": [
+      "Eddie Hill",
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "EAP2-739"
+     ],
+     "albums": [
+      "T 769",
+      "SS 12"
+     ],
+     "cds": [
+      "BCD 15561-3/4",
+      "8-37380"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "EAP2-739 is probably a misprint for EAP3-769, which has this title in Praguefrank’s list of EPs."
+      }
+     ]
+    },
+    {
+     "number": "064",
+     "masters": [
+      "15223"
+     ],
+     "title": "Plenty Of Everything But You",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 3715"
+     ],
+     "albums": [
+      "T 1385",
+      "REB 852"
+     ],
+     "cds": [
+      "BCD 15561-3/5",
+      "CDEMS 1492"
+     ]
+    },
+    {
+     "number": "065",
+     "masters": [
+      "15224"
+     ],
+     "title": "Cash On The Barrelhead",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 3523"
+     ],
+     "albums": [
+      "T 1547",
+      "REB 852",
+      "CR 30215",
+      "SDLP 044"
+     ],
+     "cds": [
+      "BCD 15561-3/6",
+      "7-99880",
+      "CDEMS 1492",
+      "BCD 15624"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "June 28, 1956",
+   "details": "session 4409",
+   "place": "Music City Recordings, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Hank Gardland",
+     "role": "guitar"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "George McCormick",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "066",
+     "masters": [
+      "15568"
+     ],
+     "title": "You're Running Wild",
+     "writers": [
+      "Ray Edenton",
+      "Don Winters"
+     ],
+     "singles": [
+      "Ca 3523"
+     ],
+     "albums": [
+      "T 1385",
+      "JS 6165",
+      "REB 852",
+      "SDLP 044",
+      "ECS 50055"
+     ],
+     "cds": [
+      "BCD 15561-3/7",
+      "CDEMS 1492"
+     ]
+    },
+    {
+     "number": "067",
+     "masters": [
+      "15569"
+     ],
+     "title": "The New Partner Waltz",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 3630"
+     ],
+     "albums": [
+      "T 1547"
+     ],
+     "cds": [
+      "BCD 15561-3/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "August 4, 1956",
+   "details": "radio show",
+   "place": "Place unknown",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "06701",
+     "title": "Hoping That You're Hoping",
+     "albums": [
+      "CMF 009"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "September 8, 1956",
+   "details": "radio show",
+   "place": "Place unknown",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "06702",
+     "title": "That's All He's Asking Of Me",
+     "albums": [
+      "CMF 009"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "October 28, 1956",
+   "details": "session 4592",
+   "place": "Music City Recordings, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "George McCormick",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "068",
+     "masters": [
+      "15985"
+     ],
+     "title": "I Won't Have To Cross Jordan Alone",
+     "writers": [
+      "C. E. Dunham",
+      "T. Ramsey"
+     ],
+     "singles": [
+      "EAP3-825"
+     ],
+     "albums": [
+      "T 825"
+     ],
+     "cds": [
+      "BCD 15561-3/9"
+     ]
+    },
+    {
+     "number": "069",
+     "masters": [
+      "15998"
+     ],
+     "title": "Praying",
+     "writers": [
+      "Hazel Houser"
+     ],
+     "singles": [
+      "Ca 3770",
+      "EAP2-825",
+      "EAP3-1113"
+     ],
+     "albums": [
+      "T 825",
+      "T 1113"
+     ],
+     "cds": [
+      "BCD 15561-3/10"
+     ]
+    },
+    {
+     "number": "070",
+     "masters": [
+      "15999"
+     ],
+     "title": "Wait A Little Longer Please Jesus",
+     "writers": [
+      "Hazel Houser"
+     ],
+     "singles": [
+      "EAP1-825"
+     ],
+     "albums": [
+      "T 825"
+     ],
+     "cds": [
+      "BCD 15561-3/11"
+     ]
+    },
+    {
+     "number": "071",
+     "masters": [
+      "16000"
+     ],
+     "title": "This Little Light Of Mine",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-825"
+     ],
+     "albums": [
+      "T 825"
+     ],
+     "cds": [
+      "BCD 15561-3/12",
+      "CDEMS 1492"
+     ]
+    },
+    {
+     "number": "072",
+     "masters": [
+      "16001"
+     ],
+     "title": "I Steal Away And Pray",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "EAP3-825"
+     ],
+     "albums": [
+      "T 825"
+     ],
+     "cds": [
+      "BCD 15561-3/13",
+      "CDEMS 1492"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "October 31, 1956",
+   "details": "session 4594",
+   "place": "Music City Recordings, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "George McCormick",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "073",
+     "masters": [
+      "16006"
+     ],
+     "title": "There's No Excuse",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 3770",
+      "EAP2-825"
+     ],
+     "albums": [
+      "T 825"
+     ],
+     "cds": [
+      "BCD 15561-3/14"
+     ]
+    },
+    {
+     "number": "074",
+     "masters": [
+      "16007"
+     ],
+     "title": "Are You Washed In The Blood",
+     "writers": [
+      "Mark Johnson",
+      "traditional"
+     ],
+     "singles": [
+      "EAP1-825"
+     ],
+     "albums": [
+      "T 825",
+      "ECS 50055"
+     ],
+     "cds": [
+      "BCD 15561-3/15"
+     ]
+    },
+    {
+     "number": "075",
+     "masters": [
+      "16008"
+     ],
+     "title": "Lord, I'm Coming Home",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-825"
+     ],
+     "albums": [
+      "T 825"
+     ],
+     "cds": [
+      "BCD 15561-3/16"
+     ]
+    },
+    {
+     "number": "076",
+     "masters": [
+      "16009"
+     ],
+     "title": "Thankful",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "EAP1-825"
+     ],
+     "albums": [
+      "T 825"
+     ],
+     "cds": [
+      "BCD 15561-3/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "November 24, 1956",
+   "details": "radio show",
+   "place": "Place unknown",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "07601",
+     "title": "You're Running Wild",
+     "writers": [
+      "Ray Edenton",
+      "Don Winters"
+     ],
+     "albums": [
+      "CMF 009"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 1, 1957",
+   "details": "session 4928",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "077",
+     "masters": [
+      "16898",
+      "61990"
+     ],
+     "title": "Take Me Back Into Your Heart",
+     "writers": [
+      "Gene Autry",
+      "Fred Rose"
+     ],
+     "singles": [
+      "EAP3-910"
+     ],
+     "albums": [
+      "T 910",
+      "DT 5122",
+      "JS 6036"
+     ],
+     "cds": [
+      "BCD 15561-3/18"
+     ]
+    },
+    {
+     "number": "078",
+     "masters": [
+      "16899",
+      "61985"
+     ],
+     "title": "Here Today And Gone Tomorrow",
+     "writers": [
+      "Wally Fowler"
+     ],
+     "singles": [
+      "EAP2-910"
+     ],
+     "albums": [
+      "T 910",
+      "DT 5122",
+      "JS 6036"
+     ],
+     "cds": [
+      "BCD 15561-3/19"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank’s list of EPs has this title on EAP1-910, not EAP2-910."
+      }
+     ]
+    },
+    {
+     "number": "079",
+     "masters": [
+      "16900",
+      "61993"
+     ],
+     "title": "We Could",
+     "writers": [
+      "Felice Bryant"
+     ],
+     "singles": [
+      "EAP1-910"
+     ],
+     "albums": [
+      "T 910",
+      "DT 5122"
+     ],
+     "cds": [
+      "BCD 15561-3/20"
+     ]
+    },
+    {
+     "number": "080",
+     "masters": [
+      "16901",
+      "61988"
+     ],
+     "title": "Tennessee Waltz",
+     "writers": [
+      "Redd Stewart",
+      "Pee Wee King"
+     ],
+     "singles": [
+      "EAP2-910"
+     ],
+     "albums": [
+      "T 910",
+      "DT 5122",
+      "JS 6036"
+     ],
+     "cds": [
+      "BCD 15561-3/21"
+     ]
+    },
+    {
+     "number": "081",
+     "masters": [
+      "16902",
+      "61986"
+     ],
+     "title": "Too Late",
+     "writers": [
+      "Jimmy Wakely"
+     ],
+     "singles": [
+      "EAP2-910"
+     ],
+     "albums": [
+      "T 910",
+      "DT 5122",
+      "JS 6036"
+     ],
+     "cds": [
+      "BCD 15561-3/22"
+     ]
+    },
+    {
+     "number": "082",
+     "masters": [
+      "16903",
+      "60732"
+     ],
+     "title": "Are You Teasing Me",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "EAP1-910"
+     ],
+     "albums": [
+      "T 910",
+      "DT 5038"
+     ],
+     "cds": [
+      "BCD 15561-3/23",
+      "CDEMS 1492"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 2, 1957",
+   "details": "session 4929",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "083",
+     "masters": [
+      "16904",
+      "61987"
+     ],
+     "title": "Nobody's Darling But Mine",
+     "writers": [
+      "Jimmie Davis"
+     ],
+     "singles": [
+      "EAP3-910"
+     ],
+     "albums": [
+      "T 910",
+      "DT 5122",
+      "JS 6036",
+      "LP 2214"
+     ],
+     "cds": [
+      "BCD 15561-3/24"
+     ]
+    },
+    {
+     "number": "084",
+     "masters": [
+      "16905",
+      "60733"
+     ],
+     "title": "Don't Let Your Sweet Love Die",
+     "writers": [
+      "Zeke Manners",
+      "Clark Van Ness"
+     ],
+     "singles": [
+      "EAP1-910"
+     ],
+     "albums": [
+      "T 910",
+      "DT 5038",
+      "LP 2214"
+     ],
+     "cds": [
+      "BCD 15561-3/25"
+     ]
+    },
+    {
+     "number": "085",
+     "masters": [
+      "16906",
+      "60734"
+     ],
+     "title": "I Wonder Where You Are Tonight",
+     "writers": [
+      "Johnny Bond"
+     ],
+     "singles": [
+      "EAP2-910"
+     ],
+     "albums": [
+      "T 910",
+      "DT 5038"
+     ],
+     "cds": [
+      "BCD 15561-3/26"
+     ]
+    },
+    {
+     "number": "086",
+     "masters": [
+      "16907",
+      "60729"
+     ],
+     "title": "Why Not Confess",
+     "writers": [
+      "Ralph Hamrick"
+     ],
+     "singles": [
+      "EAP3-910"
+     ],
+     "albums": [
+      "T 910",
+      "DT 5038"
+     ],
+     "cds": [
+      "BCD 15561-3/27"
+     ]
+    },
+    {
+     "number": "087",
+     "masters": [
+      "16908",
+      "60730"
+     ],
+     "title": "Making Believe",
+     "writers": [
+      "Jimmy Work"
+     ],
+     "singles": [
+      "EAP3-910"
+     ],
+     "albums": [
+      "T 910",
+      "DT 5038"
+     ],
+     "cds": [
+      "BCD 15561-3/28"
+     ]
+    },
+    {
+     "number": "088",
+     "masters": [
+      "16909",
+      "60731"
+     ],
+     "title": "Have I Stayed Away Too Long",
+     "writers": [
+      "Frank Loesser"
+     ],
+     "singles": [
+      "EAP2-910"
+     ],
+     "albums": [
+      "T 910",
+      "DT 5038",
+      "JS 6165"
+     ],
+     "cds": [
+      "BCD 15561-4/1"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 7, 1957",
+   "details": "session 4932",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "Smiley Wilson",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "089",
+     "masters": [
+      "16914"
+     ],
+     "title": "Call Me",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 3804"
+     ],
+     "albums": [
+      "T 1547"
+     ],
+     "cds": [
+      "BCD 15561-4/2"
+     ]
+    },
+    {
+     "number": "090",
+     "masters": [
+      "16915"
+     ],
+     "title": "I Wish You Knew",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 3804"
+     ],
+     "albums": [
+      "T 1385",
+      "REB 852"
+     ],
+     "cds": [
+      "BCD 15561-4/3"
+     ]
+    },
+    {
+     "number": "091",
+     "masters": [
+      "16916-21"
+     ],
+     "title": "Dog Sled",
+     "singles": [
+      "Ca 3871"
+     ],
+     "albums": [
+      "ACM 5"
+     ],
+     "cds": [
+      "BCD 15561-4/4"
+     ]
+    },
+    {
+     "number": "092",
+     "masters": [
+      "16917"
+     ],
+     "title": "When I Loved You",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 3871"
+     ],
+     "albums": [
+      "T 1385"
+     ],
+     "cds": [
+      "BCD 15561-4/5"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 25, 1957",
+   "details": "radio show",
+   "place": "Place unknown",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "09201",
+     "title": "Love Thy Neighbor As Thy Self",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "CMF 009"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "November 30, 1957",
+   "details": "radio show",
+   "place": "Place unknown",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "09202",
+     "title": "I Wish You Knew",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "CMF 009"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "April 1, 1958",
+   "details": "session 6731",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Hank Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "093",
+     "masters": [
+      "18764"
+     ],
+     "title": "My Baby's Gone",
+     "writers": [
+      "Hazel Houser"
+     ],
+     "singles": [
+      "Ca 4055"
+     ],
+     "albums": [
+      "T 1385",
+      "JS 6165",
+      "REB 852",
+      "SDLP 044",
+      "ECS 50055"
+     ],
+     "cds": [
+      "BCD 15561-4/6"
+     ]
+    },
+    {
+     "number": "094",
+     "masters": [
+      "18765"
+     ],
+     "title": "She Didn't Even Know I Was Gone",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 3974"
+     ],
+     "albums": [
+      "T 1385"
+     ],
+     "cds": [
+      "BCD 15561-4/7"
+     ]
+    },
+    {
+     "number": "095",
+     "masters": [
+      "18766"
+     ],
+     "title": "My Baby Came Back",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 3974"
+     ],
+     "albums": [
+      "T 1385",
+      "SDLP 044"
+     ],
+     "cds": [
+      "BCD 15561-4/8"
+     ]
+    },
+    {
+     "number": "096",
+     "masters": [
+      "18767"
+     ],
+     "title": "Are You Wasting My Time",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "EAP1-1106"
+     ],
+     "albums": [
+      "T 1106"
+     ],
+     "cds": [
+      "BCD 15561-4/9",
+      "4-99028"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "August 4, 1958",
+   "details": "session 7057",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "097",
+     "masters": [
+      "19671"
+     ],
+     "title": "My Curly Headed Baby",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 4255"
+     ],
+     "albums": [
+      "T 1547"
+     ],
+     "cds": [
+      "BCD 15561-4/10"
+     ]
+    },
+    {
+     "number": "098",
+     "masters": [
+      "19672"
+     ],
+     "title": "Lorene",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 4055"
+     ],
+     "albums": [
+      "T 1385"
+     ],
+     "cds": [
+      "BCD 15561-4/11"
+     ]
+    },
+    {
+     "number": "099",
+     "masters": [
+      "19673"
+     ],
+     "title": "I Wish It Had Been A Dream",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 4117"
+     ],
+     "albums": [
+      "T 1385",
+      "T 1654"
+     ],
+     "cds": [
+      "BCD 15561-4/12"
+     ]
+    },
+    {
+     "number": "100",
+     "masters": [
+      "19674"
+     ],
+     "title": "While You're Cheating On Me",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 4200"
+     ],
+     "albums": [
+      "T 1385"
+     ],
+     "cds": [
+      "BCD 15561-4/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "August 5, 1958",
+   "details": "session 7058",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "101",
+     "masters": [
+      "19675"
+     ],
+     "title": "If I Could Only Win Your Love",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "T 1106",
+      "SDLP 044"
+     ],
+     "cds": [
+      "BCD 15561-4/14",
+      "CDEMS 1492",
+      "4-99028"
+     ]
+    },
+    {
+     "number": "102",
+     "masters": [
+      "19676"
+     ],
+     "title": "You're Learning",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 4255"
+     ],
+     "albums": [
+      "T 1547"
+     ],
+     "cds": [
+      "BCD 15561-4/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "August 6, 1958",
+   "details": "session 7059",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "103",
+     "masters": [
+      "19677"
+     ],
+     "title": "Blue From Now On",
+     "writers": [
+      "Jim Leisy"
+     ],
+     "singles": [
+      "Ca 4200"
+     ],
+     "albums": [
+      "T 1385"
+     ],
+     "cds": [
+      "BCD 15561-4/16"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "19678"
+     ],
+     "title": "Today",
+     "writers": [
+      "Hank Thompson"
+     ],
+     "albums": [
+      "T 1106"
+     ],
+     "cds": [
+      "BCD 15561-4/17",
+      "4-99028"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "19679"
+     ],
+     "title": "My Heart Was Trampled On The Street",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "T 1106"
+     ],
+     "cds": [
+      "BCD 15561-4/18",
+      "4-99028"
+     ]
+    },
+    {
+     "number": "106",
+     "masters": [
+      "19680"
+     ],
+     "title": "Send Me The Pillow That You Dream On",
+     "writers": [
+      "Hank Locklin"
+     ],
+     "albums": [
+      "T 1106"
+     ],
+     "cds": [
+      "BCD 15561-4/19",
+      "4-99028"
+     ]
+    },
+    {
+     "number": "107",
+     "masters": [
+      "19681"
+     ],
+     "title": "On My Way To The Show",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "EAP1-1106"
+     ],
+     "albums": [
+      "T 1106"
+     ],
+     "cds": [
+      "BCD 15561-4/20",
+      "4-99028"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "August 7, 1958",
+   "details": "session 7060",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "James Rich",
+     "role": "guitar"
+    },
+    {
+     "name": "Odell Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "George McCormick",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "108",
+     "masters": [
+      "19682"
+     ],
+     "title": "Read What's In My Heart",
+     "writers": [
+      "Dell Shirley"
+     ],
+     "albums": [
+      "T 1106"
+     ],
+     "cds": [
+      "BCD 15561-4/21",
+      "4-99028"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "19683"
+     ],
+     "title": "Red Hen Hop",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "T 1106",
+      "CR 30256"
+     ],
+     "cds": [
+      "BCD 15561-4/22",
+      "4-99028",
+      "BCD 15624"
+     ]
+    },
+    {
+     "number": "110",
+     "masters": [
+      "19684"
+     ],
+     "title": "She Will Get Lonesome",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "T 1106"
+     ],
+     "cds": [
+      "BCD 15561-4/23",
+      "4-99028"
+     ]
+    },
+    {
+     "number": "111",
+     "masters": [
+      "19685"
+     ],
+     "title": "I Wonder If You Know",
+     "writers": [
+      "Ella Barrett"
+     ],
+     "singles": [
+      "EAP1-1106"
+     ],
+     "albums": [
+      "T 1106"
+     ],
+     "cds": [
+      "BCD 15561-4/24",
+      "4-99028"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "19686"
+     ],
+     "title": "Blue",
+     "writers": [
+      "Freddie Hart"
+     ],
+     "albums": [
+      "T 1106"
+     ],
+     "cds": [
+      "BCD 15561-4/25",
+      "4-99028"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "August 8, 1958",
+   "details": "session 7061",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "Hank Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "113",
+     "masters": [
+      "19687"
+     ],
+     "title": "The Angels Rejoiced Last Night",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "EAP1-1277"
+     ],
+     "albums": [
+      "T 1277"
+     ],
+     "cds": [
+      "BCD 15561-4/26",
+      "8-37378"
+     ]
+    },
+    {
+     "number": "114",
+     "masters": [
+      "19688"
+     ],
+     "title": "Dying From Home And Lost",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "EAP3-1277"
+     ],
+     "albums": [
+      "T 1277",
+      "LP 2214"
+     ],
+     "cds": [
+      "BCD 15561-4/27",
+      "8-37378"
+     ]
+    },
+    {
+     "number": "115",
+     "masters": [
+      "19689"
+     ],
+     "title": "Satan's Jeweled Crown",
+     "writers": [
+      "Edgar Edens"
+     ],
+     "singles": [
+      "EAP 1277"
+     ],
+     "albums": [
+      "T 1277"
+     ],
+     "cds": [
+      "BCD 15561-4/28",
+      "8-37378"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Printed EAP 1277. The list of EPs has this title on EAP2-1277."
+      }
+     ]
+    },
+    {
+     "number": "116",
+     "masters": [
+      "19690"
+     ],
+     "title": "The River Of Jordan",
+     "writers": [
+      "Hazel Houser"
+     ],
+     "singles": [
+      "Ca 4112",
+      "EAP2-1277"
+     ],
+     "albums": [
+      "T 1277",
+      "ST 11193"
+     ],
+     "cds": [
+      "BCD 15561-4/29",
+      "8-37378"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "EAP2-1277 is from the list of EPs; the list of sessions leaves it out."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "August 9, 1958",
+   "details": "session 7063",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "Hank Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "George McCormick",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    },
+    {
+     "name": "Grandpa Jones",
+     "role": "harmony vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "117",
+     "masters": [
+      "19697"
+     ],
+     "title": "I'm Ready To Go Home",
+     "writers": [
+      "Hazel Houser"
+     ],
+     "singles": [
+      "EAP1-1277"
+     ],
+     "albums": [
+      "T 1277"
+     ],
+     "cds": [
+      "BCD 15561-5/1",
+      "8-37378"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "19698"
+     ],
+     "title": "The Kneeling Drunkard's Plea",
+     "writers": [
+      "June Carter Cash",
+      "Anita Carter",
+      "Helen Carter",
+      "Mother Maybelle Carter"
+     ],
+     "singles": [
+      "EAP3-1277"
+     ],
+     "albums": [
+      "T 1277"
+     ],
+     "cds": [
+      "BCD 15561-5/2",
+      "8-37378"
+     ]
+    },
+    {
+     "number": "119",
+     "masters": [
+      "19699"
+     ],
+     "title": "Satan Is Real",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "EAP1-1277"
+     ],
+     "albums": [
+      "T 1277",
+      "ST 11193"
+     ],
+     "cds": [
+      "BCD 15561-5/3",
+      "8-37378"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "19700"
+     ],
+     "title": "The Christian Life",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "EAP2-1277"
+     ],
+     "albums": [
+      "T 1277"
+     ],
+     "cds": [
+      "BCD 15561-5/4",
+      "8-37378"
+     ]
+    },
+    {
+     "number": "121",
+     "masters": [
+      "19701"
+     ],
+     "title": "Are You Afraid To Die",
+     "writers": [
+      "Eddie Hill",
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "EAP3-1277"
+     ],
+     "albums": [
+      "T 1277"
+     ],
+     "cds": [
+      "BCD 15561-5/5",
+      "8-37378"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "No. 118 only: George McCormick and Grandpa Jones, harmony vocals."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "August 10, 1958",
+   "details": "session 7065",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Paul Yandell",
+     "role": "guitar"
+    },
+    {
+     "name": "George McCormick",
+     "role": "guitar"
+    },
+    {
+     "name": "Lightnin Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano/organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "122",
+     "masters": [
+      "19708"
+     ],
+     "title": "He Can Be Found",
+     "writers": [
+      "Ella Barrett",
+      "Faye Cunningham"
+     ],
+     "singles": [
+      "Ca 4112",
+      "EAP32-1277"
+     ],
+     "albums": [
+      "T 1277"
+     ],
+     "cds": [
+      "BCD 15561-5/6",
+      "8-37378"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Printed EAP32-1277. The list of EPs has this title on EAP3-1277."
+      }
+     ]
+    },
+    {
+     "number": "123",
+     "masters": [
+      "19709"
+     ],
+     "title": "There's A Higher Power",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "EAP1-1277"
+     ],
+     "albums": [
+      "T 1277"
+     ],
+     "cds": [
+      "BCD 15561-5/7",
+      "8-37378"
+     ]
+    },
+    {
+     "number": "124",
+     "masters": [
+      "19710"
+     ],
+     "title": "The Drunkard's Doom",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "EAP2-1277"
+     ],
+     "albums": [
+      "T 1277"
+     ],
+     "cds": [
+      "BCD 15561-5/8",
+      "8-37378"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Marvin Hughes plays organ on no. 122, piano on nos. 123 and 124."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "November 5, 1959",
+   "details": "session 9050",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Hank Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Jordanaires",
+     "role": "vocal group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "125",
+     "masters": [
+      "32650-9"
+     ],
+     "title": "I See A Bridge",
+     "singles": [
+      "Ca 4359"
+     ],
+     "albums": [
+      "ST 11193"
+     ],
+     "cds": [
+      "BCD 15561-5/9"
+     ]
+    },
+    {
+     "number": "126",
+     "masters": [
+      "32651-11"
+     ],
+     "title": "Just Suppose",
+     "singles": [
+      "Ca 4359"
+     ],
+     "albums": [
+      "ST 11193"
+     ],
+     "cds": [
+      "BCD 15561-5/10"
+     ]
+    },
+    {
+     "number": "127",
+     "masters": [
+      "32652"
+     ],
+     "title": "The Stagger",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 4331"
+     ],
+     "albums": [
+      "T 1547"
+     ],
+     "cds": [
+      "BCD 15561-5/11"
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "32653"
+     ],
+     "title": "Nellie Moved To Town",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 4331"
+     ],
+     "albums": [
+      "T 1547"
+     ],
+     "cds": [
+      "BCD 15561-5/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "March 23, 1960",
+   "details": "session 9422",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jimmy Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Hank Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "William Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "129",
+     "masters": [
+      "33755"
+     ],
+     "title": "What A Change One Day Can Make",
+     "writers": [
+      "Grady Cole"
+     ],
+     "singles": [
+      "Ca 4430"
+     ],
+     "albums": [
+      "T 1547",
+      "ST 2091"
+     ],
+     "cds": [
+      "BCD 15561-5/13"
+     ]
+    },
+    {
+     "number": "130",
+     "masters": [
+      "33756"
+     ],
+     "title": "Ruby's Song",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 4395"
+     ],
+     "albums": [
+      "T 1547",
+      "ST 2091"
+     ],
+     "cds": [
+      "BCD 15561-5/14"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Ira Louvin plays a guitar that had belonged to Rabon Delmore, according to a note by David Epstein in the list, which says that it was used on five sessions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 12, 1960",
+   "details": "session 9426",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jimmy Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "131",
+     "masters": [
+      "33767"
+     ],
+     "title": "The Last Old Shovel",
+     "writers": [
+      "Alton Delmore"
+     ],
+     "albums": [
+      "T 1449"
+     ],
+     "cds": [
+      "BCD 15561-5/15",
+      "8-37379",
+      "4-99028"
+     ]
+    },
+    {
+     "number": "132",
+     "masters": [
+      "33768"
+     ],
+     "title": "Midnight Special",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "T 1449"
+     ],
+     "cds": [
+      "BCD 15561-5/16",
+      "8-37379",
+      "4-99028"
+     ]
+    },
+    {
+     "number": "133",
+     "masters": [
+      "33769"
+     ],
+     "title": "Brown's Ferry Blues",
+     "writers": [
+      "Alton Delmore"
+     ],
+     "albums": [
+      "T 1449",
+      "SDLP 044"
+     ],
+     "cds": [
+      "BCD 15561-5/17",
+      "8-37379",
+      "4-99028"
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "33770"
+     ],
+     "title": "Southern Moon",
+     "writers": [
+      "Alton Delmore",
+      "Rabon Delmore"
+     ],
+     "albums": [
+      "T 1449"
+     ],
+     "cds": [
+      "BCD 15561-5/18",
+      "8-37379",
+      "4-99028"
+     ]
+    },
+    {
+     "number": "135",
+     "masters": [
+      "33771"
+     ],
+     "title": "Sand Mountain Blues",
+     "writers": [
+      "Alton Delmore",
+      "Rabon Delmore"
+     ],
+     "singles": [
+      "Ca unissued"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 13, 1960",
+   "details": "session 9427",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jimmy Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "135A",
+     "masters": [
+      "33771"
+     ],
+     "title": "Sand Mountain Blues",
+     "writers": [
+      "Alton Delmore",
+      "Rabon Delmore"
+     ],
+     "albums": [
+      "T 1449"
+     ],
+     "cds": [
+      "BCD 15561-5/19",
+      "8-37379",
+      "4-99028"
+     ]
+    },
+    {
+     "number": "136",
+     "masters": [
+      "33772"
+     ],
+     "title": "Nashville Blues",
+     "writers": [
+      "Alton Delmore",
+      "Rabon Delmore"
+     ],
+     "albums": [
+      "T 1449",
+      "SDLP 044"
+     ],
+     "cds": [
+      "BCD 15561-5/20",
+      "8-37379",
+      "4-99028"
+     ]
+    },
+    {
+     "number": "137",
+     "masters": [
+      "33773"
+     ],
+     "title": "Blues Stay Away From Me",
+     "writers": [
+      "Henry Glover",
+      "Alton Delmore",
+      "Rabon Delmore",
+      "Wayne Raney"
+     ],
+     "albums": [
+      "T 1449",
+      "SDLP 044"
+     ],
+     "cds": [
+      "BCD 15561-5/21",
+      "CDEMS 1492",
+      "8-37379",
+      "4-99028"
+     ]
+    },
+    {
+     "number": "138",
+     "masters": [
+      "33774"
+     ],
+     "title": "When It's Time For The Whippoorwill To Sing",
+     "writers": [
+      "Alton Delmore"
+     ],
+     "albums": [
+      "T 1449"
+     ],
+     "cds": [
+      "BCD 15561-5/22",
+      "8-37379",
+      "4-99028"
+     ]
+    },
+    {
+     "number": "139",
+     "masters": [
+      "33775"
+     ],
+     "title": "Put Me On The Train To Carolina",
+     "albums": [
+      "T 1449"
+     ],
+     "cds": [
+      "BCD 15561-5/23",
+      "8-37379",
+      "4-99028",
+      "BCD 16442"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 16, 1960",
+   "details": "session 9428-1",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jimmy Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "140",
+     "masters": [
+      "33776"
+     ],
+     "title": "Freight Train Blues",
+     "albums": [
+      "T 1449",
+      "CD 30256"
+     ],
+     "cds": [
+      "BCD 15561-5/24",
+      "8-37379",
+      "4-99028"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "CD 30256 is probably a misprint for CR 30256, the number given for no. 109."
+      }
+     ]
+    },
+    {
+     "number": "141",
+     "masters": [
+      "33777"
+     ],
+     "title": "Weary Lonesome Blues",
+     "writers": [
+      "Alton Delmore",
+      "Rabon Delmore"
+     ],
+     "albums": [
+      "T 1449"
+     ],
+     "cds": [
+      "BCD 15561-5/25",
+      "8-37379",
+      "4-99028"
+     ]
+    },
+    {
+     "number": "142",
+     "masters": [
+      "33778"
+     ],
+     "title": "Gonna Lay Down My Old Guitar",
+     "writers": [
+      "Alton Delmore",
+      "Rabon Delmore"
+     ],
+     "albums": [
+      "T 1449",
+      "SDLP 044"
+     ],
+     "cds": [
+      "BCD 15561-5/26",
+      "8-37379",
+      "4-99028"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 16, 1960",
+   "details": "session 9428-2",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jimmy Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "William Ackerman",
+     "role": "musician"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    },
+    {
+     "name": "Jordanaires",
+     "role": "vocal group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "143",
+     "masters": [
+      "33779-18"
+     ],
+     "title": "It's Christmas Time",
+     "writers": [
+      "Ira Louvin",
+      "Charlie Louvin"
+     ],
+     "singles": [
+      "Ca 4473"
+     ],
+     "albums": [
+      "STBB 348",
+      "ACM 5"
+     ],
+     "cds": [
+      "BCD 15561-5/27"
+     ]
+    },
+    {
+     "number": "144",
+     "masters": [
+      "33780-9"
+     ],
+     "title": "Santa's Big Parade",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 4473"
+     ],
+     "albums": [
+      "STBB 348",
+      "ACM 5"
+     ],
+     "cds": [
+      "BCD 15561-5/28"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Santa Claus Parade on the single."
+      }
+     ]
+    },
+    {
+     "number": "145",
+     "masters": [
+      "33781"
+     ],
+     "title": "Love Is A Lonely Street",
+     "writers": [
+      "Ella Barrett",
+      "Faye Cunningham"
+     ],
+     "singles": [
+      "Ca 4430"
+     ],
+     "albums": [
+      "T 1547"
+     ],
+     "cds": [
+      "BCD 15561-6/1"
+     ]
+    },
+    {
+     "number": "146",
+     "masters": [
+      "33782"
+     ],
+     "title": "If You Love Me Stay Away",
+     "singles": [
+      "Ca 4395"
+     ],
+     "albums": [
+      "T 1547"
+     ],
+     "cds": [
+      "BCD 15561-6/2"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The Jordanaires are on no. 143 only. The other sessions of May 1960 are marked mono in the list, this one stereo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "October 31, 1960",
+   "details": "session 9752",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Jimmy Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Grandpa Jones",
+     "role": "banjo"
+    },
+    {
+     "name": "Hank Garland",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "William Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "vibraphone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "147",
+     "masters": [
+      "34781"
+     ],
+     "title": "I Ain't Gonna Work Tomorrow",
+     "singles": [
+      "Ca 4559"
+     ],
+     "albums": [
+      "ST 2091"
+     ],
+     "cds": [
+      "BCD 15561-6/3"
+     ]
+    },
+    {
+     "number": "148",
+     "masters": [
+      "34782"
+     ],
+     "title": "I Love You Best Of All",
+     "singles": [
+      "Ca 4506"
+     ],
+     "albums": [
+      "ST 1718",
+      "ST 2091",
+      "JS 6165"
+     ],
+     "cds": [
+      "BCD 15561-6/4",
+      "CDEMS 1492"
+     ]
+    },
+    {
+     "number": "149",
+     "masters": [
+      "34783-9"
+     ],
+     "title": "I Can't Keep You In Love With Me",
+     "singles": [
+      "Ca 4559"
+     ],
+     "albums": [
+      "ST 2091"
+     ],
+     "cds": [
+      "BCD 15561-6/5"
+     ]
+    },
+    {
+     "number": "150",
+     "masters": [
+      "34784"
+     ],
+     "title": "Scared Of The Blues",
+     "singles": [
+      "Ca 4506"
+     ],
+     "albums": [
+      "ST 2091"
+     ],
+     "cds": [
+      "BCD 15561-6/6"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "No. 147 only: Grandpa Jones, banjo. No. 148 only: Owen Bradley, vibraphone."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "February 6, 1961",
+   "details": "session 9925",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin/acoustic tenor guitar"
+    },
+    {
+     "name": "Jimmy Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "William Ackerman",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "151",
+     "masters": [
+      "35365"
+     ],
+     "title": "I Have Found The Way",
+     "albums": [
+      "ST 1834"
+     ],
+     "cds": [
+      "BCD 15561-6/7"
+     ]
+    },
+    {
+     "number": "152",
+     "masters": [
+      "35366"
+     ],
+     "title": "He Set Me Free",
+     "albums": [
+      "ST 1834"
+     ],
+     "cds": [
+      "BCD 15561-6/8"
+     ]
+    },
+    {
+     "number": "153",
+     "masters": [
+      "35367"
+     ],
+     "title": "Kneel At The Cross",
+     "writers": [
+      "Charles E. Moody"
+     ],
+     "albums": [
+      "ST 1834"
+     ],
+     "cds": [
+      "BCD 15561-6/9"
+     ]
+    },
+    {
+     "number": "154",
+     "masters": [
+      "35368"
+     ],
+     "title": "Leaning On The Everlasting Arms",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "ST 1834"
+     ],
+     "cds": [
+      "BCD 15561-6/10"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Ira Louvin plays mandolin on nos. 151 and 154, acoustic tenor guitar on nos. 152 and 153."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "February 9, 1961",
+   "details": "session 9926",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Jimmy Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "vibraphone"
+    },
+    {
+     "name": "Jordanaires",
+     "role": "vocal group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "155",
+     "masters": [
+      "35369"
+     ],
+     "title": "O Why Not Tonight",
+     "albums": [
+      "ST 1834"
+     ],
+     "cds": [
+      "BCD 15561-6/11"
+     ]
+    },
+    {
+     "number": "156",
+     "masters": [
+      "35370"
+     ],
+     "title": "You Can't Find The Lord Too Soon",
+     "albums": [
+      "ST 1834"
+     ],
+     "cds": [
+      "BCD 15561-6/12"
+     ]
+    },
+    {
+     "number": "157",
+     "masters": [
+      "35371"
+     ],
+     "title": "Keep Your Eyes On Jesus",
+     "singles": [
+      "Ca 4886"
+     ],
+     "albums": [
+      "ST 1834",
+      "ST 11193"
+     ],
+     "cds": [
+      "BCD 15561-6/13"
+     ]
+    },
+    {
+     "number": "158",
+     "masters": [
+      "35372"
+     ],
+     "title": "Almost Persuaded",
+     "albums": [
+      "ST 1834"
+     ],
+     "cds": [
+      "BCD 15561-6/14"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "No. 158 only: Owen Bradley, vibraphone."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "February 10, 1961",
+   "details": "session 9927",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Jimmy Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "159",
+     "masters": [
+      "35373"
+     ],
+     "title": "I Feel Better Now",
+     "albums": [
+      "ST 1834"
+     ],
+     "cds": [
+      "BCD 15561-6/15"
+     ]
+    },
+    {
+     "number": "160",
+     "masters": [
+      "35374"
+     ],
+     "title": "O Who Shall Be Able To Stand",
+     "albums": [
+      "ST 1834"
+     ],
+     "cds": [
+      "BCD 15561-6/16"
+     ]
+    },
+    {
+     "number": "161",
+     "masters": [
+      "35375"
+     ],
+     "title": "If Today Was The Day",
+     "albums": [
+      "ST 1834"
+     ],
+     "cds": [
+      "BCD 15561-6/17"
+     ]
+    },
+    {
+     "number": "162",
+     "masters": [
+      "35376-7"
+     ],
+     "title": "You'll Meet Him In The Clouds",
+     "albums": [
+      "ST 1834"
+     ],
+     "cds": [
+      "BCD 15561-6/18"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The CD case has ℗ 1963 for this version and ℗ 1992 for the other."
+      }
+     ]
+    },
+    {
+     "number": "162A",
+     "title": "You'll Meet Him In The Clouds",
+     "cds": [
+      "BCD 15561-6/19"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The second version on the CDs (disc 6, track 19, ℗ 1992). It is not in the list of sessions. The number 162A was added here, and that it was recorded at this session is an assumption."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 10, 1961",
+   "details": "session 10069",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Jimmy Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "163",
+     "masters": [
+      "35813"
+     ],
+     "title": "Away In A Manger",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "ST 1616"
+     ],
+     "cds": [
+      "BCD 15561-6/20"
+     ]
+    },
+    {
+     "number": "164",
+     "masters": [
+      "35814"
+     ],
+     "title": "The Friendly Beasts",
+     "albums": [
+      "ST 1616"
+     ],
+     "cds": [
+      "BCD 15561-6/21"
+     ]
+    },
+    {
+     "number": "165",
+     "masters": [
+      "35815"
+     ],
+     "title": "Hark The Herald Angels Sing",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "ST 1616"
+     ],
+     "cds": [
+      "BCD 15561-6/22"
+     ]
+    },
+    {
+     "number": "166",
+     "masters": [
+      "35816"
+     ],
+     "title": "Good Christian Men Rejoice",
+     "albums": [
+      "ST 1616"
+     ],
+     "cds": [
+      "BCD 15561-6/23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 11, 1961",
+   "details": "session 10070",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Jimmy Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "167",
+     "masters": [
+      "35817"
+     ],
+     "title": "While The Shepherds Watched Their Flocks",
+     "albums": [
+      "ST 1616"
+     ],
+     "cds": [
+      "BCD 15561-6/24"
+     ]
+    },
+    {
+     "number": "168",
+     "masters": [
+      "35818"
+     ],
+     "title": "The First Noel",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "ST 1616"
+     ],
+     "cds": [
+      "BCD 15561-6/25"
+     ]
+    },
+    {
+     "number": "169",
+     "masters": [
+      "35819"
+     ],
+     "title": "It Came Upon A Midnight Clear",
+     "writers": [
+      "Richard Storrs Willis",
+      "Edmund Sears"
+     ],
+     "albums": [
+      "ST 1616"
+     ],
+     "cds": [
+      "BCD 15561-6/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 12, 1961",
+   "details": "session 10071",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal"
+    },
+    {
+     "name": "Jimmy Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "170",
+     "masters": [
+      "35820"
+     ],
+     "title": "O Come All Ye Faithful",
+     "albums": [
+      "ST 1616"
+     ],
+     "cds": [
+      "BCD 15561-7/1"
+     ]
+    },
+    {
+     "number": "171",
+     "masters": [
+      "35821"
+     ],
+     "title": "O Little Town Of Bethlehem",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "ST 1616"
+     ],
+     "cds": [
+      "BCD 15561-7/2"
+     ]
+    },
+    {
+     "number": "172",
+     "masters": [
+      "35822"
+     ],
+     "title": "Silent Night",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "ST 1616"
+     ],
+     "cds": [
+      "BCD 15561-7/3"
+     ]
+    },
+    {
+     "number": "173",
+     "masters": [
+      "35823"
+     ],
+     "title": "Deck The Halls",
+     "albums": [
+      "ST 1616"
+     ],
+     "cds": [
+      "BCD 15561-7/4"
+     ]
+    },
+    {
+     "number": "174",
+     "masters": [
+      "35824"
+     ],
+     "title": "Joy To The World",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "ST 1616"
+     ],
+     "cds": [
+      "BCD 15561-7/5"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 13, 1961",
+   "details": "session 10072",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Odell Martin",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Unidentified",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "William Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "175",
+     "masters": [
+      "35825"
+     ],
+     "title": "It Hurts Me More (The Second Time Around)",
+     "singles": [
+      "Ca 4628"
+     ],
+     "albums": [
+      "JS 6165"
+     ],
+     "cds": [
+      "BCD 15561-7/6"
+     ]
+    },
+    {
+     "number": "176",
+     "masters": [
+      "35826"
+     ],
+     "title": "How's The World Treating You",
+     "singles": [
+      "Ca 4628"
+     ],
+     "albums": [
+      "ST 2091"
+     ],
+     "cds": [
+      "BCD 15561-7/7"
+     ]
+    },
+    {
+     "number": "177",
+     "masters": [
+      "35827"
+     ],
+     "title": "Every Time You Leave",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 5075"
+     ],
+     "albums": [
+      "ACM 5"
+     ],
+     "cds": [
+      "BCD 15561-7/8"
+     ]
+    },
+    {
+     "number": "178",
+     "masters": [
+      "35828"
+     ],
+     "title": "Time Goes So Slow",
+     "singles": [
+      "Ca 4757"
+     ],
+     "albums": [
+      "ACM 5"
+     ],
+     "cds": [
+      "BCD 15561-7/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "July 25, 1961",
+   "details": "session 10201",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Odell Martin or Smiley Wilson",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "William Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "179",
+     "masters": [
+      "36250"
+     ],
+     "title": "I Died For The Red White And Blue",
+     "writers": [
+      "Roy Acuff"
+     ],
+     "albums": [
+      "ST 1721"
+     ],
+     "cds": [
+      "BCD 15561-7/10"
+     ]
+    },
+    {
+     "number": "180",
+     "masters": [
+      "36251"
+     ],
+     "title": "From Mother's Arms To Korea",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "ST 1721",
+      "LP 2214"
+     ],
+     "cds": [
+      "BCD 15561-7/11"
+     ]
+    },
+    {
+     "number": "181",
+     "masters": [
+      "36252"
+     ],
+     "title": "Searching For A Soldier's Grave",
+     "writers": [
+      "Roy Acuff",
+      "Jim Anglin"
+     ],
+     "albums": [
+      "ST 1721",
+      "LP 2214"
+     ],
+     "cds": [
+      "BCD 15561-7/12"
+     ]
+    },
+    {
+     "number": "182",
+     "masters": [
+      "36253"
+     ],
+     "title": "At Mail Call Today",
+     "writers": [
+      "Gene Autry",
+      "Fred Rose"
+     ],
+     "albums": [
+      "ST 1721"
+     ],
+     "cds": [
+      "BCD 15561-7/13"
+     ]
+    },
+    {
+     "number": "183",
+     "masters": [
+      "36254"
+     ],
+     "title": "A Soldier's Last Letter",
+     "writers": [
+      "Redd Stewart",
+      "Ernest Tubb"
+     ],
+     "albums": [
+      "ST 1721"
+     ],
+     "cds": [
+      "BCD 15561-7/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "July 26, 1961",
+   "details": "session 10203",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Unidentified",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "184",
+     "masters": [
+      "36257"
+     ],
+     "title": "There's A Star Spangled Banner Waving Somewhere",
+     "writers": [
+      "Roberts",
+      "Darnell"
+     ],
+     "albums": [
+      "ST 1721",
+      "ECS 50055"
+     ],
+     "cds": [
+      "BCD 15561-7/15"
+     ]
+    },
+    {
+     "number": "185",
+     "masters": [
+      "36258"
+     ],
+     "title": "There's A Grave In The Wave Of The Ocean",
+     "writers": [
+      "Grandpa Jones"
+     ],
+     "albums": [
+      "ST 1721"
+     ],
+     "cds": [
+      "BCD 15561-7/16"
+     ]
+    },
+    {
+     "number": "186",
+     "masters": [
+      "36259"
+     ],
+     "title": "Mother I Thank You For The Bible You Gave",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "albums": [
+      "ST 1721",
+      "LP 2214"
+     ],
+     "cds": [
+      "BCD 15561-7/17"
+     ]
+    },
+    {
+     "number": "187",
+     "masters": [
+      "36260"
+     ],
+     "title": "The Great Atomic Power",
+     "writers": [
+      "Buddy Bain",
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 4686"
+     ],
+     "albums": [
+      "ST 1721",
+      "ECS 50055"
+     ],
+     "cds": [
+      "BCD 15561-7/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "July 27, 1961",
+   "details": "session 10206",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Odell Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "William Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "188",
+     "masters": [
+      "36263"
+     ],
+     "title": "A Seaman's Girl",
+     "writers": [
+      "Ella Barrett",
+      "Faye Cunningham"
+     ],
+     "albums": [
+      "ST 1721"
+     ],
+     "cds": [
+      "BCD 15561-7/19"
+     ]
+    },
+    {
+     "number": "189",
+     "masters": [
+      "36264"
+     ],
+     "title": "Robe Of White",
+     "albums": [
+      "ST 1721",
+      "ECS 50055"
+     ],
+     "cds": [
+      "BCD 15561-7/20"
+     ]
+    },
+    {
+     "number": "190",
+     "masters": [
+      "36265"
+     ],
+     "title": "The Weapon Of Prayer",
+     "writers": [
+      "Charlie Louvin",
+      "Ira Louvin"
+     ],
+     "singles": [
+      "Ca 4686"
+     ],
+     "albums": [
+      "ST 1721"
+     ],
+     "cds": [
+      "BCD 15561-7/21"
+     ]
+    },
+    {
+     "number": "191",
+     "masters": [
+      "36266"
+     ],
+     "title": "Broken Engagement",
+     "singles": [
+      "Ca 4757"
+     ],
+     "albums": [
+      "ST 2091"
+     ],
+     "cds": [
+      "BCD 15561-7/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "May 9, 1962",
+   "details": "session 10605",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Jimmy Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Bradley",
+     "role": "guitar/bass guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "William Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    },
+    {
+     "name": "Slater Sisters",
+     "role": "vocal group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "192",
+     "masters": [
+      "37619"
+     ],
+     "title": "The First Time In Life",
+     "singles": [
+      "Ca 4822"
+     ],
+     "albums": [
+      "ACM 5"
+     ],
+     "cds": [
+      "BCD 15561-7/23"
+     ]
+    },
+    {
+     "number": "193",
+     "masters": [
+      "37620"
+     ],
+     "title": "There Is No Easy Way",
+     "singles": [
+      "Ca 5075"
+     ],
+     "albums": [
+      "ACM 5"
+     ],
+     "cds": [
+      "BCD 15561-7/24"
+     ]
+    },
+    {
+     "number": "194",
+     "masters": [
+      "37621"
+     ],
+     "title": "Love Turned To Hate",
+     "singles": [
+      "Ca 4941"
+     ],
+     "albums": [
+      "ST 2091"
+     ],
+     "cds": [
+      "BCD 15561-7/25"
+     ]
+    },
+    {
+     "number": "195",
+     "masters": [
+      "37622"
+     ],
+     "title": "Must You Throw Dirt In My Face",
+     "writers": [
+      "Bill Anderson"
+     ],
+     "singles": [
+      "Ca 4822"
+     ],
+     "albums": [
+      "ST 1912",
+      "ST 2091",
+      "JS 6165",
+      "SDLP 044"
+     ],
+     "cds": [
+      "BCD 15561-7/26",
+      "7-97541",
+      "CDEMS 1492"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "June 21, 1962",
+   "details": "session 10694",
+   "place": "Sun Custom Recording Studio, 319 7th Avenue North, Nashville, Tennessee",
+   "producer": "Paul Wyatt",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Cowboy Copas",
+     "role": "guitar"
+    },
+    {
+     "name": "Jimmy Capps",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Harold Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Shot Jackson",
+     "role": "dobro"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "Unidentified",
+     "role": "drums"
+    },
+    {
+     "name": "Howdy Forrester",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jimmy Riddle",
+     "role": "harmonica"
+    },
+    {
+     "name": "Unidentified",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "196",
+     "masters": [
+      "37633"
+     ],
+     "title": "The Great Speckled Bird",
+     "writers": [
+      "Rev. Guy Smith"
+     ],
+     "albums": [
+      "ST 2827"
+     ],
+     "cds": [
+      "BCD 15561-8/1"
+     ]
+    },
+    {
+     "number": "197",
+     "masters": [
+      "37634"
+     ],
+     "title": "Wabash Cannon Ball",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "albums": [
+      "ST 2827"
+     ],
+     "cds": [
+      "BCD 15561-8/2"
+     ]
+    },
+    {
+     "number": "198",
+     "masters": [
+      "37637"
+     ],
+     "title": "Lonely Mound Of Clay",
+     "writers": [
+      "Roy Acuff"
+     ],
+     "albums": [
+      "ST 2827"
+     ],
+     "cds": [
+      "BCD 15561-8/3"
+     ]
+    },
+    {
+     "number": "199",
+     "masters": [
+      "37638"
+     ],
+     "title": "Wreck On The Highway",
+     "writers": [
+      "Dorsey Dixon"
+     ],
+     "albums": [
+      "ST 2827"
+     ],
+     "cds": [
+      "BCD 15561-8/4"
+     ]
+    },
+    {
+     "number": "200",
+     "masters": [
+      "37639"
+     ],
+     "title": "Wait For The Light To Shine",
+     "writers": [
+      "Fred Rose"
+     ],
+     "albums": [
+      "ST 2827"
+     ],
+     "cds": [
+      "BCD 15561-8/5"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "June 22, 1962",
+   "details": "session 10695",
+   "place": "Sun Custom Recording Studio, 319 7th Avenue North, Nashville, Tennessee",
+   "producer": "Paul Wyatt",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Cowboy Copas",
+     "role": "guitar"
+    },
+    {
+     "name": "Unidentified",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Harold Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Shot Jackson",
+     "role": "dobro"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "Unidentified",
+     "role": "drums"
+    },
+    {
+     "name": "Howdy Forrester",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jimmy Riddle",
+     "role": "harmonica"
+    },
+    {
+     "name": "Unidentified",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "201",
+     "masters": [
+      "37631",
+      "60738"
+     ],
+     "title": "Low And Lonely",
+     "writers": [
+      "Fred Rose"
+     ],
+     "albums": [
+      "ST 2827",
+      "DT 5038"
+     ],
+     "cds": [
+      "BCD 15561-8/6"
+     ]
+    },
+    {
+     "number": "202",
+     "masters": [
+      "37632",
+      "60737"
+     ],
+     "title": "We Live In Two Different Worlds",
+     "writers": [
+      "Fred Rose"
+     ],
+     "albums": [
+      "ST 2827",
+      "DT 5038"
+     ],
+     "cds": [
+      "BCD 15561-8/7"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Two Different Worlds on DT 5038."
+      }
+     ]
+    },
+    {
+     "number": "203",
+     "masters": [
+      "37635"
+     ],
+     "title": "The Precious Jewel",
+     "writers": [
+      "Roy Acuff"
+     ],
+     "albums": [
+      "ST 2827"
+     ],
+     "cds": [
+      "BCD 15561-8/8"
+     ]
+    },
+    {
+     "number": "204",
+     "masters": [
+      "37636"
+     ],
+     "title": "The Great Judgement Morning",
+     "writers": [
+      "R. E. Winsett"
+     ],
+     "albums": [
+      "ST 2827"
+     ],
+     "cds": [
+      "BCD 15561-8/9"
+     ]
+    },
+    {
+     "number": "205",
+     "masters": [
+      "37640"
+     ],
+     "title": "Branded Wherever I Go",
+     "writers": [
+      "Roy Acuff"
+     ],
+     "albums": [
+      "ST 2827"
+     ],
+     "cds": [
+      "BCD 15561-8/10"
+     ]
+    },
+    {
+     "number": "206",
+     "masters": [
+      "37871"
+     ],
+     "title": "Not A Word From Home",
+     "albums": [
+      "ST 2827"
+     ],
+     "cds": [
+      "BCD 15561-8/11"
+     ]
+    },
+    {
+     "number": "207",
+     "masters": [
+      "37872"
+     ],
+     "title": "Stuck Up Blues",
+     "albums": [
+      "ST 2827"
+     ],
+     "cds": [
+      "BCD 15561-8/12",
+      "CDEMS 1492"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "November 1, 1962",
+   "details": "session 10811",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Shot Jackson",
+     "role": "dobro"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "William Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Unidentified",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "208",
+     "masters": [
+      "38319"
+     ],
+     "title": "Don't Let Them Take The Bible Out Of Our School Rooms",
+     "singles": [
+      "Ca 4886"
+     ],
+     "albums": [
+      "ACM 5"
+     ],
+     "cds": [
+      "BCD 15561-8/13"
+     ]
+    },
+    {
+     "number": "209",
+     "masters": [
+      "38320"
+     ],
+     "title": "I'm Glad That I'm Not Him",
+     "singles": [
+      "Ca 4999"
+     ],
+     "albums": [
+      "ST 2091"
+     ],
+     "cds": [
+      "BCD 15561-8/14"
+     ]
+    },
+    {
+     "number": "210",
+     "masters": [
+      "38321"
+     ],
+     "title": "A Message To Your Heart",
+     "singles": [
+      "Ca 4999"
+     ],
+     "albums": [
+      "ST 2091"
+     ],
+     "cds": [
+      "BCD 15561-8/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "September 11, 1963",
+   "details": "session 11212",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Odell Martin or Harold Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Shot Jackson",
+     "role": "dobro"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "William Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    },
+    {
+     "name": "Jordanaires",
+     "role": "vocal group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "211",
+     "masters": [
+      "39743"
+     ],
+     "title": "Thank God For My Christian Home",
+     "albums": [
+      "ST 2331"
+     ],
+     "cds": [
+      "BCD 15561-8/16",
+      "CDEMS 1492"
+     ]
+    },
+    {
+     "number": "212",
+     "masters": [
+      "39744"
+     ],
+     "title": "I'll Never Die",
+     "albums": [
+      "ST 2331"
+     ],
+     "cds": [
+      "BCD 15561-8/17"
+     ]
+    },
+    {
+     "number": "213",
+     "masters": [
+      "39745"
+     ],
+     "title": "The Price On The Bottle",
+     "albums": [
+      "ST 2331"
+     ],
+     "cds": [
+      "BCD 15561-8/18"
+     ]
+    },
+    {
+     "number": "214",
+     "masters": [
+      "39746"
+     ],
+     "title": "I've Known A Lady",
+     "albums": [
+      "ST 2331",
+      "ST 11196"
+     ],
+     "cds": [
+      "BCD 15561-8/19"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "ST 11196 is probably a misprint for ST 11193, which has this title in Praguefrank’s list of albums."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "September 11, 1963",
+   "details": "session 11213",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Odell Martin or Harold Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Shot Jackson",
+     "role": "dobro"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "William Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    },
+    {
+     "name": "Jordanaires",
+     "role": "vocal group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "215",
+     "masters": [
+      "39747"
+     ],
+     "title": "He Included Me",
+     "albums": [
+      "ST 2331"
+     ],
+     "cds": [
+      "BCD 15561-8/20"
+     ]
+    },
+    {
+     "number": "216",
+     "masters": [
+      "39748"
+     ],
+     "title": "Keep Watching The Sky",
+     "albums": [
+      "ST 2331"
+     ],
+     "cds": [
+      "BCD 15561-8/21"
+     ]
+    },
+    {
+     "number": "217",
+     "masters": [
+      "39749"
+     ],
+     "title": "Now Lord, What Can I Do For You",
+     "albums": [
+      "ST 2331"
+     ],
+     "cds": [
+      "BCD 15561-8/22"
+     ]
+    },
+    {
+     "number": "218",
+     "masters": [
+      "39750"
+     ],
+     "title": "Way Upon A Mountain",
+     "albums": [
+      "ST 2331"
+     ],
+     "cds": [
+      "BCD 15561-8/23"
+     ]
+    },
+    {
+     "number": "219",
+     "masters": [
+      "39751"
+     ],
+     "title": "Gonna Shake Hands With Mother Over There",
+     "albums": [
+      "ST 2331"
+     ],
+     "cds": [
+      "BCD 15561-8/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Louvin Brothers: recordings of 1947–1963",
+   "date": "September 12, 1963",
+   "details": "session 11214",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Charlie Louvin",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ira Louvin",
+     "role": "vocal/mandolin"
+    },
+    {
+     "name": "Shot Jackson",
+     "role": "dobro"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "220",
+     "masters": [
+      "39752"
+     ],
+     "title": "He Was Waiting At The Altar",
+     "albums": [
+      "ST 2331"
+     ],
+     "cds": [
+      "BCD 15561-8/25"
+     ]
+    },
+    {
+     "number": "221",
+     "masters": [
+      "39753"
+     ],
+     "title": "Oh Lord, My God",
+     "albums": [
+      "ST 2331"
+     ],
+     "cds": [
+      "BCD 15561-8/26"
+     ]
+    },
+    {
+     "number": "222",
+     "masters": [
+      "39754"
+     ],
+     "title": "What Would You Give In Exchange For My Soul",
+     "albums": [
+      "ST 2331"
+     ],
+     "cds": [
+      "BCD 15561-8/27"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "BCD 15561": "Close Harmony",
+  "BCD 15624": "That'll Flat Git It, Vol. 3",
+  "CDEMS 1492": "Capitol Country Classics",
+  "4-99028": "Country Love Ballads (reissue)",
+  "8-37378": "Satan Is Real (reissue)",
+  "8-37379": "A Tribute To The Delmore Brothers (reissue)",
+  "8-37380": "Tragic Songs Of Life (reissue)",
+  "E 3426": "The Louvin Brothers",
+  "T 769": "Tragic Songs Of Life",
+  "T 825": "Nearer My God To Thee",
+  "T 910": "Ira And Charlie",
+  "T 1061": "The Family Who Prays",
+  "T 1106": "Country Love Ballads",
+  "T 1113": "Church In The Wildwood (various artists)",
+  "T 1179": "The Country's Best (various artists)",
+  "T 1277": "Satan Is Real",
+  "T 1385": "My Baby's Gone",
+  "T 1449": "A Tribute To The Delmore Brothers",
+  "T 1547": "Encore",
+  "ST 1616": "Christmas With The Louvin Brothers",
+  "T 1654": "Best Of The Best (various artists)",
+  "ST 1718": "The Great Ones (various artists)",
+  "ST 1721": "The Weapon Of Prayer",
+  "ST 1834": "Keep Your Eyes On Jesus",
+  "ST 1912": "Country Hits By Country Stars (various artists)",
+  "ST 2091": "The Louvin Brothers Sing And Play Their Current Hits",
+  "ST 2331": "Thank God For My Christian Home",
+  "ST 2827": "The Louvin Brothers Sing The Great Roy Acuff Songs",
+  "ST 11193": "The Great Gospel Singing Of The Louvin Brothers",
+  "STBB 348": "An All-Star Country Christmas (various artists)",
+  "STBB 402": "Country Special (various artists)",
+  "DT 5038": "Two Different Worlds",
+  "DT 5122": "Country Heart And Soul",
+  "JS 6036": "Ira And Charles",
+  "JS 6165": "I Don't Believe You Met My Baby",
+  "MS 598": "The Louvin Brothers (Ira And Charles)",
+  "ECS 50055": "Call Of The Country Series: The Louvin Brothers",
+  "SS 12": "Tragic Songs Of Life (reissue)",
+  "LP 2214": "The Louvin Brothers",
+  "ACM 5": "Early Rare Recordings",
+  "REB 852": "The Best Of The Early Louvin Brothers",
+  "CMF 009": "Radio Favorites 1951–57",
+  "SDLP 044": "The Louvin Brothers",
+  "CCLP 0105": "The Louvin Brothers Live At New River Ranch"
+ },
+ "parts": [
+  {
+   "heading": "Louvin Brothers: recordings of 1947–1963",
+   "short": "1947–1963"
+  }
+ ]
+}

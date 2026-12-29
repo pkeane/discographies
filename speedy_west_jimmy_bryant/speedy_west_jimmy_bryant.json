@@ -1,0 +1,2820 @@
+{
+ "title": "Speedy West & Jimmy Bryant",
+ "page": "https://pkeane.github.io/discographies/speedy_west_jimmy_bryant/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Speedy West, 2nd version",
+   "number": "Praguefrank web list",
+   "period": "1950–1962",
+   "compilers": [
+    "Michel Ruppli",
+    "Praguefrank",
+    "Thieu Van De Vorst",
+    "Mario Manciotti"
+   ]
+  },
+  {
+   "title": "Jimmy Bryant, 2nd version",
+   "number": "Praguefrank web list",
+   "period": "1950–1956",
+   "compilers": [
+    "Michel Ruppli",
+    "Praguefrank",
+    "Mario Manciotti",
+    "Steve Hathaway"
+   ]
+  }
+ ],
+ "labels": {
+  "F": "Capitol single",
+  "EAP": "Capitol EP",
+  "H": "Capitol LP",
+  "T": "Capitol LP",
+  "ST": "Capitol LP",
+  "SEE": "See For Miles LP (UK)",
+  "SC": "Sundazed CD",
+  "RE": "Razor & Tie CD",
+  "JASMCD": "Jasmine CD (UK)",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "January 10, 1950",
+   "details": "Cliffie Stone and His Orchestra; session no. 1592; 16:00–19:00",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Eddie Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Al Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Harold Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "masters": [
+      "5385-4"
+     ],
+     "title": "Steel Strike",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F966"
+     ],
+     "albums": [
+      "T/ST 1341"
+     ],
+     "cds": [
+      "BCD 15956: 1/5",
+      "JASMCD 3537: 2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "September 25, 1950",
+   "details": "session no. 1919; 15:00–18:00",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Eddie Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Cliffie Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Muddy Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "accordion"
+    },
+    {
+     "name": "Paul Sells",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "002",
+     "masters": [
+      "6630-6"
+     ],
+     "title": "Bryant's Boogie",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F1275"
+     ],
+     "albums": [
+      "SEE 267"
+     ],
+     "cds": [
+      "BCD 15956: 1/6",
+      "BCD 17335: 4",
+      "SC 11134: 1/1"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The sessions also have T 1314 here. The LP list and MusicBrainz have “Bryant’s Bounce” (no. 022) on that LP and not this title; Both Sides Now Publications has “Bryant’s Boogie”."
+      },
+      {
+       "from": "editor",
+       "text": "The other side of F1275, “Leetle Juan Pedro”, is by Tennessee Ernie Ford and Eddie Kirk, from the same date: no. 29 on the page of Tennessee Ernie Ford."
+      }
+     ]
+    },
+    {
+     "number": "003",
+     "masters": [
+      "6631-10"
+     ],
+     "title": "Red Headed Polka",
+     "writers": [
+      "Doye O’Dell",
+      "Hal Blair",
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F1406"
+     ],
+     "cds": [
+      "BCD 15956: 1/7",
+      "SC 11134: 1/2",
+      "JASMCD 3537: 4"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "F1408 in the Speedy West list, F1406 in the Jimmy Bryant list and at 45worlds. “Red Head Polka” in the Jimmy Bryant list and at 45worlds. The other side, “Amen, Brother Ben”, is by Cliffie Stone and His Hometown Jamboree Gang."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "January 18, 1951",
+   "details": "session no. 2029",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Eddie Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Cliffie Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Muddy Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "004",
+     "masters": [
+      "7016"
+     ],
+     "title": "Railroadin'",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "unissued/lost"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Recorded again at the next session, with the same master number."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "February 8, 1951",
+   "details": "session no. 2052; 20:30–24:00",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Eddie Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Cliffie Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Muddy Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "organ/piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "005",
+     "masters": [
+      "7016-4"
+     ],
+     "title": "Railroadin'",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F1464"
+     ],
+     "albums": [
+      "T/ST 1341"
+     ],
+     "cds": [
+      "BCD 15956: 1/8",
+      "SC 11134: 1/3",
+      "RE 2192: 11",
+      "JASMCD 3537: 5"
+     ]
+    },
+    {
+     "number": "006",
+     "masters": [
+      "7120-7"
+     ],
+     "title": "Stainless Steel",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F1464"
+     ],
+     "albums": [
+      "T/ST 1341"
+     ],
+     "cds": [
+      "BCD 15956: 1/9",
+      "SC 11134: 1/4",
+      "JASMCD 3537: 6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "June 18, 1951",
+   "details": "session no. 2195; 14:30–17:30",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Eddie Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Cliffie Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Muddy Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano/organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "007",
+     "masters": [
+      "7664-20"
+     ],
+     "title": "Hub Cap Roll",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F1805"
+     ],
+     "albums": [
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 1/10",
+      "JASMCD 3537: 7"
+     ]
+    },
+    {
+     "number": "008",
+     "masters": [
+      "7665-9"
+     ],
+     "title": "T-Bone Rag",
+     "writers": [
+      "Billy Strange",
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F1765"
+     ],
+     "albums": [
+      "SEE 267"
+     ],
+     "cds": [
+      "BCD 15956: 1/11",
+      "SC 11134: 1/5",
+      "RE 2192: 8"
+     ]
+    },
+    {
+     "number": "009",
+     "masters": [
+      "7666-6"
+     ],
+     "title": "Truck Driver's Ride",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F1805"
+     ],
+     "albums": [
+      "T/ST 1341"
+     ],
+     "cds": [
+      "BCD 15956: 1/12",
+      "BCD 17335: 17",
+      "SC 11134: 1/6",
+      "RE 2192: 7",
+      "JASMCD 3537: 8"
+     ]
+    },
+    {
+     "number": "010",
+     "masters": [
+      "7667-6"
+     ],
+     "title": "Liberty Bell Polka",
+     "writers": [
+      "Billy Strange",
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F1765"
+     ],
+     "albums": [
+      "SEE 267"
+     ],
+     "cds": [
+      "BCD 15956: 1/13",
+      "SC 11134: 1/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "January 28, 1952",
+   "details": "session no. 2508; 14:15–17:45",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Cliffie Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "011",
+     "masters": [
+      "9657-11"
+     ],
+     "title": "Crackerjack",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F1991"
+     ],
+     "albums": [
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 1/14"
+     ]
+    },
+    {
+     "number": "012",
+     "masters": [
+      "9658-10"
+     ],
+     "title": "Bryant's Shuffle",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F2057"
+     ],
+     "cds": [
+      "BCD 15956: 1/15",
+      "BCD 17335: 11",
+      "SC 11134: 1/8",
+      "JASMCD 3537: 9"
+     ]
+    },
+    {
+     "number": "013",
+     "masters": [
+      "9659-10"
+     ],
+     "title": "Roadside Rag",
+     "writers": [
+      "Andy Schroeder",
+      "Bill Boyd"
+     ],
+     "singles": [
+      "F1991"
+     ],
+     "albums": [
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 1/16",
+      "JASMCD 3537: 10"
+     ]
+    },
+    {
+     "number": "014",
+     "masters": [
+      "9660-15"
+     ],
+     "title": "Yodeling Guitar",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F2057"
+     ],
+     "albums": [
+      "T 1314"
+     ],
+     "cds": [
+      "BCD 15956: 1/17",
+      "BCD 17335: 24",
+      "SC 11134: 1/9",
+      "RE 2192: 4",
+      "JASMCD 3537: 11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "May 6, 1952",
+   "details": "session no. 2621; 19:30–23:00",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Cliffie Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "015",
+     "masters": [
+      "10049-10"
+     ],
+     "title": "Georgia Steel Guitar",
+     "writers": [
+      "Clyde “Boots” Harris"
+     ],
+     "singles": [
+      "F2160"
+     ],
+     "albums": [
+      "T 520"
+     ],
+     "cds": [
+      "BCD 15956: 1/18",
+      "SC 11134: 1/10",
+      "JASMCD 3537: 1"
+     ]
+    },
+    {
+     "number": "016",
+     "masters": [
+      "10050-10"
+     ],
+     "title": "Pickin' The Chicken",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F2310"
+     ],
+     "albums": [
+      "SEE 267"
+     ],
+     "cds": [
+      "BCD 15956: 1/19",
+      "SC 11134: 1/11"
+     ]
+    },
+    {
+     "number": "017",
+     "masters": [
+      "10069-15"
+     ],
+     "title": "Midnight Ramble",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F2160"
+     ],
+     "albums": [
+      "T 520"
+     ],
+     "cds": [
+      "BCD 15956: 1/20",
+      "RE 2067: 12",
+      "JASMCD 3537: 12"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "10069-16 in the Jimmy Bryant list."
+      }
+     ]
+    },
+    {
+     "number": "018",
+     "masters": [
+      "10070-3"
+     ],
+     "title": "Comin' On",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F2310"
+     ],
+     "albums": [
+      "SEE 267"
+     ],
+     "cds": [
+      "BCD 15956: 1/21",
+      "SC 11134: 1/12",
+      "RE 2067: 10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "November 25, 1952",
+   "details": "session no. 2830; 14:00–17:00",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Cliffie Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "019",
+     "masters": [
+      "10851-5"
+     ],
+     "title": "Lover",
+     "writers": [
+      "Lorenz Hart",
+      "Richard Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15956: 1/22",
+      "BCD 17335: 5",
+      "SC 11134: 1/13",
+      "RE 2192: 2"
+     ]
+    },
+    {
+     "number": "020",
+     "masters": [
+      "10852-2"
+     ],
+     "title": "Skiddle-Dee-Boo",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F2519"
+     ],
+     "albums": [
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 1/23",
+      "RE 2192: 9"
+     ]
+    },
+    {
+     "number": "021",
+     "masters": [
+      "10853-12"
+     ],
+     "title": "Serenade To A Frog",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F2444"
+     ],
+     "albums": [
+      "T 520"
+     ],
+     "cds": [
+      "BCD 15956: 1/24",
+      "SC 11134: 1/14",
+      "JASMCD 3537: 13"
+     ]
+    },
+    {
+     "number": "022",
+     "masters": [
+      "10854-2"
+     ],
+     "title": "Bryant's Bounce",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F2444"
+     ],
+     "albums": [
+      "T 520",
+      "T 1314"
+     ],
+     "cds": [
+      "BCD 15956: 1/25",
+      "SC 11134: 1/15",
+      "RE 2067: 11",
+      "JASMCD 3537: 3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "May 27, 1953",
+   "details": "session no. 3054; 19:00–22:00",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Cliffie Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "023",
+     "masters": [
+      "11560-15"
+     ],
+     "title": "Opus I",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15956: 1/26",
+      "RE 2192: 6"
+     ]
+    },
+    {
+     "number": "024",
+     "masters": [
+      "11561-5"
+     ],
+     "title": "Whistle Stop",
+     "writers": [
+      "Billy Strange",
+      "Jimmy Bryant"
+     ],
+     "albums": [
+      "T 1314",
+      "SEE 267"
+     ],
+     "cds": [
+      "BCD 15956: 1/27",
+      "SC 11134: 1/16",
+      "RE 2192: 16"
+     ]
+    },
+    {
+     "number": "025",
+     "masters": [
+      "11562-9"
+     ],
+     "title": "Speedin' West",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F2519"
+     ],
+     "albums": [
+      "T/ST 1341"
+     ],
+     "cds": [
+      "BCD 15956: 1/28",
+      "BCD 17335: 30",
+      "RE 2067: 9",
+      "JASMCD 3537: 15"
+     ]
+    },
+    {
+     "number": "026",
+     "masters": [
+      "11563-8"
+     ],
+     "title": "Hometown Polka",
+     "writers": [
+      "Billy Strange",
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F2762"
+     ],
+     "albums": [
+      "T 1314"
+     ],
+     "cds": [
+      "BCD 15956: 1/29",
+      "SC 11134: 1/17",
+      "JASMCD 3537: 14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "September 4, 1953",
+   "details": "session no. 3125; 15:00–18:00",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Cliffie Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "027",
+     "masters": [
+      "11765-10"
+     ],
+     "title": "This Ain't The Blues",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F2675"
+     ],
+     "albums": [
+      "T/ST 1341"
+     ],
+     "cds": [
+      "BCD 15956: 1/30",
+      "BCD 17335: 10",
+      "RE 2192: 14",
+      "JASMCD 3537: 17"
+     ]
+    },
+    {
+     "number": "028",
+     "masters": [
+      "11766-11"
+     ],
+     "title": "Jammin' With Jimmy",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F2762"
+     ],
+     "albums": [
+      "T 1314",
+      "SEE 267"
+     ],
+     "cds": [
+      "BCD 15956: 2/1",
+      "BCD 17335: 21",
+      "SC 11134: 1/18",
+      "RE 2192: 12"
+     ]
+    },
+    {
+     "number": "029",
+     "masters": [
+      "11767-9"
+     ],
+     "title": "Two Of A Kind",
+     "writers": [
+      "Jimmy Bryant",
+      "Speedy West"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15956: 2/2",
+      "SC 11134: 1/19",
+      "RE 2192: 3"
+     ]
+    },
+    {
+     "number": "030",
+     "masters": [
+      "11768-10"
+     ],
+     "title": "Sunset",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F2675"
+     ],
+     "albums": [
+      "T/ST 1341"
+     ],
+     "cds": [
+      "BCD 15956: 2/3",
+      "JASMCD 3537: 16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "September 9, 1953",
+   "details": "session no. 3151; 14:30–18:00",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Cliffie Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    },
+    {
+     "name": "Charles Tise",
+     "role": "saxophone"
+    },
+    {
+     "name": "George E. Burns",
+     "role": "trombone"
+    },
+    {
+     "name": "Ray Merrill",
+     "role": "vocal"
+    },
+    {
+     "name": "Bucky Tibbs",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "031",
+     "masters": [
+      "11860-4"
+     ],
+     "title": "Steel Guitar Rag",
+     "writers": [
+      "Merle Travis",
+      "Cliffie Stone",
+      "Leon McAuliffe"
+     ],
+     "singles": [
+      "F2620"
+     ],
+     "albums": [
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 2/4",
+      "BCD 17335: 13"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The other side of F2620, “The One Rose (That’s Left In My Heart)”, is by Cliffie Stone and His Hometown Hepcats (45worlds)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "December 28, 1953",
+   "details": "session no. 3275; 20:00–23:00",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Cliffie Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "032",
+     "masters": [
+      "12190"
+     ],
+     "title": "Swingin' On A Strings",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "EAP2-520"
+     ],
+     "albums": [
+      "H 520",
+      "T 520"
+     ],
+     "cds": [
+      "BCD 15956: 2/5",
+      "BCD 17335: 28",
+      "RE 2192: 19",
+      "JASMCD 3537: 19"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“Swingin’ On The Strings” in the LP list and on the CD."
+      }
+     ]
+    },
+    {
+     "number": "033",
+     "masters": [
+      "12191"
+     ],
+     "title": "Old Joe Clark",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP1-520"
+     ],
+     "albums": [
+      "H 520",
+      "T 520",
+      "SEE 267"
+     ],
+     "cds": [
+      "BCD 15956: 2/6",
+      "SC 11134: 1/20",
+      "RE 2067: 4",
+      "JASMCD 3537: 18"
+     ]
+    },
+    {
+     "number": "034",
+     "masters": [
+      "12192"
+     ],
+     "title": "This Is Southland",
+     "writers": [
+      "Bob Wills",
+      "Les Anderson",
+      "Rudi Fischer"
+     ],
+     "singles": [
+      "EAP2-520"
+     ],
+     "albums": [
+      "H 520",
+      "T 520"
+     ],
+     "cds": [
+      "BCD 15956: 2/7",
+      "JASMCD 3537: 20"
+     ]
+    },
+    {
+     "number": "035",
+     "masters": [
+      "12193-10"
+     ],
+     "title": "Arkansas Traveler",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-520"
+     ],
+     "albums": [
+      "H 520",
+      "T 520",
+      "SEE 267"
+     ],
+     "cds": [
+      "BCD 15956: 2/8",
+      "SC 11134: 1/21",
+      "RE 2067: 6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "January 6, 1954",
+   "details": "session no. 3288; 20:00–23:00",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Allen Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "036",
+     "masters": [
+      "12225-8"
+     ],
+     "title": "Blue Bonnet Rag",
+     "writers": [
+      "Bob Wills",
+      "Leon McAuliffe"
+     ],
+     "singles": [
+      "EAP1-520"
+     ],
+     "albums": [
+      "H 520",
+      "T 520"
+     ],
+     "cds": [
+      "BCD 15956: 2/9",
+      "RE 2067: 2"
+     ]
+    },
+    {
+     "number": "037",
+     "masters": [
+      "12226-8"
+     ],
+     "title": "Hop, Skip And Jump",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "EAP1-520"
+     ],
+     "albums": [
+      "H 520",
+      "T 520"
+     ],
+     "cds": [
+      "BCD 15956: 2/10",
+      "BCD 17335: 23"
+     ]
+    },
+    {
+     "number": "038",
+     "masters": [
+      "12227-12"
+     ],
+     "title": "Country Capers",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "EAP2-520"
+     ],
+     "albums": [
+      "H 520",
+      "T 520",
+      "SEE 267"
+     ],
+     "cds": [
+      "BCD 15956: 2/11",
+      "SC 11134: 1/22"
+     ]
+    },
+    {
+     "number": "039",
+     "masters": [
+      "12228-6"
+     ],
+     "title": "Low Man On A Totem Pole",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "EAP1-520"
+     ],
+     "albums": [
+      "H 520",
+      "T 520",
+      "SEE 267"
+     ],
+     "cds": [
+      "BCD 15956: 2/12",
+      "SC 11134: 1/23",
+      "RE 2067: 8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "May 11, 1954",
+   "details": "session no. 3424; 09:00–12:00",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bily Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "George E. Burns",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "040",
+     "masters": [
+      "12634-9"
+     ],
+     "title": "Sleep Walker's Lullaby",
+     "writers": [
+      "Harold Hensley",
+      "Lou Duhig"
+     ],
+     "singles": [
+      "F3150"
+     ],
+     "albums": [
+      "SEE 267"
+     ],
+     "cds": [
+      "BCD 15956: 2/13",
+      "SC 11134: 1/25",
+      "RE 2067: 5"
+     ]
+    },
+    {
+     "number": "041",
+     "masters": [
+      "12635-14"
+     ],
+     "title": "Our Paradise",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F2892"
+     ],
+     "albums": [
+      "T/ST 1341"
+     ],
+     "cds": [
+      "BCD 15956: 2/14",
+      "JASMCD 3537: 21"
+     ]
+    },
+    {
+     "number": "042",
+     "masters": [
+      "12636-7"
+     ],
+     "title": "Cotton Pickin'",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F3150"
+     ],
+     "albums": [
+      "SEE 267"
+     ],
+     "cds": [
+      "BCD 15956: 2/15",
+      "BCD 17335: 12",
+      "SC 11134: 1/24",
+      "RE 2067: 3"
+     ]
+    },
+    {
+     "number": "043",
+     "masters": [
+      "12637-5"
+     ],
+     "title": "Bustin' Thru",
+     "writers": [
+      "Don Davis",
+      "Speedy West"
+     ],
+     "singles": [
+      "F2892"
+     ],
+     "albums": [
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 2/16",
+      "RE 2067: 15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "September 2, 1954",
+   "details": "session no. 3524; 09:15–12:45",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Allen Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Pee Wee Adams",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "044",
+     "masters": [
+      "12999-12"
+     ],
+     "title": "Flippin' The Lid",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F3026"
+     ],
+     "albums": [
+      "T/ST 1341"
+     ],
+     "cds": [
+      "BCD 15956: 2/17",
+      "BCD 17335: 1",
+      "SC 11134: 2/2",
+      "RE 2067: 16"
+     ]
+    },
+    {
+     "number": "045",
+     "masters": [
+      "13000-8"
+     ],
+     "title": "Deep Water",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F2964",
+      "EAP1-1314"
+     ],
+     "albums": [
+      "T 1314",
+      "SEE 267"
+     ],
+     "cds": [
+      "BCD 15956: 2/18",
+      "SC 11134: 2/3",
+      "RE 2192: 13"
+     ]
+    },
+    {
+     "number": "046",
+     "masters": [
+      "13001-11"
+     ],
+     "title": "Stratosphere Boogie",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F2964",
+      "EAP1-1314"
+     ],
+     "albums": [
+      "T 1314",
+      "SEE 267"
+     ],
+     "cds": [
+      "BCD 15956: 2/19",
+      "BCD 17335: 2",
+      "SC 11134: 2/1",
+      "RE 2067: 1",
+      "JASMCD 3537: 22"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "F2694 in the sessions of both lists. Their singles lists have this title on F2964 with no. 045."
+      }
+     ]
+    },
+    {
+     "number": "047",
+     "masters": [
+      "13002-12"
+     ],
+     "title": "West Of Samoa",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F3026"
+     ],
+     "albums": [
+      "T/ST 1341"
+     ],
+     "cds": [
+      "BCD 15956: 2/20",
+      "RE 2192: 5",
+      "JASMCD 3537: 23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "June 14, 1955",
+   "details": "session no. 3725; 19:30–22:30",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Jimmie Widener",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "George Bruns",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "048",
+     "masters": [
+      "13640-20"
+     ],
+     "title": "Shuffleboard Rag",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F3348"
+     ],
+     "albums": [
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 2/21",
+      "SC 11134: 2/4",
+      "RE 2067: 14"
+     ]
+    },
+    {
+     "number": "049",
+     "masters": [
+      "13641-6"
+     ],
+     "title": "Steelin' Moonlight",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F3208"
+     ],
+     "albums": [
+      "T/ST 1341"
+     ],
+     "cds": [
+      "BCD 15956: 2/22"
+     ]
+    },
+    {
+     "number": "050",
+     "masters": [
+      "13642-11"
+     ],
+     "title": "Caffeine Patrol",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F3208"
+     ],
+     "albums": [
+      "T/ST 1341"
+     ],
+     "cds": [
+      "BCD 15956: 2/23",
+      "SC 11134: 2/5",
+      "RE 2192: 20"
+     ]
+    },
+    {
+     "number": "051",
+     "masters": [
+      "13643-15"
+     ],
+     "title": "Yankee Clover",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F3348"
+     ],
+     "albums": [
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 2/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "August 5, 1955",
+   "details": "session no. 3857; 13:30–17:30",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Cliffie Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "052",
+     "masters": [
+      "14086"
+     ],
+     "title": "Pickin' Peppers",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F3454",
+      "EAP1-1314"
+     ],
+     "albums": [
+      "T 1314"
+     ],
+     "cds": [
+      "BCD 15956: 2/25",
+      "BCD 17335: 33",
+      "SC 11134: 2/6",
+      "RE 2067: 13"
+     ]
+    },
+    {
+     "number": "053",
+     "masters": [
+      "14087-13"
+     ],
+     "title": "Chatterbox",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F3276"
+     ],
+     "albums": [
+      "SEE 267"
+     ],
+     "cds": [
+      "BCD 15956: 2/26",
+      "SC 11134: 2/7"
+     ]
+    },
+    {
+     "number": "054",
+     "masters": [
+      "14088"
+     ],
+     "title": "Frettin' Fingers",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F3276",
+      "EAP1-1314"
+     ],
+     "albums": [
+      "T 1314"
+     ],
+     "cds": [
+      "BCD 15956: 2/27",
+      "SC 11134: 2/8",
+      "RE 2192: 1"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Overdub session on October 5, 1955, according to the Jimmy Bryant list."
+      }
+     ]
+    },
+    {
+     "number": "055",
+     "masters": [
+      "14089"
+     ],
+     "title": "Pushin' The Blues",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F3454"
+     ],
+     "albums": [
+      "T 1314"
+     ],
+     "cds": [
+      "BCD 15956: 2/28",
+      "BCD 17335: 29",
+      "SC 11134: 2/9",
+      "RE 2192: 18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "August 1, 1956",
+   "details": "session no. 4486; 19:30–23:00",
+   "place": "Capitol Recording Studio, 1710 North Vine St., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Jimmie Widener",
+     "role": "guitar"
+    },
+    {
+     "name": "George Edward Burns",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    },
+    {
+     "name": "Rudolph Hermann",
+     "role": "saxophone"
+    },
+    {
+     "name": "Jules Jacobs",
+     "role": "saxophone"
+    },
+    {
+     "name": "Edward Rosa",
+     "role": "saxophone"
+    },
+    {
+     "name": "Charles Tise",
+     "role": "saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "056",
+     "masters": [
+      "15570-11"
+     ],
+     "title": "Sand Canyon Swing",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F3537"
+     ],
+     "albums": [
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 2/29",
+      "BCD 17335: 22"
+     ]
+    },
+    {
+     "number": "057",
+     "masters": [
+      "15740-8"
+     ],
+     "title": "Water Baby Blues",
+     "writers": [
+      "Merl Lindsay"
+     ],
+     "singles": [
+      "F3537"
+     ],
+     "albums": [
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 2/30",
+      "BCD 17335: 14"
+     ]
+    },
+    {
+     "number": "058",
+     "masters": [
+      "15741-5"
+     ],
+     "title": "Shawnee Trot",
+     "writers": [
+      "Speedy West"
+     ],
+     "singles": [
+      "F3669"
+     ],
+     "albums": [
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 2/31"
+     ]
+    },
+    {
+     "number": "059",
+     "masters": [
+      "15742-2"
+     ],
+     "title": "On The Alamo",
+     "writers": [
+      "Gus Kahn",
+      "Isham Jones",
+      "Joe Lyons"
+     ],
+     "singles": [
+      "F3669"
+     ],
+     "albums": [
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 3/1"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West and Jimmy Bryant, 1950–1956",
+   "date": "October 9, 1956",
+   "details": "session no. 4610; 19:00–22:30",
+   "place": "Capitol Recording Studio, 1710 North Vine St., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Jimmie Widener",
+     "role": "guitar"
+    },
+    {
+     "name": "Deuce Spriggens",
+     "role": "bass"
+    },
+    {
+     "name": "Pee Wee Adams",
+     "role": "drums"
+    },
+    {
+     "name": "Merrill E. Moore",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "060",
+     "masters": [
+      "16069"
+     ],
+     "title": "Rolling Sky",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F3635"
+     ],
+     "albums": [
+      "T 1314"
+     ],
+     "cds": [
+      "BCD 15956: 3/2",
+      "SC 11134: 2/10",
+      "RE 2192: 15"
+     ]
+    },
+    {
+     "number": "061",
+     "masters": [
+      "16070"
+     ],
+     "title": "The Night Rider",
+     "writers": [
+      "Jimmy Bryant"
+     ],
+     "singles": [
+      "F3635"
+     ],
+     "albums": [
+      "T 1314"
+     ],
+     "cds": [
+      "BCD 15956: 3/3",
+      "BCD 17335: 8",
+      "SC 11134: 2/11",
+      "RE 2067: 7"
+     ]
+    },
+    {
+     "number": "062",
+     "masters": [
+      "16071-6"
+     ],
+     "title": "Hillcrest (Opus 3)",
+     "writers": [
+      "Jimmy Bryant",
+      "Stuff Smith"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15956: 3/4",
+      "BCD 17335: 32",
+      "SC 11134: 2/12",
+      "RE 2192: 17"
+     ]
+    },
+    {
+     "number": "063",
+     "masters": [
+      "16072-3"
+     ],
+     "title": "China Boy",
+     "writers": [
+      "Phil Boutelje",
+      "Richard A. Winfree"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15956: 3/6",
+      "SC 11134: 2/13",
+      "RE 2192: 10"
+     ]
+    },
+    {
+     "number": "063A",
+     "masters": [
+      "16072-1"
+     ],
+     "title": "China Boy",
+     "writers": [
+      "Phil Boutelje",
+      "Richard A. Winfree"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15956: 3/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has take 1 as part of no. 063. MusicBrainz shows that BCD 15956, disc 3, track 6 is the recording on the Sundazed CD; track 5 was taken to be take 1."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West: West Of Hawaii, 1957",
+   "date": "September 30, 1957",
+   "details": "Speedy West; session no. 6287; 13:30–16:30",
+   "place": "Capitol Recording Studio, 1750 North Vine St., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Elmer Schmidt",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "064",
+     "masters": [
+      "17600"
+     ],
+     "title": "Song Of The Islands [1]",
+     "writers": [
+      "Charles E. King"
+     ],
+     "albums": [
+      "T 956"
+     ],
+     "cds": [
+      "BCD 15956: 3/8"
+     ]
+    },
+    {
+     "number": "065",
+     "masters": [
+      "17601"
+     ],
+     "title": "Hawaiian War Chant",
+     "writers": [
+      "Johnny Noble",
+      "Prince Leleiohoku",
+      "Ralph Freed"
+     ],
+     "albums": [
+      "T 956"
+     ],
+     "cds": [
+      "BCD 15956: 3/7",
+      "BCD 17335: 7"
+     ]
+    },
+    {
+     "number": "066",
+     "masters": [
+      "17608"
+     ],
+     "title": "My Tane",
+     "writers": [
+      "August Goupil",
+      "Johnny Noble",
+      "Richard Gump"
+     ],
+     "albums": [
+      "T 956"
+     ],
+     "cds": [
+      "BCD 15956: 3/10"
+     ]
+    },
+    {
+     "number": "067",
+     "masters": [
+      "17609-11"
+     ],
+     "title": "On The Beach At Waikiki",
+     "writers": [
+      "G. H. Stover",
+      "Henry Kailimai"
+     ],
+     "singles": [
+      "EAP1-956"
+     ],
+     "albums": [
+      "T 956"
+     ],
+     "cds": [
+      "BCD 15956: 3/9",
+      "BCD 17335: 16"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Overdub on [1], October 11, 1957",
+     "personnel": [
+      {
+       "name": "Sam Koki and Seven Seas Serenaders",
+       "role": "group"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West: West Of Hawaii, 1957",
+   "date": "October 4, 1957",
+   "details": "Speedy West; session no. 6327; 13:30–17:00",
+   "place": "Capitol Recording Studio, 1750 North Vine St., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Elmer Schmidt",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "068",
+     "masters": [
+      "17655"
+     ],
+     "title": "Drifting And Dreaming (Sweet Paradise)",
+     "writers": [
+      "Egbert Van Alstyne",
+      "Erwin Schmidt",
+      "Haven Gillespie",
+      "Loyal B. Curtis"
+     ],
+     "albums": [
+      "T 956"
+     ],
+     "cds": [
+      "BCD 15956: 3/11"
+     ]
+    },
+    {
+     "number": "069",
+     "masters": [
+      "17656"
+     ],
+     "title": "My Little Grass Shack In Kealakekua, Hawaii",
+     "writers": [
+      "Bill Cogswell",
+      "Johnny Noble",
+      "Tommy Harrison"
+     ],
+     "albums": [
+      "T 956"
+     ],
+     "cds": [
+      "BCD 15956: 3/12"
+     ]
+    },
+    {
+     "number": "070",
+     "masters": [
+      "17657"
+     ],
+     "title": "Sweet Hawaiian Chimes",
+     "writers": [
+      "Dick Sanford",
+      "George B. McConnell",
+      "Lani McIntire"
+     ],
+     "albums": [
+      "T 956"
+     ],
+     "cds": [
+      "BCD 15956: 3/13"
+     ]
+    },
+    {
+     "number": "071",
+     "masters": [
+      "17658"
+     ],
+     "title": "Blue Hawaii",
+     "writers": [
+      "Leo Robin",
+      "Ralph Rainger"
+     ],
+     "albums": [
+      "T 956"
+     ],
+     "cds": [
+      "BCD 15956: 3/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West: West Of Hawaii, 1957",
+   "date": "October 7, 1957",
+   "details": "Speedy West; session no. 6331; 14:00–17:00",
+   "place": "Capitol Recording Studio, 1750 North Vine St., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "072",
+     "masters": [
+      "17692"
+     ],
+     "title": "The Moon Of Manakoora [1]",
+     "writers": [
+      "Alfred Newman",
+      "Frank Loesser"
+     ],
+     "singles": [
+      "EAP1-956"
+     ],
+     "albums": [
+      "T 956"
+     ],
+     "cds": [
+      "BCD 15956: 3/16"
+     ]
+    },
+    {
+     "number": "073",
+     "masters": [
+      "17693-12"
+     ],
+     "title": "Yaaka Hula Hickey Dula [1]",
+     "writers": [
+      "E. Ray Goetz",
+      "Joe Young",
+      "Pete Wendling"
+     ],
+     "singles": [
+      "EAP1-956"
+     ],
+     "albums": [
+      "T 956"
+     ],
+     "cds": [
+      "BCD 15956: 3/15"
+     ]
+    },
+    {
+     "number": "074",
+     "masters": [
+      "17694"
+     ],
+     "title": "Luna [1]",
+     "writers": [
+      "Ken Nelson",
+      "Lyle Smith"
+     ],
+     "albums": [
+      "T 956"
+     ],
+     "cds": [
+      "BCD 15956: 3/18"
+     ]
+    },
+    {
+     "number": "075",
+     "masters": [
+      "17695"
+     ],
+     "title": "Ka-Lu-A",
+     "writers": [
+      "Anne Caldwell",
+      "Jerome Kern"
+     ],
+     "singles": [
+      "EAP1-956"
+     ],
+     "albums": [
+      "T 956"
+     ],
+     "cds": [
+      "BCD 15956: 3/17"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Overdub on [1], October 11, 1957",
+     "personnel": [
+      {
+       "name": "Sam Koki and Seven Seas Serenaders",
+       "role": "group"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West: Guitar Spectacular, 1962",
+   "date": "April 3, 1962",
+   "details": "Speedy West; session no. 10566; 13:00–16:30",
+   "place": "Capitol Recording Studio, 1750 North Vine St., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy Lanham",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Red Wooten",
+     "role": "bass"
+    },
+    {
+     "name": "Earl Palmer",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "088",
+     "masters": [
+      "37462"
+     ],
+     "title": "Reflections From The Moon",
+     "writers": [
+      "Speedy West"
+     ],
+     "albums": [
+      "T/ST 1835",
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 3/19"
+     ]
+    },
+    {
+     "number": "089",
+     "masters": [
+      "37463"
+     ],
+     "title": "Lazy Summer Evening",
+     "writers": [
+      "Speedy West"
+     ],
+     "albums": [
+      "T/ST 1835",
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 3/21"
+     ]
+    },
+    {
+     "number": "090",
+     "masters": [
+      "37464"
+     ],
+     "title": "Spece Man In Orbit",
+     "writers": [
+      "Speedy West"
+     ],
+     "albums": [
+      "T/ST 1835",
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 3/20",
+      "BCD 17335: 27"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“Space Man In Orbit” in the LP list and on the CD."
+      }
+     ]
+    },
+    {
+     "number": "091",
+     "masters": [
+      "37465"
+     ],
+     "title": "Double Or Nothing",
+     "writers": [
+      "Speedy West"
+     ],
+     "albums": [
+      "T/ST 1835",
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 3/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West: Guitar Spectacular, 1962",
+   "date": "April 4, 1962",
+   "details": "Speedy West; session no. 10568; 13:00–16:30",
+   "place": "Capitol Recording Studio, 1750 North Vine St., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy Lanham",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Red Wooten",
+     "role": "bass"
+    },
+    {
+     "name": "Earl Palmer",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "092",
+     "masters": [
+      "37432"
+     ],
+     "title": "Afternoon On A Swan",
+     "writers": [
+      "Speedy West"
+     ],
+     "albums": [
+      "T/ST 1835",
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 3/23"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“Afternoon Of A Swan” in the LP list and on the CD."
+      }
+     ]
+    },
+    {
+     "number": "093",
+     "masters": [
+      "37433"
+     ],
+     "title": "Rippling Waters",
+     "writers": [
+      "Speedy West"
+     ],
+     "albums": [
+      "T/ST 1835",
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 3/25"
+     ]
+    },
+    {
+     "number": "094",
+     "masters": [
+      "37436"
+     ],
+     "title": "Wild And Wooly West",
+     "writers": [
+      "Speedy West"
+     ],
+     "albums": [
+      "T/ST 1835",
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 3/24",
+      "BCD 17335: 6"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“Wild And Woolly West” in the LP list and on the CD."
+      }
+     ]
+    },
+    {
+     "number": "095",
+     "masters": [
+      "37437"
+     ],
+     "title": "Totem Pole Dance",
+     "writers": [
+      "Speedy West"
+     ],
+     "albums": [
+      "T/ST 1835",
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 3/26",
+      "BCD 17335: 15"
+     ]
+    },
+    {
+     "number": "096",
+     "masters": [
+      "37481"
+     ],
+     "title": "Slow And Easy",
+     "writers": [
+      "Speedy West"
+     ],
+     "albums": [
+      "T/ST 1835",
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 3/27"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Speedy West: Guitar Spectacular, 1962",
+   "date": "April 5, 1962",
+   "details": "Speedy West; session no. 10574; 13:00–16:30",
+   "place": "Capitol Recording Studio, 1750 North Vine St., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy Lanham",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Red Wooten",
+     "role": "bass"
+    },
+    {
+     "name": "Earl Palmer",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "097",
+     "masters": [
+      "37478"
+     ],
+     "title": "Speedy's Special",
+     "writers": [
+      "Speedy West"
+     ],
+     "albums": [
+      "T/ST 1835",
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 3/28",
+      "BCD 17335: 26"
+     ]
+    },
+    {
+     "number": "098",
+     "masters": [
+      "37479"
+     ],
+     "title": "Sunset At Waikiki",
+     "writers": [
+      "Speedy West"
+     ],
+     "albums": [
+      "T/ST 1835",
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 3/29"
+     ]
+    },
+    {
+     "number": "099",
+     "masters": [
+      "37480"
+     ],
+     "title": "Tulsa Twist",
+     "writers": [
+      "Speedy West"
+     ],
+     "albums": [
+      "T/ST 1835",
+      "SEE 249"
+     ],
+     "cds": [
+      "BCD 15956: 3/30"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "H 520": "2 Guitars Country Style (10-inch LP)",
+  "T 520": "2 Guitars Country Style",
+  "T 956": "West Of Hawaii",
+  "T 1314": "Country Cabin Jazz",
+  "T/ST 1341": "Steel Guitar",
+  "T/ST 1835": "Guitar Spectacular",
+  "SEE 249": "Steel Guitar From Outer Space",
+  "SEE 267": "Guitar Take-Off",
+  "BCD 15956": "Flamin’ Guitars",
+  "BCD 17335": "Bustin’ Thru – Flippin’ The Lid",
+  "SC 11134": "Frettin’ Fingers: The Lightning Guitar Of Jimmy Bryant",
+  "RE 2067": "Stratosphere Boogie: The Flaming Guitars Of Speedy West & Jimmy Bryant",
+  "RE 2192": "Swingin’ On The Strings: The Speedy West & Jimmy Bryant Collection, Volume 2",
+  "JASMCD 3537": "Travellin’ From Georgia To West Of Samoa"
+ },
+ "parts": [
+  {
+   "heading": "Speedy West and Jimmy Bryant, 1950–1956",
+   "short": "1950–1956"
+  },
+  {
+   "heading": "Speedy West: West Of Hawaii, 1957",
+   "short": "West Of Hawaii"
+  },
+  {
+   "heading": "Speedy West: Guitar Spectacular, 1962",
+   "short": "Guitar Spectacular"
+  }
+ ]
+}

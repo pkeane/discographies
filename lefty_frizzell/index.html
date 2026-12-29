@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Lefty Frizzell</h1>
 <p>Discography, 1950–1974: Columbia and ABC, with the 1983 overdubs, demos and transcriptions. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters.</p>
+<p><a href="lefty_frizzell.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -95,6 +96,7 @@ T|number|masters (;)|title|writers|singles (;)|LPs (;)|CDs (;)
 N|note printed in the book
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|The Columbia & ABC Recordings, 1950–1974|1950
@@ -658,6 +660,19 @@ A|BFX 15100|Lefty Frizzell: His Life, His Music
 A|CK 45067|American Originals
 A|R2 71005|The Best Of Lefty Frizzell
 A|BCD 15550|Life's Like Poetry
+L|Co|Columbia
+L|B, H|Columbia EP
+L|ABC|ABC
+L|CL, C, KC, FC|Columbia LP
+L|HL, HS|Harmony LP
+L|H 30346|Harmony LP
+L|ROU SS|Rounder LP
+L|ABCD, ABCX, AC|ABC LP
+L|MCA|MCA LP
+L|BFX|Bear Family LP
+L|BCD|Bear Family CD
+L|CK|Columbia CD
+L|GP|Columbia LP
 </script>
 
 <script>
@@ -701,6 +716,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

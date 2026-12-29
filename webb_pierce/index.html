@@ -77,6 +77,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Webb Pierce</h1>
 <p>Discography, 1949–1973: 4 Star, Pacemaker, Decca and MCA, with the duets with Red Sovine, the Wilburn Brothers, Kitty Wells and Mel Tillis. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters. The session data is from a web list (see Notes).</p>
+<p><a href="webb_pierce.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -96,6 +97,7 @@ N|note taken from the list
 E|note added by the editor
 A|LP or CD number|album title                (end of file)
 Several values in one field: separated by "; ". Writers: separated by " - ".
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|4 Star and Pacemaker, 1949–1951|4 Star and Pacemaker, 1949–1951
@@ -1028,6 +1030,20 @@ A|DL 75210|Merry-Go-Round World
 A|DL 75280|Webb Pierce Road Show
 A|DL 75393|I'm Gonna Be A Swinger
 A|DL 75168|Love Ain't Never Gonna Be No Better
+L|De|Decca
+L|ED|Decca EP
+L|MCA|MCA
+L|SESAC AD|SESAC EP
+L|DL, DXS|Decca LP
+L|VL|Vocalion LP
+L|SDLP|Design LP
+L|JS|Hilltop or Pickwick LP
+L|CR|Charly LP (UK)
+L|KK|Krazy Kat LP (UK)
+L|BCD|Bear Family CD
+L|AMB|And More Bears CD
+L|KKCD|Krazy Kat CD
+L|ADDCD|Acrobat CD
 </script>
 
 <script>
@@ -1062,6 +1078,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), by:f[7], s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

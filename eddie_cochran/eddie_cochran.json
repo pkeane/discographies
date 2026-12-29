@@ -1,0 +1,5665 @@
+{
+ "title": "Eddie Cochran",
+ "page": "https://pkeane.github.io/discographies/eddie_cochran/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Somethin’ Else! The Ultimate Collection",
+   "number": "BCD 15989",
+   "period": "1953–1960",
+   "compilers": [
+    "Antoon van Olderen"
+   ],
+   "other_credits": [
+    "with: Stuart Colman; Russ Wapensky; Richard Weize"
+   ]
+  }
+ ],
+ "labels": {
+  "F 55": "Liberty single",
+  "F 3461": "Capitol single",
+  "F 3515": "Capitol single",
+  "F 4051": "Capitol single",
+  "RSR": "RockStar",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Mid 1953",
+   "place": "Chuck Foreman's house, Bellflower, Los Angeles, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Chuck Foreman",
+     "role": "steel guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "title": "Gambler's Guitar",
+     "writers": [
+      "Eddie Cochran",
+      "Chuck Foreman"
+     ],
+     "albums": [
+      "RSR CD 011"
+     ],
+     "cds": [
+      "BCD 15989-1/1"
+     ]
+    },
+    {
+     "number": "2",
+     "title": "Candy Kisses",
+     "writers": [
+      "George Morgan"
+     ],
+     "albums": [
+      "RSR CD 011"
+     ],
+     "cds": [
+      "BCD 15989-1/2"
+     ]
+    },
+    {
+     "number": "3",
+     "title": "Hearts Of Stone",
+     "writers": [
+      "R. Jackson",
+      "E. Ray"
+     ],
+     "albums": [
+      "RSR CD 011"
+     ],
+     "cds": [
+      "BCD 15989-1/3"
+     ]
+    },
+    {
+     "number": "4",
+     "title": "Steelin' The Blues",
+     "writers": [
+      "Jerry Byrd"
+     ],
+     "albums": [
+      "RSR CD 011"
+     ],
+     "cds": [
+      "BCD 15989-1/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Mid 1955",
+   "details": "recorded by Chuck Foreman",
+   "place": "Local hall, Bell Gardens, Los Angeles, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Bob Denton",
+     "role": "guitar"
+    },
+    {
+     "name": "Art York",
+     "role": "guitar"
+    },
+    {
+     "name": "Carl West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "5",
+     "title": "She Done Give Her Heart To Me",
+     "writers": [
+      "S. James"
+     ],
+     "albums": [
+      "RSR CD 011"
+     ],
+     "cds": [
+      "BCD 15989-1/5"
+     ]
+    },
+    {
+     "number": "6",
+     "title": "Live Fast, Love Hard, Die Young",
+     "writers": [
+      "Jerry Allison"
+     ],
+     "albums": [
+      "RSR CD 011"
+     ],
+     "cds": [
+      "BCD 15989-1/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "May 1955",
+   "place": "Western Recorders, 6000 Sunset Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/lead guitar"
+    },
+    {
+     "name": "Hank Cochran",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "Unidentified",
+     "role": "steel guitar*"
+    },
+    {
+     "name": "Unidentified, poss. Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "Harold Hensley",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "7",
+     "masters": [
+      "1003 AA"
+     ],
+     "title": "Mr. Fiddle",
+     "writers": [
+      "R. Hall",
+      "C. Matthews"
+     ],
+     "singles": [
+      "Ekko 1003"
+     ],
+     "cds": [
+      "BCD 15989-1/8"
+     ]
+    },
+    {
+     "number": "8",
+     "masters": [
+      "1004 A"
+     ],
+     "title": "Two Blue Singin' Stars*",
+     "writers": [
+      "C. Mathhews"
+     ],
+     "singles": [
+      "Ekko 1003"
+     ],
+     "cds": [
+      "BCD 15989-1/9"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The writer is printed “Mathhews”. No. 7 has “C. Matthews”."
+      }
+     ]
+    },
+    {
+     "number": "9",
+     "masters": [
+      "1006 A"
+     ],
+     "title": "Guilty Conscience*",
+     "writers": [
+      "Eddie Cochran",
+      "Hank Cochran"
+     ],
+     "singles": [
+      "Ekko 1005"
+     ],
+     "cds": [
+      "BCD 15989-1/10"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "1005 A"
+     ],
+     "title": "Your Tomorrows Never Come*",
+     "writers": [
+      "L. Hayes",
+      "S. Harper"
+     ],
+     "singles": [
+      "Ekko 1005"
+     ],
+     "cds": [
+      "BCD 15989-1/11"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The above 2 singles were issued as by The Cochran Brothers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Late 1955",
+   "details": "recorded by Chuck Foreman",
+   "place": "Pat Cochran's house, Bell Gardens, Los Angeles, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/lead guitar"
+    },
+    {
+     "name": "Hank Cochran",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "11",
+     "title": "Rockin' & Flyin' (version 1)",
+     "writers": [
+      "Eddie Cochran",
+      "Hank Cochran"
+     ],
+     "albums": [
+      "RSR CD 011"
+     ],
+     "cds": [
+      "BCD 15989-1/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Early 1956",
+   "place": "poss. Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/lead guitar"
+    },
+    {
+     "name": "Hank Cochran",
+     "role": "vocal*/rhythm guitar"
+    },
+    {
+     "name": "Jerry Capehart",
+     "role": "vocal**"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "standup bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "12",
+     "masters": [
+      "take 2"
+     ],
+     "title": "Latch On (version 1)*",
+     "writers": [
+      "Ray Stanley",
+      "Dale Fitzsimmons"
+     ],
+     "albums": [
+      "ECSP 20"
+     ],
+     "cds": [
+      "BCD 15989-1/12"
+     ]
+    },
+    {
+     "number": "13",
+     "masters": [
+      "take 2"
+     ],
+     "title": "My Love To Remember (version 1)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR LP 1006"
+     ],
+     "cds": [
+      "BCD 15989-1/13"
+     ]
+    },
+    {
+     "number": "14",
+     "masters": [
+      "take 1"
+     ],
+     "title": "Heart Of A Fool**",
+     "writers": [
+      "Eddie Cochran",
+      "Hank Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "RSR EP 2010"
+     ],
+     "cds": [
+      "BCD 15989-1/14"
+     ]
+    },
+    {
+     "number": "15",
+     "title": "Latch On (version 2)*",
+     "writers": [
+      "Ray Stanley",
+      "Dale Fitzsimmons"
+     ],
+     "albums": [
+      "UAS 29163"
+     ],
+     "cds": [
+      "BCD 15989-1/15"
+     ]
+    },
+    {
+     "number": "16",
+     "title": "Yesterday's Heartbreak",
+     "writers": [
+      "Eddie Cochran",
+      "Hank Cochran"
+     ],
+     "albums": [
+      "UAS 29163"
+     ],
+     "cds": [
+      "BCD 15989-1/16"
+     ]
+    },
+    {
+     "number": "17",
+     "title": "Pink-Peg Slacks (version 1)",
+     "writers": [
+      "Eddie Cochran",
+      "Hank Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "ECSP 20"
+     ],
+     "cds": [
+      "BCD 15989-1/17"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The above are demos from an American Music tape dated April 4, 1956."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Early 1956",
+   "place": "unknown location",
+   "personnel": [
+    {
+     "name": "Hank Cochran",
+     "role": "vocal"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "lead guitar"
+    },
+    {
+     "name": "poss. Conrad 'Guybo' Smith",
+     "role": "standup bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "18",
+     "title": "I'm Ready",
+     "writers": [
+      "Eddie Cochran",
+      "Hank Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "UAS 29163"
+     ],
+     "cds": [
+      "BCD 15989-1/22"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The above is an American Music demo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "April or May 1956",
+   "place": "Western Recorders, 6000 Sunset Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/lead guitar"
+    },
+    {
+     "name": "Hank Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums*"
+    },
+    {
+     "name": "Les Taylor",
+     "role": "electric piano*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "19",
+     "masters": [
+      "3001-A"
+     ],
+     "title": "Tired & Sleepy*",
+     "writers": [
+      "Eddie Cochran",
+      "Hank Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "Ekko 3001"
+     ],
+     "cds": [
+      "BCD 15989-1/18"
+     ]
+    },
+    {
+     "number": "20",
+     "masters": [
+      "3001-AA"
+     ],
+     "title": "Fool's Paradise*",
+     "writers": [
+      "Eddie Cochran",
+      "Hank Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "Ekko 3001"
+     ],
+     "cds": [
+      "BCD 15989-1/19"
+     ]
+    },
+    {
+     "number": "21",
+     "title": "Slow Down",
+     "writers": [
+      "Eddie Cochran",
+      "Hank Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR LP 1006"
+     ],
+     "cds": [
+      "BCD 15989-1/20"
+     ]
+    },
+    {
+     "number": "22",
+     "title": "Open The Door",
+     "writers": [
+      "Eddie Cochran",
+      "Hank Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR LP 1006"
+     ],
+     "cds": [
+      "BCD 15989-1/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "May or June 1956",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "Jerry Capehart",
+     "role": "box slapping"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "23",
+     "title": "Blue Suede Shoes",
+     "writers": [
+      "Carl Perkins"
+     ],
+     "albums": [
+      "LN 10204"
+     ],
+     "cds": [
+      "BCD 15989-1/24"
+     ]
+    },
+    {
+     "number": "23A",
+     "title": "Blue Suede Shoes*",
+     "writers": [
+      "Carl Perkins"
+     ],
+     "albums": [
+      "LRP 3220"
+     ],
+     "cds": [
+      "BCD 15989-4/17"
+     ]
+    },
+    {
+     "number": "24",
+     "title": "Long Tall Sally",
+     "writers": [
+      "E. Johnson",
+      "R. Blackwell",
+      "R. Penniman"
+     ],
+     "albums": [
+      "ECSP 20"
+     ],
+     "cds": [
+      "BCD 15989-1/25"
+     ]
+    },
+    {
+     "number": "24A",
+     "title": "Long Tall Sally*",
+     "writers": [
+      "E. Johnson",
+      "R. Blackwell",
+      "R. Penniman"
+     ],
+     "albums": [
+      "LRP 3220"
+     ],
+     "cds": [
+      "BCD 15989-4/18"
+     ]
+    },
+    {
+     "number": "25",
+     "title": "That's My Desire",
+     "writers": [
+      "H. Kresa",
+      "C. Loveday"
+     ],
+     "albums": [
+      "LBY 1109"
+     ],
+     "cds": [
+      "BCD 15989-1/26"
+     ]
+    },
+    {
+     "number": "25A",
+     "title": "That's My Desire*",
+     "writers": [
+      "H. Kresa",
+      "C. Loveday"
+     ],
+     "albums": [
+      "LBY 1319"
+     ],
+     "cds": [
+      "BCD 15989-4/19"
+     ]
+    },
+    {
+     "number": "26",
+     "masters": [
+      "LIB 10108 B"
+     ],
+     "title": "I Almost Lost My Mind",
+     "writers": [
+      "Ivory Joe Hunter"
+     ],
+     "singles": [
+      "L 22592"
+     ],
+     "cds": [
+      "BCD 15989-1/27"
+     ]
+    },
+    {
+     "number": "26A",
+     "masters": [
+      "LIB 10108 B"
+     ],
+     "title": "I Almost Lost My Mind*",
+     "writers": [
+      "Ivory Joe Hunter"
+     ],
+     "singles": [
+      "LIB 10108"
+     ],
+     "cds": [
+      "BCD 15989-4/20"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub Session: poss. July 20, 1962; Liberty Custom Recorders, 1560 LaBrea, Hollywood, California; Producer: Snuff Garrett",
+     "personnel": [
+      {
+       "name": "Tommy Allsup",
+       "role": "leader"
+      },
+      {
+       "name": "Ernie Freeman",
+       "role": "piano"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Poss. mid 1956",
+   "place": "poss. Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "27",
+     "masters": [
+      "take 1"
+     ],
+     "title": "Dark Lonely Street (version 1)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR LP 1009"
+     ],
+     "cds": [
+      "BCD 15989-8/5"
+     ]
+    },
+    {
+     "number": "27A",
+     "masters": [
+      "take 2"
+     ],
+     "title": "Dark Lonely Street (version 1)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR CD 010"
+     ],
+     "cds": [
+      "BCD 15989-8/6"
+     ]
+    },
+    {
+     "number": "27B",
+     "masters": [
+      "take 3"
+     ],
+     "title": "Dark Lonely Street (version 1)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR LP 1019"
+     ],
+     "cds": [
+      "BCD 15989-8/7"
+     ]
+    },
+    {
+     "number": "27C",
+     "masters": [
+      "take 4/false start"
+     ],
+     "title": "Dark Lonely Street (version 1)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "RSR EP 2010"
+     ],
+     "cds": [
+      "BCD 15989-8/8"
+     ]
+    },
+    {
+     "number": "27D",
+     "masters": [
+      "take 5"
+     ],
+     "title": "Dark Lonely Street (version 1)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "RSR EP 2010"
+     ],
+     "cds": [
+      "BCD 15989-8/9"
+     ]
+    },
+    {
+     "number": "277E",
+     "masters": [
+      "take 6"
+     ],
+     "title": "Dark Lonely Street (version 1)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR LP 1005"
+     ],
+     "cds": [
+      "BCD 15989-1/23"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "277E is as printed. It follows 27D, so 27E is probably meant."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Late July 1956",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "Jerry Capehart",
+     "role": "box slapping"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "28",
+     "masters": [
+      "MSX.1604"
+     ],
+     "title": "Twenty Flight Rock (version 1)",
+     "writers": [
+      "Eddie Cochran",
+      "Ned Fairchild"
+     ],
+     "singles": [
+      "HL-U 8386"
+     ],
+     "cds": [
+      "BCD 15989-1/28"
+     ]
+    },
+    {
+     "number": "29",
+     "masters": [
+      "MSX.1733"
+     ],
+     "title": "Completely Sweet (version 1)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "HL-U 8433"
+     ],
+     "cds": [
+      "BCD 15989-1/29"
+     ]
+    },
+    {
+     "number": "30",
+     "masters": [
+      "LB-682"
+     ],
+     "title": "Dark Lonely Street (version 2)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "F 55056"
+     ],
+     "cds": [
+      "BCD 15989-1/31"
+     ]
+    },
+    {
+     "number": "31",
+     "masters": [
+      "take 2"
+     ],
+     "title": "My Love To Remember (version 2)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "RSR EP 2007"
+     ],
+     "cds": [
+      "BCD 15989-8/10"
+     ]
+    },
+    {
+     "number": "31A",
+     "masters": [
+      "take 3"
+     ],
+     "title": "My Love To Remember (version 2)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR LP 1005"
+     ],
+     "cds": [
+      "BCD 15989-1/30"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Twenty Flight Rock was featured without guitar solo in the movie The Girl Can't Help It."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Mid 1956",
+   "place": "poss. Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/lead guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "poss. Jerry Capehart",
+     "role": "box slapping"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "32",
+     "title": "Pink-Peg Slacks (version 2)",
+     "writers": [
+      "Eddie Cochran",
+      "Hank Cochran"
+     ],
+     "albums": [
+      "LN 10204"
+     ],
+     "cds": [
+      "BCD 15989-1/32"
+     ]
+    },
+    {
+     "number": "32A",
+     "title": "Pink-Peg Slacks (version 2)*",
+     "writers": [
+      "Eddie Cochran",
+      "Hank Cochran"
+     ],
+     "albums": [
+      "LBY 1109"
+     ],
+     "cds": [
+      "BCD 15989-4/15"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub Session: poss. July 20, 1962; Liberty Custom Recorders, 1560 LaBrea, Hollywood, California; Producer: Snuff Garrett",
+     "personnel": [
+      {
+       "name": "Tommy Allsup",
+       "role": "leader"
+      },
+      {
+       "name": "other details unknown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Mid 1956",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/lead guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "poss. Jerry Capehart",
+     "role": "box slapping"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "33",
+     "masters": [
+      "take 1"
+     ],
+     "title": "Half Loved (version 1)",
+     "writers": [
+      "Ray Stanley",
+      "Jaye Fitzsimmons"
+     ],
+     "albums": [
+      "RSR LP 1005"
+     ],
+     "cds": [
+      "BCD 15989-1/33"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Mid 1956",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/lead guitar"
+    },
+    {
+     "name": "Carl Tandberg",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "Ray Stanley",
+     "role": "piano"
+    },
+    {
+     "name": "Jesse Sailes",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "34",
+     "masters": [
+      "take 5"
+     ],
+     "title": "My Love To Remember (version 3)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR CD 014"
+     ],
+     "cds": [
+      "BCD 15989-8/11"
+     ]
+    },
+    {
+     "number": "34A",
+     "masters": [
+      "take 6/false start"
+     ],
+     "title": "My Love To Remember (version 3)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR LP 1021"
+     ],
+     "cds": [
+      "BCD 15989-8/12"
+     ]
+    },
+    {
+     "number": "34B",
+     "masters": [
+      "take 7"
+     ],
+     "title": "My Love To Remember (version 3)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR LP 1021"
+     ],
+     "cds": [
+      "BCD 15989-8/13"
+     ]
+    },
+    {
+     "number": "34C",
+     "masters": [
+      "take 9"
+     ],
+     "title": "My Love To Remember (version 3)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR LP 1019"
+     ],
+     "cds": [
+      "BCD 15989-1/34"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "(Poss.) Summer or late 1956",
+   "place": "unknown location",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Unidentified",
+     "role": "stand-up bass/percussion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "35",
+     "title": "My Love To Remember (version 4)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR CD 009"
+     ],
+     "cds": [
+      "BCD 15989-8/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Mid 1956",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/lead guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "Unidentified",
+     "role": "drums"
+    },
+    {
+     "name": "poss. Ray Stanley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "36",
+     "masters": [
+      "take 2"
+     ],
+     "title": "Half Loved (version 2)",
+     "writers": [
+      "Ray Stanley",
+      "Jaye Fitzsimmons"
+     ],
+     "albums": [
+      "Hydra BLK 7706"
+     ],
+     "cds": [
+      "BCD 15989-8/15"
+     ]
+    },
+    {
+     "number": "36A",
+     "masters": [
+      "take 3/false start"
+     ],
+     "title": "Half Loved (version 2)",
+     "writers": [
+      "Ray Stanley",
+      "Jaye Fitzsimmons"
+     ],
+     "albums": [
+      "RSR LP 1021"
+     ],
+     "cds": [
+      "BCD 15989-8/16"
+     ]
+    },
+    {
+     "number": "36B",
+     "masters": [
+      "take 4"
+     ],
+     "title": "Half Loved (version 2)",
+     "writers": [
+      "Ray Stanley",
+      "Jaye Fitzsimmons"
+     ],
+     "albums": [
+      "RSR LP 1021"
+     ],
+     "cds": [
+      "BCD 15989-8/17"
+     ]
+    },
+    {
+     "number": "36C",
+     "masters": [
+      "take 5",
+      "CM-101"
+     ],
+     "title": "Half Loved (version 2)",
+     "writers": [
+      "Ray Stanley",
+      "Jaye Fitzsimmons"
+     ],
+     "singles": [
+      "Crest 1026"
+     ],
+     "cds": [
+      "BCD 15989-2/2"
+     ]
+    },
+    {
+     "number": "36D",
+     "title": "Half Loved (version 2)*",
+     "writers": [
+      "Ray Stanley",
+      "Jaye Fitzsimmons"
+     ],
+     "albums": [
+      "LBY 1109"
+     ],
+     "cds": [
+      "BCD 15989-4/14"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub Session: poss. July 20, 1962; Liberty Custom Recorders, 1560 LaBrea, Hollywood, California; Producer: Snuff Garrett",
+     "personnel": [
+      {
+       "name": "Tommy Allsup",
+       "role": "leader"
+      },
+      {
+       "name": "poss. Ray Stanley",
+       "role": "piano"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "July 1956",
+   "place": "Master Recorders, 533 North Fairfax Avenue, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "Jesse Sailes",
+     "role": "drums"
+    },
+    {
+     "name": "Ray Stanley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "37",
+     "masters": [
+      "CM-100"
+     ],
+     "title": "Skinny Jim",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "Crest 1026"
+     ],
+     "cds": [
+      "BCD 15989-2/1"
+     ]
+    },
+    {
+     "number": "37A",
+     "title": "Skinny Jim*",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "LBY 1109"
+     ],
+     "cds": [
+      "BCD 15989-4/13"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub Session: poss. July 20, 1962; Liberty Custom Recorders, 1560 LaBrea, Hollywood, California; Producer: Snuff Garrett",
+     "personnel": [
+      {
+       "name": "Tommy Allsup",
+       "role": "leader"
+      },
+      {
+       "name": "Ray Stanley",
+       "role": "piano"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "July 1956",
+   "place": "Master Recorders, 533 North Fairfax Avenue, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Jerry Capehart",
+     "role": "lead vocal"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "lead guitar/backing vocal"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "standup bass"
+    },
+    {
+     "name": "Jesse Sailes",
+     "role": "drums"
+    },
+    {
+     "name": "Gene 'Bo' Davis",
+     "role": "backing vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "38",
+     "title": "Latch On (version 3)",
+     "writers": [
+      "Ray Stanley",
+      "Dale Fitzsimmons"
+     ],
+     "singles": [
+      "RSR EP 2003"
+     ],
+     "cds": [
+      "BCD 15989-1/35"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "poss. the same session as the Skinny Jim session above."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "September/December 1956",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "poss. Jerry Capehart",
+     "role": "box slapping"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "39",
+     "title": "Mighty Mean (demo)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR CD 008"
+     ],
+     "cds": [
+      "BCD 15989-2/5"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Poss. September/December 1956",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "40",
+     "title": "Jungle Jingle (instrumental)",
+     "writers": [
+      "Eddie Cochran"
+     ],
+     "albums": [
+      "RSR CD 010"
+     ],
+     "cds": [
+      "BCD 15989-2/3"
+     ]
+    },
+    {
+     "number": "41",
+     "title": "Guitar Blues (instrumental)",
+     "writers": [
+      "Eddie Cochran"
+     ],
+     "albums": [
+      "RSR CD 009"
+     ],
+     "cds": [
+      "BCD 15989-2/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "December 1956",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "poss. Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "42",
+     "title": "Cotton Picker",
+     "writers": [
+      "J. Carter, Jr"
+     ],
+     "albums": [
+      "UAS 9959"
+     ],
+     "cds": [
+      "BCD 15989-2/6"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Cotton Picker was featured in the movie Untamed Youth with shouts and handclaps added."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "January 1957",
+   "place": "Liberty Custom Recorders, Hollywood",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "poss. Jerry Capehart",
+     "role": "box slapping"
+    },
+    {
+     "name": "The Johnny Mann Chorus",
+     "role": "chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "43",
+     "masters": [
+      "LB-685"
+     ],
+     "title": "Sittin' In The Balcony",
+     "writers": [
+      "Johnny Dee"
+     ],
+     "singles": [
+      "F 55056"
+     ],
+     "cds": [
+      "BCD 15989-2/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "March 1957",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "Unidentified",
+     "role": "drums"
+    },
+    {
+     "name": "The Johnny Mann Chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "44",
+     "masters": [
+      "LB-710"
+     ],
+     "title": "One Kiss",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "F 55070"
+     ],
+     "cds": [
+      "BCD 15989-2/9"
+     ]
+    },
+    {
+     "number": "45",
+     "masters": [
+      "LB-711"
+     ],
+     "title": "Mean When I'm Mad",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "F 55070"
+     ],
+     "cds": [
+      "BCD 15989-2/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "May/August 1957",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Simon Jackson",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/lead guitar/ukulele*"
+    },
+    {
+     "name": "Perry Botkin",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "Unidentified",
+     "role": "drums (except**)"
+    },
+    {
+     "name": "The Johnny Mann Chorus",
+     "role": "chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "46",
+     "masters": [
+      "LB-744"
+     ],
+     "title": "Drive-In Show*",
+     "writers": [
+      "Fred Dexter"
+     ],
+     "singles": [
+      "F 55087"
+     ],
+     "cds": [
+      "BCD 15989-2/12"
+     ]
+    },
+    {
+     "number": "47",
+     "masters": [
+      "LB-745"
+     ],
+     "title": "Am I Blue",
+     "writers": [
+      "H. Akst",
+      "G. Clarke"
+     ],
+     "singles": [
+      "F 55087"
+     ],
+     "cds": [
+      "BCD 15989-2/10"
+     ]
+    },
+    {
+     "number": "48",
+     "title": "Completely Sweet (version 2)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "LRP 3061"
+     ],
+     "cds": [
+      "BCD 15989-2/17"
+     ]
+    },
+    {
+     "number": "49",
+     "title": "Undying Love",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "LRP 3061"
+     ],
+     "cds": [
+      "BCD 15989-2/14"
+     ]
+    },
+    {
+     "number": "50",
+     "title": "I'm Alone Because I Love You",
+     "writers": [
+      "J. Young",
+      "I. Schuster"
+     ],
+     "albums": [
+      "LRP 3061"
+     ],
+     "cds": [
+      "BCD 15989-2/16"
+     ]
+    },
+    {
+     "number": "51",
+     "title": "Lovin' Time*",
+     "writers": [
+      "J. Woolsey"
+     ],
+     "albums": [
+      "LRP 3061"
+     ],
+     "cds": [
+      "BCD 15989-2/20"
+     ]
+    },
+    {
+     "number": "52",
+     "title": "Proud Of You",
+     "writers": [
+      "J. Fitzsimmons"
+     ],
+     "albums": [
+      "LRP 3061"
+     ],
+     "cds": [
+      "BCD 15989-2/13"
+     ]
+    },
+    {
+     "number": "53",
+     "title": "Stockin's 'n' Shoes",
+     "writers": [
+      "L. Gaston"
+     ],
+     "albums": [
+      "LRP 3061"
+     ],
+     "cds": [
+      "BCD 15989-2/19"
+     ]
+    },
+    {
+     "number": "54",
+     "title": "Tell Me Why**",
+     "writers": [
+      "Eddie Cochran"
+     ],
+     "albums": [
+      "LRP 3061"
+     ],
+     "cds": [
+      "BCD 15989-2/21"
+     ]
+    },
+    {
+     "number": "55",
+     "title": "Have I Told You Lately That I Love You",
+     "writers": [
+      "Scotty Wiseman"
+     ],
+     "albums": [
+      "LRP 3061"
+     ],
+     "cds": [
+      "BCD 15989-2/15"
+     ]
+    },
+    {
+     "number": "56",
+     "title": "Cradle Baby",
+     "writers": [
+      "Terry Fell"
+     ],
+     "albums": [
+      "LRP 3061"
+     ],
+     "cds": [
+      "BCD 15989-2/11"
+     ]
+    },
+    {
+     "number": "57",
+     "masters": [
+      "LB-794"
+     ],
+     "title": "Twenty-Flight Rock (version 2)",
+     "writers": [
+      "Eddie Cochran",
+      "Ned Fairchild"
+     ],
+     "singles": [
+      "F 55112"
+     ],
+     "cds": [
+      "BCD 15989-2/18"
+     ]
+    },
+    {
+     "number": "58",
+     "masters": [
+      "LB-817"
+     ],
+     "title": "Pocketful Of Hearts*",
+     "writers": [
+      "Fred Dexter"
+     ],
+     "singles": [
+      "F 55123"
+     ],
+     "cds": [
+      "BCD 15989-2/24"
+     ]
+    },
+    {
+     "number": "59",
+     "masters": [
+      "LIB 10049A"
+     ],
+     "title": "Never",
+     "writers": [
+      "Terry Fell"
+     ],
+     "singles": [
+      "LIB 10049"
+     ],
+     "cds": [
+      "BCD 15989-2/22"
+     ]
+    },
+    {
+     "number": "60",
+     "masters": [
+      "LB-1133"
+     ],
+     "title": "Sweetie Pie",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart",
+      "J. Russell"
+     ],
+     "singles": [
+      "F 55278"
+     ],
+     "cds": [
+      "BCD 15989-2/23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "September 1957",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/lead guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "electric bass"
+    },
+    {
+     "name": "poss. Earl Palmer",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "61",
+     "masters": [
+      "take 32"
+     ],
+     "title": "Ah, Pretty Girl",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "61A",
+     "masters": [
+      "take 32*"
+     ],
+     "title": "Ah, Pretty Girl",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "61B",
+     "masters": [
+      "take 32**"
+     ],
+     "title": "Ah, Pretty Girl",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "LBY 1127"
+     ],
+     "cds": [
+      "BCD 15989-4/5"
+     ]
+    },
+    {
+     "number": "61C",
+     "masters": [
+      "take 32**"
+     ],
+     "title": "Ah, Pretty Girl",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "LIB 10032"
+     ],
+     "cds": [
+      "BCD 15989-2/31"
+     ]
+    },
+    {
+     "number": "61D",
+     "masters": [
+      "take 32**"
+     ],
+     "title": "Ah, Pretty Girl (stereo)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR LP 1008"
+     ],
+     "cds": [
+      "BCD 15989-5/8"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "61: instrumental backing track (take 32 master)"
+      },
+      {
+       "from": "source",
+       "text": "61A: vocal chorus added on 61 by Eddie Cochran and the Johnny Mann Singers"
+      },
+      {
+       "from": "source",
+       "text": "61B: Eddie Cochran vocal overdub on 61A"
+      },
+      {
+       "from": "source",
+       "text": "61C: Eddie Cochran guitar overdub on 61A"
+      },
+      {
+       "from": "source",
+       "text": "61D: stereo version of 61C."
+      }
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub Session: January 16, 1958; (overdub session), Liberty Custom Recorders, 1560 LaBrea, Hollywood, California",
+     "personnel": [
+      {
+       "name": "The Johnny Mann chorus/Eddie Cochran",
+       "role": "vocal chorus overdub"
+      }
+     ]
+    },
+    {
+     "heading": "**Overdub Session: April 7, 1958; Liberty Custom Recorders, 1560 LaBrea, Hollywood, California",
+     "personnel": [
+      {
+       "name": "Eddie Cochran",
+       "role": "guitar overdub"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "January 12, 1958",
+   "place": "Liberty Custom Recorders, 1560 LaBrea, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "electric bass"
+    },
+    {
+     "name": "Earl Palmer",
+     "role": "drums"
+    },
+    {
+     "name": "poss. Ray Johnson",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "62",
+     "masters": [
+      "LB-847"
+     ],
+     "title": "Pretty Girl",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "F 55138"
+     ],
+     "cds": [
+      "BCD 15989-2/25"
+     ]
+    },
+    {
+     "number": "62A",
+     "masters": [
+      "45-MSX2572"
+     ],
+     "title": "Pretty Girl",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "HL-G 9464"
+     ],
+     "cds": [
+      "BCD 15989-4/6"
+     ]
+    },
+    {
+     "number": "62B",
+     "title": "Pretty Girl (2-track stereo)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "ECSP 20"
+     ],
+     "cds": [
+      "BCD 15989-5/5"
+     ]
+    },
+    {
+     "number": "62C",
+     "masters": [
+      "alt"
+     ],
+     "title": "Pretty Girl (3-track stereo - alternate vocal overdub)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "EN 26 0532 3"
+     ],
+     "cds": [
+      "BCD 15989-5/13"
+     ]
+    },
+    {
+     "number": "63",
+     "masters": [
+      "LB-816"
+     ],
+     "title": "Jeannie, Jeannie, Jeannie",
+     "writers": [
+      "George Mottola",
+      "Ricky Page"
+     ],
+     "singles": [
+      "F 55123"
+     ],
+     "cds": [
+      "BCD 15989-2/26"
+     ]
+    },
+    {
+     "number": "63A",
+     "title": "Jeannie, Jeannie, Jeannie (stereo – w/o guitar overdub)",
+     "writers": [
+      "George Mottola",
+      "Ricky Page"
+     ],
+     "albums": [
+      "RSR LP 1008"
+     ],
+     "cds": [
+      "BCD 15989-5/7"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "63A has the intro clipped with reverb and compression added"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Poss. early 1958",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "poss. Jerry Capehart",
+     "role": "box slapping"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "64",
+     "masters": [
+      "take 1/false start"
+     ],
+     "title": "Teenage Cutie",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR CD 026"
+     ],
+     "cds": [
+      "BCD 15989-8/1"
+     ]
+    },
+    {
+     "number": "64A",
+     "masters": [
+      "take 2"
+     ],
+     "title": "Teenage Cutie",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR CD 026"
+     ],
+     "cds": [
+      "BCD 15989-8/2"
+     ]
+    },
+    {
+     "number": "64B",
+     "masters": [
+      "take 3/break-up"
+     ],
+     "title": "Teenage Cutie",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR CD 026"
+     ],
+     "cds": [
+      "BCD 15989-8/3"
+     ]
+    },
+    {
+     "number": "64C",
+     "masters": [
+      "take 4"
+     ],
+     "title": "Teenage Cutie",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR CD 026"
+     ],
+     "cds": [
+      "BCD 15989-8/4"
+     ]
+    },
+    {
+     "number": "64D",
+     "masters": [
+      "take 5",
+      "master"
+     ],
+     "title": "Teenage Cutie",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "UAS 9959"
+     ],
+     "cds": [
+      "BCD 15989-2/29"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "January 1958",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "electric bass"
+    },
+    {
+     "name": "Unidentified",
+     "role": "drums/piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "65",
+     "masters": [
+      "take 6"
+     ],
+     "title": "Little Lou",
+     "writers": [
+      "Eddie Daniels",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "LBY 1205"
+     ],
+     "cds": [
+      "BCD 15989-2/27"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "March 3, 1958",
+   "place": "Liberty Custom Recorders, 1560 LaBrea, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "electric bass"
+    },
+    {
+     "name": "Unidentified",
+     "role": "drums"
+    },
+    {
+     "name": "female vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "66",
+     "masters": [
+      "take 3",
+      "LB-846"
+     ],
+     "title": "Teresa",
+     "writers": [
+      "G. Carmody",
+      "N. Marks"
+     ],
+     "singles": [
+      "F 55138"
+     ],
+     "cds": [
+      "BCD 15989-2/28"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "March 28, 1958",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar/guitar overdubs"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "electric bass"
+    },
+    {
+     "name": "Earl Palmer",
+     "role": "drums"
+    },
+    {
+     "name": "poss. Sharon Sheeley and Jerry Capehart",
+     "role": "handclapping"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "67",
+     "masters": [
+      "LB-859"
+     ],
+     "title": "Summertime Blues (US single version)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "F 55144"
+     ],
+     "cds": [
+      "BCD 15989-2/30"
+     ]
+    },
+    {
+     "number": "67A",
+     "masters": [
+      "MSX.2803"
+     ],
+     "title": "Summertime Blues (UK single version)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "HL-U 8702"
+     ],
+     "cds": [
+      "BCD 15989-4/1"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "67 US single version is with reverb and fading"
+      },
+      {
+       "from": "source",
+       "text": "67A UK single version is minus reverb and with ending"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "May 1958",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "electric bass"
+    },
+    {
+     "name": "Unidentified",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "68",
+     "masters": [
+      "LB-1132"
+     ],
+     "title": "Lonely",
+     "writers": [
+      "Sharon Sheeley"
+     ],
+     "singles": [
+      "F 55278"
+     ],
+     "cds": [
+      "BCD 15989-2/32"
+     ]
+    },
+    {
+     "number": "68A",
+     "title": "Lonely*",
+     "writers": [
+      "Sharon Sheeley"
+     ],
+     "albums": [
+      "LRP 3220"
+     ],
+     "cds": [
+      "BCD 15989-4/22"
+     ]
+    },
+    {
+     "number": "69",
+     "masters": [
+      "LB-858"
+     ],
+     "title": "Love Again",
+     "writers": [
+      "Sharon Sheeley"
+     ],
+     "singles": [
+      "F 55144"
+     ],
+     "cds": [
+      "BCD 15989-2/33"
+     ]
+    },
+    {
+     "number": "69A",
+     "title": "Love Again*",
+     "writers": [
+      "Sharon Sheeley"
+     ],
+     "albums": [
+      "LRP 3220"
+     ],
+     "cds": [
+      "BCD 15989-4/21"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub Session: poss. July 20, 1962; Liberty Custom Recorders, 1560 LaBrea, Hollywood, California; Producer: Snuff Garrett",
+     "personnel": [
+      {
+       "name": "Tommy Allsup",
+       "role": "leader"
+      },
+      {
+       "name": "Tommy Allsup",
+       "role": "guitar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Early or mid 1958",
+   "place": "Unknown location",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Unidentified",
+     "role": "backing vocals except for Warren Crosby (The Four Dots): bass voice"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "70",
+     "title": "Cruisin' The Drive-In",
+     "writers": [
+      "Sharon Sheeley"
+     ],
+     "albums": [
+      "RSR CD 009"
+     ],
+     "cds": [
+      "BCD 15989-3/2"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This is an acetate recording"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Early Summer 1958",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "71",
+     "title": "One Minute To One",
+     "writers": [
+      "Baker Knight"
+     ],
+     "albums": [
+      "RSR CD 010"
+     ],
+     "cds": [
+      "BCD 15989-3/1"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This is an acetate recording"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "July 7, 1958",
+   "place": "RCA Victor Studio, 1016 North Sycamore, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "electric bass"
+    },
+    {
+     "name": "Unidentified",
+     "role": "drums and chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "72",
+     "masters": [
+      "LB-906"
+     ],
+     "title": "Don't Ever Let Me Go",
+     "writers": [
+      "Dale Fitzsimmons"
+     ],
+     "singles": [
+      "F 55166"
+     ],
+     "cds": [
+      "BCD 15989-3/5"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Summer 1958",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "guitar/guitar overdubs"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "73",
+     "title": "Meet Mr. Tweedy (instrumental)",
+     "writers": [
+      "J. Fitzsimmons"
+     ],
+     "albums": [
+      "RSR CD 009"
+     ],
+     "cds": [
+      "BCD 15989-2/34"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "(Poss.) 1958",
+   "place": "Unknown location",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "74",
+     "title": "Nervous Breakdown (version 1)",
+     "writers": [
+      "Eddie Cochran",
+      "Mario Roccuzzo"
+     ],
+     "albums": [
+      "RSR CD 010"
+     ],
+     "cds": [
+      "BCD 15989-2/35"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Late 1958",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar/guitar overdub"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "electric bass"
+    },
+    {
+     "name": "poss. Earl Palmer",
+     "role": "drums"
+    },
+    {
+     "name": "Unidentified",
+     "role": "hand clapping"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "75",
+     "title": "Nervous Breakdown (version 2)",
+     "writers": [
+      "Eddie Cochran",
+      "Mario Roccuzzo"
+     ],
+     "singles": [
+      "RE-G 1301"
+     ],
+     "cds": [
+      "BCD 15989-3/3"
+     ]
+    },
+    {
+     "number": "75A",
+     "title": "Nervous Breakdown (version 2) (w/o overdubs)",
+     "writers": [
+      "Eddie Cochran",
+      "Mario Roccuzzo"
+     ],
+     "albums": [
+      "RSR CD 026"
+     ],
+     "cds": [
+      "BCD 15989-4/7"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "75A is without drums and handclaps overdub"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "October 1, 1958",
+   "place": "Liberty Custom Recorders, 1560 LaBrea, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal"
+    },
+    {
+     "name": "Unidentified",
+     "role": "accordion"
+    },
+    {
+     "name": "Unidentified",
+     "role": "electric bass/percussion/organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "76",
+     "masters": [
+      "take 11/22 comp. master"
+     ],
+     "title": "I've Waited So Long",
+     "writers": [
+      "Merle Travis"
+     ],
+     "albums": [
+      "LBY 1109"
+     ],
+     "cds": [
+      "BCD 15989-3/7"
+     ]
+    },
+    {
+     "number": "76A",
+     "masters": [
+      "take 11/22 comp. master"
+     ],
+     "title": "I've Waited So Long (stereo)",
+     "writers": [
+      "Merle Travis"
+     ],
+     "albums": [
+      "RSR LP 1008"
+     ],
+     "cds": [
+      "BCD 15989-5/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "October 10, 1958",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar/guitar and drum overdub"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "electric bass"
+    },
+    {
+     "name": "Earl Palmer",
+     "role": "drums"
+    },
+    {
+     "name": "Ray Johnson",
+     "role": "piano"
+    },
+    {
+     "name": "poss. Jerry Capehart",
+     "role": "tambourine"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "77",
+     "masters": [
+      "take 15"
+     ],
+     "title": "Let's Get Together",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "LBY 1109"
+     ],
+     "cds": [
+      "BCD 15989-3/4"
+     ]
+    },
+    {
+     "number": "78",
+     "masters": [
+      "LB-907"
+     ],
+     "title": "C'mon Everybody (speeded up)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "F 55166"
+     ],
+     "cds": [
+      "BCD 15989-3/6"
+     ]
+    },
+    {
+     "number": "78A",
+     "title": "C'mon Everybody (w/o guitar overdub, correct speed)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR LP 1008"
+     ],
+     "cds": [
+      "BCD 15989-4/2"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "77 (take 15 of Let's Get Together) has been used as the backing track for C'mon Everybody."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "January 1959 (or earlier)",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Dave Shriver",
+     "role": "electric bass"
+    },
+    {
+     "name": "Gene Riggio",
+     "role": "drums"
+    },
+    {
+     "name": "Jim Stivers",
+     "role": "piano"
+    },
+    {
+     "name": "Plas Johnson",
+     "role": "tenor saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "79",
+     "masters": [
+      "LB-926"
+     ],
+     "title": "Teenage Heaven (movie version)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "F 55177"
+     ],
+     "cds": [
+      "BCD 15989-3/8"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Teenage Heaven is featured in the movie Go, Johnny Go!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "January 17, 1959",
+   "details": "10:00-13:00",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Irving Asby",
+     "role": "guitar"
+    },
+    {
+     "name": "Conrad Smith",
+     "role": "bass"
+    },
+    {
+     "name": "Earl Palmer",
+     "role": "drums"
+    },
+    {
+     "name": "Ray Johnson",
+     "role": "piano"
+    },
+    {
+     "name": "Jewell Grant",
+     "role": "saxophone"
+    },
+    {
+     "name": "Plas Johnson",
+     "role": "saxophone"
+    },
+    {
+     "name": "Jackie Kelso",
+     "role": "saxophone"
+    },
+    {
+     "name": "Unidentified",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "80",
+     "masters": [
+      "take 7"
+     ],
+     "title": "Teenage Heaven (version 2)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "ECSP 20"
+     ],
+     "cds": [
+      "BCD 15989-3/12"
+     ]
+    },
+    {
+     "number": "81",
+     "masters": [
+      "LB-927"
+     ],
+     "title": "I Remember",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "F 55177"
+     ],
+     "cds": [
+      "BCD 15989-3/9"
+     ]
+    },
+    {
+     "number": "82",
+     "masters": [
+      "LIB 10088 A"
+     ],
+     "title": "My Way",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "LIB 10088"
+     ],
+     "cds": [
+      "BCD 15989-3/10"
+     ]
+    },
+    {
+     "number": "83",
+     "masters": [
+      "LIB 10088 B"
+     ],
+     "title": "Rock 'n' Roll Blues",
+     "writers": [
+      "B. Kornstein",
+      "M. Munday"
+     ],
+     "singles": [
+      "LIB 10088"
+     ],
+     "cds": [
+      "BCD 15989-3/11"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "My Way is vocal overdub take 4, on backing track take 3"
+      },
+      {
+       "from": "source",
+       "text": "I Remember was recorded and filmed for Go, Johnny Go! but was not used in the movie."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "February 5, 1959",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Unidentified",
+     "role": "stand-up bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "84",
+     "masters": [
+      "LIB 10249 A"
+     ],
+     "title": "Three Stars (composite master)",
+     "writers": [
+      "Tommy Dee"
+     ],
+     "singles": [
+      "LIB 10249"
+     ],
+     "cds": [
+      "BCD 15989-3/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "April 23, 1959",
+   "details": "18:00-21:00",
+   "place": "United Recording Corporation, 6050 Sunset Boulevard, Hollywood 38, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith or Dave Shriver",
+     "role": "electric bass"
+    },
+    {
+     "name": "Gene Riggio",
+     "role": "drums"
+    },
+    {
+     "name": "unidentified",
+     "role": "chorus and hand clapping"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "85",
+     "masters": [
+      "take 13A",
+      "MSX 5287"
+     ],
+     "title": "Weekend",
+     "writers": [
+      "Bill Post",
+      "Doree Post"
+     ],
+     "singles": [
+      "HL-G 9362"
+     ],
+     "cds": [
+      "BCD 15989-3/14"
+     ]
+    },
+    {
+     "number": "85A",
+     "masters": [
+      "take 13A",
+      "master"
+     ],
+     "title": "Weekend (stereo)",
+     "writers": [
+      "Bill Post",
+      "Doree Post"
+     ],
+     "albums": [
+      "RSR LP 1008"
+     ],
+     "cds": [
+      "BCD 15989-5/12"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Liberty US also assigned a master number to Weekend (mono version): LB-1321"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Poss. April (23), 1959",
+   "place": "United Recording Corporation, 6050 Sunset Boulevard, Hollywood 38, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Unidentified",
+     "role": "electric bass/drums/female chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "86",
+     "masters": [
+      "take 14",
+      "LIB 10049 A"
+     ],
+     "title": "Think Of Me (master/'erase' version)",
+     "writers": [
+      "Sharon Sheeley"
+     ],
+     "singles": [
+      "LIB 10049"
+     ],
+     "cds": [
+      "BCD 15989-3/15"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints “LIB 10049” as the master and the title as “A Think Of Me”. The A belongs to the master number, as in “LIB 10049A” for no. 59, and is shown there."
+      }
+     ]
+    },
+    {
+     "number": "86A",
+     "masters": [
+      "unknown alt. take"
+     ],
+     "title": "Think Of Me ('stop' version)",
+     "writers": [
+      "Sharon Sheeley"
+     ],
+     "cds": [
+      "BCD 15989-4/4"
+     ]
+    },
+    {
+     "number": "86B",
+     "title": "Think Of Me* ('stop' version)",
+     "writers": [
+      "Sharon Sheeley"
+     ],
+     "albums": [
+      "LBY 1174"
+     ],
+     "cds": [
+      "BCD 15989-4/16"
+     ]
+    },
+    {
+     "number": "86C",
+     "masters": [
+      "unknown alt. take"
+     ],
+     "title": "Think Of Me",
+     "writers": [
+      "Sharon Sheeley"
+     ],
+     "albums": [
+      "EN 26 0532 3"
+     ],
+     "cds": [
+      "BCD 15989-4/24"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "86A and 86B have a one word change in the lyric compared with 86: the word 'erase' is substituted for the word 'stop'. In 86C 'erase' and 'stop' are not used."
+      },
+      {
+       "from": "editor",
+       "text": "The note has the two words the wrong way round if the titles are right: the titles call no. 86 the “erase” version and nos. 86A and 86B the “stop” version."
+      }
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub Session: poss. July 20, 1962; Liberty Custom Recorders, 1560 LaBrea, Hollywood, California; Producer: Snuff Garrett",
+     "personnel": [
+      {
+       "name": "Tommy Allsup",
+       "role": "leader"
+      },
+      {
+       "name": "Unidentified",
+       "role": "celeste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "June 1959",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "electric bass"
+    },
+    {
+     "name": "poss. Gene Riggio",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "87",
+     "masters": [
+      "take 9"
+     ],
+     "title": "Three Steps To Heaven (version 1)",
+     "writers": [
+      "Bob Cochran",
+      "Eddie Cochran"
+     ],
+     "albums": [
+      "ECSP 20"
+     ],
+     "cds": [
+      "BCD 15989-3/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "June 23, 1959",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar/electric bass overdub*"
+    },
+    {
+     "name": "Dave Shriver",
+     "role": "electric bass**"
+    },
+    {
+     "name": "Earl Palmer",
+     "role": "drums*"
+    },
+    {
+     "name": "Gene Riggio",
+     "role": "drums**"
+    },
+    {
+     "name": "Dick D'Agostin",
+     "role": "piano on Boll Weevil Song"
+    },
+    {
+     "name": "poss. Jim Stivers",
+     "role": "piano on Somethin' Else"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "88",
+     "masters": [
+      "take 14",
+      "LB-978"
+     ],
+     "title": "Somethin' Else*",
+     "writers": [
+      "Eddie Cochran",
+      "Sharon Sheeley"
+     ],
+     "singles": [
+      "F 55203"
+     ],
+     "cds": [
+      "BCD 15989-3/17"
+     ]
+    },
+    {
+     "number": "88A",
+     "masters": [
+      "take 14"
+     ],
+     "title": "Somethin' Else* (w/o fade out)",
+     "writers": [
+      "Eddie Cochran",
+      "Sharon Sheeley"
+     ],
+     "albums": [
+      "RSR CD 026"
+     ],
+     "cds": [
+      "BCD 15989-4/3"
+     ]
+    },
+    {
+     "number": "89",
+     "masters": [
+      "take 1",
+      "LB-979"
+     ],
+     "title": "Boll Weevil Song** (speeded up)",
+     "writers": [
+      "trad. arr. Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "F 55203"
+     ],
+     "cds": [
+      "BCD 15989-3/18"
+     ]
+    },
+    {
+     "number": "89A",
+     "masters": [
+      "take 1"
+     ],
+     "title": "Boll Weevil Song**",
+     "writers": [
+      "trad. arr. Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "ECSP 20"
+     ],
+     "cds": [
+      "BCD 15989-4/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "August 25, 1959",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar/various guitar overdubs"
+    },
+    {
+     "name": "Mike Deasy",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Dave Shriver",
+     "role": "electric bass"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "electric bass"
+    },
+    {
+     "name": "Gene Riggio",
+     "role": "drums"
+    },
+    {
+     "name": "Jim Stivers",
+     "role": "piano"
+    },
+    {
+     "name": "poss. Eddie Cochran and Gene Riggio",
+     "role": "drum overdub"
+    },
+    {
+     "name": "Unidentified",
+     "role": "hand clapping overdub"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "90",
+     "masters": [
+      "take 5",
+      "master"
+     ],
+     "title": "Guybo (version 2) (instrumental)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "LBY 1205"
+     ],
+     "cds": [
+      "BCD 15989-3/19"
+     ]
+    },
+    {
+     "number": "91",
+     "masters": [
+      "rehearsal"
+     ],
+     "title": "Milk Cow Blues",
+     "writers": [
+      "J. Estes"
+     ],
+     "albums": [
+      "CD ECB 1"
+     ],
+     "cds": [
+      "BCD 15989-8/18"
+     ]
+    },
+    {
+     "number": "91A",
+     "masters": [
+      "take 1"
+     ],
+     "title": "Milk Cow Blues",
+     "writers": [
+      "J. Estes"
+     ],
+     "albums": [
+      "ECSP 20"
+     ],
+     "cds": [
+      "BCD 15989-8/19"
+     ]
+    },
+    {
+     "number": "91B",
+     "masters": [
+      "take 2/false start"
+     ],
+     "title": "Milk Cow Blues",
+     "writers": [
+      "J. Estes"
+     ],
+     "albums": [
+      "ECSP 20"
+     ],
+     "cds": [
+      "BCD 15989-8/20"
+     ]
+    },
+    {
+     "number": "91C",
+     "masters": [
+      "take 3",
+      "master"
+     ],
+     "title": "Milk Cow Blues",
+     "writers": [
+      "J. Estes"
+     ],
+     "albums": [
+      "LBY 1205"
+     ],
+     "cds": [
+      "BCD 15989-3/21"
+     ]
+    },
+    {
+     "number": "92",
+     "masters": [
+      "take 2"
+     ],
+     "title": "Eddie's Blues (instrumental)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "LBY 1205"
+     ],
+     "cds": [
+      "BCD 15989-3/20"
+     ]
+    },
+    {
+     "number": "93",
+     "masters": [
+      "take 3"
+     ],
+     "title": "Chicken Shot Blues (instrumental)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "RSR LP 1005"
+     ],
+     "cds": [
+      "BCD 15989-3/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "August 26, 1959",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "guitar/guitar overdubs"
+    },
+    {
+     "name": "Unidentified",
+     "role": "electric bass/other instruments"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "94",
+     "masters": [
+      "SL-0001"
+     ],
+     "title": "Strollin' Guitar (instrumental)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "Silver 1001"
+     ],
+     "cds": [
+      "BCD 15989-3/23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "August 29, 1959",
+   "details": "13:00-17:00",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Dave Shriver",
+     "role": "electric bass"
+    },
+    {
+     "name": "Gene Riggio",
+     "role": "drums"
+    },
+    {
+     "name": "Jim Stivers",
+     "role": "piano"
+    },
+    {
+     "name": "Mike Deasy",
+     "role": "saxophone"
+    },
+    {
+     "name": "Mike Henderson",
+     "role": "saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "95",
+     "masters": [
+      "take 1"
+     ],
+     "title": "Little Angel",
+     "writers": [
+      "Hal Winn"
+     ],
+     "albums": [
+      "RSR CD 010"
+     ],
+     "cds": [
+      "BCD 15989-8/21"
+     ]
+    },
+    {
+     "number": "95A",
+     "masters": [
+      "take 3"
+     ],
+     "title": "Little Angel",
+     "writers": [
+      "Hal Winn"
+     ],
+     "albums": [
+      "RSR CD 014"
+     ],
+     "cds": [
+      "BCD 15989-8/22"
+     ]
+    },
+    {
+     "number": "95B",
+     "masters": [
+      "take 5/false start"
+     ],
+     "title": "Little Angel",
+     "writers": [
+      "Hal Winn"
+     ],
+     "albums": [
+      "EN 26 0532 3"
+     ],
+     "cds": [
+      "BCD 15989-8/23"
+     ]
+    },
+    {
+     "number": "95C",
+     "masters": [
+      "take 6/false start"
+     ],
+     "title": "Little Angel",
+     "writers": [
+      "Hal Winn"
+     ],
+     "albums": [
+      "EN 26 0532 3"
+     ],
+     "cds": [
+      "BCD 15989-8/24"
+     ]
+    },
+    {
+     "number": "95D",
+     "masters": [
+      "take 9"
+     ],
+     "title": "Little Angel",
+     "writers": [
+      "Hal Winn"
+     ],
+     "albums": [
+      "RSR LP 1021"
+     ],
+     "cds": [
+      "BCD 15989-8/25"
+     ]
+    },
+    {
+     "number": "95E",
+     "masters": [
+      "take 10"
+     ],
+     "title": "Little Angel",
+     "writers": [
+      "Hal Winn"
+     ],
+     "albums": [
+      "ECSP 20"
+     ],
+     "cds": [
+      "BCD 15989-4/11"
+     ]
+    },
+    {
+     "number": "95F",
+     "masters": [
+      "take 10*"
+     ],
+     "title": "Little Angel (stereo)",
+     "writers": [
+      "Hal Winn"
+     ],
+     "cds": [
+      "BCD 15989-5/11"
+     ]
+    },
+    {
+     "number": "95G",
+     "masters": [
+      "take 10**",
+      "LB-1008"
+     ],
+     "title": "Little Angel",
+     "writers": [
+      "Hal Winn"
+     ],
+     "singles": [
+      "F 55217"
+     ],
+     "cds": [
+      "BCD 15989-3/25"
+     ]
+    },
+    {
+     "number": "95H",
+     "masters": [
+      "take 10**"
+     ],
+     "title": "Little Angel (stereo)",
+     "writers": [
+      "Hal Winn"
+     ],
+     "albums": [
+      "RSR LP 1008"
+     ],
+     "cds": [
+      "BCD 15989-5/9"
+     ]
+    },
+    {
+     "number": "95I",
+     "masters": [
+      "take 10***"
+     ],
+     "title": "Little Angel",
+     "writers": [
+      "Hal Winn"
+     ],
+     "albums": [
+      "LRP 3220"
+     ],
+     "cds": [
+      "BCD 15989-4/23"
+     ]
+    },
+    {
+     "number": "96",
+     "masters": [
+      "take 1"
+     ],
+     "title": "My Love To Remember (version 5)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "EN 26 0532 3"
+     ],
+     "cds": [
+      "BCD 15989-8/26"
+     ]
+    },
+    {
+     "number": "96A",
+     "masters": [
+      "take 2"
+     ],
+     "title": "My Love To Remember (version 5)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "EN 26 0532 3"
+     ],
+     "cds": [
+      "BCD 15989-8/27"
+     ]
+    },
+    {
+     "number": "96B",
+     "masters": [
+      "take 3"
+     ],
+     "title": "My Love To Remember (version 5)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "EN 26 0532 3"
+     ],
+     "cds": [
+      "BCD 15989-8/28"
+     ]
+    },
+    {
+     "number": "96C",
+     "masters": [
+      "take 10"
+     ],
+     "title": "My Love To Remember (version 5)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "UAS 29163"
+     ],
+     "cds": [
+      "BCD 15989-3/24"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub Session: possibly October 21, 1959; Liberty Custom Recorders, 1560 LaBrea, Hollywood, California",
+     "personnel": [
+      {
+       "name": "strings"
+      }
+     ]
+    },
+    {
+     "heading": "**Overdub Session: October 23, 1959; Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+     "personnel": [
+      {
+       "name": "Unidentified",
+       "role": "vocal chorus"
+      }
+     ]
+    },
+    {
+     "heading": "***Overdub Session: poss. July 20, 1962; Liberty Custom Recorders, 1560 LaBrea, Hollywood, California; Producer: Snuff Garrett",
+     "personnel": [
+      {
+       "name": "Tommy Allsup",
+       "role": "leader"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "August 31, 1959",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar/poss. piano"
+    },
+    {
+     "name": "Dave Shriver",
+     "role": "electric bass"
+    },
+    {
+     "name": "Gene Riggio",
+     "role": "drums"
+    },
+    {
+     "name": "Mike Henderson and Mike Deasy",
+     "role": "saxophones"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "97",
+     "masters": [
+      "take 12"
+     ],
+     "title": "Hallelujah! I Love Her So (with echo, w/o strings)",
+     "writers": [
+      "Ray Charles"
+     ],
+     "albums": [
+      "ECSP 20"
+     ],
+     "cds": [
+      "BCD 15989-4/10"
+     ]
+    },
+    {
+     "number": "97A",
+     "masters": [
+      "take S11",
+      "LB-1007"
+     ],
+     "title": "Hallelujah! I Love Her So*",
+     "writers": [
+      "Ray Charles"
+     ],
+     "singles": [
+      "F 55217"
+     ],
+     "cds": [
+      "BCD 15989-3/26"
+     ]
+    },
+    {
+     "number": "97B",
+     "masters": [
+      "take S 11"
+     ],
+     "title": "Hallelujah! I Love Her So* (stereo)",
+     "writers": [
+      "Ray Charles"
+     ],
+     "albums": [
+      "RSR LP 1008"
+     ],
+     "cds": [
+      "BCD 15989-5/10"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "take S 11 was overdubbed on take 12."
+      }
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub Session: October 21, 1959; Liberty Custom Recorders, 1560 LaBrea, Hollywood, California",
+     "personnel": [
+      {
+       "name": "strings"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Summer/Autumn 1959",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "electric bass"
+    },
+    {
+     "name": "Earl Palmer",
+     "role": "drums"
+    },
+    {
+     "name": "poss. Ray Johnson",
+     "role": "piano"
+    },
+    {
+     "name": "The Johnny Mann Chorus",
+     "role": "chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "98",
+     "masters": [
+      "take 1"
+     ],
+     "title": "Jelly Bean",
+     "writers": [
+      "Maurice McCall"
+     ],
+     "singles": [
+      "RSR EP 2012"
+     ],
+     "cds": [
+      "BCD 15989-8/29"
+     ]
+    },
+    {
+     "number": "98A",
+     "masters": [
+      "take 2/false start"
+     ],
+     "title": "Jelly Bean",
+     "writers": [
+      "Maurice McCall"
+     ],
+     "albums": [
+      "RSR LP 1009"
+     ],
+     "cds": [
+      "BCD 15989-8/30"
+     ]
+    },
+    {
+     "number": "98B",
+     "masters": [
+      "take 3"
+     ],
+     "title": "Jelly Bean",
+     "writers": [
+      "Maurice McCall"
+     ],
+     "albums": [
+      "RSR LP 1019"
+     ],
+     "cds": [
+      "BCD 15989-8/31"
+     ]
+    },
+    {
+     "number": "98C",
+     "masters": [
+      "take 4/false start"
+     ],
+     "title": "Jelly Bean",
+     "writers": [
+      "Maurice McCall"
+     ],
+     "albums": [
+      "RSR CD 001"
+     ],
+     "cds": [
+      "BCD 15989-8/32"
+     ]
+    },
+    {
+     "number": "98D",
+     "masters": [
+      "take 5"
+     ],
+     "title": "Jelly Bean",
+     "writers": [
+      "Maurice McCall"
+     ],
+     "albums": [
+      "RSR CD 001"
+     ],
+     "cds": [
+      "BCD 15989-8/33"
+     ]
+    },
+    {
+     "number": "98E",
+     "masters": [
+      "take 8/long false start"
+     ],
+     "title": "Jelly Bean",
+     "writers": [
+      "M. McCall"
+     ],
+     "albums": [
+      "RSR LP 1009"
+     ],
+     "cds": [
+      "BCD 15989-8/34"
+     ]
+    },
+    {
+     "number": "98F",
+     "masters": [
+      "take 9/false start"
+     ],
+     "title": "Jelly Bean",
+     "writers": [
+      "Maurice McCall"
+     ],
+     "albums": [
+      "RSR LP 1009"
+     ],
+     "cds": [
+      "BCD 15989-8/35"
+     ]
+    },
+    {
+     "number": "98G",
+     "masters": [
+      "take 10"
+     ],
+     "title": "Jelly Bean",
+     "writers": [
+      "Maurice McCall"
+     ],
+     "albums": [
+      "RSR LP 1009"
+     ],
+     "cds": [
+      "BCD 15989-3/29"
+     ]
+    },
+    {
+     "number": "99",
+     "masters": [
+      "take 1"
+     ],
+     "title": "Don't Bye, Bye Baby Me",
+     "writers": [
+      "Maurice McCall"
+     ],
+     "albums": [
+      "CFRC 505"
+     ],
+     "cds": [
+      "BCD 15989-8/36"
+     ]
+    },
+    {
+     "number": "99A",
+     "masters": [
+      "take 2/false start"
+     ],
+     "title": "Don't Bye, Bye Baby Me",
+     "writers": [
+      "Maurice McCall"
+     ],
+     "albums": [
+      "RSR LP 1009"
+     ],
+     "cds": [
+      "BCD 15989-8/37"
+     ]
+    },
+    {
+     "number": "99B",
+     "masters": [
+      "take 3"
+     ],
+     "title": "Don't Bye, Bye Baby Me",
+     "writers": [
+      "Maurice McCall"
+     ],
+     "albums": [
+      "RSR LP 1019"
+     ],
+     "cds": [
+      "BCD 15989-8/38"
+     ]
+    },
+    {
+     "number": "99C",
+     "masters": [
+      "take 4"
+     ],
+     "title": "Don't Bye, Bye Baby Me",
+     "writers": [
+      "Maurice McCall"
+     ],
+     "albums": [
+      "RSR LP 1009"
+     ],
+     "cds": [
+      "BCD 15989-8/39"
+     ]
+    },
+    {
+     "number": "99D",
+     "masters": [
+      "take 4*"
+     ],
+     "title": "Don't Bye, Bye Baby Me (handclaps)",
+     "writers": [
+      "Maurice McCall"
+     ],
+     "albums": [
+      "RSR LP 1009"
+     ],
+     "cds": [
+      "BCD 15989-4/8"
+     ]
+    },
+    {
+     "number": "99E",
+     "masters": [
+      "take 4*"
+     ],
+     "title": "Don't Bye, Bye Baby Me (handclaps/train noise)",
+     "writers": [
+      "Maurice McCall"
+     ],
+     "singles": [
+      "RSR EP 2012"
+     ],
+     "cds": [
+      "BCD 15989-3/30"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub Session: unknown date and location",
+     "personnel": [
+      {
+       "name": "handclaps and train noise overdub"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Late 1959",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "acoustic guitar/acoustic guitar overdubs"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "electric bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "100",
+     "masters": [
+      "CM-1128"
+     ],
+     "title": "Song Of New Orleans (instrumental)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "singles": [
+      "Crest 1101"
+     ],
+     "cds": [
+      "BCD 15989-3/31"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This is the Fourth Man Theme plus overdubs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "Late 1959",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "guitar/guitar overdubs"
+    },
+    {
+     "name": "Unidentified",
+     "role": "other instruments"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "101",
+     "title": "Hammy Blues (instrumental)",
+     "writers": [
+      "B. Cochran",
+      "Eddie Cochran"
+     ],
+     "albums": [
+      "LBY 1205"
+     ],
+     "cds": [
+      "BCD 15989-3/27"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "October 1959",
+   "place": "poss. Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "guitar"
+    },
+    {
+     "name": "Red Callender",
+     "role": "electric bass"
+    },
+    {
+     "name": "Earl Palmer",
+     "role": "drums"
+    },
+    {
+     "name": "Ray Johnson",
+     "role": "piano"
+    },
+    {
+     "name": "Plas Johnson",
+     "role": "saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "102",
+     "title": "Jam Sand-Witch (instrumental)",
+     "writers": [
+      "Eddie Cochran",
+      "Jerry Capehart"
+     ],
+     "albums": [
+      "LBY 1205"
+     ],
+     "cds": [
+      "BCD 15989-3/28"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1953–1960",
+   "date": "January 8, 1960",
+   "details": "19:00-22:00",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Snuff Garrett",
+   "personnel": [
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/rhythm guitar"
+    },
+    {
+     "name": "Sonny Curtis",
+     "role": "guitar"
+    },
+    {
+     "name": "Guybo Smith",
+     "role": "electric bass"
+    },
+    {
+     "name": "Jerry Allison",
+     "role": "drums"
+    },
+    {
+     "name": "Unidentified",
+     "role": "chorus on 'Three Steps To Heaven' and 'Cherished Memories'"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "103",
+     "masters": [
+      "take 5"
+     ],
+     "title": "Three Steps To Heaven (version 2)",
+     "writers": [
+      "Bob Cochran",
+      "Eddie Cochran"
+     ],
+     "singles": [
+      "F 55242"
+     ],
+     "cds": [
+      "BCD 15989-3/32"
+     ]
+    },
+    {
+     "number": "103A",
+     "masters": [
+      "take 5"
+     ],
+     "title": "Three Steps To Heaven (version 2 stereo)",
+     "writers": [
+      "Bob Cochran",
+      "Eddie Cochran"
+     ],
+     "albums": [
+      "ECSP 20"
+     ],
+     "cds": [
+      "BCD 15989-5/2"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "take 6"
+     ],
+     "title": "Cherished Memories",
+     "writers": [
+      "Sharon Sheeley"
+     ],
+     "singles": [
+      "HL-G 9362"
+     ],
+     "cds": [
+      "BCD 15989-3/34"
+     ]
+    },
+    {
+     "number": "104A",
+     "masters": [
+      "take 6"
+     ],
+     "title": "Cherished Memories (stereo)",
+     "writers": [
+      "Sharon Sheeley"
+     ],
+     "albums": [
+      "RSR LP 1008"
+     ],
+     "cds": [
+      "BCD 15989-5/1"
+     ]
+    },
+    {
+     "number": "104B",
+     "masters": [
+      "take 14"
+     ],
+     "title": "Cherished Memories (stereo)",
+     "writers": [
+      "Sharon Sheeley"
+     ],
+     "albums": [
+      "EN 26 0532 3"
+     ],
+     "cds": [
+      "BCD 15989-5/4"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "take 11"
+     ],
+     "title": "Cut Across Shorty (stereo)",
+     "writers": [
+      "Marijohn Wilkin",
+      "Wayne Walker"
+     ],
+     "albums": [
+      "RSR LP 1008"
+     ],
+     "cds": [
+      "BCD 15989-5/3"
+     ]
+    },
+    {
+     "number": "105A",
+     "masters": [
+      "take 21"
+     ],
+     "title": "Cut Across Shorty (correct speed)",
+     "writers": [
+      "Marijohn Wilkin",
+      "Wayne Walker"
+     ],
+     "albums": [
+      "ECSP 20"
+     ],
+     "cds": [
+      "BCD 15989-4/9"
+     ]
+    },
+    {
+     "number": "105B",
+     "masters": [
+      "take 21"
+     ],
+     "title": "Cut Across Shorty (speeded up)",
+     "writers": [
+      "Marijohn Wilkin",
+      "Wayne Walker"
+     ],
+     "singles": [
+      "F 55242"
+     ],
+     "cds": [
+      "BCD 15989-3/33"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Related discography (as a session musician): Johnny Burnette",
+   "date": "December 11, 1958",
+   "details": "20:00-23:00",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Johnny Burnette",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "guitar"
+    },
+    {
+     "name": "Otis William 'Joe' Maphis",
+     "role": "guitar/banjo"
+    },
+    {
+     "name": "Conrad Guybo Smith",
+     "role": "bass"
+    },
+    {
+     "name": "Earl Cyril Palmer, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Raymond 'Ray' Johnson",
+     "role": "piano"
+    },
+    {
+     "name": "John 'Plas' Johnson, jr",
+     "role": "saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "106",
+     "masters": [
+      "FR 118"
+     ],
+     "title": "Me And The Bear",
+     "writers": [
+      "Al Casey",
+      "Lee Hazlewood"
+     ],
+     "singles": [
+      "Freedom 44011"
+     ],
+     "cds": [
+      "BCD 15989-7/25"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The label pictured in the book gives the writer as J. Burnette. The credit printed here is the same as for no. 107, the next entry."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Al Casey",
+   "date": "November 1957",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Lee Hazlewood & Lester Sill",
+   "personnel": [
+    {
+     "name": "Al Casey",
+     "role": "vocal/lead guitar"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Unidentified",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "Starkey Hall",
+     "role": "drums"
+    },
+    {
+     "name": "Gerald Wiggins",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "107",
+     "masters": [
+      "45-LB-804"
+     ],
+     "title": "Willa Mae",
+     "writers": [
+      "Al Casey",
+      "Lee Hazlewood"
+     ],
+     "singles": [
+      "F 55117"
+     ],
+     "cds": [
+      "BCD 15989-7/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bo Davis",
+   "date": "July 1956",
+   "place": "Master Recorders, 533 North Fairfax Avenue, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Gene 'Bo' Davis",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "Jesse Sailes",
+     "role": "drums"
+    },
+    {
+     "name": "Ray Stanley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "108",
+     "masters": [
+      "CM-102"
+     ],
+     "title": "Let's Coast Awhile",
+     "writers": [
+      "Bo Davis"
+     ],
+     "singles": [
+      "Crest 1027"
+     ],
+     "cds": [
+      "BCD 15989-7/6"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "CM-103"
+     ],
+     "title": "Drowning All My Sorrows",
+     "writers": [
+      "Bo Davis"
+     ],
+     "singles": [
+      "Crest 1027"
+     ],
+     "cds": [
+      "BCD 15989-7/7"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This was a split-session between Eddie Cochran & Bo Davis. Eddie Cochran recorded Skinny Jim at this session."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Lee Denson",
+   "date": "April 27, 1957",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Lee Denson",
+     "role": "vocal"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "Jerry Capehart",
+     "role": "box slapping"
+    },
+    {
+     "name": "Unidentified",
+     "role": "male vocal quartet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "110",
+     "masters": [
+      "H4PW-3959"
+     ],
+     "title": "New Shoes",
+     "writers": [
+      "Ray Stanley"
+     ],
+     "singles": [
+      "Vik 4X-0281"
+     ],
+     "cds": [
+      "BCD 15989-7/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bob Denton",
+   "date": "April 1958",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Bob Denton",
+     "role": "vocal"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Unidentified",
+     "role": "piano/drums/stand-up bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "111",
+     "masters": [
+      "(demo)"
+     ],
+     "title": "Sick And Tired",
+     "writers": [
+      "Chris Kenner",
+      "Dave Bartholomew"
+     ],
+     "albums": [
+      "RSR CD 009"
+     ],
+     "cds": [
+      "BCD 15989-7/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bob Denton",
+   "date": "July 1958",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Bob Denton",
+     "role": "vocal"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "lead guitar/harmony vocal"
+    },
+    {
+     "name": "Unidentified",
+     "role": "rhythm guitar/electric bass/drums/bass vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "112",
+     "masters": [
+      "CM 1100"
+     ],
+     "title": "Pretty Little Devil",
+     "writers": [
+      "Fred Carter, Jr"
+     ],
+     "singles": [
+      "Crest 1086"
+     ],
+     "cds": [
+      "BCD 15989-7/21"
+     ]
+    },
+    {
+     "number": "113",
+     "masters": [
+      "CM 1101"
+     ],
+     "title": "Thinkin' About You",
+     "writers": [
+      "Fred Carter, Jr",
+      "Bob Luman"
+     ],
+     "singles": [
+      "Crest 1086"
+     ],
+     "cds": [
+      "BCD 15989-7/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Four Dots",
+   "date": "October 16, 1958",
+   "place": "Liberty Custom Recorders, 1560 LaBrea, Hollywood, California",
+   "personnel": [
+    {
+     "name": "The Four Dots featuring Albert 'Jerry' Stone and Jewel Akens",
+     "role": "vocals (overdub at a later date)"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "guitar/electric bass (overdub)"
+    },
+    {
+     "name": "Johnny Meeks",
+     "role": "guitar"
+    },
+    {
+     "name": "Cliff Simmons",
+     "role": "piano"
+    },
+    {
+     "name": "Clyde Pennington",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "114",
+     "masters": [
+      "45-FR-106"
+     ],
+     "title": "Don't Wake Up The Kids",
+     "writers": [
+      "Henry Glover",
+      "J. Kennedy"
+     ],
+     "singles": [
+      "Freedom F 44005"
+     ],
+     "cds": [
+      "BCD 15989-7/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Four Dots",
+   "date": "December 11, 1958",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "The Four Dots",
+     "role": "Jewel Akens*: lead vocal"
+    },
+    {
+     "name": "Albert 'Jerry' Stone**",
+     "role": "lead vocal"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "guitar/guitar overdub"
+    },
+    {
+     "name": "Plas Johnson",
+     "role": "saxophone"
+    },
+    {
+     "name": "possibly Earl Palmer",
+     "role": "drums"
+    },
+    {
+     "name": "Unidentified",
+     "role": "piano/electric bass/vocals"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "115",
+     "title": "Bread Fred*",
+     "writers": [
+      "E. Cochran",
+      "J. Capehart"
+     ],
+     "albums": [
+      "RSR CD 003"
+     ],
+     "cds": [
+      "BCD 15989-7/24"
+     ]
+    },
+    {
+     "number": "116",
+     "title": "If I Were Dying**",
+     "albums": [
+      "CFRC 505"
+     ],
+     "cds": [
+      "BCD 15989-7/23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Tom Forse",
+   "date": "1956",
+   "place": "Unknown location",
+   "personnel": [
+    {
+     "name": "Tom Forse",
+     "role": "vocal/rhythm guitar"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "possibly Conrad 'Guybo' Smith",
+     "role": "string bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "117",
+     "masters": [
+      "FR 118"
+     ],
+     "title": "They Call You A Small Fry",
+     "writers": [
+      "Terry Fell"
+     ],
+     "singles": [
+      "Rich Vein 45X01"
+     ],
+     "cds": [
+      "BCD 15989-7/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Master FR 118 is also given for no. 106, a Freedom recording of 1958, and is probably an error here. The label pictured in the book reads 101-B. Uli Kisker’s list gives the single as Rich Vein 45X101, where the book has 45X01."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Holly Twins",
+   "date": "September/December 1956",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Jonell McQuaig and Glenell McQuaig",
+     "role": "vocals"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "guitar/back-up vocal"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "Unidentified",
+     "role": "piano/drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "118",
+     "masters": [
+      "LB-665/FB-2148"
+     ],
+     "title": "I Want Elvis For Christmas",
+     "writers": [
+      "Bob Darin",
+      "Don Kirshner"
+     ],
+     "singles": [
+      "F 55048"
+     ],
+     "cds": [
+      "BCD 15989-7/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Troyce Key",
+   "date": "Late summer 1958",
+   "place": "Western Recorders, 6000 Sunset Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Troyce Key",
+     "role": "vocal"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Howard Roberts",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Ray Johnson",
+     "role": "piano"
+    },
+    {
+     "name": "Red Callender",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "Earl Palmer",
+     "role": "drums"
+    },
+    {
+     "name": "The Sharps",
+     "role": "chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "119",
+     "masters": [
+      "58014"
+     ],
+     "title": "Baby Please Don't Go",
+     "writers": [
+      "R.C. Gardner",
+      "T. Key"
+     ],
+     "singles": [
+      "WB 5007"
+     ],
+     "cds": [
+      "BCD 15989-7/17"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "A10,170"
+     ],
+     "title": "Watch Your Mouth",
+     "writers": [
+      "R.C. Gardner"
+     ],
+     "singles": [
+      "WB 5035"
+     ],
+     "cds": [
+      "BCD 15989-7/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Baker Knight",
+   "date": "June 15, 1959",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Baker Knight",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "lead guitar"
+    },
+    {
+     "name": "unidentified",
+     "role": "piano/rhythm guitar/electric bass/drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "121",
+     "masters": [
+      "107 163"
+     ],
+     "title": "Just Relax",
+     "writers": [
+      "Baker Knight"
+     ],
+     "singles": [
+      "Coral 9-62132"
+     ],
+     "cds": [
+      "BCD 15989-7/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Jack Lewis",
+   "date": "Autumn 1956",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Jack Lewis",
+     "role": "vocal"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "possibly Jerry Capehart",
+     "role": "box slapping"
+    },
+    {
+     "name": "Unidentified",
+     "role": "handclaps*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "122",
+     "masters": [
+      "CM-119"
+     ],
+     "title": "I.O.U.*",
+     "writers": [
+      "Ray Stanley"
+     ],
+     "singles": [
+      "Crest 1033"
+     ],
+     "cds": [
+      "BCD 15989-7/8"
+     ]
+    },
+    {
+     "number": "123",
+     "title": "Tood-A-Loo",
+     "writers": [
+      "Ray Stanley"
+     ],
+     "albums": [
+      "RSR LP 1019"
+     ],
+     "cds": [
+      "BCD 15989-7/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bob Luman",
+   "date": "Early 1958",
+   "place": "unknown location",
+   "personnel": [
+    {
+     "name": "Bob Luman",
+     "role": "vocal"
+    },
+    {
+     "name": "Eddie Cochran and Fred Carter",
+     "role": "lead guitars"
+    },
+    {
+     "name": "possibly Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "124",
+     "title": "Guitar Picker",
+     "writers": [
+      "Fred Carter"
+     ],
+     "albums": [
+      "RSR CD 009"
+     ],
+     "cds": [
+      "BCD 15989-7/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Skeets McDonald / Wynn Stewart",
+   "date": "May 9, 1956",
+   "details": "Session 4365; 10:30-14:00",
+   "place": "Capitol Records Studio, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal**/leader"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "guitar"
+    },
+    {
+     "name": "Otis William 'Joe' Maphis",
+     "role": "guitar"
+    },
+    {
+     "name": "Wynn Stewart",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clarence F. 'Bud' Dooley",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "125",
+     "masters": [
+      "15461-19"
+     ],
+     "title": "Slowly But Surely",
+     "writers": [
+      "Harlan Howard",
+      "Wynn Stewart",
+      "Beverly Stewart"
+     ],
+     "singles": [
+      "F 3515"
+     ],
+     "cds": [
+      "BCD 15989-7/4"
+     ]
+    },
+    {
+     "number": "126",
+     "masters": [
+      "15462"
+     ],
+     "title": "The Keeper Of The Key",
+     "writers": [
+      "Lance Guynes",
+      "Beverly Stewart"
+     ],
+     "singles": [
+      "F 3515"
+     ],
+     "cds": [
+      "BCD 15989-7/3"
+     ]
+    },
+    {
+     "number": "127",
+     "masters": [
+      "15463"
+     ],
+     "title": "You Oughta See Grandma Rock**",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "F 3461"
+     ],
+     "cds": [
+      "BCD 15989-7/1"
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "15464"
+     ],
+     "title": "Heart-Breakin' Mama**",
+     "writers": [
+      "Skeets McDonald",
+      "Wynn Stewart",
+      "Harlan Howard"
+     ],
+     "singles": [
+      "F 3461"
+     ],
+     "cds": [
+      "BCD 15989-7/2"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This was a split-session between Skeets McDonald & Wynn Stewart."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Ray Stanley",
+   "date": "Late 1956",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Ray Stanley",
+     "role": "vocal/piano"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Conrad 'Guybo' Smith",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "possibly Jerry Capehart",
+     "role": "box slapping"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "129",
+     "masters": [
+      "8522"
+     ],
+     "title": "Over A Coke",
+     "writers": [
+      "Ray Stanley"
+     ],
+     "singles": [
+      "Argo 5280"
+     ],
+     "cds": [
+      "BCD 15989-7/10"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The label pictured in the book reads U-8532, where the text has 8522."
+      }
+     ]
+    },
+    {
+     "number": "130",
+     "masters": [
+      "Z-142-300"
+     ],
+     "title": "My Lovin' Baby",
+     "writers": [
+      "Ray Stanley"
+     ],
+     "singles": [
+      "Zephyr 70-022"
+     ],
+     "cds": [
+      "BCD 15989-7/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Gene Vincent",
+   "date": "March 25, 1958",
+   "details": "Session #6687; 10:00-13:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Grady Lynn Owen",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Robert Lee 'Bobby' Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Juvenal Rene 'Juvey' Gomez",
+     "role": "drums"
+    },
+    {
+     "name": "Clifton Bruce Simmons",
+     "role": "piano"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "bass vocal"
+    },
+    {
+     "name": "Eugene Thomas 'Tommy' Facenda",
+     "role": "hand-clapping/vocal chorus"
+    },
+    {
+     "name": "Paul Peek, jr",
+     "role": "hand-clapping/vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "131",
+     "masters": [
+      "18640"
+     ],
+     "title": "Git It",
+     "writers": [
+      "Bob Kelly"
+     ],
+     "singles": [
+      "F 4051"
+     ],
+     "cds": [
+      "BCD 15989-7/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Darry Weaver",
+   "date": "August 25, 1959",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Darry Weaver",
+     "role": "vocal"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "guitar"
+    },
+    {
+     "name": "Dave Shriver",
+     "role": "electric bass"
+    },
+    {
+     "name": "Gene Riggio",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "132",
+     "masters": [
+      "take 1 (master)"
+     ],
+     "title": "Itty Bitty Betty",
+     "writers": [
+      "Darry Weaver"
+     ],
+     "albums": [
+      "RSR LP 1009"
+     ],
+     "cds": [
+      "BCD 15989-7/27"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Cast Of Boy Meets Girls TV Show",
+   "date": "February 19, 1960",
+   "place": "ABC-TV Granada Studios, Manchester, United Kingdom",
+   "personnel": [
+    {
+     "name": "Billy Fury/Marty Wilde/Gene Vincent",
+     "role": "vocals"
+    },
+    {
+     "name": "Eddie Cochran",
+     "role": "lead guitar (1st solo)"
+    },
+    {
+     "name": "Joe Brown",
+     "role": "lead guitar (2nd solo)"
+    },
+    {
+     "name": "Cherry Wainer",
+     "role": "organ"
+    },
+    {
+     "name": "Eric Ford",
+     "role": "guitar"
+    },
+    {
+     "name": "Brian Daley",
+     "role": "guitar"
+    },
+    {
+     "name": "Alan Weighall",
+     "role": "electric bass"
+    },
+    {
+     "name": "Bill Stark",
+     "role": "stand-up bass"
+    },
+    {
+     "name": "Andy White/Don Storer",
+     "role": "drums"
+    },
+    {
+     "name": "The Vernon Girls",
+     "role": "screams"
+    },
+    {
+     "name": "Unidentified",
+     "role": "brass section"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "133",
+     "title": "My Babe",
+     "writers": [
+      "W. Dixon"
+     ],
+     "albums": [
+      "RSR CD 030"
+     ],
+     "cds": [
+      "BCD 15989-7/28"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "My Babe was part of Boy Meets Girls TV-show and was transmitted February 27, 1960"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "RSR CD 001": "Rock And Roll Legend",
+  "RSR CD 003": "L.A. Sessions",
+  "RSR CD 008": "Mighty Mean",
+  "RSR CD 009": "Cruisin' The Drive-In",
+  "RSR CD 010": "One Minute To One",
+  "RSR CD 011": "Rockin' It Country Style",
+  "RSR CD 014": "Don't Forget Me",
+  "RSR CD 026": "Portrait Of A Legend",
+  "RSR CD 030": "Live Performances 1957–1960",
+  "RSR LP 1005": "Words And Music",
+  "RSR LP 1006": "The Young Eddie Cochran",
+  "RSR LP 1008": "Portrait Of A Legend",
+  "RSR LP 1009": "The Hollywood Sessions",
+  "RSR LP 1021": "30th Anniversary Album",
+  "RSR LP 1019": "Thinkin' About You",
+  "ECSP 20": "20th Anniversary Album",
+  "CD ECB 1": "The Eddie Cochran Box Set",
+  "EN 26 0532 3": "25th Anniversary Album",
+  "UAS 9959": "Legendary Masters Series",
+  "UAS 29163": "The Legendary Eddie Cochran",
+  "LN 10204": "Great Hits",
+  "LRP 3061": "Singin' To My Baby",
+  "LRP 3220": "Never To Be Forgotten",
+  "LBY 1109": "Cherished Memories",
+  "LBY 1127": "The Eddie Cochran Memorial Album",
+  "LBY 1174": "Eddie Cochran",
+  "LBY 1205": "My Way",
+  "LBY 1319": "Last Recordings",
+  "Hydra BLK 7706": "Record Date",
+  "CFRC 505": "The Many Sides Of Eddie Cochran",
+  "BCD 15989": "Somethin' Else! The Ultimate Collection"
+ },
+ "parts": [
+  {
+   "heading": "Discography, 1953–1960",
+   "short": "1953–1960"
+  },
+  {
+   "heading": "Related discography (as a session musician): Johnny Burnette",
+   "short": "Johnny Burnette"
+  },
+  {
+   "heading": "Al Casey",
+   "short": "Al Casey"
+  },
+  {
+   "heading": "Bo Davis",
+   "short": "Bo Davis"
+  },
+  {
+   "heading": "Lee Denson",
+   "short": "Lee Denson"
+  },
+  {
+   "heading": "Bob Denton",
+   "short": "Bob Denton"
+  },
+  {
+   "heading": "The Four Dots",
+   "short": "The Four Dots"
+  },
+  {
+   "heading": "Tom Forse",
+   "short": "Tom Forse"
+  },
+  {
+   "heading": "The Holly Twins",
+   "short": "The Holly Twins"
+  },
+  {
+   "heading": "Troyce Key",
+   "short": "Troyce Key"
+  },
+  {
+   "heading": "Baker Knight",
+   "short": "Baker Knight"
+  },
+  {
+   "heading": "Jack Lewis",
+   "short": "Jack Lewis"
+  },
+  {
+   "heading": "Bob Luman",
+   "short": "Bob Luman"
+  },
+  {
+   "heading": "Skeets McDonald / Wynn Stewart",
+   "short": "Skeets McDonald / Wynn Stewart"
+  },
+  {
+   "heading": "Ray Stanley",
+   "short": "Ray Stanley"
+  },
+  {
+   "heading": "Gene Vincent",
+   "short": "Gene Vincent"
+  },
+  {
+   "heading": "Darry Weaver",
+   "short": "Darry Weaver"
+  },
+  {
+   "heading": "The Cast Of Boy Meets Girls TV Show",
+   "short": "Boy Meets Girls cast"
+  }
+ ]
+}

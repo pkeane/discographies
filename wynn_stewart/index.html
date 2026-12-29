@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Wynn Stewart</h1>
 <p>Discography, 1954–1980s: Intro, Capitol, Jackpot, Challenge, RCA, Atlantic, Playboy and later labels, and demos. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters.</p>
+<p><a href="wynn_stewart.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -94,6 +95,7 @@ T|number|masters (;)|title|writers|45s and EPs (;)|LPs (;)|CDs (;)
 N|note printed in the book
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|Discography, 1954–1980s|1954–1980s
@@ -609,6 +611,17 @@ A|ST 687|Baby It's Yours
 A|PB 416/PZ 34750|After The Storm
 A|BCD 15886|Wishful Thinking
 A|BFX 15020|Das Ist Country Music – This Is Country Music
+L|Cap|Capitol
+L|F, four digits|Capitol single
+L|APBO, PB|RCA single
+L|ST|Capitol LP
+L|CHL|Challenge LP
+L|WR|Wrangler LP
+L|JM|Hilltop LP
+L|PB 416|Playboy LP
+L|BFD, BFX|Bear Family LP
+L|BCD|Bear Family CD
+L|74-|RCA single
 </script>
 
 <script>
@@ -645,6 +658,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

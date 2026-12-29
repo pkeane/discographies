@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Hank Williams</h1>
 <p>Discography, circa 1939 to December 1952. Studio sessions, demos and radio shows, with personnel, songwriters and the first issue of each recording.</p>
+<p><a href="hank_williams.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -93,6 +94,7 @@ T|number|master|title|writers|singles and EPs|LPs and CDs
 N|note printed in the book
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 S|Demos circa 1939–1940|||
@@ -924,6 +926,9 @@ A|Polydor 847194|The Original Singles Collection . . . Plus (CD set)
 A|Mercury 314536077|The Complete Hank Williams (CD set)
 A|Mercury 314517862|Health & Happiness Shows (CD set)
 A|Mercury 314532601|The Legend of Hank Williams (CD set)
+L|CMF|Country Music Foundation
+L|ACM|Anthology Of Country Music LP
+L|MG|MGM LP
 </script>
 
 <script>
@@ -960,6 +965,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), sub, s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

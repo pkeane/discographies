@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Hank Thompson</h1>
 <p>Discography, 1946–1964 and 1966–1986: Globe, Blue Bonnet, Capitol, Warner Bros., Dot, ABC, MCA, Gusto and Churchill. Recording sessions, personnel, master numbers, 78 rpm, 45 rpm and LP releases, and songwriters.</p>
+<p><a href="hank_thompson.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -93,6 +94,7 @@ T|number|masters (;)|title|writers|45s and EPs (;)|LPs (;)|CDs (;)     BCD 17260
 N|note printed in the books
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|The Globe, Blue Bonnet and Capitol recordings, 1946–1964|1946–1964
@@ -1146,6 +1148,17 @@ A|MCA 3250|Take Me Back To Tulsa
 A|Churchill CR 9420|1000 And One Nighters
 A|Dot 39089|Hank Thompson
 A|BCD 17260|The Pathway Of My Life 1966-1986
+L|Cap|Capitol
+L|F|Capitol single
+L|EAP|Capitol EP
+L|H, T, ST, DT|Capitol LP
+L|D5T|Tower LP
+L|WB|Warner Bros.
+L|WS|Warner Bros. LP
+L|DLP, DOS, DOSD|Dot LP
+L|MCA|MCA
+L|BCD|Bear Family CD
+L|45-17|Dot single
 </script>
 
 <script>
@@ -1185,6 +1198,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

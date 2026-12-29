@@ -1,0 +1,4101 @@
+{
+ "title": "Eddie Noack",
+ "page": "https://pkeane.github.io/discographies/eddie_noack/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Gentlemen Prefer Blondes",
+   "number": "BCD 17142",
+   "period": "1948–1961",
+   "compilers": [
+    "Andrew Brown",
+    "Dave Sax"
+   ]
+  },
+  {
+   "title": "Psycho",
+   "number": "BCD 17204",
+   "period": "1962–1969",
+   "compilers": [
+    "Andrew Brown"
+   ]
+  }
+ ],
+ "labels": {
+  "BCD": "Bear Family CD",
+  "D": "D Records"
+ },
+ "sessions": [
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "late 1948/early 1949",
+   "details": "Eddie Noack and the Roadbuddies",
+   "place": "Quinn Recording Co., 3104 Telephone Road, Houston, Texas",
+   "producer": "Bill Quinn",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ollie Stanley",
+     "role": "guitar"
+    },
+    {
+     "name": "Mateo 'Matt' Garza",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "1352-A"
+     ],
+     "title": "Gentlemen Prefer Blondes",
+     "writers": [
+      "Noack"
+     ],
+     "singles": [
+      "Gold Star 1352"
+     ],
+     "cds": [
+      "BCD 17142-1/1"
+     ]
+    },
+    {
+     "number": "2",
+     "masters": [
+      "1352-B"
+     ],
+     "title": "Triflin' Mama Blues",
+     "singles": [
+      "Gold Star 1352"
+     ],
+     "cds": [
+      "BCD 17142-1/2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "early 1949",
+   "details": "Eddie Noack – Bill Byrd",
+   "place": "Quinn Recording Co., 3104 Telephone Road, Houston, Texas",
+   "producer": "Bill Quinn",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Bill Byrd",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Mateo 'Matt' Garza",
+     "role": "bass"
+    },
+    {
+     "name": "Pete Marchiando",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "3",
+     "masters": [
+      "1357-A"
+     ],
+     "title": "Pyramid Club",
+     "writers": [
+      "Noack"
+     ],
+     "singles": [
+      "Gold Star 1357"
+     ],
+     "cds": [
+      "BCD 17142-1/3"
+     ]
+    },
+    {
+     "number": "4",
+     "masters": [
+      "1357-B"
+     ],
+     "title": "Simulated Diamonds",
+     "writers": [
+      "Noack"
+     ],
+     "singles": [
+      "Gold Star 1357"
+     ],
+     "cds": [
+      "BCD 17142-1/4"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Gold Star 1357 was mentioned in trade papers in April 1949."
+      },
+      {
+       "from": "editor",
+       "text": "On the labels pictured in the book, Simulated Diamonds is 1357-A and Pyramid Club is 1357-B."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "1949/50",
+   "details": "Eddie Noack – Bill Byrd",
+   "place": "Quinn Recording Co., 3104 Telephone Road, Houston, Texas",
+   "producer": "Bill Quinn",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "prob. Joe Brewer",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bill Byrd",
+     "role": "lead guitar"
+    },
+    {
+     "name": "poss. J.T. 'Tiny' Smith",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "5",
+     "masters": [
+      "1371-A"
+     ],
+     "title": "Hungry But Happy",
+     "writers": [
+      "Noack"
+     ],
+     "singles": [
+      "Gold Star 1371"
+     ],
+     "cds": [
+      "BCD 17142-1/5"
+     ]
+    },
+    {
+     "number": "6",
+     "masters": [
+      "1371-B"
+     ],
+     "title": "Raindrops In The River",
+     "writers": [
+      "Noack"
+     ],
+     "singles": [
+      "Gold Star 1371"
+     ],
+     "cds": [
+      "BCD 17142-1/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "1950",
+   "place": "Quinn Recording Co., 3104 Telephone Road, Houston, Texas",
+   "producer": "Bill Quinn",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "prob. Joe Brewer",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bill Byrd",
+     "role": "lead guitar"
+    },
+    {
+     "name": "poss. J.T. 'Tiny' Smith",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "7",
+     "masters": [
+      "711-A"
+     ],
+     "title": "Frown On The Moon",
+     "writers": [
+      "Wayne & Janet Walker"
+     ],
+     "singles": [
+      "Gold Star 711"
+     ],
+     "cds": [
+      "BCD 17142-1/7"
+     ]
+    },
+    {
+     "number": "8",
+     "masters": [
+      "711-B"
+     ],
+     "title": "Unlucky Me",
+     "writers": [
+      "Noack"
+     ],
+     "singles": [
+      "Gold Star 711"
+     ],
+     "cds": [
+      "BCD 17142-1/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "1951",
+   "details": "Eddie Noack and Gig Sparks (A) / Eddie Noack and Bill Byrd (B)",
+   "place": "Quinn Recording Co., 3104 Telephone Road, Houston, Texas",
+   "producer": "Bill Quinn",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Joe Brewer",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bill Byrd",
+     "role": "lead guitar/mandolin*"
+    },
+    {
+     "name": "J.T. 'Tiny' Smith",
+     "role": "bass"
+    },
+    {
+     "name": "Cecil 'Gig' Sparks",
+     "role": "harmony vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "9",
+     "masters": [
+      "1391-A"
+     ],
+     "title": "Green Back Dollar",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Gold Star 1391"
+     ],
+     "albums": [
+      "Old Timey LP 122"
+     ],
+     "cds": [
+      "BCD 17142-1/9"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "1391-B"
+     ],
+     "title": "Tragic Love*",
+     "singles": [
+      "Gold Star 1391"
+     ],
+     "cds": [
+      "BCD 17142-1/10"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Gold Star 1352, 1371 & 1392 labels carry no writer's credits."
+      },
+      {
+       "from": "editor",
+       "text": "1392 in this note is probably 1391. No Gold Star 1392 is listed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. October 1951",
+   "details": "R.D. Hendon and his Western Jamboree Cowboys",
+   "place": "Floyd Tillman Studio, 310 Robert Lee St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal"
+    },
+    {
+     "name": "Joe Brewer",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charlie Harris",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Cecil 'Gig' Sparks",
+     "role": "rhythm guitar/harmony vocal"
+    },
+    {
+     "name": "J.T. 'Tiny' Smith",
+     "role": "bass"
+    },
+    {
+     "name": "poss. Don Brewer",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "11",
+     "masters": [
+      "5082-A",
+      "6004"
+     ],
+     "title": "I Can't Run Away",
+     "writers": [
+      "Hendon",
+      "Nowack [sic]"
+     ],
+     "singles": [
+      "Four Star X-33",
+      "Four Star 1590"
+     ],
+     "cds": [
+      "BCD 17142-1/11"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This and the following 3 sessions feature R. D. Hendon & His Western Jamboree Cowboys with whom Noack had joined as a vocalist. Only those recordings featuring his vocals are listed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "late 1951",
+   "details": "R.D. Hendon and his Western Jamboree Cowboys",
+   "place": "prob. Floyd Tillman Studio, 310 Robert Lee St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal"
+    },
+    {
+     "name": "Joe Brewer",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Johnny Greer",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Cecil 'Gig' Sparks",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "J.T. 'Tiny' Smith",
+     "role": "bass"
+    },
+    {
+     "name": "Woodrow 'Woody' Carter",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "12",
+     "masters": [
+      "6030"
+     ],
+     "title": "I'd Still Want You",
+     "writers": [
+      "H. Williams"
+     ],
+     "singles": [
+      "Four Star 1595"
+     ],
+     "cds": [
+      "BCD 17142-1/12"
+     ]
+    },
+    {
+     "number": "13",
+     "masters": [
+      "6031-Re"
+     ],
+     "title": "Music Makin' Mama From Memphis",
+     "writers": [
+      "Clarence E. Snow"
+     ],
+     "singles": [
+      "Four Star 1595"
+     ],
+     "cds": [
+      "BCD 17142-1/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. February 1952",
+   "details": "R.D. Hendon and his Western Jamboree Cowboys",
+   "place": "prob. Floyd Tillman Studio, 310 Robert Lee St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal"
+    },
+    {
+     "name": "Joe Brewer",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Johnny Greer",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Cecil 'Gig' Sparks",
+     "role": "rhythm guitar/harmony vocal/lead vocal*"
+    },
+    {
+     "name": "J.T. 'Tiny' Smith",
+     "role": "bass"
+    },
+    {
+     "name": "Woodrow 'Woody' Carter",
+     "role": "fiddle*"
+    },
+    {
+     "name": "poss. Don Brewer",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "14",
+     "masters": [
+      "6073"
+     ],
+     "title": "Please Mr. Postman",
+     "writers": [
+      "Hendon",
+      "Tucker",
+      "Sweet"
+     ],
+     "singles": [
+      "Four Star 1599"
+     ],
+     "cds": [
+      "BCD 17142-1/14"
+     ]
+    },
+    {
+     "number": "15",
+     "masters": [
+      "6074"
+     ],
+     "title": "There's A Place In My Heart*",
+     "writers": [
+      "Hendon",
+      "Sparks"
+     ],
+     "singles": [
+      "Four Star 1599"
+     ],
+     "cds": [
+      "BCD 17142-1/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. February 1952",
+   "details": "R.D. Hendon and his Western Jamboree Cowboys",
+   "place": "prob. Floyd Tillman Studio, 310 Robert Lee St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal"
+    },
+    {
+     "name": "Joe Brewer",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Johnny Greer",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Cecil 'Gig' Sparks",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "J.T. 'Tiny' Smith",
+     "role": "bass"
+    },
+    {
+     "name": "Woodrow 'Woody' Carter",
+     "role": "fiddle"
+    },
+    {
+     "name": "poss. Don Brewer",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "16",
+     "masters": [
+      "6081"
+     ],
+     "title": "I'm Going To See My Baby",
+     "writers": [
+      "Linda Baggett"
+     ],
+     "singles": [
+      "Four Star X-41"
+     ],
+     "cds": [
+      "BCD 17142-1/16"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Probably same session."
+      },
+      {
+       "from": "source",
+       "text": "(1) This uncredited song is actually 'I'm Gonna See My Baby', recorded by Webb Pierce in August 1951. It probably derives from the previous session."
+      },
+      {
+       "from": "source",
+       "text": "(2) It had been thought that Noack was featured on 2 'sound alike' EPs for Blue Ribbon (Spanish Fireball & For Now And Always) but these vocals are actually by Harold Sharp."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "probably 1952",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "Bill Quinn",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "lead electric guitar/lead acoustic guitar*"
+    },
+    {
+     "name": "poss. Walter 'Buck' Henson",
+     "role": "bass"
+    },
+    {
+     "name": "Lewis 'Link' Davis",
+     "role": "fiddle"
+    },
+    {
+     "name": "Theron Poteet",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "17",
+     "masters": [
+      "GS-1012"
+     ],
+     "title": "How Does It Feel To Be A Winner",
+     "writers": [
+      "Noack",
+      "Quinn"
+     ],
+     "singles": [
+      "TNT 110"
+     ],
+     "cds": [
+      "BCD 17142-1/18"
+     ]
+    },
+    {
+     "number": "18",
+     "masters": [
+      "GS-1013"
+     ],
+     "title": "Too Hot To Handle*",
+     "writers": [
+      "Noack"
+     ],
+     "singles": [
+      "TNT 110"
+     ],
+     "cds": [
+      "BCD 17142-1/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "late 1952",
+   "details": "Eddie Noack and the Pecos Valley Boys",
+   "place": "prob. Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Joe Brewer",
+     "role": "steel guitar"
+    },
+    {
+     "name": "prob. Charlie Harris",
+     "role": "lead guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Walter 'Buck' Henson",
+     "role": "bass"
+    },
+    {
+     "name": "prob. Lewis 'Link' Davis",
+     "role": "fiddle"
+    },
+    {
+     "name": "prob. Theron Poteet",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "19",
+     "masters": [
+      "6200"
+     ],
+     "title": "Nothing",
+     "writers": [
+      "Stevenson"
+     ],
+     "singles": [
+      "Four Star X-65"
+     ],
+     "cds": [
+      "BCD 17142-1/19"
+     ]
+    },
+    {
+     "number": "20",
+     "masters": [
+      "6201"
+     ],
+     "title": "First And Last Thing",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Four Star X-65"
+     ],
+     "cds": [
+      "BCD 17142-1/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "early 1953",
+   "details": "Eddie Noack and the Pecos Valley Boys",
+   "place": "prob. Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "other details unknown but probably similar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "21",
+     "masters": [
+      "6319"
+     ],
+     "title": "I Awake And Find You Gone",
+     "singles": [
+      "Four Star X-73"
+     ]
+    },
+    {
+     "number": "22",
+     "masters": [
+      "6320"
+     ],
+     "title": "I'd Change My Rambling Ways For You",
+     "singles": [
+      "Four Star X-73"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Four Star X-73 is known to have been released but a copy has not been traced. As Pappy Daily left 4 Star in June 1953 it could have been pressed in very limited quantity."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. 1953/early 1954",
+   "details": "Eddie Noack and the Pecos Valley Boys",
+   "place": "poss. Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "poss. H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Joe Brewer",
+     "role": "steel guitar"
+    },
+    {
+     "name": "prob. Charlie Harris",
+     "role": "lead guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Walter 'Buck' Henson",
+     "role": "bass"
+    },
+    {
+     "name": "poss. Ernie Hunter or John Truman 'Tweedle-O' Williams",
+     "role": "fiddle"
+    },
+    {
+     "name": "poss. Theron Poteet",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "whistle*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "23",
+     "masters": [
+      "6503"
+     ],
+     "title": "(As The Band Played) Paul Jones*",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Four Star X-84"
+     ],
+     "cds": [
+      "BCD 17142-1/21"
+     ]
+    },
+    {
+     "number": "24",
+     "masters": [
+      "6504"
+     ],
+     "title": "Pride",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Four Star X-84"
+     ],
+     "cds": [
+      "BCD 17142-1/22"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "(1) Four Star X-84 was released in May 1954 and could have been a new session from that year. It could also have been a delayed release from the unheard X-73 session or alternatively a final session arranged by either Daily or by Don Pierce before his leaving in September 1953."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "Summer 1954",
+   "place": "unknown location",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "25",
+     "title": "Spoken message to Don Pierce",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-1/23"
+     ]
+    },
+    {
+     "number": "26",
+     "title": "Don't Worry 'Bout Me Baby",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-1/24"
+     ]
+    },
+    {
+     "number": "27",
+     "title": "As Long As You Care",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-1/25"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The track list on Bear Family’s dealer sheet has As Long As You Call."
+      }
+     ]
+    },
+    {
+     "number": "28",
+     "title": "Forlorn, Forgotten, and Forsaken",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-1/26"
+     ]
+    },
+    {
+     "number": "29",
+     "title": "Walking The Street",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-1/27"
+     ]
+    },
+    {
+     "number": "30",
+     "title": "Simulated Diamonds",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-1/28"
+     ]
+    },
+    {
+     "number": "31",
+     "title": "Moonlight On The Water",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-1/29"
+     ]
+    },
+    {
+     "number": "32",
+     "title": "Hungry But Happy",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-1/30"
+     ]
+    },
+    {
+     "number": "33",
+     "title": "Raindrops In The River",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-1/31"
+     ]
+    },
+    {
+     "number": "34",
+     "title": "Gentlemen Prefer Blondes",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-1/32"
+     ]
+    },
+    {
+     "number": "35",
+     "title": "Unlucky Me",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-1/33"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Demo session."
+      },
+      {
+       "from": "source",
+       "text": "Above recordings are from an audition tape sent to Don Pierce. As Long As You Care would appear to be the correct title for #27 and Forlorn, Forgotten, and Forsaken for #28."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "Summer, 1954",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily & Jack Starnes",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "with the Western Cherokees",
+     "role": "Jimmy Biggar: steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Kenneth 'Little Red' Hayes",
+     "role": "fiddle"
+    },
+    {
+     "name": "Milburn 'Burney' Annett",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "36",
+     "masters": [
+      "ST 2174"
+     ],
+     "title": "Fair Today, Cold Tomorrow",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday 213"
+     ],
+     "albums": [
+      "Ace LP CH 21"
+     ],
+     "cds": [
+      "BCD 17142-2/1"
+     ]
+    },
+    {
+     "number": "37",
+     "masters": [
+      "ST 2175"
+     ],
+     "title": "The Last Word",
+     "singles": [
+      "Starday unissued/lost"
+     ]
+    },
+    {
+     "number": "38",
+     "masters": [
+      "ST 2176"
+     ],
+     "title": "Take It Away Lucky",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday 159"
+     ],
+     "albums": [
+      "Ace LP CH 21"
+     ],
+     "cds": [
+      "BCD 17142-2/3"
+     ]
+    },
+    {
+     "number": "39",
+     "masters": [
+      "ST 2177"
+     ],
+     "title": "Don't Trade",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday 159"
+     ],
+     "albums": [
+      "Ace LP CH 21"
+     ],
+     "cds": [
+      "BCD 17142-2/4"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Gentlemen Prefer Blondes was incorrectly identified as being from the first session in the Del-Rio LP notes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. December 1954",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily & Jack Starnes",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "poss. Buddy Doyle or Frank Juricek",
+     "role": "steel guitar"
+    },
+    {
+     "name": "prob. Ira 'Pee Wee' Doyle",
+     "role": "bass"
+    },
+    {
+     "name": "poss. Ernie Hunter",
+     "role": "fiddle"
+    },
+    {
+     "name": "poss. Charles 'Doc' Lewis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "40",
+     "masters": [
+      "ST 2222 (ST 3)"
+     ],
+     "title": "Left Over Lovin'",
+     "writers": [
+      "Gabe Tucker",
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday 169"
+     ],
+     "albums": [
+      "Ace LP CH 21"
+     ],
+     "cds": [
+      "BCD 17142-2/5"
+     ]
+    },
+    {
+     "number": "41",
+     "masters": [
+      "ST 2223 (ST 4)"
+     ],
+     "title": "Don't Worry 'bout Me Baby",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday 213"
+     ],
+     "albums": [
+      "Ace LP CH 21"
+     ],
+     "cds": [
+      "BCD 17142-2/6"
+     ]
+    },
+    {
+     "number": "42",
+     "masters": [
+      "ST 2224 (ST 5)"
+     ],
+     "title": "I'll Be So Good To You",
+     "writers": [
+      "Red Hayes"
+     ],
+     "singles": [
+      "Starday 169"
+     ],
+     "cds": [
+      "BCD 17142-2/7"
+     ]
+    },
+    {
+     "number": "43",
+     "masters": [
+      "ST 2225 (ST 6) tk. 1"
+     ],
+     "title": "Gentlemen Prefer Blondes",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday unissued"
+     ],
+     "cds": [
+      "BCD 17142-2/27"
+     ]
+    },
+    {
+     "number": "43A",
+     "masters": [
+      "ST 2225 (ST 6) tk. 2"
+     ],
+     "title": "Gentlemen Prefer Blondes",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday unissued"
+     ],
+     "albums": [
+      "Del-Rio LP CHD 149"
+     ],
+     "cds": [
+      "BCD 17142-2/2"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "ST 2224 is titled in the files as Reliving The Past which are the first three words to I'll Be So Good To You."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. July 1955",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "prob. Buddy Doyle or Herb Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold F. 'Hal' Harris",
+     "role": "lead guitar"
+    },
+    {
+     "name": "poss. Ira 'Pee Wee' Doyle",
+     "role": "bass"
+    },
+    {
+     "name": "prob. Ernie Hunter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Charles 'Doc' Lewis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "44",
+     "masters": [
+      "ST 2254"
+     ],
+     "title": "Wanderin' Oakie",
+     "writers": [
+      "W. Walker",
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday unissued"
+     ],
+     "albums": [
+      "Del Rio LP CHD 149",
+      "Cascade LP Drop 1011"
+     ],
+     "cds": [
+      "BCD 17142-3/3"
+     ]
+    },
+    {
+     "number": "45",
+     "masters": [
+      "ST 2255"
+     ],
+     "title": "Wind Me Up",
+     "writers": [
+      "E. Noack",
+      "W. Colvim",
+      "M. Jakimier"
+     ],
+     "singles": [
+      "Starday 201"
+     ],
+     "albums": [
+      "Ace LP CH 21"
+     ],
+     "cds": [
+      "BCD 17142-2/9"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The label pictured in the book has W. Colvin."
+      }
+     ]
+    },
+    {
+     "number": "46",
+     "masters": [
+      "ST 2256"
+     ],
+     "title": "If It Ain't On The Menu",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday 201"
+     ],
+     "albums": [
+      "Ace LP CH 21"
+     ],
+     "cds": [
+      "BCD 17142-2/10"
+     ]
+    },
+    {
+     "number": "47",
+     "masters": [
+      "ST 2257"
+     ],
+     "title": "Think Of Her Now (1)",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday unissued"
+     ],
+     "cds": [
+      "BCD 17142-2/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "1955",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "00",
+     "title": "You Done Got Me",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "00",
+     "title": "The Life You've Lived",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "BCD 17142 disc 2, track 12 (The Life You've Lived) and track 13 (You Done Got Me) have no entry in the book. They are probably these two demos, printed here as unissued: the other recordings of both songs have their own positions, and track 11 is from this session."
+      }
+     ]
+    },
+    {
+     "number": "00",
+     "title": "Me And My New Baby",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "Cascade LP DROP 1004"
+     ],
+     "cds": [
+      "BCD 17142-2/11"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Demo session."
+      },
+      {
+       "from": "source",
+       "text": "Me And My New Baby mistitled as Me And My Baby on Cascade LP DROP 1004. This was recorded by Fred Crawford in late 1955."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. January 1956",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "prob. Ernie Hunter",
+     "role": "fiddle"
+    },
+    {
+     "name": "prob. Buddy Doyle or Herb Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "prob. Charles 'Doc' Lewis",
+     "role": "piano"
+    },
+    {
+     "name": "prob. Harold F. 'Hal' Harris",
+     "role": "lead guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "48",
+     "masters": [
+      "ST 2378"
+     ],
+     "title": "When The Bright Lights Grow Dim",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday 225"
+     ],
+     "albums": [
+      "Ace LP CH 21"
+     ],
+     "cds": [
+      "BCD 17142-2/16"
+     ]
+    },
+    {
+     "number": "49",
+     "masters": [
+      "ST-2379"
+     ],
+     "title": "Can You Answer To God?",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Faith EP 117"
+     ],
+     "cds": [
+      "BCD 17142-2/29"
+     ]
+    },
+    {
+     "number": "50",
+     "masters": [
+      "ST 2380"
+     ],
+     "title": "It Ain't Much But It's Home",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday 225"
+     ],
+     "albums": [
+      "Ace LP CH 21"
+     ],
+     "cds": [
+      "BCD 17142-2/18"
+     ]
+    },
+    {
+     "number": "51",
+     "masters": [
+      "ST 2381"
+     ],
+     "title": "For You I Weep",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday 246"
+     ],
+     "albums": [
+      "Ace LP CH 21"
+     ],
+     "cds": [
+      "BCD 17142-2/19"
+     ]
+    },
+    {
+     "number": "51A",
+     "masters": [
+      "ST 2381-alt"
+     ],
+     "title": "For You I Weep",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday unissued"
+     ],
+     "cds": [
+      "BCD 17142-2/28"
+     ]
+    },
+    {
+     "number": "52",
+     "masters": [
+      "ST 2382"
+     ],
+     "title": "You Done Got Me",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday 246"
+     ],
+     "albums": [
+      "Ace LP CH 21"
+     ],
+     "cds": [
+      "BCD 17142-2/20"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Faith EP 117 was released in early 1958."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. January 1956",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "prob. Buddy Doyle",
+     "role": "steel guitar"
+    },
+    {
+     "name": "prob. Harold F. 'Hal' Harris",
+     "role": "lead guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "prob. Ernie Hunter",
+     "role": "fiddle"
+    },
+    {
+     "name": "prob. Charles 'Doc' Lewis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "53",
+     "masters": [
+      "ST 2393"
+     ],
+     "title": "If Hearts Could Talk",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday unissued"
+     ],
+     "cds": [
+      "BCD 17142-2/15"
+     ]
+    },
+    {
+     "number": "53A",
+     "masters": [
+      "ST 2393-alt"
+     ],
+     "title": "If Hearts Could Talk",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday unissued"
+     ],
+     "albums": [
+      "Del Rio LP CHD 149"
+     ]
+    },
+    {
+     "number": "54",
+     "masters": [
+      "ST 2394"
+     ],
+     "title": "The Life You've Lived",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday unissued"
+     ],
+     "albums": [
+      "Del Rio LP CHD 149"
+     ],
+     "cds": [
+      "BCD 17142-2/14"
+     ]
+    },
+    {
+     "number": "55",
+     "masters": [
+      "ST-2395"
+     ],
+     "title": "Civilization",
+     "singles": [
+      "Starday unissued/lost"
+     ]
+    },
+    {
+     "number": "56",
+     "masters": [
+      "ST-2396"
+     ],
+     "title": "Think Of Her Now (2)",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday unissued"
+     ],
+     "cds": [
+      "BCD 17142-2/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. 1956",
+   "place": "unknown location",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "57",
+     "title": "Mister Nice Guy",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-2/31"
+     ]
+    },
+    {
+     "number": "58",
+     "title": "If Hearts Could Talk",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "59",
+     "title": "Lucky In Cards",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-2/30"
+     ]
+    },
+    {
+     "number": "60",
+     "title": "Six Feet Down",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-2/32"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Demo session."
+      },
+      {
+       "from": "source",
+       "text": "Two titles on Dixie EP 508, originating from mid-1956, have been erroneously credited to Eddie Noack."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. December 1956",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "prob. Earl Aycock",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "prob. Harold F. 'Hal' Harris",
+     "role": "lead guitar"
+    },
+    {
+     "name": "prob. Herb Remington or Frank Juricek",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "prob. Ernie Hunter",
+     "role": "fiddle"
+    },
+    {
+     "name": "prob. Charles 'Doc' Lewis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "61",
+     "masters": [
+      "ST 2501"
+     ],
+     "title": "The Worm Has Turned",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday 276"
+     ],
+     "albums": [
+      "Ace LP CH 21"
+     ],
+     "cds": [
+      "BCD 17142-2/21"
+     ]
+    },
+    {
+     "number": "62",
+     "masters": [
+      "ST 2502"
+     ],
+     "title": "She Can't Stand The Light of Day",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday 276"
+     ],
+     "cds": [
+      "BCD 17142-2/22"
+     ]
+    },
+    {
+     "number": "63",
+     "masters": [
+      "ST 2503"
+     ],
+     "title": "Think Of Her Now (3)",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday 316"
+     ],
+     "albums": [
+      "Ace LP CH 21"
+     ],
+     "cds": [
+      "BCD 17142-2/23"
+     ]
+    },
+    {
+     "number": "64",
+     "masters": [
+      "ST 2504"
+     ],
+     "title": "Scarecrow",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday 316"
+     ],
+     "albums": [
+      "Del Rio LP CHD 149"
+     ],
+     "cds": [
+      "BCD 17142-2/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. October 1957",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "prob. Earl Aycock",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "prob. Harold F. 'Hal' Harris",
+     "role": "lead guitar"
+    },
+    {
+     "name": "prob. Herb Remington or Frank Juricek",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "prob. Charles 'Doc' Lewis",
+     "role": "piano"
+    },
+    {
+     "name": "male vocal group*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "65",
+     "masters": [
+      "ST 2677"
+     ],
+     "title": "Dust On The River*",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday 334"
+     ],
+     "albums": [
+      "Del Rio LP CHD 149"
+     ],
+     "cds": [
+      "BCD 17142-2/25"
+     ]
+    },
+    {
+     "number": "66",
+     "masters": [
+      "ST 2678"
+     ],
+     "title": "What's The Matter Joe?",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Starday 334"
+     ],
+     "albums": [
+      "Ace LP CH 21"
+     ],
+     "cds": [
+      "BCD 17142-2/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "late 1957/early 1958",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack (as Tommy Wood)",
+     "role": "vocal"
+    },
+    {
+     "name": "Earl Aycock",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Harold F. 'Hal' Harris",
+     "role": "guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Bill Kimbrough",
+     "role": "drums"
+    },
+    {
+     "name": "prob. Charles 'Doc' Lewis",
+     "role": "piano"
+    },
+    {
+     "name": "Lewis 'Link' Davis",
+     "role": "tenor saxophone"
+    },
+    {
+     "name": "mixed vocal group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "67",
+     "masters": [
+      "1000"
+     ],
+     "title": "My Steady Dream*",
+     "writers": [
+      "E. Noack",
+      "H. Harris"
+     ],
+     "singles": [
+      "D 1000"
+     ],
+     "cds": [
+      "BCD 15832",
+      "BCD 16408",
+      "BCD 17142-3/2"
+     ]
+    },
+    {
+     "number": "68",
+     "masters": [
+      "1001"
+     ],
+     "title": "Can't Play Hookey**",
+     "writers": [
+      "Gabe Tucker",
+      "E. Noack"
+     ],
+     "singles": [
+      "D 1000"
+     ],
+     "cds": [
+      "BCD 15832",
+      "BCD 17142-3/1"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The first two 'D' releases appeared in circa January 1958, some months before the label got into full operation in April 1958."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. May 1958",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "prob. Earl Aycock",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "prob. Harold F. 'Hal' Harris",
+     "role": "lead guitar"
+    },
+    {
+     "name": "prob. Herb Remington or Frank Juricek",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "prob. Ernie Hunter",
+     "role": "fiddle"
+    },
+    {
+     "name": "prob. Bill Kimbrough",
+     "role": "drums"
+    },
+    {
+     "name": "unknown",
+     "role": "harmony vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "69",
+     "masters": [
+      "[YW 16332]"
+     ],
+     "title": "Curtain In The Window*",
+     "writers": [
+      "Lee Ross"
+     ],
+     "singles": [
+      "Dixie EP 529",
+      "Dixie EP 534"
+     ]
+    },
+    {
+     "number": "70",
+     "masters": [
+      "[YW 16328]"
+     ],
+     "title": "Once More*",
+     "writers": [
+      "R. Owens"
+     ],
+     "singles": [
+      "Dixie EP 531"
+     ]
+    },
+    {
+     "number": "71",
+     "masters": [
+      "[YW 16337]"
+     ],
+     "title": "I Can't Help It",
+     "writers": [
+      "H. Williams"
+     ],
+     "singles": [
+      "Dixie EP 531"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. May 1958",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal"
+    },
+    {
+     "name": "prob. Earl Aycock",
+     "role": "rhythm guitar/ukeleke*"
+    },
+    {
+     "name": "prob. Harold F. 'Hal' Harris",
+     "role": "lead guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "second electric guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "prob. Bill Kimbrough",
+     "role": "drums"
+    },
+    {
+     "name": "prob. Charles 'Doc' Lewis",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "vocal group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "72",
+     "masters": [
+      "[YW 16329]"
+     ],
+     "title": "The Story Of My Life*",
+     "writers": [
+      "David",
+      "Bacharach"
+     ],
+     "singles": [
+      "Dixie EP 531"
+     ]
+    },
+    {
+     "number": "73",
+     "title": "Oh Lonesome Me",
+     "writers": [
+      "Don Gibson"
+     ],
+     "singles": [
+      "Dixie EP 532"
+     ]
+    },
+    {
+     "number": "74",
+     "title": "Stairway Of Love",
+     "writers": [
+      "Tepper",
+      "Bennett"
+     ],
+     "singles": [
+      "Dixie EP 532"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The four sides with assigned Mercury control numbers were planned for an LP 'Hillbilly Hit Parade – Volume 3' which was cancelled."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "mid 1958",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal"
+    },
+    {
+     "name": "Earl Aycock",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Harold F. 'Hal' Harris",
+     "role": "lead guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "second electric guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Bill Kimbrough",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "75",
+     "title": "Blue Blue Day",
+     "writers": [
+      "Don Gibson"
+     ],
+     "singles": [
+      "Dixie EP 535"
+     ]
+    },
+    {
+     "number": "76",
+     "title": "Alone With You",
+     "writers": [
+      "R. Drusky",
+      "V. Young"
+     ],
+     "singles": [
+      "Dixie EP 537"
+     ],
+     "albums": [
+      "Starday LP 117"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Both Sides Now does not list Alone With You on Starday LP 117. It lists Oh Lonesome Me (no. 73) by Noack, which has no LP in the book."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "mid 1958",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal"
+    },
+    {
+     "name": "Earl Aycock",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Harold F. 'Hal' Harris",
+     "role": "lead guitar"
+    },
+    {
+     "name": "prob. Frank Juricek",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "prob. Ernie Hunter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Bill Kimbrough",
+     "role": "drums"
+    },
+    {
+     "name": "Charles 'Doc' Lewis",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "harmony vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "77",
+     "title": "Invitation To The Blues",
+     "writers": [
+      "Roger Miller"
+     ],
+     "singles": [
+      "Dixie EP 536"
+     ],
+     "albums": [
+      "Starday LP 117"
+     ]
+    },
+    {
+     "number": "78",
+     "title": "City Lights",
+     "writers": [
+      "Bill Anderson"
+     ],
+     "singles": [
+      "Dixie EP 537"
+     ],
+     "albums": [
+      "Starday LP 117"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "mid 1958",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal"
+    },
+    {
+     "name": "Earl Aycock",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Harold F. 'Hal' Harris",
+     "role": "lead guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Bill Kimbrough",
+     "role": "drums"
+    },
+    {
+     "name": "Charles 'Doc' Lewis",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "vocal group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "79",
+     "title": "Squaws Along The Yukon",
+     "writers": [
+      "Cam Smith"
+     ],
+     "singles": [
+      "Dixie EP 535"
+     ],
+     "albums": [
+      "Starday LP 117"
+     ]
+    },
+    {
+     "number": "80",
+     "title": "Gonna Give Myself A Party",
+     "writers": [
+      "Don Gibson"
+     ],
+     "singles": [
+      "Dixie EP 536"
+     ]
+    },
+    {
+     "number": "81",
+     "title": "Blue Boy",
+     "writers": [
+      "B. Bryant"
+     ],
+     "singles": [
+      "Dixie EP 536"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "(1) Two Benny Barnes sides on Dixie 523 (Train Of Love/There You Go) have mistakenly been attributed to Noack. They appear on Benny Barnes' Bear Family BCD 16517."
+      },
+      {
+       "from": "source",
+       "text": "(2) Eddie Noack's Dixie recordings are not included in this collection but are listed for completeness. They derive from two batches of recordings, in around May 1958 and from mid-1958. These sessions have been split by instrumentation but may not be completely accurate."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "mid 1958",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "82",
+     "title": "Relief Is Just A Swallow Away",
+     "writers": [
+      "E. Noack",
+      "Ted Doyle"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15836",
+      "BCD 17142-2/33"
+     ]
+    },
+    {
+     "number": "83",
+     "title": "Are You Really Here",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15836",
+      "BCD 17142-2/34"
+     ]
+    },
+    {
+     "number": "84",
+     "title": "Love Is For Fools",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-3/31"
+     ]
+    },
+    {
+     "number": "85",
+     "title": "The Life You've Lived",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-3/32"
+     ]
+    },
+    {
+     "number": "86",
+     "title": "It's Hard to Tell An Old Love Goodbye",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-2/35"
+     ]
+    },
+    {
+     "number": "87",
+     "title": "I Speak Your Name",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-3/33"
+     ]
+    },
+    {
+     "number": "88",
+     "title": "That Certain You Know What",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-2/36"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Demo session."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. August 1958",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Harold F. 'Hal' Harris",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Herb Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Bill Kimbrough",
+     "role": "drums"
+    },
+    {
+     "name": "Charles 'Doc' Lewis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "89",
+     "masters": [
+      "1036 tk 3"
+     ],
+     "title": "The Price Of Love",
+     "writers": [
+      "Darrell Edwards",
+      "E. Noack"
+     ],
+     "singles": [
+      "D 1019"
+     ],
+     "albums": [
+      "Del Rio LP CHD 149"
+     ],
+     "cds": [
+      "BCD 15832",
+      "BCD 17142-3/5"
+     ]
+    },
+    {
+     "number": "90",
+     "masters": [
+      "tk 1"
+     ],
+     "title": "The Price Of Love [alt]",
+     "writers": [
+      "Darrell Edwards",
+      "E. Noack"
+     ],
+     "singles": [
+      "D unissued"
+     ],
+     "cds": [
+      "BCD 17142-3/20"
+     ]
+    },
+    {
+     "number": "91",
+     "masters": [
+      "1037"
+     ],
+     "title": "Have Blues - Will Travel",
+     "writers": [
+      "E. Noack",
+      "W. Walker"
+     ],
+     "singles": [
+      "D 1019"
+     ],
+     "albums": [
+      "LP 7003",
+      "UAL 3159/UAS 6159",
+      "Del Rio LP CHD 149"
+     ],
+     "cds": [
+      "BCD 15832",
+      "BCD 17142-3/4"
+     ]
+    },
+    {
+     "number": "92",
+     "masters": [
+      "1189"
+     ],
+     "title": "Relief Is Just A Swallow Away",
+     "writers": [
+      "E. Noack",
+      "Ted Doyle"
+     ],
+     "singles": [
+      "D 1094"
+     ],
+     "albums": [
+      "Del Rio LP CHD 149"
+     ],
+     "cds": [
+      "BCD 15833",
+      "BCD 17142-3/6"
+     ]
+    },
+    {
+     "number": "93",
+     "masters": [
+      "1546 tk 2"
+     ],
+     "title": "It's Hard to Tell An Old Love Goodbye",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "D 1220"
+     ],
+     "cds": [
+      "BCD 15836",
+      "BCD 17142-3/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "December 1958",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Harold F. 'Hal' Harris",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Herb Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "prob. Ernie Hunter",
+     "role": "fiddle*"
+    },
+    {
+     "name": "Bill Kimbrough",
+     "role": "drums"
+    },
+    {
+     "name": "Charles 'Doc' Lewis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "94",
+     "masters": [
+      "1547"
+     ],
+     "title": "Love's Other Face*",
+     "writers": [
+      "E. Noack",
+      "W. Walker"
+     ],
+     "singles": [
+      "D 1220"
+     ],
+     "cds": [
+      "BCD 15836",
+      "BCD 17142-3/8"
+     ]
+    },
+    {
+     "number": "95",
+     "masters": [
+      "1076"
+     ],
+     "title": "I Don't Live There Any More*",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "D 1037"
+     ],
+     "cds": [
+      "BCD 15832",
+      "BCD 17142-3/9"
+     ]
+    },
+    {
+     "number": "96",
+     "masters": [
+      "1077"
+     ],
+     "title": "Walk 'Em Off",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "D 1037"
+     ],
+     "albums": [
+      "Del Rio LP CHD 149"
+     ],
+     "cds": [
+      "BCD 15832",
+      "BCD 17142-3/10"
+     ]
+    },
+    {
+     "number": "97",
+     "masters": [
+      "1188"
+     ],
+     "title": "The Man On The Wall",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "D 1094"
+     ],
+     "albums": [
+      "Del Rio LP CHD 149"
+     ],
+     "cds": [
+      "BCD 15833",
+      "BCD 17142-3/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. March 1959",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Harold F. 'Hal' Harris",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Herb Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "prob. Ernie Hunter",
+     "role": "fiddle*"
+    },
+    {
+     "name": "Bill Kimbrough",
+     "role": "drums"
+    },
+    {
+     "name": "Charles 'Doc' Lewis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "98",
+     "masters": [
+      "tk 2"
+     ],
+     "title": "Shake Hands with the Blues (1)",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "D unissued"
+     ],
+     "albums": [
+      "Del Rio LP CHD 149"
+     ],
+     "cds": [
+      "BCD 17142-3/12"
+     ]
+    },
+    {
+     "number": "99",
+     "masters": [
+      "tk 2"
+     ],
+     "title": "A Million Friends But No Sweetheart",
+     "writers": [
+      "E. Noack",
+      "J. Nelms"
+     ],
+     "singles": [
+      "D unissued"
+     ],
+     "albums": [
+      "Del Rio LP CHD 149"
+     ],
+     "cds": [
+      "BCD 17142-3/13"
+     ]
+    },
+    {
+     "number": "100",
+     "masters": [
+      "1121"
+     ],
+     "title": "Don't Look Behind*",
+     "writers": [
+      "Ted Daffan",
+      "E. Noack",
+      "J. Nelms"
+     ],
+     "singles": [
+      "D 1060"
+     ],
+     "cds": [
+      "BCD 15832",
+      "BCD 17142-3/14"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "1120"
+     ],
+     "title": "A Thinkin' Man's Woman (A Lovin' Man's Girl)*",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "D 1060"
+     ],
+     "albums": [
+      "Del Rio LP CHD 149"
+     ],
+     "cds": [
+      "BCD 15832",
+      "BCD 17142-3/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. January 1960",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Paul Buskirk",
+     "role": "lead guitar*/banjo**"
+    },
+    {
+     "name": "Harold F. 'Hal' Harris",
+     "role": "guitar"
+    },
+    {
+     "name": "Herb Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Bill Kimbrough",
+     "role": "drums"
+    },
+    {
+     "name": "Charles 'Doc' Lewis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "102",
+     "masters": [
+      "1306"
+     ],
+     "title": "Shake Hands with the Blues (2)*",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "D 1124"
+     ],
+     "cds": [
+      "BCD 15834",
+      "BCD 17142-3/16"
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "1307"
+     ],
+     "title": "Sunflower Song**",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "D 1124"
+     ],
+     "cds": [
+      "BCD 15834",
+      "BCD 17142-3/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. June 1960",
+   "place": "Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Paul Buskirk",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Herb Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Bill Kimbrough",
+     "role": "drums"
+    },
+    {
+     "name": "Charles 'Doc' Lewis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "104",
+     "masters": [
+      "1366"
+     ],
+     "title": "Too Weak To Go",
+     "writers": [
+      "Noack",
+      "Word"
+     ],
+     "singles": [
+      "D 1148"
+     ],
+     "albums": [
+      "Del Rio LP CHD 149"
+     ],
+     "cds": [
+      "BCD 15834",
+      "BCD 17142-3/18"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "1367"
+     ],
+     "title": "Firewater Luke",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "D 1148"
+     ],
+     "albums": [
+      "Del Rio LP CHD 149"
+     ],
+     "cds": [
+      "BCD 15834",
+      "BCD 17142-3/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "early September 1960",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Curley Herndon",
+     "role": "steel guitar"
+    },
+    {
+     "name": "prob. Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Floyd 'Lightning' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "unknown",
+     "role": "fiddle"
+    },
+    {
+     "name": "prob. Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Roger Miller",
+     "role": "vocal/harmony -1"
+    },
+    {
+     "name": "unknown",
+     "role": "vocal group -2"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "106",
+     "masters": [
+      "YW 20234"
+     ],
+     "title": "I Slipped out of Heaven -2",
+     "writers": [
+      "E. Noack",
+      "W. Penix"
+     ],
+     "singles": [
+      "Mercury 71750"
+     ],
+     "cds": [
+      "BCD 17142-3/25"
+     ]
+    },
+    {
+     "number": "107",
+     "masters": [
+      "YW 20235"
+     ],
+     "title": "Firewater Luke -1",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Mercury 71750"
+     ],
+     "cds": [
+      "BCD 17142-3/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. 1960/61",
+   "place": "poss. Gold Star Recording Studio, 5628 Brock St., Houston, Texas",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "108",
+     "title": "The Same Old Mistakes",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-3/34"
+     ]
+    },
+    {
+     "number": "109",
+     "title": "The Same Old Mistakes",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15836",
+      "BCD 17142-3/21"
+     ]
+    },
+    {
+     "number": "110",
+     "title": "You've Got A Woman",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15836",
+      "BCD 17142-3/35"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Various demo sessions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "c. early 1961",
+   "place": "prob. unknown location, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "111",
+     "title": "Invisible Stripes",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-3/22"
+     ]
+    },
+    {
+     "number": "112",
+     "title": "Shotgun House",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-3/24"
+     ]
+    },
+    {
+     "number": "113",
+     "title": "So Funny I Could Cry",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-3/23"
+     ]
+    },
+    {
+     "number": "114",
+     "title": "I Can't Wait To Be Blue",
+     "singles": [
+      "unissued"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Demo session."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "date": "February 23, 1961",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "H.W. 'Pappy' Daily",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Country Johnny Mathis",
+     "role": "vocal/harmony"
+    },
+    {
+     "name": "prob. Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Floyd 'Lightning' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "prob. Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "115",
+     "masters": [
+      "YW 20344"
+     ],
+     "title": "Invisible Stripes",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-3/27"
+     ]
+    },
+    {
+     "number": "116",
+     "masters": [
+      "YW 20345"
+     ],
+     "title": "Shotgun House",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Mercury 71805"
+     ],
+     "cds": [
+      "BCD 17142-3/29"
+     ]
+    },
+    {
+     "number": "117",
+     "masters": [
+      "YW 20346"
+     ],
+     "title": "Where Do You Go (When You Say Goodnight)",
+     "writers": [
+      "A. Inman"
+     ],
+     "singles": [
+      "Mercury 71805"
+     ],
+     "cds": [
+      "BCD 17142-3/30"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "YW 20347"
+     ],
+     "title": "Same Old Mistakes",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17142-3/28"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The remaining 2 titles have in error been listed as being issued on Smash [Mercury subsidiary]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Allstar and K-Ark recordings, 1962–1969",
+   "date": "early 1962",
+   "place": "Allstar Recording Studio, 1110 Washington, South Houston, TX",
+   "producer": "Dan Mechura",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "poss. Don Cathey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "poss. Herbie Treece",
+     "role": "lead guitar"
+    },
+    {
+     "name": "poss. Charles 'Doc' Lewis",
+     "role": "piano"
+    },
+    {
+     "name": "poss. Wiley Barkdull",
+     "role": "bass"
+    },
+    {
+     "name": "unknown",
+     "role": "percussion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "M-402"
+     ],
+     "title": "Too Hot To Handle",
+     "writers": [
+      "Eddie Noack"
+     ],
+     "singles": [
+      "Allstar 7252"
+     ],
+     "cds": [
+      "BCD 17204-11"
+     ]
+    },
+    {
+     "number": "2",
+     "masters": [
+      "M-403"
+     ],
+     "title": "Tell Her",
+     "writers": [
+      "Eddie Noack"
+     ],
+     "singles": [
+      "Allstar 7252"
+     ],
+     "cds": [
+      "BCD 17204-12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Allstar and K-Ark recordings, 1962–1969",
+   "date": "fall, 1962",
+   "place": "Allstar Recording Studio, 1110 Washington, South Houston, TX",
+   "producer": "Dan Mechura",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "poss. Don Cathey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "poss. Herbie Treece",
+     "role": "lead guitar"
+    },
+    {
+     "name": "poss. Charles 'Doc' Lewis",
+     "role": "piano"
+    },
+    {
+     "name": "poss. Phil Parr or Sam Reece",
+     "role": "bass"
+    },
+    {
+     "name": "unknown",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "3",
+     "masters": [
+      "M-2809"
+     ],
+     "title": "Chaperoned By A Memory",
+     "writers": [
+      "Noack"
+     ],
+     "singles": [
+      "Allstar 7266"
+     ],
+     "cds": [
+      "BCD 17204-13"
+     ]
+    },
+    {
+     "number": "4",
+     "masters": [
+      "M-2810"
+     ],
+     "title": "We Are The Lonely Ones",
+     "singles": [
+      "Allstar 7266"
+     ],
+     "cds": [
+      "BCD 17204-14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Allstar and K-Ark recordings, 1962–1969",
+   "date": "fall, 1963",
+   "place": "ACA Recording Studio, 3619 Fannin St., Houston, TX",
+   "producer": "Dan Mechura",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Clyde 'Sonny' Burns, Jr.",
+     "role": "harmony vocal*"
+    },
+    {
+     "name": "poss. Don Cathey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "poss. Herbie Treece",
+     "role": "lead guitar"
+    },
+    {
+     "name": "poss. Charles 'Doc' Lewis or George Champion",
+     "role": "piano"
+    },
+    {
+     "name": "poss. Phil Parr or Sam Reece",
+     "role": "bass"
+    },
+    {
+     "name": "unknown",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "5",
+     "masters": [
+      "M-3801"
+     ],
+     "title": "The Fall-Out (Keeps On Hurting)*",
+     "writers": [
+      "Eddie Noack"
+     ],
+     "singles": [
+      "Allstar 7296"
+     ],
+     "cds": [
+      "BCD 17204-15"
+     ]
+    },
+    {
+     "number": "6",
+     "masters": [
+      "M-3802"
+     ],
+     "title": "Think Of Her Now",
+     "writers": [
+      "Eddie Noack"
+     ],
+     "singles": [
+      "Allstar 7296"
+     ],
+     "cds": [
+      "BCD 17204-16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Allstar and K-Ark recordings, 1962–1969",
+   "date": "late 1963/early 1964",
+   "place": "ACA Recording Studio, 3619 Fannin St., Houston, TX",
+   "producer": "Dan Mechura",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Clyde 'Sonny' Burns, Jr.",
+     "role": "harmony vocal"
+    },
+    {
+     "name": "poss. Don Cathey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "poss. Herbie Treece",
+     "role": "lead guitar"
+    },
+    {
+     "name": "poss. Charles 'Doc' Lewis or George Champion",
+     "role": "piano"
+    },
+    {
+     "name": "poss. Phil Parr or Sam Reece",
+     "role": "bass"
+    },
+    {
+     "name": "unknown",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "7",
+     "masters": [
+      "M-4106"
+     ],
+     "title": "When The Bright Lights Grow Dim",
+     "writers": [
+      "Eddie Noack"
+     ],
+     "singles": [
+      "Allstar 7299"
+     ],
+     "cds": [
+      "BCD 17204-17"
+     ]
+    },
+    {
+     "number": "8",
+     "masters": [
+      "M-4107"
+     ],
+     "title": "You Can't Keep A Good Man Down",
+     "writers": [
+      "Walt Breeland",
+      "Eddie Noack"
+     ],
+     "singles": [
+      "Allstar 7299"
+     ],
+     "cds": [
+      "BCD 17204-18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Allstar and K-Ark recordings, 1962–1969",
+   "date": "1965",
+   "place": "Allstar Recording Studio, Washington, South Houston, TX",
+   "producer": "Dan Mechura",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "harmony vocal"
+    },
+    {
+     "name": "poss. Don Cathey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "poss. Herbie Treece",
+     "role": "lead guitar"
+    },
+    {
+     "name": "poss. Phil Parr or Sam Reece",
+     "role": "bass"
+    },
+    {
+     "name": "unknown",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "9",
+     "masters": [
+      "A-51012"
+     ],
+     "title": "Two Bright Lights",
+     "writers": [
+      "Eddie Noack",
+      "Daniel James"
+     ],
+     "singles": [
+      "Allstar 7322"
+     ],
+     "cds": [
+      "BCD 17204-19"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "A-51013"
+     ],
+     "title": "Prisoner Of War",
+     "writers": [
+      "Eddie Noack",
+      "Byron Baker"
+     ],
+     "singles": [
+      "Allstar 7322"
+     ],
+     "cds": [
+      "BCD 17204-20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Allstar and K-Ark recordings, 1962–1969",
+   "date": "late 1967/early 1968",
+   "place": "Nashville, TN",
+   "producer": "John Capps",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "acoustic/electric lead guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "unknown",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "11",
+     "masters": [
+      "K813A"
+     ],
+     "title": "Cotton Mill",
+     "writers": [
+      "Eddie Noack",
+      "J. Bonner"
+     ],
+     "singles": [
+      "K-Ark 813"
+     ],
+     "cds": [
+      "BCD 17204-7"
+     ]
+    },
+    {
+     "number": "12",
+     "masters": [
+      "K813B"
+     ],
+     "title": "The End Of The Line",
+     "writers": [
+      "Eddie Noack"
+     ],
+     "singles": [
+      "K-Ark 813"
+     ],
+     "cds": [
+      "BCD 17204-8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Allstar and K-Ark recordings, 1962–1969",
+   "date": "spring, 1968",
+   "place": "Nashville, TN",
+   "producer": "John Capps",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "lead guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "unknown",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "13",
+     "title": "Buzz Buzz Buzz",
+     "singles": [
+      "K-Ark 841"
+     ],
+     "cds": [
+      "BCD 17204-21"
+     ]
+    },
+    {
+     "number": "14",
+     "title": "Love",
+     "singles": [
+      "K-Ark 841"
+     ],
+     "cds": [
+      "BCD 17204-22"
+     ]
+    },
+    {
+     "number": "15",
+     "title": "Two Brown Eyes",
+     "singles": [
+      "K-Ark 842"
+     ],
+     "cds": [
+      "BCD 17204-23"
+     ]
+    },
+    {
+     "number": "16",
+     "title": "Does It Matter",
+     "singles": [
+      "K-Ark 842"
+     ],
+     "cds": [
+      "BCD 17204-24"
+     ]
+    },
+    {
+     "number": "17",
+     "masters": [
+      "K-843-A"
+     ],
+     "title": "Psycho",
+     "writers": [
+      "Leon Payne"
+     ],
+     "singles": [
+      "K-Ark 843"
+     ],
+     "cds": [
+      "BCD 17204-1"
+     ]
+    },
+    {
+     "number": "18",
+     "masters": [
+      "K-843-B"
+     ],
+     "title": "Invisible Stripes",
+     "writers": [
+      "Eddie Noack"
+     ],
+     "singles": [
+      "K-Ark 843"
+     ],
+     "cds": [
+      "BCD 17204-2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Allstar and K-Ark recordings, 1962–1969",
+   "date": "fall, 1968",
+   "place": "Nashville, TN",
+   "producer": "John Capps",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "harmony vocal*"
+    },
+    {
+     "name": "unknown",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "lead guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "unknown",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "19",
+     "masters": [
+      "K-885A"
+     ],
+     "title": "House On A Mountain*",
+     "writers": [
+      "Marinella Johnson"
+     ],
+     "singles": [
+      "K-Ark 885"
+     ],
+     "cds": [
+      "BCD 17204-5"
+     ]
+    },
+    {
+     "number": "20",
+     "masters": [
+      "K-885B"
+     ],
+     "title": "Stolen Rose",
+     "writers": [
+      "Wayne Gaither"
+     ],
+     "singles": [
+      "K-Ark 885"
+     ],
+     "cds": [
+      "BCD 17204-6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Allstar and K-Ark recordings, 1962–1969",
+   "date": "late 1968/early 1969",
+   "place": "Nashville, TN",
+   "producer": "John Capps",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "lead guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "second lead guitar (possibly overdubbed)"
+    },
+    {
+     "name": "unknown",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "unknown",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "21",
+     "masters": [
+      "K-902A"
+     ],
+     "title": "Dolores",
+     "writers": [
+      "Eddie Noack"
+     ],
+     "singles": [
+      "K-Ark 902"
+     ],
+     "cds": [
+      "BCD 17204-3"
+     ]
+    },
+    {
+     "number": "22",
+     "masters": [
+      "K-902B"
+     ],
+     "title": "Beer Drinking Blues",
+     "writers": [
+      "William 'Rocky Bill' Ford"
+     ],
+     "singles": [
+      "K-Ark 902"
+     ],
+     "cds": [
+      "BCD 17204-4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Allstar and K-Ark recordings, 1962–1969",
+   "date": "fall, 1969",
+   "place": "Nashville, TN",
+   "producer": "John Capps",
+   "personnel": [
+    {
+     "name": "Eddie Noack",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "harmony vocal"
+    },
+    {
+     "name": "unknown",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "lead guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "unknown",
+     "role": "drums"
+    },
+    {
+     "name": "unknown",
+     "role": "vocal group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "23",
+     "masters": [
+      "K-964-A"
+     ],
+     "title": "Barbara Joy",
+     "writers": [
+      "Eddie Noack"
+     ],
+     "singles": [
+      "K-Ark 964"
+     ],
+     "albums": [
+      "Look LP 6041"
+     ],
+     "cds": [
+      "BCD 17204-9"
+     ]
+    },
+    {
+     "number": "24",
+     "masters": [
+      "K-964-B"
+     ],
+     "title": "Sleeping Like A Baby (With A Bottle In My Mouth)",
+     "writers": [
+      "Peters",
+      "Benfield"
+     ],
+     "singles": [
+      "K-Ark 964"
+     ],
+     "cds": [
+      "BCD 17204-10"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "Ace LP CH 21": "Eddie Noack",
+  "Del Rio LP CHD 149": "Gentlemen Prefer Blondes",
+  "Cascade LP DROP 1004": "20 Great Country Recordings Of The 50's And 60's (various artists)",
+  "Cascade LP DROP 1011": "20 Great Country Recordings Of The 50's And 60's, Vol. 2 (various artists)",
+  "Old Timey LP 122": "Western Swing, Blues, Boogie And Honky Tonk, Vol. 7 (various artists)",
+  "Starday LP 117": "Country Music Spectacular (various artists)",
+  "LP 7003": "Country Hits: The Best Of D Records (various artists)",
+  "UAL 3159/UAS 6159": "Great Country Hits (various artists)",
+  "Look LP 6041": "Eddie Noack",
+  "BCD 17142": "Gentlemen Prefer Blondes",
+  "BCD 17204": "Psycho: The K-Ark And Allstar Recordings, 1962-1969",
+  "BCD 15832": "The 'D' Singles, Vol. 1 (various artists)",
+  "BCD 15833": "The 'D' Singles, Vol. 2 (various artists)",
+  "BCD 15834": "The 'D' Singles, Vol. 3 (various artists)",
+  "BCD 15836": "The 'D' Singles, Vol. 5 (various artists)",
+  "BCD 16408": "That'll Flat Git It, Vol. 19 (various artists)"
+ },
+ "parts": [
+  {
+   "heading": "Recordings for Gold Star, Four Star, Starday, D and Mercury, 1948–1961",
+   "short": "Gentlemen Prefer Blondes"
+  },
+  {
+   "heading": "Allstar and K-Ark recordings, 1962–1969",
+   "short": "Psycho"
+  }
+ ]
+}

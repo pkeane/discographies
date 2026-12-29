@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Bobby Bare</h1>
 <p>Discography, 1972–1983: the Shel Silverstein songs and other recordings on the Bear Family set BCD 17570, made for Mercury, RCA and Columbia. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters.</p>
+<p><a href="bobby_bare.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -94,6 +95,7 @@ T|number|masters (;)|title|writers|singles (;)|LPs (;)|CDs (;)
 N|note printed in the book
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 S|June 15, 1972|10:00-13:00|Mercury Custom Recording Studio, 1512 Hawkins St., Nashville, Tennessee|Jerry Glenn Kennedy
@@ -411,6 +413,12 @@ A|FC 38670|Drinkin' From The Bottle, Singin' From The Heart
 A|BCD 15417|The Mercury Years
 A|BCD 15683|Bobby Bare Sings Lullabys, Legends And Lies
 A|BCD 17570|Bobby Bare Sings Shel Silverstein Plus
+L|APBO, PB, JB, GB|RCA single
+L|Co|Columbia
+L|APL, CPL, AYL|RCA LP
+L|KC, FC, JC|Columbia LP
+L|UA-LA|United Artists LP
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -462,6 +470,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

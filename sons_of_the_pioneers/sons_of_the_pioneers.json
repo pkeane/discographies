@@ -1,0 +1,8228 @@
+{
+ "title": "Sons of the Pioneers",
+ "page": "https://pkeane.github.io/discographies/sons_of_the_pioneers/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Standard Radio transcriptions, nos. 1–151",
+   "number": "Tumbleweed Trail Project web list",
+   "period": "1934–1935",
+   "compilers": [
+    "Laurence Zwisohn"
+   ]
+  },
+  {
+   "title": "Memories Of The Range",
+   "number": "BCD 16104",
+   "period": "1935–1936",
+   "compilers": [
+    "Laurence Zwisohn"
+   ]
+  },
+  {
+   "title": "Wagons West",
+   "number": "BCD 15640",
+   "period": "1945–1954",
+   "compilers": [
+    "Richard Weize",
+    "Laurence Zwisohn"
+   ]
+  }
+ ],
+ "labels": {
+  "B": "Standard Radio transcription disc",
+  "Vi": "RCA Victor",
+  "Cor": "Coral",
+  "EPA": "RCA Victor EP",
+  "CAL": "RCA Camden LP",
+  "BFX": "Bear Family LP",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "part": "Standard Radio transcriptions, 1934–1936",
+   "date": "1934 or early 1935",
+   "place": "Los Angeles, California",
+   "personnel": [
+    {
+     "name": "Len 'Roy Rogers' Slye",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Bob Nolan",
+     "role": "vocal/string bass"
+    },
+    {
+     "name": "Verne 'Tim' Spencer",
+     "role": "vocal"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "title": "Happy Roving Cowboy (Happy Cowboy)",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 1679-A, side A"
+     ],
+     "cds": [
+      "BCD 15710-1/1"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "2",
+     "title": "Nellie's Blue Eyes (My Nellie's Blue Eyes)",
+     "writers": [
+      "Billy Scanlan"
+     ],
+     "singles": [
+      "B 1679-A, side A"
+     ],
+     "cds": [
+      "BCD 15710-1/2"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "3",
+     "title": "Called Away",
+     "writers": [
+      "unknown"
+     ],
+     "singles": [
+      "B 1679-A, side A"
+     ],
+     "cds": [
+      "BCD 15710-1/3"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "4",
+     "title": "Old MacDonald Had A Farm",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 1680-A, side B"
+     ],
+     "cds": [
+      "BCD 15710-1/4"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "5",
+     "title": "Peekaboo",
+     "writers": [
+      "Billy Scanlan"
+     ],
+     "singles": [
+      "B 1680-A, side B"
+     ],
+     "cds": [
+      "BCD 15710-1/5"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "6",
+     "title": "The Heavenly Airplane",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 1680-A, side B"
+     ],
+     "cds": [
+      "BCD 15710-1/6"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "7",
+     "title": "Oh Susanna",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 1681-A, side C"
+     ],
+     "cds": [
+      "BCD 15710-1/7"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "8",
+     "title": "Song Of The Prairie",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 1681-A, side C"
+     ],
+     "cds": [
+      "BCD 15710-1/8"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "9",
+     "title": "Way Out There",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 1681-A, side C"
+     ],
+     "cds": [
+      "BCD 15710-1/9"
+     ]
+    },
+    {
+     "number": "10",
+     "title": "Belle Of Baltimore",
+     "writers": [
+      "J. G. Evans"
+     ],
+     "singles": [
+      "B 1682-A, side D"
+     ],
+     "cds": [
+      "BCD 15710-1/10"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "11",
+     "title": "Moonlight On The Prairie",
+     "writers": [
+      "Bob Nolan",
+      "Tim Spencer"
+     ],
+     "singles": [
+      "B 1682-A, side D"
+     ],
+     "cds": [
+      "BCD 15710-1/11"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "12",
+     "title": "Walk In Jerusalem",
+     "writers": [
+      "spiritual"
+     ],
+     "singles": [
+      "B 1682-A, side D"
+     ],
+     "cds": [
+      "BCD 15710-1/12"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "13",
+     "title": "Milenburg Joys",
+     "singles": [
+      "B 1683-A, side E"
+     ],
+     "cds": [
+      "BCD 15710-1/13"
+     ],
+     "lead_singer": "instrumental featuring Hugh with Len on rhythm guitar"
+    },
+    {
+     "number": "14",
+     "title": "Cagen Stomp",
+     "writers": [
+      "Hugh Farr"
+     ],
+     "singles": [
+      "B 1683-A, side E"
+     ],
+     "cds": [
+      "BCD 15710-1/14"
+     ],
+     "lead_singer": "instrumental featuring Hugh with Len on guitar"
+    },
+    {
+     "number": "15",
+     "title": "Fire In The Mountains",
+     "singles": [
+      "B 1683-A, side E"
+     ],
+     "cds": [
+      "BCD 15710-1/15"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "16",
+     "title": "Whistlin' Rufus",
+     "writers": [
+      "Kerry Mills",
+      "Murdock Lind"
+     ],
+     "singles": [
+      "B 1683-A, side E"
+     ],
+     "cds": [
+      "BCD 15710-1/16"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "17",
+     "title": "White Mule Of Mine",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 1684-A, side F"
+     ],
+     "cds": [
+      "BCD 15710-1/17"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "18",
+     "title": "Roundup In The Sky",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 1684-A, side F"
+     ],
+     "cds": [
+      "BCD 15710-1/18"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "19",
+     "title": "Hold Him Down (Hold That Critter Down)",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 1684-A, side F"
+     ],
+     "cds": [
+      "BCD 15710-1/19"
+     ],
+     "lead_singer": "Bob lead slower"
+    },
+    {
+     "number": "20",
+     "title": "Fiddlin' Around",
+     "writers": [
+      "Hugh Farr"
+     ],
+     "singles": [
+      "B 1684-A, side F"
+     ],
+     "cds": [
+      "BCD 15710-1/20"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "21",
+     "title": "Cowboy's Night Herd Song",
+     "writers": [
+      "'Cactus' Mack MacPeters"
+     ],
+     "singles": [
+      "B 1685-A, side G"
+     ],
+     "cds": [
+      "BCD 15710-1/21"
+     ],
+     "lead_singer": "Len solo"
+    },
+    {
+     "number": "22",
+     "title": "Betsy From Pike",
+     "writers": [
+      "Old Put aka John A. Stone"
+     ],
+     "singles": [
+      "B 1685-A, side G"
+     ],
+     "cds": [
+      "BCD 15710-1/22"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "23",
+     "title": "She Came Rolling Down The Mountain",
+     "writers": [
+      "Arthur Lippman",
+      "Harry Richman",
+      "Manning Sherwin"
+     ],
+     "singles": [
+      "B 1685-A, side G"
+     ],
+     "cds": [
+      "BCD 15710-1/23"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "24",
+     "title": "My Daddy",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 1690-A, side H"
+     ],
+     "cds": [
+      "BCD 15710-1/24"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "25",
+     "title": "Uncle Ned (Old Uncle Ned)",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 1690-A, side H"
+     ],
+     "cds": [
+      "BCD 15710-1/25"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "26",
+     "title": "Rolling Stones",
+     "writers": [
+      "unknown"
+     ],
+     "singles": [
+      "B 1690-A, side H"
+     ],
+     "cds": [
+      "BCD 15710-1/26"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "27",
+     "title": "Blue Ridge Mountain Home",
+     "writers": [
+      "Carson Robison"
+     ],
+     "singles": [
+      "B 1691-A, side J"
+     ],
+     "cds": [
+      "BCD 15710-1/27"
+     ],
+     "lead_singer": "Len lead, trio whistling"
+    },
+    {
+     "number": "28",
+     "title": "Grandfather's Clock",
+     "writers": [
+      "Henry Clay Work"
+     ],
+     "singles": [
+      "B 1691-A, side J"
+     ],
+     "cds": [
+      "BCD 15710-1/28"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "29",
+     "title": "Hear Dem Bells",
+     "writers": [
+      "David S. McCosh"
+     ],
+     "singles": [
+      "B 1691-A, side J"
+     ],
+     "cds": [
+      "BCD 15710-1/29"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "30",
+     "title": "Swiss Yodel",
+     "writers": [
+      "Shaefer Grant"
+     ],
+     "singles": [
+      "B 1692-A, side K"
+     ],
+     "cds": [
+      "BCD 15710-1/30"
+     ],
+     "lead_singer": "Len solo great yodeling"
+    },
+    {
+     "number": "31",
+     "title": "Rainbow's End",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 1692-A, side K"
+     ],
+     "cds": [
+      "BCD 15710-1/31"
+     ],
+     "lead_singer": "Bob solo"
+    },
+    {
+     "number": "32",
+     "title": "Whoopie-Ty-Yi-Yo",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 1692-A, side K"
+     ],
+     "cds": [
+      "BCD 15710-2/1"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "33",
+     "title": "St. Louis Blues",
+     "writers": [
+      "W. C. Handy"
+     ],
+     "singles": [
+      "B 1693-A, side L"
+     ],
+     "cds": [
+      "BCD 15710-2/2"
+     ],
+     "lead_singer": "instrumental featuring Hugh, Len on rhythm guitar"
+    },
+    {
+     "number": "34",
+     "title": "Kilocycle Stomp",
+     "writers": [
+      "Hugh Farr"
+     ],
+     "singles": [
+      "B 1693-A, side L"
+     ],
+     "cds": [
+      "BCD 15710-2/3"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "35",
+     "title": "Kelly Waltz",
+     "writers": [
+      "Hugh Farr"
+     ],
+     "singles": [
+      "B 1693-A, side L"
+     ],
+     "cds": [
+      "BCD 15710-2/4"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "36",
+     "title": "Mandy Lee",
+     "writers": [
+      "Thurland Chattaway"
+     ],
+     "singles": [
+      "B 1694-A, side M"
+     ],
+     "cds": [
+      "BCD 15710-2/5"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "37",
+     "title": "Kingdom Coming",
+     "writers": [
+      "Henry Clay Work"
+     ],
+     "singles": [
+      "B 1694-A, side M"
+     ],
+     "cds": [
+      "BCD 15710-2/6"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "38",
+     "title": "Dear Evalina",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 1694-A, side M"
+     ],
+     "cds": [
+      "BCD 15710-2/7"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "39",
+     "title": "Ridin' Home",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 1695-A, side N"
+     ],
+     "cds": [
+      "BCD 15710-2/8"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "40",
+     "title": "Sagebrush Sea",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 1695-A, side N"
+     ],
+     "cds": [
+      "BCD 15710-2/9"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "41",
+     "title": "Get On The Golden Train",
+     "writers": [
+      "spiritual"
+     ],
+     "singles": [
+      "B 1695-A, side N"
+     ],
+     "cds": [
+      "BCD 15710-2/10"
+     ],
+     "lead_singer": "Bob lead with Tim"
+    },
+    {
+     "number": "42",
+     "title": "Rosalee",
+     "writers": [
+      "Jimmy Adams"
+     ],
+     "singles": [
+      "B 1695-A, side O"
+     ],
+     "cds": [
+      "BCD 15710-2/11"
+     ],
+     "lead_singer": "Bob lead",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The disc is probably B 1696-A: the next two titles on side O have that number, and B 1695-A is side N."
+      }
+     ]
+    },
+    {
+     "number": "43",
+     "title": "Nancy Till",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 1696-A, side O"
+     ],
+     "cds": [
+      "BCD 15710-2/12"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "44",
+     "title": "Spanish Cavalier",
+     "writers": [
+      "William D. Hendrickson"
+     ],
+     "singles": [
+      "B 1696-A, side O"
+     ],
+     "cds": [
+      "BCD 15710-2/13"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "45",
+     "title": "Hills Of Old Montana",
+     "writers": [
+      "Pinky Herman",
+      "Bill Barry"
+     ],
+     "singles": [
+      "B 1728-A, side P"
+     ],
+     "cds": [
+      "BCD 15710-2/14"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "46",
+     "title": "Lone Star Trail",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 1728-A, side P"
+     ],
+     "cds": [
+      "BCD 15710-2/15"
+     ],
+     "lead_singer": "Bob, then Len, Tim, etc., alternating leads"
+    },
+    {
+     "number": "47",
+     "title": "Little Red Barn",
+     "writers": [
+      "Joe Young",
+      "Milton Ager",
+      "Jean Schwartz"
+     ],
+     "singles": [
+      "B 1728-A, side P"
+     ],
+     "cds": [
+      "BCD 15710-2/16"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "48",
+     "title": "Juanita",
+     "writers": [
+      "Caroline Norton arr."
+     ],
+     "singles": [
+      "B 1727-A, side R"
+     ],
+     "cds": [
+      "BCD 15710-2/17"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "49",
+     "title": "Dese Bones Gwine To Rise Again",
+     "writers": [
+      "spiritual"
+     ],
+     "singles": [
+      "B 1727-A, side R"
+     ],
+     "cds": [
+      "BCD 15710-2/18"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "50",
+     "title": "Fair To Middlin'",
+     "writers": [
+      "unknown"
+     ],
+     "singles": [
+      "B 1727-A, side R"
+     ],
+     "cds": [
+      "BCD 15710-2/19"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "51",
+     "title": "Carry Me Back To The Mountain",
+     "writers": [
+      "Carson J. Robison"
+     ],
+     "singles": [
+      "B 1700-A, side S"
+     ],
+     "cds": [
+      "BCD 15710-2/20"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "52",
+     "title": "Jordan Am A Hard Road To Travel",
+     "writers": [
+      "Dan Emmett"
+     ],
+     "singles": [
+      "B 1700-A, side S"
+     ],
+     "cds": [
+      "BCD 15710-2/21"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "53",
+     "title": "When Roundup Time Is Over",
+     "writers": [
+      "Fred Howard",
+      "Nat Vincent"
+     ],
+     "singles": [
+      "B 1700-A, side S"
+     ],
+     "cds": [
+      "BCD 15710-2/22"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "54",
+     "title": "Prairie Lullaby",
+     "writers": [
+      "Billy Hill"
+     ],
+     "singles": [
+      "B 1726-A, side T"
+     ],
+     "cds": [
+      "BCD 15710-2/23"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "55",
+     "title": "Wait Till The Sun Shines, Nellie",
+     "writers": [
+      "Andrew B. Sterling",
+      "Harry von Tilzer"
+     ],
+     "singles": [
+      "B 1726-A, side T"
+     ],
+     "cds": [
+      "BCD 15710-2/24"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "56",
+     "title": "Little Brown Jug",
+     "writers": [
+      "R. A. Eastburn"
+     ],
+     "singles": [
+      "B 1726-A, side T"
+     ],
+     "cds": [
+      "BCD 15710-2/25"
+     ],
+     "lead_singer": "Tim lead, last two verses are Len"
+    },
+    {
+     "number": "57",
+     "title": "Home On The Range",
+     "writers": [
+      "Dr. Brewster Higley",
+      "Dan Kelley"
+     ],
+     "singles": [
+      "B 1702-A, side U"
+     ],
+     "cds": [
+      "BCD 15710-2/26"
+     ],
+     "lead_singer": "Bob lead, then Tim"
+    },
+    {
+     "number": "58",
+     "title": "Sidewalk Waltz",
+     "writers": [
+      "Joe Young",
+      "J. Fred Coots"
+     ],
+     "singles": [
+      "B 1702-A, side U"
+     ],
+     "cds": [
+      "BCD 15710-2/27"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "59",
+     "title": "Put On Your Old Grey Bonnet",
+     "writers": [
+      "Stanley Murphy",
+      "Percy Wenrich"
+     ],
+     "singles": [
+      "B 1702-A, side U"
+     ],
+     "cds": [
+      "BCD 15710-2/28"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "60",
+     "title": "Hills Of Old Kentucky (In The Hills Of Old Kentucky)",
+     "writers": [
+      "Chas. Johnson",
+      "Jas. Royce Shannon"
+     ],
+     "singles": [
+      "B 1706-A, side V"
+     ],
+     "cds": [
+      "BCD 15710-3/1"
+     ]
+    },
+    {
+     "number": "61",
+     "title": "Apple Blossom Time In Normandy",
+     "writers": [
+      "Tom Mellor",
+      "Harry Gifford",
+      "Huntley Trevor"
+     ],
+     "singles": [
+      "B 1706-A, side V"
+     ],
+     "cds": [
+      "BCD 15710-3/2"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "62",
+     "title": "Cabin In The Lane",
+     "writers": [
+      "Will S. Hays"
+     ],
+     "singles": [
+      "B 1706-A, side V"
+     ],
+     "cds": [
+      "BCD 15710-3/3"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "63",
+     "title": "Carry Me Back To Old Virginny",
+     "writers": [
+      "James A. Bland"
+     ],
+     "singles": [
+      "B 1707-A, side W"
+     ],
+     "cds": [
+      "BCD 15710-3/4"
+     ],
+     "lead_singer": "Tim lead, Len/Tim duet, Bob counterpoint"
+    },
+    {
+     "number": "64",
+     "title": "Home In Wyoming",
+     "writers": [
+      "Billy Hill",
+      "Peter de Rose"
+     ],
+     "singles": [
+      "B 1707-A, side W"
+     ],
+     "cds": [
+      "BCD 15710-3/5"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "65",
+     "title": "Open Up Them Pearly Gates",
+     "writers": [
+      "Carson Robison",
+      "Vernon Dalhart"
+     ],
+     "singles": [
+      "B 1707-A, side W"
+     ],
+     "cds": [
+      "BCD 15710-3/6"
+     ],
+     "lead_singer": "Bob then Len lead"
+    },
+    {
+     "number": "66",
+     "title": "Dem Golden Bells",
+     "writers": [
+      "Dion De Marbelle"
+     ],
+     "singles": [
+      "B 1708-A, side X"
+     ],
+     "cds": [
+      "BCD 15710-3/7"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "67",
+     "title": "Hadie Brown",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "B 1708-A, side X"
+     ],
+     "cds": [
+      "BCD 15710-3/8"
+     ],
+     "lead_singer": "Len solo plus yodel"
+    },
+    {
+     "number": "68",
+     "title": "My Old Kentucky Home",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 1708-A, side X"
+     ],
+     "cds": [
+      "BCD 15710-3/9"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "69",
+     "title": "Cowboy's Dance",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 1709-A, side Y"
+     ],
+     "cds": [
+      "BCD 15710-3/10"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "70",
+     "title": "My Pretty Quadroon",
+     "writers": [
+      "Fred Howard",
+      "Nat Vincent",
+      "Mary Dodge"
+     ],
+     "singles": [
+      "B 1709-A, side Y"
+     ],
+     "cds": [
+      "BCD 15710-3/11"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "71",
+     "title": "Way Out West In Kansas",
+     "writers": [
+      "Carson J. Robison"
+     ],
+     "singles": [
+      "B 1709-A, side Y"
+     ],
+     "cds": [
+      "BCD 15710-3/12"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "72",
+     "title": "Giddyap, Napoleon",
+     "writers": [
+      "Benjamin Hapgood Burt"
+     ],
+     "singles": [
+      "B 1714-A, side Z"
+     ],
+     "cds": [
+      "BCD 15710-3/13"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "73",
+     "title": "Abdul Abulbul Amir",
+     "writers": [
+      "Percy French"
+     ],
+     "singles": [
+      "B 1714-A, side Z"
+     ],
+     "cds": [
+      "BCD 15710-3/14"
+     ],
+     "lead_singer": "Bob solo"
+    },
+    {
+     "number": "74",
+     "title": "Preacher And The Bear",
+     "writers": [
+      "Joe Arizona"
+     ],
+     "singles": [
+      "B 1714-A, side Z"
+     ],
+     "cds": [
+      "BCD 15710-3/15"
+     ],
+     "lead_singer": "Len solo"
+    },
+    {
+     "number": "75",
+     "title": "Threw It Out The Window",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 1715-A, side AA"
+     ],
+     "cds": [
+      "BCD 15710-3/16"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "76",
+     "title": "Rufus Rastus Johnson Brown",
+     "writers": [
+      "Andrew B. Sterling",
+      "Harry von Tilzen"
+     ],
+     "singles": [
+      "B 1715-A, side AA"
+     ],
+     "cds": [
+      "BCD 15710-3/17"
+     ],
+     "lead_singer": "Tim lead",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has “Harry von Tilzen”. No. 55 has Harry von Tilzer."
+      }
+     ]
+    },
+    {
+     "number": "77",
+     "title": "Casey Jones",
+     "writers": [
+      "Eddie Newton",
+      "T. Lawrence Seibert"
+     ],
+     "singles": [
+      "B 1715-A, side AA"
+     ],
+     "cds": [
+      "BCD 15710-3/18"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "78",
+     "title": "Wait For The Wagon",
+     "writers": [
+      "George P. Knauff",
+      "R. Bishop Buckley"
+     ],
+     "singles": [
+      "B 1715-A, side AA"
+     ],
+     "cds": [
+      "BCD 15710-3/19"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "79",
+     "title": "Oh, Mona",
+     "writers": [
+      "Ted Weems",
+      "Country Washburn"
+     ],
+     "singles": [
+      "B 1716-A, side BB"
+     ],
+     "cds": [
+      "BCD 15710-3/20"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "80",
+     "title": "Go Long, Mule",
+     "writers": [
+      "Henry Creamer",
+      "Robert A. King"
+     ],
+     "singles": [
+      "B 1716-A, side BB"
+     ],
+     "cds": [
+      "BCD 15710-3/21"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "81",
+     "title": "When The Golden Train Comes Down",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 1716-A, side BB"
+     ],
+     "cds": [
+      "BCD 15710-3/22"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "82",
+     "title": "Texas Crapshooter",
+     "singles": [
+      "B 1716-A, side BB"
+     ],
+     "cds": [
+      "BCD 15710-3/23"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "83",
+     "title": "11 More Months And 10 More Days",
+     "writers": [
+      "Arthur Fields",
+      "Fred Hall"
+     ],
+     "singles": [
+      "B 1717-A, side CC"
+     ],
+     "cds": [
+      "BCD 15710-3/24"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "84",
+     "title": "Somewhere In Old Wyoming",
+     "writers": [
+      "Charlie Tobias",
+      "Peter de Rose"
+     ],
+     "singles": [
+      "B 1717-A, side CC"
+     ],
+     "cds": [
+      "BCD 15710-3/25"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "85",
+     "title": "Seaside Schottische",
+     "writers": [
+      "unknown"
+     ],
+     "singles": [
+      "B 1717-A, side CC"
+     ],
+     "cds": [
+      "BCD 15710-3/26"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "86",
+     "title": "Little Annie Rooney",
+     "writers": [
+      "Michael Nolan"
+     ],
+     "singles": [
+      "B 1719-A, side DD"
+     ],
+     "cds": [
+      "BCD 15710-3/27"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "87",
+     "title": "The Big Corral",
+     "writers": [
+      "Romaine Lowdermilk",
+      "James Rowe",
+      "Emmett S. Dean"
+     ],
+     "singles": [
+      "B 1719-A, side DD"
+     ],
+     "cds": [
+      "BCD 15710-3/28"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "88",
+     "title": "At The End Of The Lane",
+     "writers": [
+      "Fred Howard",
+      "Nat Vincent"
+     ],
+     "singles": [
+      "B 1719-A, side DD"
+     ],
+     "cds": [
+      "BCD 15710-3/29"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "89",
+     "title": "Ain't We Crazy",
+     "writers": [
+      "unknown"
+     ],
+     "singles": [
+      "B 1720-A, side EE"
+     ],
+     "cds": [
+      "BCD 15710-4/1"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "90",
+     "title": "Gentle Nettie Moore",
+     "writers": [
+      "Marshall S. Pike",
+      "James Pierpont"
+     ],
+     "singles": [
+      "B 1720-A, side EE"
+     ],
+     "cds": [
+      "BCD 15710-4/2"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "91",
+     "title": "Jim Crack Corn",
+     "writers": [
+      "Dan Emmett"
+     ],
+     "singles": [
+      "B 1720-A, side EE"
+     ],
+     "cds": [
+      "BCD 15710-4/3"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "92",
+     "title": "Skinner's Sock",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 1721-A, side FF"
+     ],
+     "cds": [
+      "BCD 15710-4/4"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "93",
+     "title": "Old Pine Tree",
+     "writers": [
+      "unknown"
+     ],
+     "singles": [
+      "B 1721-A, side FF"
+     ],
+     "cds": [
+      "BCD 15710-4/5"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "94",
+     "title": "Whing Ding",
+     "writers": [
+      "Hugh Farr"
+     ],
+     "singles": [
+      "B 1721-A, side FF"
+     ],
+     "cds": [
+      "BCD 15710-4/6"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "95",
+     "title": "Sailor's Hornpipe",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 1721-A, side FF"
+     ],
+     "cds": [
+      "BCD 15710-4/7"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "96",
+     "title": "Alabamy Stomp",
+     "writers": [
+      "unknown"
+     ],
+     "singles": [
+      "B 1722-A, side GG"
+     ],
+     "cds": [
+      "BCD 15710-4/8"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "97",
+     "title": "Cider Schottische",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 1722-A, side GG"
+     ],
+     "cds": [
+      "BCD 15710-4/9"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "98",
+     "title": "Rye Straw",
+     "writers": [
+      "unknown"
+     ],
+     "singles": [
+      "B 1722-A, side GG"
+     ],
+     "cds": [
+      "BCD 15710-4/10"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "99",
+     "title": "Square Dance",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 1722-A, side GG"
+     ],
+     "cds": [
+      "BCD 15710-4/11"
+     ],
+     "lead_singer": "solo by Len, featuring Hugh"
+    },
+    {
+     "number": "100",
+     "title": "Dear Old Girl",
+     "writers": [
+      "Richard H. Buck",
+      "Theodore F. Morse"
+     ],
+     "singles": [
+      "B 1723-A, side HH"
+     ],
+     "cds": [
+      "BCD 15710-4/12"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "101",
+     "title": "Carry Me Along",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 1723-A, side HH"
+     ],
+     "cds": [
+      "BCD 15710-4/13"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "102",
+     "title": "The Gospel Train",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 1723-A, side HH"
+     ],
+     "cds": [
+      "BCD 15710-4/14"
+     ],
+     "lead_singer": "Bob lead"
+    }
+   ]
+  },
+  {
+   "part": "Standard Radio transcriptions, 1934–1936",
+   "date": "1935",
+   "place": "Los Angeles, California",
+   "personnel": [
+    {
+     "name": "Len 'Roy Rogers' Slye",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Bob Nolan",
+     "role": "vocal/string bass"
+    },
+    {
+     "name": "Verne 'Tim' Spencer",
+     "role": "vocal"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "103",
+     "title": "Tumbling Tumbleweeds",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 1729-A, theme disc"
+     ],
+     "cds": [
+      "BCD 15710-5/29"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list calls this the theme disc and does not say when it was recorded or whether Karl Farr was present. Its disc number follows those of nos. 1–102."
+      }
+     ]
+    },
+    {
+     "number": "104",
+     "title": "Echoes From The Hills",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 2542-A, disc 1"
+     ],
+     "cds": [
+      "BCD 15710-5/30"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "105",
+     "title": "The Glendy Burke",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 2542-A, disc 1"
+     ],
+     "cds": [
+      "BCD 15710-5/31"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "106",
+     "title": "Louisiana Belle",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 2542-A, disc 1"
+     ],
+     "cds": [
+      "BCD 15710-5/32"
+     ],
+     "lead_singer": "Bob lead",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Nos. 104–106 are on B 2542-A, “disc 1”. The next disc, B 2543-A, side 2, has nos. 152–154, which the book dates c. April 1935."
+      }
+     ]
+    },
+    {
+     "number": "107",
+     "title": "Whisp'rin' Wind",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "B 3060-A, side JJ"
+     ],
+     "cds": [
+      "BCD 15710-4/15"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "108",
+     "title": "Sing, Cowboy, Sing",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "B 3060-A, side JJ"
+     ],
+     "cds": [
+      "BCD 15710-4/16"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "109",
+     "title": "A Sandman Lullaby",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 3060-A, side JJ"
+     ],
+     "cds": [
+      "BCD 15710-4/17"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "110",
+     "title": "Blue Prairie",
+     "writers": [
+      "Tim Spencer",
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 3061-A, side KK"
+     ],
+     "cds": [
+      "BCD 15710-4/18"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "111",
+     "title": "A Summer Night's Rain",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 3061-A, side KK"
+     ],
+     "cds": [
+      "BCD 15710-4/19"
+     ],
+     "lead_singer": "Len sings bridge, Bob another, then Len"
+    },
+    {
+     "number": "112",
+     "title": "Syncopated Rhythm",
+     "writers": [
+      "Karl Farr"
+     ],
+     "singles": [
+      "B 3061-A, side KK"
+     ],
+     "cds": [
+      "BCD 15710-4/20"
+     ],
+     "lead_singer": "instrumental featuring Karl"
+    },
+    {
+     "number": "113",
+     "title": "Old Oaken Bucket",
+     "writers": [
+      "Samuel Woodworth",
+      "George Kiallmark"
+     ],
+     "singles": [
+      "B 3062-A, side LL"
+     ],
+     "cds": [
+      "BCD 15710-4/21"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "114",
+     "title": "Chant Of The Plains",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 3062-A, side LL"
+     ],
+     "cds": [
+      "BCD 15710-4/22"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "115",
+     "title": "Bluebird Blues",
+     "writers": [
+      "Hugh Farr"
+     ],
+     "singles": [
+      "B 3062-A, side LL"
+     ],
+     "cds": [
+      "BCD 15710-4/23"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "116",
+     "title": "Old Black Joe",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 3063-A, side MM"
+     ],
+     "cds": [
+      "BCD 15710-4/24"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "117",
+     "title": "I Miss You So, My Darling",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 3063-A, side MM"
+     ],
+     "cds": [
+      "BCD 15710-4/25"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "118",
+     "title": "Barnyard Jubilee",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 3063-A, side MM"
+     ],
+     "cds": [
+      "BCD 15710-4/26"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "119",
+     "title": "Sweet Genevieve",
+     "writers": [
+      "Henry Tucker",
+      "George Cooper"
+     ],
+     "singles": [
+      "B 3372-A, side NN"
+     ],
+     "cds": [
+      "BCD 15710-4/27"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "120",
+     "title": "Chuckwagon Blues",
+     "writers": [
+      "Rusty/Wayne/Homer Wood"
+     ],
+     "singles": [
+      "B 3372-A, side NN"
+     ],
+     "cds": [
+      "BCD 15710-4/28"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "121",
+     "title": "Hand Me Down My Walking Cane",
+     "writers": [
+      "James A. Bland"
+     ],
+     "singles": [
+      "B 3372-A, side NN"
+     ],
+     "cds": [
+      "BCD 15710-4/29"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "122",
+     "title": "In The Gloaming",
+     "writers": [
+      "Annie Fortesque Harrison",
+      "Meta Orred"
+     ],
+     "singles": [
+      "B 3366-A, side OO"
+     ],
+     "cds": [
+      "BCD 15710-4/30"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "123",
+     "title": "Swing Low, Sweet Chariot",
+     "writers": [
+      "Sarah Hannah Sheppard"
+     ],
+     "singles": [
+      "B 3366-A, side OO"
+     ],
+     "cds": [
+      "BCD 15710-4/31"
+     ],
+     "lead_singer": "Bob lead, Len “Swing low”"
+    },
+    {
+     "number": "124",
+     "title": "Prairie Reverie",
+     "writers": [
+      "Karl Farr"
+     ],
+     "singles": [
+      "B 3366-A, side OO"
+     ],
+     "cds": [
+      "BCD 15710-5/1"
+     ],
+     "lead_singer": "instrumental featuring Karl"
+    },
+    {
+     "number": "125",
+     "title": "My Bonnie Lies Over The Ocean",
+     "writers": [
+      "J. T. Wood",
+      "H. J. Fulmer"
+     ],
+     "singles": [
+      "B 3367-A, side PP"
+     ],
+     "cds": [
+      "BCD 15710-5/2"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "126",
+     "title": "That Silver-Haired Daddy Of Mine",
+     "writers": [
+      "Gene Autry",
+      "Jimmy Long"
+     ],
+     "singles": [
+      "B 3367-A, side PP"
+     ],
+     "cds": [
+      "BCD 15710-5/3"
+     ],
+     "lead_singer": "Len solo/yodel"
+    },
+    {
+     "number": "127",
+     "title": "Prairie Whing Ding",
+     "writers": [
+      "Hugh Farr"
+     ],
+     "singles": [
+      "B 3367-A, side PP"
+     ],
+     "cds": [
+      "BCD 15710-5/4"
+     ],
+     "lead_singer": "featuring Hugh, Len calling the square dance"
+    },
+    {
+     "number": "128",
+     "title": "Water Of The Blue Juniata (Juniata)",
+     "writers": [
+      "Marion Dix Sullivan"
+     ],
+     "singles": [
+      "B 3368-A, side QQ"
+     ],
+     "cds": [
+      "BCD 15710-5/5"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "129",
+     "title": "Bonnie Eloise",
+     "writers": [
+      "George W. Elliott",
+      "John R. Thomas"
+     ],
+     "singles": [
+      "B 3368-A, side QQ"
+     ],
+     "cds": [
+      "BCD 15710-5/6"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "130",
+     "title": "Buffalo Gals",
+     "writers": [
+      "Cool White aka John Hodges"
+     ],
+     "singles": [
+      "B 3368-A, side QQ"
+     ],
+     "cds": [
+      "BCD 15710-5/7"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "131",
+     "title": "Gentle Annie",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 3373-A, side RR"
+     ],
+     "cds": [
+      "BCD 15710-5/8"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "132",
+     "title": "When You And I Were Young, Maggie",
+     "writers": [
+      "George W. Johnson",
+      "James A. Butterfield"
+     ],
+     "singles": [
+      "B 3373-A, side RR"
+     ],
+     "cds": [
+      "BCD 15710-5/9"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "133",
+     "title": "Desert Hokum",
+     "writers": [
+      "Hugh Farr",
+      "Karl Farr"
+     ],
+     "singles": [
+      "B 3373-A, side RR"
+     ],
+     "cds": [
+      "BCD 15710-5/10"
+     ],
+     "lead_singer": "instrumental featuring Farr brothers"
+    },
+    {
+     "number": "134",
+     "title": "Dear Old Western Skies",
+     "writers": [
+      "Gene Autry"
+     ],
+     "singles": [
+      "B 3374-A, side SS"
+     ],
+     "cds": [
+      "BCD 15710-5/11"
+     ],
+     "lead_singer": "Len solo/yodel"
+    },
+    {
+     "number": "135",
+     "title": "Pass Around The Bottle",
+     "writers": [
+      "George Yellow Hammers",
+      "Henry Clay Work"
+     ],
+     "singles": [
+      "B 3374-A, side SS"
+     ],
+     "cds": [
+      "BCD 15710-5/12"
+     ],
+     "lead_singer": "Len, Tim, then Bob in turn",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“George Yellow Hammers” is as in the list."
+      }
+     ]
+    },
+    {
+     "number": "136",
+     "title": "Roving Gambler",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 3374-A, side SS"
+     ],
+     "cds": [
+      "BCD 15710-5/13"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "137",
+     "title": "Just Before The Battle, Mother",
+     "writers": [
+      "George Frederick Root"
+     ],
+     "singles": [
+      "B 3375-A, side TT"
+     ],
+     "cds": [
+      "BCD 15710-5/14"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "138",
+     "title": "Long Long Ago",
+     "writers": [
+      "Thomas Haynes Bayly"
+     ],
+     "singles": [
+      "B 3375-A, side TT"
+     ],
+     "cds": [
+      "BCD 15710-5/15"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "139",
+     "title": "Shamus O' Brien",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 3375-A, side TT"
+     ],
+     "cds": [
+      "BCD 15710-5/16"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "140",
+     "title": "Strawberry Roan",
+     "writers": [
+      "Curley Fletcher",
+      "Fred Howard",
+      "Nat Vincent"
+     ],
+     "singles": [
+      "B 3376-A, side UU"
+     ],
+     "cds": [
+      "BCD 15710-5/17"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "141",
+     "title": "Blue Bonnets",
+     "writers": [
+      "unknown"
+     ],
+     "singles": [
+      "B 3376-A, side UU"
+     ],
+     "cds": [
+      "BCD 15710-5/18"
+     ],
+     "lead_singer": "Bob solo"
+    },
+    {
+     "number": "142",
+     "title": "Dem Golden Slippers",
+     "writers": [
+      "James A. Bland"
+     ],
+     "singles": [
+      "B 3376-A, side UU"
+     ],
+     "cds": [
+      "BCD 15710-5/19"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "143",
+     "title": "While I Rock Our Babies To Sleep",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "B 3377-A, side W"
+     ],
+     "cds": [
+      "BCD 15710-5/20"
+     ],
+     "lead_singer": "Len solo/yodel"
+    },
+    {
+     "number": "144",
+     "title": "Mexicali Rose",
+     "writers": [
+      "Helen Stone",
+      "Jack B. Tenney"
+     ],
+     "singles": [
+      "B 3377-A, side W"
+     ],
+     "cds": [
+      "BCD 15710-5/21"
+     ],
+     "lead_singer": "Tim solo"
+    },
+    {
+     "number": "145",
+     "title": "'A' Rag",
+     "writers": [
+      "Hugh Farr",
+      "Karl Farr"
+     ],
+     "singles": [
+      "B 3377-A, side W"
+     ],
+     "cds": [
+      "BCD 15710-5/22"
+     ],
+     "lead_singer": "instrumental",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has “Side W” for B 3377-A, nos. 143–145. Side W is also B 1707-A. This is probably side VV, between UU and WW."
+      }
+     ]
+    },
+    {
+     "number": "146",
+     "title": "Mellow Alabama Moon",
+     "writers": [
+      "Fred Howard",
+      "Nat Vincent"
+     ],
+     "singles": [
+      "B 3388-A, side WW"
+     ],
+     "cds": [
+      "BCD 15710-5/23"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "147",
+     "title": "Royal Telephone",
+     "writers": [
+      "F. M. Lehman"
+     ],
+     "singles": [
+      "B 3388-A, side WW"
+     ],
+     "cds": [
+      "BCD 15710-5/24"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "148",
+     "title": "Hey There",
+     "writers": [
+      "Hugh Farr"
+     ],
+     "singles": [
+      "B 3388-A, side WW"
+     ],
+     "cds": [
+      "BCD 15710-5/25"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "149",
+     "title": "The Day I Played Baseball",
+     "writers": [
+      "Pat Rooney"
+     ],
+     "singles": [
+      "B 3389-A, side XX"
+     ],
+     "cds": [
+      "BCD 15710-5/26"
+     ],
+     "lead_singer": "Tim solo"
+    },
+    {
+     "number": "150",
+     "title": "Stars Of The West",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "B 3389-A, side XX"
+     ],
+     "cds": [
+      "BCD 15710-5/27"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "151",
+     "title": "When It's Autumn In The Hills Of California",
+     "writers": [
+      "Jessie Warner Dunford"
+     ],
+     "singles": [
+      "B 3389-A, side XX"
+     ],
+     "cds": [
+      "BCD 15710-5/28"
+     ],
+     "lead_singer": "Bob/Len duet"
+    }
+   ]
+  },
+  {
+   "part": "Standard Radio transcriptions, 1934–1936",
+   "date": "c. April 1935",
+   "place": "Recordings Inc., 5505 Melrose Avenue, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Len 'Roy Rogers' Slye",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Bob Nolan",
+     "role": "vocal/string bass"
+    },
+    {
+     "name": "Verne 'Tim' Spencer",
+     "role": "vocal"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "vocal/fiddle"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "152",
+     "title": "Me And My Burro",
+     "writers": [
+      "Fred Howard",
+      "Nat Vincent"
+     ],
+     "singles": [
+      "B 2543-A, side 2"
+     ],
+     "cds": [
+      "BCD 16104-1/1"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "153",
+     "title": "Old Sky Ball Paint (Sky Ball Paint)",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 2543-A, side 2"
+     ],
+     "cds": [
+      "BCD 16104-1/2"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "154",
+     "title": "Outlaw Rag",
+     "writers": [
+      "Hugh Farr",
+      "Karl Farr"
+     ],
+     "singles": [
+      "B 2543-A, side 2"
+     ],
+     "cds": [
+      "BCD 16104-1/3"
+     ]
+    },
+    {
+     "number": "155",
+     "title": "Way Down South (Away Down South)",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 2544-A, side 3"
+     ],
+     "cds": [
+      "BCD 16104-1/4"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "156",
+     "title": "De Camp Town Races (De Camptown Races)",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 2544-A, side 3"
+     ],
+     "cds": [
+      "BCD 16104-1/5"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "157",
+     "title": "Old Dog Trey",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 2544-A, side 3"
+     ],
+     "cds": [
+      "BCD 16104-1/6"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "158",
+     "title": "Ragtime Annie",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2545-A, side 4"
+     ],
+     "cds": [
+      "BCD 16104-1/7"
+     ],
+     "lead_singer": "featuring Hugh"
+    },
+    {
+     "number": "159",
+     "title": "Soldier's Joy",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2545-A, side 4"
+     ],
+     "cds": [
+      "BCD 16104-1/8"
+     ],
+     "lead_singer": "featuring Hugh"
+    },
+    {
+     "number": "160",
+     "title": "Oompah Rag",
+     "writers": [
+      "Hugh Farr",
+      "Karl Farr"
+     ],
+     "singles": [
+      "B 2545-A, side 4"
+     ],
+     "cds": [
+      "BCD 16104-1/9"
+     ],
+     "lead_singer": "featuring Hugh, guitar and fiddle answer each other"
+    },
+    {
+     "number": "161",
+     "title": "Pop Eye's Spiritual",
+     "writers": [
+      "Hugh Farr"
+     ],
+     "singles": [
+      "B 2547-A, side 5"
+     ],
+     "cds": [
+      "BCD 16104-1/10"
+     ],
+     "lead_singer": "Bob and Hugh lead"
+    },
+    {
+     "number": "162",
+     "title": "West Of The Rio Grande",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "B 2547-A, side 5"
+     ],
+     "cds": [
+      "BCD 16104-1/11"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "163",
+     "title": "One More River To Cross",
+     "writers": [
+      "Spiritual"
+     ],
+     "singles": [
+      "B 2547-A, side 5"
+     ],
+     "cds": [
+      "BCD 16104-1/12"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "164",
+     "title": "Bring Roses To Your Mother (Bring Your Roses To Her Now)",
+     "writers": [
+      "Lem Giles",
+      "John Ennis",
+      "Freddie Large"
+     ],
+     "singles": [
+      "B 2548-A, side 6"
+     ],
+     "cds": [
+      "BCD 16104-1/13"
+     ]
+    },
+    {
+     "number": "165",
+     "title": "Dolly Day",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 2548-A, side 6"
+     ],
+     "cds": [
+      "BCD 16104-1/14"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "166",
+     "title": "Cow Across The Road",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2548-A, side 6"
+     ],
+     "cds": [
+      "BCD 16104-1/15"
+     ],
+     "lead_singer": "featuring Hugh"
+    },
+    {
+     "number": "167",
+     "title": "Darling Clementine (Clementine)",
+     "writers": [
+      "Percy Montrose"
+     ],
+     "singles": [
+      "B 2550-A, side 7"
+     ],
+     "cds": [
+      "BCD 16104-1/16"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "168",
+     "title": "Black Sheep Blues",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2550-A, side 7"
+     ],
+     "cds": [
+      "BCD 16104-1/17"
+     ],
+     "lead_singer": "Len lead/yodeling"
+    },
+    {
+     "number": "169",
+     "title": "Railroad Boomer",
+     "writers": [
+      "Carson J. Robison"
+     ],
+     "singles": [
+      "B 2550-A, side 7"
+     ],
+     "cds": [
+      "BCD 16104-1/18"
+     ],
+     "lead_singer": "trio"
+    },
+    {
+     "number": "170",
+     "title": "Rocky Mountain Express",
+     "writers": [
+      "Charles Tobias",
+      "Harry Tobias",
+      "Albert Von Tilzer"
+     ],
+     "singles": [
+      "B 2551-A, side 8"
+     ],
+     "cds": [
+      "BCD 16104-1/19"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "171",
+     "title": "The Yodeling Cowboy",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "B 2551-A, side 8"
+     ],
+     "cds": [
+      "BCD 16104-1/20"
+     ]
+    },
+    {
+     "number": "172",
+     "title": "Pride Of The Ball",
+     "writers": [
+      "A. C. Smith",
+      "Ray Hibbeler"
+     ],
+     "singles": [
+      "B 2551-A, side 8"
+     ],
+     "cds": [
+      "BCD 16104-1/21"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "173",
+     "title": "Standin' In The Need Of Prayer",
+     "writers": [
+      "Spiritual"
+     ],
+     "singles": [
+      "B 2552-A, side 9"
+     ],
+     "cds": [
+      "BCD 16104-1/22"
+     ],
+     "lead_singer": "Len, then Tim, then Bob lead"
+    },
+    {
+     "number": "174",
+     "title": "Cowboy Jack",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2552-A, side 9"
+     ],
+     "cds": [
+      "BCD 16104-1/23"
+     ],
+     "lead_singer": "Len solo"
+    },
+    {
+     "number": "175",
+     "title": "Roll Along Jordan",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "B 2552-A, side 9"
+     ],
+     "cds": [
+      "BCD 16104-1/24"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "176",
+     "title": "Tom And Jerry",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2553-A, side 10"
+     ],
+     "cds": [
+      "BCD 16104-1/25"
+     ],
+     "lead_singer": "featuring Hugh"
+    },
+    {
+     "number": "177",
+     "title": "Old Maderia Waltz (Old Madeira Waltz)",
+     "writers": [
+      "unknown"
+     ],
+     "singles": [
+      "B 2553-A, side 10"
+     ],
+     "cds": [
+      "BCD 16104-1/26"
+     ],
+     "lead_singer": "featuring Hugh, like bagpipes"
+    },
+    {
+     "number": "178",
+     "title": "Rye Whiskey Waltz",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2553-A, side 10"
+     ],
+     "cds": [
+      "BCD 16104-1/27"
+     ],
+     "lead_singer": "featuring Hugh"
+    }
+   ]
+  },
+  {
+   "part": "Standard Radio transcriptions, 1934–1936",
+   "date": "c. May 1935",
+   "place": "Recordings Inc., 5505 Melrose Avenue, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Len 'Roy Rogers' Slye",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Bob Nolan",
+     "role": "vocal/string bass"
+    },
+    {
+     "name": "Verne 'Tim' Spencer",
+     "role": "vocal"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "vocal/fiddle"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "179",
+     "title": "Where The Morning Glories Grow",
+     "writers": [
+      "Richard A. Whiting",
+      "Gus Kahn",
+      "Raymond B. Egan"
+     ],
+     "singles": [
+      "B 2558-A, side 11"
+     ],
+     "cds": [
+      "BCD 16104-1/28"
+     ]
+    },
+    {
+     "number": "180",
+     "title": "Methodist Pie",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2558-A, side 11"
+     ],
+     "cds": [
+      "BCD 16104-1/29"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "181",
+     "title": "Seein' Nellie Home (Aunt Dinah's Quilting Party)",
+     "writers": [
+      "James Fletcher",
+      "Francis Kyle"
+     ],
+     "singles": [
+      "B 2558-A, side 11"
+     ],
+     "cds": [
+      "BCD 16104-1/30"
+     ]
+    },
+    {
+     "number": "182",
+     "title": "Miss Lucy Long",
+     "writers": [
+      "Billy Whitlock"
+     ],
+     "singles": [
+      "B 2559-A, side 12"
+     ],
+     "cds": [
+      "BCD 16104-2/1"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "183",
+     "title": "Hard Times Come Again No More",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 2559-A, side 12"
+     ],
+     "cds": [
+      "BCD 16104-2/2"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "184",
+     "title": "Yankee Doodle",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2559-A, side 12"
+     ],
+     "cds": [
+      "BCD 16104-2/3"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "185",
+     "title": "All God's Chillun Got Wings",
+     "writers": [
+      "Spiritual"
+     ],
+     "singles": [
+      "B 2560-A, side 13"
+     ],
+     "cds": [
+      "BCD 16104-2/4"
+     ],
+     "lead_singer": "Tim, then Bob, lead, sharing each verse"
+    },
+    {
+     "number": "186",
+     "title": "T For Texas",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "B 2560-A, side 13"
+     ],
+     "cds": [
+      "BCD 16104-2/5"
+     ],
+     "lead_singer": "Len solo"
+    },
+    {
+     "number": "187",
+     "title": "Harvester",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2560-A, side 13"
+     ],
+     "cds": [
+      "BCD 16104-2/6"
+     ],
+     "lead_singer": "featuring Hugh"
+    },
+    {
+     "number": "188",
+     "title": "Custer's Last Battle",
+     "writers": [
+      "Lon Healy"
+     ],
+     "singles": [
+      "B 2561-A, side 14"
+     ],
+     "cds": [
+      "BCD 16104-2/7"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "189",
+     "title": "Goodbye My Lover Goodbye",
+     "writers": [
+      "T. H. Allen"
+     ],
+     "singles": [
+      "B 2561-A, side 14"
+     ],
+     "cds": [
+      "BCD 16104-2/8"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "190",
+     "title": "Covered Wagon Roll Me On (Westward Ho)",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "B 2561-A, side 14"
+     ],
+     "cds": [
+      "BCD 16104-2/9"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "191",
+     "title": "Beulah Land (Dwelling In Beulah Land)",
+     "writers": [
+      "C. Austin Miles"
+     ],
+     "singles": [
+      "B 2562-A, side 15"
+     ],
+     "cds": [
+      "BCD 16104-2/10"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "192",
+     "title": "Follow The Stream (I Follow The Stream)",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 2562-A, side 15"
+     ],
+     "cds": [
+      "BCD 16104-2/11"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "193",
+     "title": "Darling Nellie Grey",
+     "writers": [
+      "Benjamin Russell Hanby"
+     ],
+     "singles": [
+      "B 2562-A, side 15"
+     ],
+     "cds": [
+      "BCD 16104-2/12"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "194",
+     "title": "Chicken",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2563-A, side 16"
+     ],
+     "cds": [
+      "BCD 16104-2/13"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "195",
+     "title": "Going Home",
+     "writers": [
+      "Carson J. Robison",
+      "Vernon Dalhart"
+     ],
+     "singles": [
+      "B 2563-A, side 16"
+     ],
+     "cds": [
+      "BCD 16104-2/14"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "196",
+     "title": "Blues In E",
+     "writers": [
+      "Hugh Farr",
+      "Karl Farr"
+     ],
+     "singles": [
+      "B 2563-A, side 16"
+     ],
+     "cds": [
+      "BCD 16104-2/15"
+     ],
+     "lead_singer": "featuring Karl"
+    },
+    {
+     "number": "197",
+     "title": "Old Rover",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "B 2564-A, side 17"
+     ],
+     "cds": [
+      "BCD 16104-2/16"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "198",
+     "title": "Beautiful Nell",
+     "writers": [
+      "R. Coote"
+     ],
+     "singles": [
+      "B 2564-A, side 17"
+     ],
+     "cds": [
+      "BCD 16104-2/17"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "199",
+     "title": "Main Street",
+     "writers": [
+      "Karl Farr"
+     ],
+     "singles": [
+      "B 2564-A, side 17"
+     ],
+     "cds": [
+      "BCD 16104-2/18"
+     ],
+     "lead_singer": "featuring Karl"
+    },
+    {
+     "number": "200",
+     "title": "Drifting Sands (Sands Of The Desert)",
+     "writers": [
+      "Roy Rogers"
+     ],
+     "singles": [
+      "B 2565-A, side 18"
+     ],
+     "cds": [
+      "BCD 16104-2/19"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "201",
+     "title": "And I Still Do (I Still Do)",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 2565-A, side 18"
+     ],
+     "cds": [
+      "BCD 16104-2/20"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "202",
+     "title": "Climb Up Chillun'",
+     "writers": [
+      "Spiritual"
+     ],
+     "singles": [
+      "B 2565-A, side 18"
+     ],
+     "cds": [
+      "BCD 16104-2/21"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "203",
+     "title": "Falling Leaf",
+     "writers": [
+      "unknown"
+     ],
+     "singles": [
+      "B 2567-A, side 19"
+     ],
+     "cds": [
+      "BCD 16104-2/22"
+     ],
+     "lead_singer": "Tim solo"
+    },
+    {
+     "number": "204",
+     "title": "I Wish I'd Stayed In The Wagon Yard",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2567-A, side 19"
+     ],
+     "cds": [
+      "BCD 16104-2/23"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "205",
+     "title": "Some Folks",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 2567-A, side 19"
+     ],
+     "cds": [
+      "BCD 16104-2/24"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "206",
+     "title": "Billy The Kid",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2568-A, side 20"
+     ],
+     "cds": [
+      "BCD 16104-2/25"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "207",
+     "title": "We Are Climbing Jacob's Ladder (Jacob's Ladder)",
+     "writers": [
+      "Spiritual"
+     ],
+     "singles": [
+      "B 2568-A, side 20"
+     ],
+     "cds": [
+      "BCD 16104-2/26"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "208",
+     "title": "Dixie",
+     "writers": [
+      "Dan Emmett"
+     ],
+     "singles": [
+      "B 2568-A, side 20"
+     ],
+     "cds": [
+      "BCD 16104-2/27"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "209",
+     "title": "Wind",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 2569-A, side 21"
+     ],
+     "cds": [
+      "BCD 16104-2/28"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "210",
+     "title": "Old Paint (Goodbye Old Paint)",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2569-A, side 21"
+     ],
+     "cds": [
+      "BCD 16104-2/29"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "211",
+     "title": "Tenting Tonight (Tenting Tonight On The Old Camp Ground)",
+     "writers": [
+      "Walter Kittredge"
+     ],
+     "singles": [
+      "B 2569-A, side 21"
+     ],
+     "cds": [
+      "BCD 16104-2/30"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "212",
+     "title": "Travelin' With The Sun",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 2570-A, side 22"
+     ],
+     "cds": [
+      "BCD 16104-3/1"
+     ],
+     "lead_singer": "Bob solo"
+    },
+    {
+     "number": "213",
+     "title": "Roll On (Cowboy's Dream)",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2570-A, side 22"
+     ],
+     "cds": [
+      "BCD 16104-3/2"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "214",
+     "title": "Old Time Religion",
+     "writers": [
+      "Spiritual"
+     ],
+     "singles": [
+      "B 2570-A, side 22"
+     ],
+     "cds": [
+      "BCD 16104-3/3"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "215",
+     "title": "Florine Waltz",
+     "writers": [
+      "unknown"
+     ],
+     "singles": [
+      "B 2571-A, side 23"
+     ],
+     "cds": [
+      "BCD 16104-3/4"
+     ],
+     "lead_singer": "instrumental"
+    },
+    {
+     "number": "216",
+     "title": "Swanee River",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 2571-A, side 23"
+     ],
+     "cds": [
+      "BCD 16104-3/5"
+     ],
+     "lead_singer": "instrumental"
+    },
+    {
+     "number": "217",
+     "title": "Waggoner",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2571-A, side 23"
+     ],
+     "cds": [
+      "BCD 16104-3/6"
+     ],
+     "lead_singer": "instrumental"
+    },
+    {
+     "number": "218",
+     "title": "Big Rock Candy Mountain",
+     "writers": [
+      "Harry 'Mac' McClintock"
+     ],
+     "singles": [
+      "B 2572-A, side 24"
+     ],
+     "cds": [
+      "BCD 16104-3/7"
+     ],
+     "lead_singer": "trio"
+    },
+    {
+     "number": "219",
+     "title": "Little Old Sod Shanty",
+     "writers": [
+      "Will S. Hays"
+     ],
+     "singles": [
+      "B 2572-A, side 24"
+     ],
+     "cds": [
+      "BCD 16104-3/8"
+     ],
+     "lead_singer": "led by Bob"
+    },
+    {
+     "number": "220",
+     "title": "Keep A-Inchin' Along",
+     "writers": [
+      "Spiritual"
+     ],
+     "singles": [
+      "B 2572-A, side 24"
+     ],
+     "cds": [
+      "BCD 16104-3/9"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "221",
+     "title": "Gambler's Blues",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2573-A, side 25"
+     ],
+     "cds": [
+      "BCD 16104-3/10"
+     ],
+     "lead_singer": "Tim solo"
+    },
+    {
+     "number": "222",
+     "title": "Down The Lane To Happiness",
+     "writers": [
+      "Leo Wells"
+     ],
+     "singles": [
+      "B 2573-A, side 25"
+     ],
+     "cds": [
+      "BCD 16104-3/11"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "223",
+     "title": "Coming Through The Rye",
+     "writers": [
+      "Robert Burns"
+     ],
+     "singles": [
+      "B 2573-A, side 25"
+     ],
+     "cds": [
+      "BCD 16104-3/12"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "224",
+     "title": "Ninety And Nine",
+     "writers": [
+      "Elizabeth C. Clephane",
+      "Ira D. Sankey"
+     ],
+     "singles": [
+      "B 2574-A, side 26"
+     ],
+     "cds": [
+      "BCD 16104-3/13"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "225",
+     "title": "Tom Bigbee River",
+     "writers": [
+      "S. S. Steele",
+      "A. F. Winnemore"
+     ],
+     "singles": [
+      "B 2574-A, side 26"
+     ],
+     "cds": [
+      "BCD 16104-3/14"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "226",
+     "title": "Old Cherry Orchard (Down In The Old Cherry Orchard)",
+     "writers": [
+      "Alfred Bryan",
+      "Henry Stern"
+     ],
+     "singles": [
+      "B 2574-A, side 26"
+     ],
+     "cds": [
+      "BCD 16104-3/15"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "227",
+     "title": "Jesse James",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2575-A, side 27"
+     ],
+     "cds": [
+      "BCD 16104-3/16"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "228",
+     "title": "When The Bees Are In The Hive",
+     "writers": [
+      "Alfred Bryan",
+      "Kerry Mills"
+     ],
+     "singles": [
+      "B 2575-A, side 27"
+     ],
+     "cds": [
+      "BCD 16104-3/17"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "229",
+     "title": "Hifalutin'",
+     "writers": [
+      "unknown"
+     ],
+     "singles": [
+      "B 2575-A, side 27"
+     ],
+     "cds": [
+      "BCD 16104-3/18"
+     ],
+     "lead_singer": "instrumental featuring Karl"
+    },
+    {
+     "number": "230",
+     "title": "Rosewood Casket (Little Rosewood Casket)",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2577-A, side 28"
+     ],
+     "cds": [
+      "BCD 16104-3/19"
+     ],
+     "lead_singer": "Tim solo"
+    },
+    {
+     "number": "231",
+     "title": "Bum Song (Hallelujah, I'm A Bum)",
+     "writers": [
+      "Harry 'Mac' McClintock"
+     ],
+     "singles": [
+      "B 2577-A, side 28"
+     ],
+     "cds": [
+      "BCD 16104-3/20"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "232",
+     "title": "Call Of The South (Come On Home)",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "B 2577-A, side 28"
+     ],
+     "cds": [
+      "BCD 16104-3/21"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "233",
+     "title": "Song Of The Pioneers",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "B 2578-A, side 29"
+     ],
+     "cds": [
+      "BCD 16104-3/22"
+     ],
+     "lead_singer": "trio (on to the hor-i-zon)"
+    },
+    {
+     "number": "234",
+     "title": "Utah Trail",
+     "writers": [
+      "Bob Palmer"
+     ],
+     "singles": [
+      "B 2578-A, side 29"
+     ],
+     "cds": [
+      "BCD 16104-3/23"
+     ],
+     "lead_singer": "duet with Len and Tim, solo parts by Len"
+    },
+    {
+     "number": "235",
+     "title": "The Crawdad Song",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2578-A, side 29"
+     ],
+     "cds": [
+      "BCD 16104-3/24"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "236",
+     "title": "Old Black Mountain Trail",
+     "writers": [
+      "Fred Howard",
+      "Nat Vincent"
+     ],
+     "singles": [
+      "B 2579-A, side 30"
+     ],
+     "cds": [
+      "BCD 16104-3/25"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "237",
+     "title": "Old Kentucky Home (My Old Kentucky Home)",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 2579-A, side 30"
+     ],
+     "cds": [
+      "BCD 16104-3/26"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "238",
+     "title": "Get Away Old Man (Get Away Old Man, Get Away)",
+     "writers": [
+      "Frank Crumit"
+     ],
+     "singles": [
+      "B 2579-A, side 30"
+     ],
+     "cds": [
+      "BCD 16104-3/27"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "239",
+     "title": "Eighth Of January",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2580-A, side 31"
+     ],
+     "cds": [
+      "BCD 16104-3/28"
+     ],
+     "lead_singer": "instrumental"
+    },
+    {
+     "number": "240",
+     "title": "Jack Of Diamonds",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2580-A, side 31"
+     ],
+     "cds": [
+      "BCD 16104-3/29"
+     ],
+     "lead_singer": "instrumental"
+    },
+    {
+     "number": "241",
+     "title": "Bugler's Blues",
+     "writers": [
+      "unknown"
+     ],
+     "singles": [
+      "B 2580-A, side 31"
+     ],
+     "cds": [
+      "BCD 16104-3/30"
+     ],
+     "lead_singer": "instrumental featuring Karl"
+    },
+    {
+     "number": "242",
+     "title": "Fine Time At Our House",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2580-A, side 31"
+     ],
+     "cds": [
+      "BCD 16104-3/31"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "243",
+     "title": "Oh There's Power (Power In The Blood)",
+     "writers": [
+      "Lewis E. Jones"
+     ],
+     "singles": [
+      "B 2581-A, side 32"
+     ],
+     "cds": [
+      "BCD 16104-4/1"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "244",
+     "title": "Leaning On The Everlasting Arm",
+     "writers": [
+      "Anthony J. Showalter",
+      "Rev. Elisha A. Hoffman"
+     ],
+     "singles": [
+      "B 2581-A, side 32"
+     ],
+     "cds": [
+      "BCD 16104-4/2"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "245",
+     "title": "I Need Thee",
+     "writers": [
+      "Annie S. Hawks",
+      "Rev. Robert Lowry"
+     ],
+     "singles": [
+      "B 2581-A, side 32"
+     ],
+     "cds": [
+      "BCD 16104-4/3"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "246",
+     "title": "Prairie Schooner (Over The Santa Fe Trail)",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "B 2582-A, side 33"
+     ],
+     "cds": [
+      "BCD 16104-4/4"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "247",
+     "title": "Nelly Bly",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 2582-A, side 33"
+     ],
+     "cds": [
+      "BCD 16104-4/5"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "248",
+     "title": "Oh, Lemuel",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 2582-A, side 33"
+     ],
+     "cds": [
+      "BCD 16104-4/6"
+     ],
+     "lead_singer": "Bob lead"
+    }
+   ]
+  },
+  {
+   "part": "Standard Radio transcriptions, 1934–1936",
+   "date": "c. June 1935",
+   "place": "Recordings Inc., 5505 Melrose Avenue, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Len 'Roy Rogers' Slye",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Bob Nolan",
+     "role": "vocal/string bass"
+    },
+    {
+     "name": "Verne 'Tim' Spencer",
+     "role": "vocal"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "vocal/fiddle"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "249",
+     "title": "Ring Ring De Banjo",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "B 2642-A, side 34"
+     ],
+     "cds": [
+      "BCD 16104-4/7"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "250",
+     "title": "Auld Lange Syne",
+     "writers": [
+      "Robert Burns"
+     ],
+     "singles": [
+      "B 2642-A, side 34"
+     ],
+     "cds": [
+      "BCD 16104-4/8"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "251",
+     "title": "Billy Boy",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2642-A, side 34"
+     ],
+     "cds": [
+      "BCD 16104-4/9"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "252",
+     "title": "Memories Of The Range",
+     "writers": [
+      "Roy Rogers"
+     ],
+     "singles": [
+      "B 2643-A, side 35"
+     ],
+     "cds": [
+      "BCD 16104-4/10"
+     ],
+     "lead_singer": "Len solo"
+    },
+    {
+     "number": "253",
+     "title": "Birmingham Jail",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2643-A, side 35"
+     ],
+     "cds": [
+      "BCD 16104-4/11"
+     ],
+     "lead_singer": "trio"
+    },
+    {
+     "number": "254",
+     "title": "New River Train",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 2643-A, side 35"
+     ],
+     "cds": [
+      "BCD 16104-4/12"
+     ],
+     "lead_singer": "Len lead"
+    }
+   ]
+  },
+  {
+   "part": "Standard Radio transcriptions, 1934–1936",
+   "date": "c. January 1936",
+   "place": "Recordings Inc., 5505 Melrose Avenue, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Len 'Roy Rogers' Slye",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Bob Nolan",
+     "role": "vocal/string bass"
+    },
+    {
+     "name": "Verne 'Tim' Spencer",
+     "role": "vocal"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "vocal/fiddle"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "255",
+     "title": "In The Saddle (Ridin' Ropin')",
+     "writers": [
+      "Roy Rogers"
+     ],
+     "singles": [
+      "B 3390-A, side 36"
+     ],
+     "cds": [
+      "BCD 16104-4/13"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "256",
+     "title": "Give My Love To Nell",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 3390-A, side 36"
+     ],
+     "cds": [
+      "BCD 16104-4/14"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "257",
+     "title": "Listen To The Mocking Bird",
+     "writers": [
+      "Alice Hawthorne aka Septimus Winner",
+      "Dick Milburn"
+     ],
+     "singles": [
+      "B 3390-A, side 36"
+     ],
+     "cds": [
+      "BCD 16104-4/15"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "258",
+     "title": "Whispering Hope",
+     "writers": [
+      "Alice Hawthorne aka Septimus Winner"
+     ],
+     "singles": [
+      "B 3391-A, side 37"
+     ],
+     "cds": [
+      "BCD 16104-4/16"
+     ],
+     "lead_singer": "Tim lead, plus duet with Bob"
+    },
+    {
+     "number": "259",
+     "title": "Mellow Mountain Moon",
+     "writers": [
+      "Fred Howard",
+      "Nat Vincent"
+     ],
+     "singles": [
+      "B 3391-A, side 37"
+     ],
+     "cds": [
+      "BCD 16104-4/17"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "260",
+     "title": "Sagebrush Stomp",
+     "writers": [
+      "Hugh Farr"
+     ],
+     "singles": [
+      "B 3391-A, side 37"
+     ],
+     "cds": [
+      "BCD 16104-4/18"
+     ],
+     "lead_singer": "instrumental featuring Hugh"
+    },
+    {
+     "number": "261",
+     "title": "Bury Me Beneath The Willow",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 3392-A, side 38"
+     ],
+     "cds": [
+      "BCD 16104-4/19"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "262",
+     "title": "When The Bloom Is On The Sage",
+     "writers": [
+      "Fred Howard",
+      "Nat Vincent"
+     ],
+     "singles": [
+      "B 3392-A, side 38"
+     ],
+     "cds": [
+      "BCD 16104-4/20"
+     ],
+     "lead_singer": "Bob lead"
+    },
+    {
+     "number": "263",
+     "title": "Rock Me To Sleep In My Rocky Mountain Home",
+     "writers": [
+      "Fred Howard",
+      "Nat Vincent",
+      "Billy Hill",
+      "Willie Raskin"
+     ],
+     "singles": [
+      "B 3392-A, side 38"
+     ],
+     "cds": [
+      "BCD 16104-4/21"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "264",
+     "title": "I Want To Follow The Swallow Back Home To Colorado",
+     "writers": [
+      "Fred Howard",
+      "Nat Vincent"
+     ],
+     "singles": [
+      "B 3393-A, side 39"
+     ],
+     "cds": [
+      "BCD 16104-4/22"
+     ],
+     "lead_singer": "Bob solo"
+    },
+    {
+     "number": "265",
+     "title": "One More Ride",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 3393-A, side 39"
+     ],
+     "cds": [
+      "BCD 16104-4/23"
+     ],
+     "lead_singer": "trio"
+    },
+    {
+     "number": "266",
+     "title": "Lane County Bachelor",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 3393-A, side 39"
+     ],
+     "cds": [
+      "BCD 16104-4/24"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "267",
+     "title": "Cool Water",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 3394-A, side 40"
+     ],
+     "cds": [
+      "BCD 16104-4/25"
+     ],
+     "lead_singer": "Len lead, Tim echoes “water”"
+    },
+    {
+     "number": "268",
+     "title": "When The Work's All Done This Fall",
+     "writers": [
+      "D. J. O'Malley"
+     ],
+     "singles": [
+      "B 3394-A, side 40"
+     ],
+     "cds": [
+      "BCD 16104-4/26"
+     ],
+     "lead_singer": "Len solo"
+    },
+    {
+     "number": "269",
+     "title": "Sleepy Rio Grande",
+     "writers": [
+      "Carson J. Robison"
+     ],
+     "singles": [
+      "B 3394-A, side 40"
+     ],
+     "cds": [
+      "BCD 16104-4/27"
+     ],
+     "lead_singer": "Tim lead"
+    },
+    {
+     "number": "270",
+     "title": "When It's Prayer Meetin' Time In The Hollow",
+     "writers": [
+      "Fleming Allan",
+      "Al Rice"
+     ],
+     "singles": [
+      "B 3395-A, side 41"
+     ],
+     "cds": [
+      "BCD 16104-4/28"
+     ],
+     "lead_singer": "Len lead"
+    },
+    {
+     "number": "271",
+     "title": "Night-Time In Nevada (When It's Night Time In Nevada)",
+     "writers": [
+      "Will E. Dulmage",
+      "Richard W. Pascoe",
+      "Hugh O'Reilly Clint"
+     ],
+     "singles": [
+      "B 3395-A, side 41"
+     ],
+     "cds": [
+      "BCD 16104-4/29"
+     ]
+    },
+    {
+     "number": "272",
+     "title": "Cotton Eyed Joe",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 3395-A, side 41"
+     ],
+     "cds": [
+      "BCD 16104-4/30"
+     ],
+     "lead_singer": "instrumental"
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "August 8, 1945",
+   "details": "21:30-01:00",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Kuhl & Art Rush",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Ken Carson"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher",
+     "role": "bass"
+    },
+    {
+     "name": "Perry Botkin",
+     "role": "guitar"
+    },
+    {
+     "name": "Charles Richard Roberts",
+     "role": "steel guitar"
+    },
+    {
+     "name": "George R. 'Deuce Spriggens' Braunsdorf",
+     "role": "bass"
+    },
+    {
+     "name": "Rexford 'Rex' Dalton Call",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "masters": [
+      "D5-VB-1109"
+     ],
+     "title": "Forgive And Forget",
+     "writers": [
+      "George Fisher"
+     ],
+     "singles": [
+      "Vi 20-1764"
+     ],
+     "albums": [
+      "BFX 15202"
+     ],
+     "cds": [
+      "BCD 15640-1/1"
+     ]
+    },
+    {
+     "number": "002",
+     "masters": [
+      "D5-VB-1110"
+     ],
+     "title": "Cool Water",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vi 20-1724"
+     ],
+     "albums": [
+      "BFX 15202"
+     ],
+     "cds": [
+      "BCD 15640-1/2"
+     ]
+    },
+    {
+     "number": "003",
+     "masters": [
+      "D5-VB-1111"
+     ],
+     "title": "The Timber Trail",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "Vi 20-1764"
+     ],
+     "albums": [
+      "BFX 15202"
+     ],
+     "cds": [
+      "BCD 15640-1/3"
+     ]
+    },
+    {
+     "number": "004",
+     "masters": [
+      "D5-VB-1112"
+     ],
+     "title": "Stars And Stripes On Iwo Jima",
+     "writers": [
+      "Bob Wills",
+      "Cliff Johnson"
+     ],
+     "singles": [
+      "Vi 20-1724"
+     ],
+     "albums": [
+      "BFX 15202"
+     ],
+     "cds": [
+      "BCD 15640-1/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "January 7, 1946",
+   "details": "23:20-02:00",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Art Rush",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Ken Carson"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph Miele",
+     "role": "guitar"
+    },
+    {
+     "name": "Louis Paonessa",
+     "role": "drums"
+    },
+    {
+     "name": "Turney Gibson",
+     "role": "violin"
+    },
+    {
+     "name": "Rexford 'Rex' Dalton Call",
+     "role": "violin"
+    },
+    {
+     "name": "Eddy Bennett",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "005",
+     "masters": [
+      "D6-VB-2000"
+     ],
+     "title": "You're Getting Tired Of Me",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Vi 20-1952"
+     ],
+     "albums": [
+      "BFX 15202"
+     ],
+     "cds": [
+      "BCD 15640-1/5"
+     ]
+    },
+    {
+     "number": "006",
+     "masters": [
+      "D6-VB-2001"
+     ],
+     "title": "Gold Star Mother With Silvery Hair",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "Vi 20-1820"
+     ],
+     "albums": [
+      "BFX 15202"
+     ],
+     "cds": [
+      "BCD 15640-1/6"
+     ]
+    },
+    {
+     "number": "007",
+     "masters": [
+      "D6-VB-2002"
+     ],
+     "title": "You'll Be Sorry When I'm Gone",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Vi 20-2484"
+     ],
+     "albums": [
+      "BFX 15202"
+     ],
+     "cds": [
+      "BCD 15640-1/7"
+     ]
+    },
+    {
+     "number": "008",
+     "masters": [
+      "D6-VB-2003"
+     ],
+     "title": "I Wear Your Memory In My Heart",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Vi 20-1820"
+     ],
+     "albums": [
+      "BFX 15202"
+     ],
+     "cds": [
+      "BCD 15640-1/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "March 15, 1946",
+   "details": "19:00-00:30",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Art Rush",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Ken Carson"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Pat Brady",
+     "role": "bass"
+    },
+    {
+     "name": "William J. Harty",
+     "role": "contractor"
+    },
+    {
+     "name": "Charles Richard Roberts",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert W. 'Bob' Conzelman",
+     "role": "drums"
+    },
+    {
+     "name": "Fred T. Travers",
+     "role": "accordion"
+    },
+    {
+     "name": "Robert 'Bob' Barene",
+     "role": "violin"
+    },
+    {
+     "name": "Erno Neufeld",
+     "role": "violin"
+    },
+    {
+     "name": "Nicholas 'Nick' Pisani",
+     "role": "violin"
+    },
+    {
+     "name": "Jack Mayhew",
+     "role": "saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "009",
+     "masters": [
+      "D6-VB-2040"
+     ],
+     "title": "Cowboy Camp Meetin'",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "Vi 20-1904"
+     ],
+     "albums": [
+      "BFX 15202"
+     ],
+     "cds": [
+      "BCD 15640-1/9"
+     ]
+    },
+    {
+     "number": "010",
+     "masters": [
+      "D6-VB-2041"
+     ],
+     "title": "Tumbling Tumbleweeds",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vi 20-1904"
+     ],
+     "albums": [
+      "BFX 15202"
+     ],
+     "cds": [
+      "BCD 15640-1/10"
+     ]
+    },
+    {
+     "number": "011",
+     "masters": [
+      "D6-VB-2042"
+     ],
+     "title": "Out California Way",
+     "writers": [
+      "Jack Meakin",
+      "Foster Carling"
+     ],
+     "singles": [
+      "Vi 20-1952"
+     ],
+     "albums": [
+      "BFX 15202"
+     ],
+     "cds": [
+      "BCD 15640-1/11"
+     ]
+    },
+    {
+     "number": "012",
+     "masters": [
+      "D6-VB-2043"
+     ],
+     "title": "Grievin' My Heart Out For You",
+     "writers": [
+      "Jimmie Davis"
+     ],
+     "singles": [
+      "Vi 20-1868"
+     ],
+     "albums": [
+      "BFX 15202"
+     ],
+     "cds": [
+      "BCD 15640-1/12"
+     ]
+    },
+    {
+     "number": "013",
+     "masters": [
+      "D6-VB-2044"
+     ],
+     "title": "No One To Cry To",
+     "writers": [
+      "Foy Willing",
+      "Sid Robin"
+     ],
+     "singles": [
+      "Vi 20-1868"
+     ],
+     "albums": [
+      "BFX 15202"
+     ],
+     "cds": [
+      "BCD 15640-1/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "August 15, 1946",
+   "details": "13:00-16:00",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Art Rush",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Ken Carson"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Pat Brady",
+     "role": "bass"
+    },
+    {
+     "name": "David Klein",
+     "role": "contractor"
+    },
+    {
+     "name": "Joseph Howard 'Country' Washburne",
+     "role": "conductor"
+    },
+    {
+     "name": "Luther E. 'Red' Roundtree",
+     "role": "guitar"
+    },
+    {
+     "name": "Arthur 'Artie' Shapiro",
+     "role": "bass"
+    },
+    {
+     "name": "Ormond Downes",
+     "role": "drums"
+    },
+    {
+     "name": "Eugene LaPique",
+     "role": "piano"
+    },
+    {
+     "name": "Werner P. Callies",
+     "role": "violin"
+    },
+    {
+     "name": "Carl H. Hunt",
+     "role": "violin"
+    },
+    {
+     "name": "Mischa Russell",
+     "role": "violin"
+    },
+    {
+     "name": "David H. Sterkin",
+     "role": "viola"
+    },
+    {
+     "name": "Phillip Shuken",
+     "role": "flute"
+    },
+    {
+     "name": "Morton B. 'Morty' Friedman",
+     "role": "saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "014",
+     "masters": [
+      "D6-VB-2103"
+     ],
+     "title": "The Everlasting Hills Of Oklahoma",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "Vi 20-2077"
+     ],
+     "albums": [
+      "BFX 15202"
+     ],
+     "cds": [
+      "BCD 15640-1/14"
+     ]
+    },
+    {
+     "number": "015",
+     "masters": [
+      "D6-VB-2104"
+     ],
+     "title": "Chant Of The Wanderer",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vi 20-2076"
+     ],
+     "albums": [
+      "BFX 15252"
+     ],
+     "cds": [
+      "BCD 15640-1/15"
+     ]
+    },
+    {
+     "number": "016",
+     "masters": [
+      "D6-VB-2105"
+     ],
+     "title": "Blue Prairie",
+     "writers": [
+      "Tim Spencer",
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vi 20-2078"
+     ],
+     "albums": [
+      "BFX 15252"
+     ],
+     "cds": [
+      "BCD 15640-1/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "August 21, 1946",
+   "details": "20:00-22:40",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Art Rush & Walt Heebner",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Ken Carson"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Pat Brady",
+     "role": "bass"
+    },
+    {
+     "name": "David Klein",
+     "role": "contractor"
+    },
+    {
+     "name": "Ivan Ditmars",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "017",
+     "masters": [
+      "D6-VB-2106"
+     ],
+     "title": "Trees",
+     "writers": [
+      "Joyce Kilmer",
+      "Oscar Rasbach"
+     ],
+     "singles": [
+      "Vi 20-2079"
+     ],
+     "albums": [
+      "BFX 15252"
+     ],
+     "cds": [
+      "BCD 15640-1/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "September 2, 1946",
+   "details": "13:15-18:15",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Stephen H. Sholes & Walt Heebner",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Ken Carson",
+     "role": "guitar"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Pat Brady",
+     "role": "bass"
+    },
+    {
+     "name": "Edward Mitchell",
+     "role": "steel guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "018",
+     "masters": [
+      "D6-VB-2122"
+     ],
+     "title": "The Letter Marked Unclaimed",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vi 20-2086"
+     ],
+     "albums": [
+      "BFX 15252"
+     ],
+     "cds": [
+      "BCD 15640-1/18"
+     ]
+    },
+    {
+     "number": "019",
+     "masters": [
+      "D6-VB-2123"
+     ],
+     "title": "Baby Doll",
+     "writers": [
+      "Bob Newman"
+     ],
+     "singles": [
+      "Vi 20-2086"
+     ],
+     "albums": [
+      "BFX 15252"
+     ],
+     "cds": [
+      "BCD 15640-1/19"
+     ]
+    },
+    {
+     "number": "020",
+     "masters": [
+      "D6-VB-2124-1"
+     ],
+     "title": "A Penny For Your Thoughts",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    },
+    {
+     "number": "020A",
+     "masters": [
+      "D6-VB-2124-2"
+     ],
+     "title": "A Penny For Your Thoughts",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "Vi 20-1987"
+     ],
+     "albums": [
+      "BFX 15252"
+     ],
+     "cds": [
+      "BCD 15640-1/20"
+     ]
+    },
+    {
+     "number": "021",
+     "masters": [
+      "D6-VB-2125"
+     ],
+     "title": "Have I Told You Lately That I Love You",
+     "writers": [
+      "Scott Wiseman"
+     ],
+     "singles": [
+      "Vi 20-1987"
+     ],
+     "albums": [
+      "BFX 15252"
+     ],
+     "cds": [
+      "BCD 15640-1/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "January 5, 1947",
+   "details": "14:00-18:30",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Walt Heebner",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Ken Carson",
+     "role": "guitar"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle/leader/mandolin*"
+    },
+    {
+     "name": "Pat Brady",
+     "role": "bass"
+    },
+    {
+     "name": "Noel Boggs",
+     "role": "steel guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "022",
+     "masters": [
+      "D7-VB-414"
+     ],
+     "title": "Let's Pretend",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vi 20-4937"
+     ],
+     "albums": [
+      "BFX 15252"
+     ],
+     "cds": [
+      "BCD 15640-1/22"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The last two digits of the single number cannot be read in the images. 20-4937 is from Praguefrank’s list."
+      }
+     ]
+    },
+    {
+     "number": "023",
+     "masters": [
+      "D7-VB-415-1"
+     ],
+     "title": "Teardrops In My Heart",
+     "writers": [
+      "Vaughn Horton"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    },
+    {
+     "number": "024",
+     "masters": [
+      "D7-VB-450*"
+     ],
+     "title": "Cigareetes, Whusky And Wild Women",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "Vi 20-2199"
+     ],
+     "albums": [
+      "BFX 15252"
+     ],
+     "cds": [
+      "BCD 15640-1/23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "January 27, 1947",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Stephen H. Sholes & Walt Heebner",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Ken Carson",
+     "role": "guitar"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle/leader"
+    },
+    {
+     "name": "Pat Brady",
+     "role": "bass"
+    },
+    {
+     "name": "Noel Boggs",
+     "role": "steel guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "023A",
+     "masters": [
+      "D7-VB-415-2"
+     ],
+     "title": "Teardrops In My Heart",
+     "writers": [
+      "Vaughn Horton"
+     ],
+     "singles": [
+      "Vi 20-2276"
+     ],
+     "albums": [
+      "BFX 15252"
+     ],
+     "cds": [
+      "BCD 15640-1/24"
+     ]
+    },
+    {
+     "number": "025",
+     "masters": [
+      "D7-VB-435"
+     ],
+     "title": "My Best To You",
+     "writers": [
+      "Isham Jones",
+      "Gene Willadsen"
+     ],
+     "singles": [
+      "Vi 20-2199"
+     ],
+     "albums": [
+      "BFX 15252"
+     ],
+     "cds": [
+      "BCD 15640-1/25"
+     ]
+    },
+    {
+     "number": "026",
+     "masters": [
+      "D7-VB-436"
+     ],
+     "title": "Will There Be Sagebrush In Heaven",
+     "writers": [
+      "Pearl Walla"
+     ],
+     "singles": [
+      "Vi 20-2350"
+     ],
+     "albums": [
+      "BFX 15252"
+     ],
+     "cds": [
+      "BCD 15640-1/26"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The writer’s last name cannot be read for certain in the images. Pearl Walla is from the Discography of American Historical Recordings."
+      }
+     ]
+    },
+    {
+     "number": "027",
+     "masters": [
+      "D7-VB-437"
+     ],
+     "title": "You Don't Know What Lonesome Is",
+     "writers": [
+      "Foster Carling",
+      "Country Washburne"
+     ],
+     "singles": [
+      "Vi 20-2276"
+     ],
+     "albums": [
+      "BFX 15252"
+     ],
+     "cds": [
+      "BCD 15640-1/27"
+     ]
+    },
+    {
+     "number": "028",
+     "masters": [
+      "D7-VB-438-1"
+     ],
+     "title": "Red River Valley",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "June 20, 1947",
+   "details": "13:30-18:00",
+   "place": "RCA Victor Studio 1, New York City",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman",
+     "role": "guitar"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle/leader"
+    },
+    {
+     "name": "Pat Brady",
+     "role": "bass"
+    },
+    {
+     "name": "Vaughn Horton",
+     "role": "steel guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "029",
+     "masters": [
+      "D7-VB-990"
+     ],
+     "title": "You Never Miss The Water Till The Well Runs Dry",
+     "writers": [
+      "Arthur Kent",
+      "Paul Secon"
+     ],
+     "singles": [
+      "Vi 20-2350"
+     ],
+     "albums": [
+      "BFX 15252"
+     ],
+     "cds": [
+      "BCD 15640-2/1"
+     ]
+    },
+    {
+     "number": "030",
+     "masters": [
+      "D7-VB-991"
+     ],
+     "title": "Lead Me Gently Home Father",
+     "writers": [
+      "Will L. Thompson"
+     ],
+     "singles": [
+      "Vi 20-3194"
+     ],
+     "albums": [
+      "BFX 15252"
+     ],
+     "cds": [
+      "BCD 15640-2/2"
+     ]
+    },
+    {
+     "number": "031",
+     "masters": [
+      "D7-VB-992"
+     ],
+     "title": "Too High, Too Wide, Too Low",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "Vi 20-3193"
+     ],
+     "albums": [
+      "BFX 15252"
+     ],
+     "cds": [
+      "BCD 15640-2/3"
+     ]
+    },
+    {
+     "number": "032",
+     "masters": [
+      "D7-VB-993"
+     ],
+     "title": "Out In Pioneertown",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "Vi 20-2484"
+     ],
+     "albums": [
+      "BFX 15253"
+     ],
+     "cds": [
+      "BCD 15640-2/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "October 15, 1947",
+   "details": "09:15-13:15",
+   "place": "RCA Victor Studio A, Chicago, Illinois",
+   "producer": "Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle/leader"
+    },
+    {
+     "name": "Pat Brady",
+     "role": "bass"
+    },
+    {
+     "name": "Jesse J. Colvard",
+     "role": "steel guitar"
+    },
+    {
+     "name": "August Klein",
+     "role": "accordion"
+    },
+    {
+     "name": "Dave Bohme",
+     "role": "violin/leader"
+    },
+    {
+     "name": "Chuck Hurter",
+     "role": "violin"
+    },
+    {
+     "name": "Sol Turner",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "033",
+     "masters": [
+      "D7-VB-1700"
+     ],
+     "title": "A Hundred And Sixty Acres",
+     "writers": [
+      "David Kapp"
+     ],
+     "singles": [
+      "Vi 20-2569"
+     ],
+     "albums": [
+      "BFX 15253"
+     ],
+     "cds": [
+      "BCD 15640-2/5"
+     ]
+    },
+    {
+     "number": "034",
+     "masters": [
+      "D7-VB-1068"
+     ],
+     "title": "The Sea Walker",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "Vi 20-3195"
+     ],
+     "albums": [
+      "BFX 15253"
+     ],
+     "cds": [
+      "BCD 15640-2/6"
+     ]
+    },
+    {
+     "number": "035",
+     "masters": [
+      "D7-VB-1069"
+     ],
+     "title": "Read The Bible Every Day",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "Vi 20-3196"
+     ],
+     "albums": [
+      "BFX 15253"
+     ],
+     "cds": [
+      "BCD 15640-2/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "October 16, 1947",
+   "details": "09:00-13:30",
+   "place": "RCA Victor Studio A, Chicago, Illinois",
+   "producer": "Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle/leader"
+    },
+    {
+     "name": "Pat Brady",
+     "role": "bass"
+    },
+    {
+     "name": "Jesse J. Colvard",
+     "role": "steel guitar"
+    },
+    {
+     "name": "August Klein",
+     "role": "accordion"
+    },
+    {
+     "name": "Dave Bohme",
+     "role": "violin/leader"
+    },
+    {
+     "name": "Chuck Hurter",
+     "role": "violin"
+    },
+    {
+     "name": "George Kayser",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "036",
+     "masters": [
+      "D7-VB-1701"
+     ],
+     "title": "The Last Round-Up",
+     "writers": [
+      "Billy Hill"
+     ],
+     "singles": [
+      "Vi 20-2569"
+     ],
+     "albums": [
+      "BFX 15253"
+     ],
+     "cds": [
+      "BCD 15640-2/8"
+     ]
+    },
+    {
+     "number": "037",
+     "masters": [
+      "D7-VB-1074"
+     ],
+     "title": "Two Eyes, Two Lips But No Heart",
+     "writers": [
+      "Brad Browne",
+      "Doye O'Dell",
+      "Alex Sullivan"
+     ],
+     "albums": [
+      "CAL 587",
+      "BFX 15253"
+     ],
+     "cds": [
+      "BCD 15640-2/9"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The Camden number cannot be read for certain in the images. CAL 587 is the group’s LP Room Full Of Roses, which has this title in the Both Sides Now list. Praguefrank’s list has CAL 567."
+      }
+     ]
+    },
+    {
+     "number": "038",
+     "masters": [
+      "D7-VB-1075"
+     ],
+     "title": "Cowboy Country",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "Vi 20-2951"
+     ],
+     "albums": [
+      "BFX 15253"
+     ],
+     "cds": [
+      "BCD 15640-2/10"
+     ]
+    },
+    {
+     "number": "039",
+     "masters": [
+      "D7-VB-1076"
+     ],
+     "title": "The Bar-None Ranch (In The Sky)",
+     "writers": [
+      "Irving Melsher",
+      "Cy Coben"
+     ],
+     "singles": [
+      "Vi 21-0098"
+     ],
+     "albums": [
+      "BFX 15253"
+     ],
+     "cds": [
+      "BCD 15640-2/11"
+     ]
+    },
+    {
+     "number": "040",
+     "masters": [
+      "D7-VB-1077"
+     ],
+     "title": "Where Are You",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "Vi 21/48-0388"
+     ],
+     "albums": [
+      "BFX 15253"
+     ],
+     "cds": [
+      "BCD 15640-2/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "October 17, 1947",
+   "details": "09:00-13:00",
+   "place": "RCA Victor Studio A, Chicago, Illinois",
+   "producer": "Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle/leader"
+    },
+    {
+     "name": "Pat Brady",
+     "role": "bass"
+    },
+    {
+     "name": "Jesse J. Colvard",
+     "role": "steel guitar"
+    },
+    {
+     "name": "August Klein",
+     "role": "accordion"
+    },
+    {
+     "name": "Dave Bohme",
+     "role": "violin/leader"
+    },
+    {
+     "name": "Chuck Hurter",
+     "role": "violin"
+    },
+    {
+     "name": "George Kayser",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "041",
+     "masters": [
+      "D7-VB-1086"
+     ],
+     "title": "Calico Apron And A Gingham Gown",
+     "writers": [
+      "Andy Parker",
+      "Lee Everett"
+     ],
+     "singles": [
+      "Vi 20-2725"
+     ],
+     "albums": [
+      "BFX 15253"
+     ],
+     "cds": [
+      "BCD 15640-2/13"
+     ]
+    },
+    {
+     "number": "042",
+     "masters": [
+      "D7-VB-1087"
+     ],
+     "title": "Happy Birthday Polka",
+     "writers": [
+      "Dewey Bergman",
+      "Jack Segal"
+     ],
+     "singles": [
+      "Vi 20-2725"
+     ],
+     "albums": [
+      "BFX 15253"
+     ],
+     "cds": [
+      "BCD 15640-2/14"
+     ]
+    },
+    {
+     "number": "043",
+     "masters": [
+      "D7-VB-1088"
+     ],
+     "title": "Let Me Share Your Name",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vi 21-0171"
+     ],
+     "albums": [
+      "BFX 15253"
+     ],
+     "cds": [
+      "BCD 15640-2/15"
+     ]
+    },
+    {
+     "number": "044",
+     "masters": [
+      "D7-VB-1089-1"
+     ],
+     "title": "Wind",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vi unissued"
+     ],
+     "albums": [
+      "BFX 15253"
+     ],
+     "cds": [
+      "BCD 15640-2/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "November 10, 1947",
+   "details": "15:00-18:00",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Stephen H. Sholes & Walt Heebner",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle/leader"
+    },
+    {
+     "name": "Pat Brady",
+     "role": "bass"
+    },
+    {
+     "name": "Noel Boggs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Mort Herbert",
+     "role": "violin"
+    },
+    {
+     "name": "William 'Billy' Hill",
+     "role": "violin/leader"
+    },
+    {
+     "name": "Harry Sims (Simovitz)",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "045",
+     "masters": [
+      "D7-VB-1872"
+     ],
+     "title": "The Whiffenpoof Song",
+     "writers": [
+      "Meade Minnigerode",
+      "George S. Pomeroy",
+      "Tod B. Galloway"
+     ],
+     "singles": [
+      "Vi 21-0024"
+     ],
+     "albums": [
+      "BFX 15253"
+     ],
+     "cds": [
+      "BCD 15640-2/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "November 10, 1947",
+   "details": "19:20-22:05",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Stephen H. Sholes & Walt Heebner",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Ken Carson"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Pat Brady",
+     "role": "bass"
+    },
+    {
+     "name": "Ivan Ditmars",
+     "role": "novachord"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "046",
+     "masters": [
+      "D7-VB-1873"
+     ],
+     "title": "The Old Rugged Cross",
+     "writers": [
+      "Rev. George Bennard"
+     ],
+     "singles": [
+      "Vi 20-3196"
+     ],
+     "albums": [
+      "BFX 15253"
+     ],
+     "cds": [
+      "BCD 15640-2/18"
+     ]
+    },
+    {
+     "number": "047",
+     "masters": [
+      "D7-VB-1874"
+     ],
+     "title": "Power In The Blood",
+     "writers": [
+      "L.E. Jones"
+     ],
+     "singles": [
+      "Vi 20-3194"
+     ],
+     "albums": [
+      "BFX 15253"
+     ],
+     "cds": [
+      "BCD 15640-2/19"
+     ]
+    },
+    {
+     "number": "048",
+     "masters": [
+      "D7-VB-1875"
+     ],
+     "title": "The Touch Of God's Hand",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vi 20-3195"
+     ],
+     "albums": [
+      "BFX 15254"
+     ],
+     "cds": [
+      "BCD 15640-2/20"
+     ]
+    },
+    {
+     "number": "049",
+     "masters": [
+      "D7-VB-1876"
+     ],
+     "title": "Rounded Up In Glory",
+     "writers": [
+      "Oscar J. Fox"
+     ],
+     "singles": [
+      "Vi 20-3193"
+     ],
+     "albums": [
+      "BFX 15254"
+     ],
+     "cds": [
+      "BCD 15640-2/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "November 24, 1947",
+   "details": "19:00-23:00",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Walt Heebner",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Ken Carson"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Pat Brady",
+     "role": "bass"
+    },
+    {
+     "name": "Noel Boggs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Milton DeLugg",
+     "role": "accordion/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "050",
+     "masters": [
+      "D7-VB-2121"
+     ],
+     "title": "Santa Fe, New Mexico",
+     "writers": [
+      "Glenn Spencer"
+     ],
+     "singles": [
+      "Vi 21-0138"
+     ],
+     "albums": [
+      "BFX 15254"
+     ],
+     "cds": [
+      "BCD 15640-2/22"
+     ]
+    },
+    {
+     "number": "051",
+     "masters": [
+      "D7-VB-2122-1"
+     ],
+     "title": "The Missouri Is A Devil Of A Woman",
+     "writers": [
+      "John Benson Brooks",
+      "C.J. Norwood"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    },
+    {
+     "number": "052",
+     "masters": [
+      "D7-VB-2123-1"
+     ],
+     "title": "Down Where The Rio Flows",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15640-2/23"
+     ]
+    },
+    {
+     "number": "052A",
+     "masters": [
+      "D7-VB-2123-2"
+     ],
+     "title": "Down Where The Rio Flows",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "Vi 20-2951"
+     ],
+     "albums": [
+      "BFX 15254"
+     ],
+     "cds": [
+      "BCD 15640-2/24"
+     ]
+    },
+    {
+     "number": "053",
+     "masters": [
+      "D7-VB-2124"
+     ],
+     "title": "My Feet Takes Me Away",
+     "writers": [
+      "John Benson Brooks",
+      "S.K. Russell"
+     ],
+     "singles": [
+      "Vi 20-3082"
+     ],
+     "albums": [
+      "BFX 15254"
+     ],
+     "cds": [
+      "BCD 15640-2/25"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "November 25, 1947",
+   "details": "19:45-22:45",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Walt Heebner",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman",
+     "role": "guitar"
+    },
+    {
+     "name": "Ken Carson"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Pat Brady",
+     "role": "bass"
+    },
+    {
+     "name": "Noel Boggs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Milton DeLugg",
+     "role": "accordion/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "028A",
+     "masters": [
+      "D7-VB-438-2"
+     ],
+     "title": "Red River Valley",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vi 21-0138"
+     ],
+     "albums": [
+      "BFX 15254"
+     ],
+     "cds": [
+      "BCD 15640-2/26"
+     ]
+    },
+    {
+     "number": "054",
+     "masters": [
+      "D7-VB-2125"
+     ],
+     "title": "Serenade To A Coyote",
+     "writers": [
+      "Andy Parker"
+     ],
+     "singles": [
+      "Vi unissued"
+     ],
+     "albums": [
+      "BFX 15254"
+     ],
+     "cds": [
+      "BCD 15640-2/27"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "A third master of D7-VB-438 was made but was not processed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "December 22, 1947",
+   "details": "10:00-14:00",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Walt Heebner",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman",
+     "role": "guitar"
+    },
+    {
+     "name": "Ken Carson"
+    },
+    {
+     "name": "Tim Spencer"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Pat Brady",
+     "role": "bass"
+    },
+    {
+     "name": "Earl 'Joaquin' Murphey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Milton DeLugg",
+     "role": "accordion/leader"
+    },
+    {
+     "name": "Mark McIntyre",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "051A",
+     "masters": [
+      "D7-VB-2122-2"
+     ],
+     "title": "The Missouri Is A Devil Of A Woman",
+     "writers": [
+      "John Benson Brooks",
+      "C.J. Norwood"
+     ],
+     "singles": [
+      "Vi 20-3082"
+     ],
+     "albums": [
+      "BFX 15254"
+     ],
+     "cds": [
+      "BCD 15640-2/28"
+     ]
+    },
+    {
+     "number": "055",
+     "masters": [
+      "D7-VB-2729"
+     ],
+     "title": "No Rodeo Dough",
+     "writers": [
+      "John Jacob Loeb",
+      "Lewis Harris",
+      "Cy Coben"
+     ],
+     "singles": [
+      "Vi 20-3257"
+     ],
+     "albums": [
+      "BFX 15254"
+     ],
+     "cds": [
+      "BCD 15640-2/29"
+     ]
+    },
+    {
+     "number": "056",
+     "masters": [
+      "D7-VB-2730"
+     ],
+     "title": "Sentimental, Worried And Blue",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "Vi 20-3257"
+     ],
+     "albums": [
+      "BFX 15254"
+     ],
+     "cds": [
+      "BCD 15640-3/1"
+     ]
+    },
+    {
+     "number": "057",
+     "masters": [
+      "D7-VB-2731"
+     ],
+     "title": "Little Gray Home In The West",
+     "writers": [
+      "Herman Lohr",
+      "Wilmot D. Eardley"
+     ],
+     "singles": [
+      "Vi 21-0024"
+     ],
+     "albums": [
+      "BFX 15254"
+     ],
+     "cds": [
+      "BCD 15640-3/2"
+     ]
+    },
+    {
+     "number": "058",
+     "masters": [
+      "D7-VB-2732-1"
+     ],
+     "title": "I Still Do",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vi unissued"
+     ],
+     "albums": [
+      "BFX 15254"
+     ],
+     "cds": [
+      "BCD 15640-3/3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "April 28, 1949",
+   "details": "13:30-18:00",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Walt Heebner",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Ken Curtis"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Pat Brady",
+     "role": "bass"
+    },
+    {
+     "name": "Earl 'Joaquin' Murphey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Milton DeLugg",
+     "role": "accordion/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "059",
+     "masters": [
+      "D9-VB-0616"
+     ],
+     "title": "Riders In The Sky",
+     "writers": [
+      "Stan Jones"
+     ],
+     "singles": [
+      "Vi 21-0065"
+     ],
+     "albums": [
+      "BFX 15254"
+     ],
+     "cds": [
+      "BCD 15640-3/4"
+     ]
+    },
+    {
+     "number": "060",
+     "masters": [
+      "D9-VB-0617"
+     ],
+     "title": "Room Full Of Roses",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "Vi 21-0065"
+     ],
+     "albums": [
+      "BFX 15254"
+     ],
+     "cds": [
+      "BCD 15640-3/5"
+     ]
+    },
+    {
+     "number": "061",
+     "masters": [
+      "D9-VB-0618"
+     ],
+     "title": "No One Here But You",
+     "writers": [
+      "Stan Jones"
+     ],
+     "singles": [
+      "Vi unissued"
+     ],
+     "cds": [
+      "BCD 15640-3/6"
+     ]
+    },
+    {
+     "number": "062",
+     "masters": [
+      "D9-VB-0619"
+     ],
+     "title": "Lie Low Little Dogies (The Cowboy's Prayer)",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "Vi 21-0098"
+     ],
+     "albums": [
+      "BFX 15254"
+     ],
+     "cds": [
+      "BCD 15640-3/7"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Second masters of D9-VB-0617-0619 were made but not processed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "December 14, 1949",
+   "details": "09:30-12:30/13:45-16:45",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Walt Heebner",
+   "personnel": [
+    {
+     "name": "Bob Nolan"
+    },
+    {
+     "name": "Lloyd Perryman",
+     "role": "duet vocal*"
+    },
+    {
+     "name": "Ken Curtis"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher",
+     "role": "bass"
+    },
+    {
+     "name": "Dale Evans",
+     "role": "duet vocal*"
+    },
+    {
+     "name": "Jack W. Marshall",
+     "role": "guitar"
+    },
+    {
+     "name": "Earl 'Joaquin' Murphey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Fred Tavares",
+     "role": "steel guitar"
+    },
+    {
+     "name": "George Bamby",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "063",
+     "masters": [
+      "D9-VB-2606"
+     ],
+     "title": "Let's Go West Again",
+     "writers": [
+      "Irving Berlin"
+     ],
+     "singles": [
+      "Vi 21-0171"
+     ],
+     "albums": [
+      "BFX 15254"
+     ],
+     "cds": [
+      "BCD 15640-3/8"
+     ]
+    },
+    {
+     "number": "064",
+     "masters": [
+      "D9-VB-2607-1"
+     ],
+     "title": "Wind",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vi unissued"
+     ],
+     "albums": [
+      "BFX 15255"
+     ],
+     "cds": [
+      "BCD 15640-3/9"
+     ]
+    },
+    {
+     "number": "065",
+     "masters": [
+      "D9-VB-2608"
+     ],
+     "title": "Love At The County Fair*",
+     "writers": [
+      "Tim & Glenn Spencer"
+     ],
+     "singles": [
+      "Vi 21-0163"
+     ],
+     "albums": [
+      "BFX 15255"
+     ],
+     "cds": [
+      "BCD 15640-3/10"
+     ]
+    },
+    {
+     "number": "066",
+     "masters": [
+      "D9-VB-2609"
+     ],
+     "title": "Wedding Dolls (From Your Wedding Cake)",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "Vi 21-0163"
+     ],
+     "albums": [
+      "BFX 15255"
+     ],
+     "cds": [
+      "BCD 15640-3/11"
+     ]
+    },
+    {
+     "number": "067",
+     "masters": [
+      "D9-VB-2610-1"
+     ],
+     "title": "Outlaws",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vi unissued"
+     ],
+     "albums": [
+      "BFX 15255"
+     ],
+     "cds": [
+      "BCD 15640-3/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "February 4, 1950",
+   "details": "09:00-12:00 & 12:30-15:30",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Ken Curtis"
+    },
+    {
+     "name": "Tommy Doss"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher",
+     "role": "bass"
+    },
+    {
+     "name": "James O. 'Jimmy' Wyble",
+     "role": "guitar"
+    },
+    {
+     "name": "Noel Boggs",
+     "role": "steel guitar/leader"
+    },
+    {
+     "name": "Korla Pandit",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "068",
+     "masters": [
+      "E0-VB-3536"
+     ],
+     "title": "Roses",
+     "writers": [
+      "Tim & Glenn Spencer"
+     ],
+     "singles": [
+      "Vi 21-0306"
+     ],
+     "albums": [
+      "BFX 15255"
+     ],
+     "cds": [
+      "BCD 15640-3/13"
+     ]
+    },
+    {
+     "number": "069",
+     "masters": [
+      "E0-VB-3537"
+     ],
+     "title": "The Eagle's Heart",
+     "writers": [
+      "Cindy Walker"
+     ],
+     "singles": [
+      "Vi 21-0306"
+     ],
+     "albums": [
+      "BFX 15255"
+     ],
+     "cds": [
+      "BCD 15640-3/14"
+     ]
+    },
+    {
+     "number": "070",
+     "masters": [
+      "E0-VB-3538"
+     ],
+     "title": "Land Beyond The Sun",
+     "writers": [
+      "Cal DeVoll"
+     ],
+     "singles": [
+      "Vi 20-4571"
+     ],
+     "albums": [
+      "BFX 15255"
+     ],
+     "cds": [
+      "BCD 15640-3/15"
+     ]
+    },
+    {
+     "number": "071",
+     "masters": [
+      "E0-VB-3539"
+     ],
+     "title": "I Told Them All About You",
+     "writers": [
+      "Cliff Friend"
+     ],
+     "singles": [
+      "Vi 20-4459"
+     ],
+     "albums": [
+      "BFX 15255"
+     ],
+     "cds": [
+      "BCD 15640-3/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "March 10, 1950",
+   "details": "09:00-12:00",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Walt Heebner",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Ken Curtis"
+    },
+    {
+     "name": "Tommy Doss"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher",
+     "role": "bass"
+    },
+    {
+     "name": "James O. 'Jimmy' Wyble",
+     "role": "guitar"
+    },
+    {
+     "name": "Noel Boggs",
+     "role": "steel guitar/leader"
+    },
+    {
+     "name": "Korla Pandit",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "072",
+     "masters": [
+      "E0-VB-3573"
+     ],
+     "title": "Wagons West",
+     "writers": [
+      "Stan Jones"
+     ],
+     "singles": [
+      "Vi 21-0315"
+     ],
+     "albums": [
+      "BFX 15255"
+     ],
+     "cds": [
+      "BCD 15640-3/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "March 13, 1950",
+   "details": "11:00-14:00",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Walt Heebner",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Ken Curtis"
+    },
+    {
+     "name": "Tommy Doss"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher",
+     "role": "bass"
+    },
+    {
+     "name": "James O. 'Jimmy' Wyble",
+     "role": "guitar"
+    },
+    {
+     "name": "Noel Boggs",
+     "role": "steel guitar/leader"
+    },
+    {
+     "name": "Korla Pandit",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "073",
+     "masters": [
+      "E0-VB-3574"
+     ],
+     "title": "Rollin' Dust",
+     "writers": [
+      "Stan Jones"
+     ],
+     "singles": [
+      "Vi 21-0315"
+     ],
+     "albums": [
+      "BFX 15255"
+     ],
+     "cds": [
+      "BCD 15640-3/18"
+     ]
+    },
+    {
+     "number": "074",
+     "masters": [
+      "E0-VB-3575"
+     ],
+     "title": "Song Of The Wagon Master",
+     "writers": [
+      "Stan Jones"
+     ],
+     "singles": [
+      "Vi 21-0345"
+     ],
+     "albums": [
+      "BFX 15255"
+     ],
+     "cds": [
+      "BCD 15640-3/19"
+     ]
+    },
+    {
+     "number": "075",
+     "masters": [
+      "E0-VB-3576"
+     ],
+     "title": "Chuckawalla Swing",
+     "writers": [
+      "Stan Jones"
+     ],
+     "singles": [
+      "Vi 21-0345"
+     ],
+     "albums": [
+      "BFX 15255"
+     ],
+     "cds": [
+      "BCD 15640-3/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "July 17, 1950",
+   "details": "21:30-00:30",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Ken Curtis"
+    },
+    {
+     "name": "Tommy Doss"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "076",
+     "masters": [
+      "E0-VB-3712"
+     ],
+     "title": "Old Man Atom",
+     "writers": [
+      "Irving Bibo",
+      "Vern Partlow"
+     ],
+     "singles": [
+      "Vi 21-0368"
+     ],
+     "albums": [
+      "BFX 15255"
+     ],
+     "cds": [
+      "BCD 15640-3/21"
+     ]
+    },
+    {
+     "number": "077",
+     "masters": [
+      "E0-VB-3713"
+     ],
+     "title": "What This Country Needs",
+     "writers": [
+      "Tim Spencer",
+      "Red Rowe"
+     ],
+     "singles": [
+      "Vi 21-0368"
+     ],
+     "albums": [
+      "BFX 15255"
+     ],
+     "cds": [
+      "BCD 15640-3/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "October 16, 1950",
+   "details": "18:00-21:30",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Ken Curtis"
+    },
+    {
+     "name": "Tommy Doss"
+    },
+    {
+     "name": "Karl Farr"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher"
+    },
+    {
+     "name": "Larry Russell",
+     "role": "conductor"
+    },
+    {
+     "name": "Allan Reuss",
+     "role": "guitar"
+    },
+    {
+     "name": "Don Whitaker",
+     "role": "bass"
+    },
+    {
+     "name": "Ray T. Hagan",
+     "role": "drums"
+    },
+    {
+     "name": "Charles LaVere",
+     "role": "piano"
+    },
+    {
+     "name": "Marshall Sosson",
+     "role": "violin"
+    },
+    {
+     "name": "Sam Freed",
+     "role": "violin"
+    },
+    {
+     "name": "Al Lustgarten",
+     "role": "violin"
+    },
+    {
+     "name": "Alex Murray",
+     "role": "violin"
+    },
+    {
+     "name": "Koby Sirinsky",
+     "role": "violin"
+    },
+    {
+     "name": "Gerald Vinci",
+     "role": "violin"
+    },
+    {
+     "name": "Al Harshman",
+     "role": "viola"
+    },
+    {
+     "name": "Dave H. Sterkin",
+     "role": "viola"
+    },
+    {
+     "name": "Armand Kaproff",
+     "role": "viola"
+    },
+    {
+     "name": "Ed Lustgarten",
+     "role": "cello"
+    },
+    {
+     "name": "Heinie J. Beau",
+     "role": "saxophone"
+    },
+    {
+     "name": "Maurie L. Bercov",
+     "role": "saxophone"
+    },
+    {
+     "name": "Larry F. Binyon",
+     "role": "saxophone"
+    },
+    {
+     "name": "Fred Fallensby",
+     "role": "saxophone"
+    },
+    {
+     "name": "Jack H. Mayhew",
+     "role": "saxophone"
+    },
+    {
+     "name": "C.W. Coolidge",
+     "role": "trombone"
+    },
+    {
+     "name": "Eddie K. Kusby",
+     "role": "trombone"
+    },
+    {
+     "name": "R. Lou McGarity",
+     "role": "trombone"
+    },
+    {
+     "name": "Charles E. Griffard",
+     "role": "trumpet"
+    },
+    {
+     "name": "L. 'Red' Nichols",
+     "role": "trumpet"
+    },
+    {
+     "name": "R. 'Zeke' Zarchy",
+     "role": "trumpet"
+    },
+    {
+     "name": "R. 'Bub' Hamlin, A. Bill Lee, W. Lee, Dorothy McCarthy, Thurl Ravenscroft, Max Smith, Norma Zimmer",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "078",
+     "masters": [
+      "E0-VB-5012-1"
+     ],
+     "title": "Baby, I Ain't Gonna Cry No More",
+     "writers": [
+      "Tim Spencer",
+      "Glenn Spencer"
+     ],
+     "singles": [
+      "Vi unissued"
+     ],
+     "albums": [
+      "BFX 15255"
+     ],
+     "cds": [
+      "BCD 15640-3/23"
+     ]
+    },
+    {
+     "number": "079",
+     "masters": [
+      "E0-VB-5013"
+     ],
+     "title": "Little White Cross",
+     "writers": [
+      "Tim Spencer",
+      "Glenn Spencer",
+      "Ivan Ditmars"
+     ],
+     "singles": [
+      "Vi 20-3983"
+     ],
+     "albums": [
+      "BFX 15255"
+     ],
+     "cds": [
+      "BCD 15640-3/24"
+     ]
+    },
+    {
+     "number": "080",
+     "masters": [
+      "E0-VB-5014"
+     ],
+     "title": "America Forever",
+     "writers": [
+      "Tim Spencer",
+      "Glenn Spencer"
+     ],
+     "singles": [
+      "Vi 20-3983"
+     ],
+     "albums": [
+      "BFX 15282"
+     ],
+     "cds": [
+      "BCD 15640-3/25"
+     ]
+    },
+    {
+     "number": "081",
+     "masters": [
+      "E0-VB-5015"
+     ],
+     "title": "Daddy's Little Cowboy",
+     "writers": [
+      "Tim Spencer",
+      "Glenn Spencer",
+      "Red Rowe"
+     ],
+     "singles": [
+      "Vi 20-4131"
+     ],
+     "albums": [
+      "BFX 15282"
+     ],
+     "cds": [
+      "BCD 15640-3/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "December 1, 1950",
+   "details": "10:00-15:00",
+   "place": "RCA Victor Studio 1, New York City",
+   "producer": "Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Ken Curtis"
+    },
+    {
+     "name": "Tommy Doss"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher"
+    },
+    {
+     "name": "Dewey Bergman",
+     "role": "leader"
+    },
+    {
+     "name": "Danny Perri",
+     "role": "guitar"
+    },
+    {
+     "name": "Robert 'Bob' Haggart",
+     "role": "bass"
+    },
+    {
+     "name": "'Marty' Gold",
+     "role": "piano"
+    },
+    {
+     "name": "Milton DeLugg",
+     "role": "accordion"
+    },
+    {
+     "name": "Mac Ceppos",
+     "role": "violin"
+    },
+    {
+     "name": "R. Lambert",
+     "role": "violin/contractor"
+    },
+    {
+     "name": "H. Melnikoff",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "078A",
+     "masters": [
+      "E0-VB-5012-2"
+     ],
+     "title": "Baby, I Ain't Gonna Cry No More",
+     "writers": [
+      "Tim Spencer",
+      "Glenn Spencer"
+     ],
+     "singles": [
+      "Vi 20-4131"
+     ],
+     "albums": [
+      "BFX 15282"
+     ],
+     "cds": [
+      "BCD 15640-3/27"
+     ]
+    },
+    {
+     "number": "082",
+     "masters": [
+      "E0-VB-6226"
+     ],
+     "title": "Moonlight And Roses (Bring Mem'ries Of You)",
+     "writers": [
+      "Ben Black",
+      "Neil Moret",
+      "Edwin H. Lemare"
+     ],
+     "singles": [
+      "Vi 20-4072"
+     ],
+     "albums": [
+      "BFX 15282"
+     ],
+     "cds": [
+      "BCD 15640-3/28"
+     ]
+    },
+    {
+     "number": "083",
+     "masters": [
+      "E0-VB-6227"
+     ],
+     "title": "San Antonio Rose",
+     "writers": [
+      "Bob Wills"
+     ],
+     "singles": [
+      "Vi 20-4073"
+     ],
+     "albums": [
+      "BFX 15282"
+     ],
+     "cds": [
+      "BCD 15640-4/1"
+     ]
+    },
+    {
+     "number": "084",
+     "masters": [
+      "E0-VB-6236"
+     ],
+     "title": "Bring Your Roses To Her Now",
+     "writers": [
+      "John Ennis",
+      "Lem Giles",
+      "Freddie Large"
+     ],
+     "singles": [
+      "Vi 20-4072"
+     ],
+     "albums": [
+      "BFX 15282"
+     ],
+     "cds": [
+      "BCD 15640-4/2"
+     ]
+    },
+    {
+     "number": "085",
+     "masters": [
+      "E0-VB-6237"
+     ],
+     "title": "Mexicali Rose",
+     "writers": [
+      "Helen Stone",
+      "Jack B. Tenney"
+     ],
+     "singles": [
+      "Vi 20-4071"
+     ],
+     "albums": [
+      "BFX 15282"
+     ],
+     "cds": [
+      "BCD 15640-4/3"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "A third master of E0-VB-5012 was made but was not processed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "June 11, 1951",
+   "details": "13:00-17:30 & 17:30-19:30",
+   "place": "RCA Victor Studio 1, New York City",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman",
+     "role": "guitar (17:30-19:30)"
+    },
+    {
+     "name": "Ken Curtis"
+    },
+    {
+     "name": "Tommy Doss"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar (13:00-17:30)"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher"
+    },
+    {
+     "name": "Billy Mure",
+     "role": "guitar (13:00-17:30)"
+    },
+    {
+     "name": "Frank Carroll",
+     "role": "bass"
+    },
+    {
+     "name": "Phil Kraus",
+     "role": "drums"
+    },
+    {
+     "name": "'Marty' Gold",
+     "role": "organ/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "086",
+     "masters": [
+      "E1-VB-2504"
+     ],
+     "title": "Lonesome",
+     "writers": [
+      "Verne Fiedler"
+     ],
+     "singles": [
+      "Vi 21-0486"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/4"
+     ]
+    },
+    {
+     "number": "087",
+     "masters": [
+      "E1-VB-2505"
+     ],
+     "title": "The Wondrous Word",
+     "writers": [
+      "Ken Carson"
+     ],
+     "singles": [
+      "Vi 21-0486"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/5"
+     ]
+    },
+    {
+     "number": "088",
+     "masters": [
+      "E1-VB-2514"
+     ],
+     "title": "Resurrectus",
+     "writers": [
+      "Stan Jones"
+     ],
+     "singles": [
+      "Vi 20-4347"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/6"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank’s list has the master numbers the other way round: E1-VB-2514 for The Lord’s Prayer and E1-VB-2515 for Resurrectus."
+      }
+     ]
+    },
+    {
+     "number": "089",
+     "masters": [
+      "E1-VB-2515-1"
+     ],
+     "title": "The Lord's Prayer",
+     "writers": [
+      "Albert Hay Malotte"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "June 20, 1951",
+   "details": "10:30-14:15",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Henry Rene",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Ken Curtis"
+    },
+    {
+     "name": "Tommy Doss"
+    },
+    {
+     "name": "Karl Farr"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher"
+    },
+    {
+     "name": "Rex Koury",
+     "role": "organ"
+    },
+    {
+     "name": "R. Ellenborn",
+     "role": "sound"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "064A",
+     "masters": [
+      "D9-VB-2607-2"
+     ],
+     "title": "Wind",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vi 20-4264"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/7"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank’s list has 47-4263. The other side, Heart Break Hill, is 20-4264 here and 47-4264 there."
+      }
+     ]
+    },
+    {
+     "number": "090",
+     "masters": [
+      "E1-VB-657-1"
+     ],
+     "title": "Waltz Of The Roses",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15640-4/8"
+     ]
+    },
+    {
+     "number": "089A",
+     "masters": [
+      "E1-VB-2515-2"
+     ],
+     "title": "The Lord's Prayer",
+     "writers": [
+      "Albert Hay Malotte"
+     ],
+     "singles": [
+      "Vi 20-4347"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "July 16, 1951",
+   "details": "09:10-13:00",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman",
+     "role": "guitar"
+    },
+    {
+     "name": "Ken Curtis"
+    },
+    {
+     "name": "Tommy Doss"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher",
+     "role": "bass"
+    },
+    {
+     "name": "'Buddy' Cole",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "091",
+     "masters": [
+      "E1-VB-703"
+     ],
+     "title": "Heart Break Hill",
+     "writers": [
+      "Kay Twomey",
+      "Fred Wise",
+      "Ben Weisman"
+     ],
+     "singles": [
+      "Vi 20-4264"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/10"
+     ]
+    },
+    {
+     "number": "092",
+     "masters": [
+      "E1-VB-704"
+     ],
+     "title": "Ho Le O",
+     "writers": [
+      "Benny deWeille",
+      "Jack Rollins"
+     ],
+     "singles": [
+      "Vi 20-4459"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/11"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The first writer’s last name cannot be read for certain in the images."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "November 9, 1951",
+   "details": "18:00-22:00",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Ken Curtis"
+    },
+    {
+     "name": "Tommy Doss"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher",
+     "role": "bass"
+    },
+    {
+     "name": "W. Wardle",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "058A",
+     "masters": [
+      "D7-VB-2732-3"
+     ],
+     "title": "I Still Do",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vi unissued"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/12"
+     ]
+    },
+    {
+     "number": "067A",
+     "masters": [
+      "D9-VB-2610-2"
+     ],
+     "title": "Outlaws",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    },
+    {
+     "number": "090A",
+     "masters": [
+      "E1-VB-657-2"
+     ],
+     "title": "Waltz Of The Roses",
+     "writers": [
+      "Tim Spencer",
+      "Glenn Spencer"
+     ],
+     "singles": [
+      "Vi 20-4571"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/13"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "D7-VB-2732-2 was never recorded."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "February 8, 1952",
+   "details": "20:00-23:00",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Dave Kapp",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Ken Curtis"
+    },
+    {
+     "name": "Tommy Doss"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher"
+    },
+    {
+     "name": "Jack Marshall",
+     "role": "guitar"
+    },
+    {
+     "name": "Irving Edelman",
+     "role": "bass"
+    },
+    {
+     "name": "W. Wardle",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "058B",
+     "masters": [
+      "D7-VB-2732-4"
+     ],
+     "title": "I Still Do",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vi 20-4431"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/14"
+     ]
+    },
+    {
+     "number": "067B",
+     "masters": [
+      "D9-VB-2610-3"
+     ],
+     "title": "Outlaws",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vi 20-4431"
+     ],
+     "cds": [
+      "BCD 15640-4/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "March 14, 1952",
+   "details": "19:00-22:30",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Henry Rene",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman",
+     "role": "leader"
+    },
+    {
+     "name": "Ken Curtis",
+     "role": "guitar"
+    },
+    {
+     "name": "Tommy Doss",
+     "role": "guitar"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher"
+    },
+    {
+     "name": "Frank Messina",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "093",
+     "masters": [
+      "E2-VB-5288-1"
+     ],
+     "title": "Diesel Smoke",
+     "writers": [
+      "Cal Martin"
+     ],
+     "singles": [
+      "Vi unissued"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/16"
+     ]
+    },
+    {
+     "number": "094",
+     "masters": [
+      "E2-VB-5289"
+     ],
+     "title": "Almost",
+     "writers": [
+      "Vic McAlpin",
+      "Jack Toombs"
+     ],
+     "singles": [
+      "Vi 20-4639"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "March 17, 1952",
+   "details": "19:00-20:30",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Henry Rene",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman",
+     "role": "leader"
+    },
+    {
+     "name": "Ken Curtis",
+     "role": "guitar"
+    },
+    {
+     "name": "Tommy Doss",
+     "role": "guitar"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher"
+    },
+    {
+     "name": "Frank Messina",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "093A",
+     "masters": [
+      "E2-VB-5288-2"
+     ],
+     "title": "Diesel Smoke",
+     "writers": [
+      "Cal Martin"
+     ],
+     "singles": [
+      "Vi 20-4639"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "November 19, 1952",
+   "details": "18:00-21:00",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman",
+     "role": "leader"
+    },
+    {
+     "name": "Ken Curtis"
+    },
+    {
+     "name": "Tommy Doss"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher"
+    },
+    {
+     "name": "Frank Messina",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "095",
+     "masters": [
+      "E2-VB-7030"
+     ],
+     "title": "Empty Saddles",
+     "writers": [
+      "Billy Hill"
+     ],
+     "singles": [
+      "EPA 422"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/19"
+     ]
+    },
+    {
+     "number": "096",
+     "masters": [
+      "E2-VB-7031"
+     ],
+     "title": "There's A Goldmine In The Sky",
+     "writers": [
+      "Charles & Nick Kenny"
+     ],
+     "singles": [
+      "EPA 422"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/20"
+     ]
+    },
+    {
+     "number": "097",
+     "masters": [
+      "E2-VB-7032"
+     ],
+     "title": "Old Pioneer",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "EPA 422"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "November 20, 1952",
+   "details": "10:30-12:00",
+   "place": "RCA Victor Studio, Hollywood, California",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman",
+     "role": "leader"
+    },
+    {
+     "name": "Ken Curtis",
+     "role": "guitar"
+    },
+    {
+     "name": "Tommy Doss",
+     "role": "guitar"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George 'Shug' Fisher"
+    },
+    {
+     "name": "Frank Messina",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "098",
+     "masters": [
+      "E2-VB-6999"
+     ],
+     "title": "Home On The Range",
+     "writers": [
+      "Dan Kelley",
+      "Dr. Brewster Highley"
+     ],
+     "singles": [
+      "EPA 422"
+     ],
+     "albums": [
+      "BFX 15283"
+     ],
+     "cds": [
+      "BCD 15640-4/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "January 4, 1954",
+   "details": "19:00-22:00",
+   "place": "Decca Studio, Los Angeles, California",
+   "producer": "George Cates",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Tommy Doss"
+    },
+    {
+     "name": "Dale Warren"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George R. 'Deuce Spriggens' Braunsdorf",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "099",
+     "masters": [
+      "L 7521"
+     ],
+     "title": "If You Would Only Be Mine",
+     "writers": [
+      "Jack Rivers"
+     ],
+     "singles": [
+      "Cor 9-64172"
+     ],
+     "cds": [
+      "BCD 15640-4/23"
+     ]
+    },
+    {
+     "number": "100",
+     "masters": [
+      "L 7522"
+     ],
+     "title": "Sierra Nevada",
+     "writers": [
+      "Joel Herron"
+     ],
+     "singles": [
+      "Cor 9-64172"
+     ],
+     "cds": [
+      "BCD 15640-4/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "April 19, 1954",
+   "details": "10:30-13:30",
+   "place": "Decca Studio, Los Angeles, California",
+   "producer": "George Cates",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Tommy Doss"
+    },
+    {
+     "name": "Dale Warren"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George R. 'Deuce Spriggens' Braunsdorf",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "101",
+     "masters": [
+      "L 7627"
+     ],
+     "title": "The River Of No Return",
+     "writers": [
+      "Ken Darby",
+      "Lionel Newman"
+     ],
+     "singles": [
+      "Cor 9-61186"
+     ],
+     "cds": [
+      "BCD 15640-4/25"
+     ]
+    },
+    {
+     "number": "102",
+     "masters": [
+      "L 7628"
+     ],
+     "title": "The Lilies Grow High",
+     "writers": [
+      "Stan Jones"
+     ],
+     "singles": [
+      "Cor 9-61186"
+     ],
+     "cds": [
+      "BCD 15640-4/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "November 22, 1954",
+   "details": "10:00-13:00",
+   "place": "Decca Studio, Los Angeles, California",
+   "producer": "George Cates",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Tommy Doss"
+    },
+    {
+     "name": "Dale Warren"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George R. 'Deuce Spriggens' Braunsdorf",
+     "role": "bass"
+    },
+    {
+     "name": "'Buddy' Cole",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "103",
+     "masters": [
+      "L 7995"
+     ],
+     "title": "Lonely Little Room",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Cor 9-61316"
+     ],
+     "cds": [
+      "BCD 15640-4/27"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "L 7996"
+     ],
+     "title": "Montana",
+     "writers": [
+      "Bob Nolan",
+      "Lou Forbes"
+     ],
+     "singles": [
+      "Cor 9-61316"
+     ],
+     "cds": [
+      "BCD 15640-4/28"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and Coral recordings, 1945–1954",
+   "date": "December 7, 1954",
+   "details": "13:00-16:00",
+   "place": "Decca Studio, Los Angeles, California",
+   "producer": "George Cates",
+   "personnel": [
+    {
+     "name": "Lloyd Perryman"
+    },
+    {
+     "name": "Tommy Doss"
+    },
+    {
+     "name": "Dale Warren"
+    },
+    {
+     "name": "Karl Farr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hugh Farr",
+     "role": "fiddle"
+    },
+    {
+     "name": "George R. 'Deuce Spriggens' Braunsdorf",
+     "role": "bass"
+    },
+    {
+     "name": "'Buddy' Cole",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "105",
+     "masters": [
+      "L 8044"
+     ],
+     "title": "Somebody Bigger Than You And I",
+     "writers": [
+      "Johnny Lange",
+      "Hy Heath",
+      "Sonny Burke"
+     ],
+     "singles": [
+      "Cor unissued"
+     ],
+     "cds": [
+      "BCD 15640-4/29"
+     ]
+    },
+    {
+     "number": "106",
+     "masters": [
+      "L 8045"
+     ],
+     "title": "The Mystery Of His Way",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Cor unissued"
+     ],
+     "cds": [
+      "BCD 15640-4/30"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "BCD 15710": "Songs Of The Prairie",
+  "BCD 16104": "Memories Of The Range",
+  "BCD 15640": "Wagons West",
+  "CAL 587": "Room Full Of Roses",
+  "BFX 15202": "Cool Water, Edition 1",
+  "BFX 15252": "Teardrops In My Heart, Edition 2",
+  "BFX 15253": "A Hundred And Sixty Acres, 1947, Edition 3",
+  "BFX 15254": "Riders In The Sky, Edition 4, 1947–49",
+  "BFX 15255": "Land Beyond The Sun, Edition 5, 1949–1950",
+  "BFX 15282": "Sons Of The Pioneers And Friends, Edition 6, 1950–51",
+  "BFX 15283": "There’s A Goldmine In The Sky, Edition 7, 1951–52"
+ },
+ "parts": [
+  {
+   "heading": "Standard Radio transcriptions, 1934–1936",
+   "short": "Standard Radio"
+  },
+  {
+   "heading": "RCA Victor and Coral recordings, 1945–1954",
+   "short": "RCA Victor and Coral"
+  }
+ ]
+}

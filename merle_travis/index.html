@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Merle Travis</h1>
 <p>Discography, 1943–1955: King, Capitol and small labels. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters.</p>
+<p><a href="merle_travis.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -94,6 +95,7 @@ T|number|masters (;)|title|writers|singles (;)|LPs (;)|CDs (;)
 N|note printed in the book
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 S|September 1943||Dayton, Ohio|Sydney Nathan
@@ -399,6 +401,14 @@ A|AL 1546|Swing Billies: Western Swing For Dancers Only (various artists)
 A|G 11|Capitol Transcription G 11
 A|G 82|Capitol Transcription G 82
 A|BCD 15637|Guitar Rags And A Too Fast Past
+L|Ca|Capitol
+L|EAP, ADF, EDF, EBF, AD, AC, CC|Capitol EP or album set
+L|T|Capitol LP
+L|G|Capitol Transcription disc
+L|KLP|King LP
+L|AL|Audio Lab LP
+L|JM|Hilltop LP
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -443,6 +453,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

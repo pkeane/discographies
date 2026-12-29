@@ -1,0 +1,4309 @@
+{
+ "title": "Carl Smith",
+ "page": "https://pkeane.github.io/discographies/carl_smith/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Satisfaction Guaranteed",
+   "number": "BCD 15849",
+   "period": "1950–1959",
+   "compilers": [
+    "Otto Kitsinger",
+    "Richard Weize"
+   ]
+  }
+ ],
+ "labels": {
+  "Columbia EP": "Columbia EP",
+  "CL": "Columbia LP",
+  "CS": "Columbia LP",
+  "FC": "Columbia LP",
+  "HL": "Harmony LP",
+  "HS": "Harmony LP",
+  "KH": "Harmony LP",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "date": "May 11, 1950",
+   "details": "14:00-16:30",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Jabbo Arrington",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Billy Robinson",
+     "role": "steel guitar"
+    },
+    {
+     "name": "poss. Ernest 'Ernie' Newton",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "NASH 902",
+      "CO 43282"
+     ],
+     "title": "Guilty Conscience",
+     "writers": [
+      "Carl Butler"
+     ],
+     "singles": [
+      "Columbia 20712-4"
+     ],
+     "albums": [
+      "HL 7310"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "2",
+     "masters": [
+      "NASH 903",
+      "CO 43283"
+     ],
+     "title": "I Just Dropped In To Say Goodbye",
+     "writers": [
+      "Jimmie Davis"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "3",
+     "masters": [
+      "NASH 904",
+      "CO 43284"
+     ],
+     "title": "My Lonely Heart's Runnin' Wild",
+     "writers": [
+      "E.C. 'Mac' Carty"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "4",
+     "masters": [
+      "NASH 905",
+      "CO 43285"
+     ],
+     "title": "Washing My Dreams In Tears",
+     "writers": [
+      "Speedy Krise"
+     ],
+     "singles": [
+      "Columbia 20712-4"
+     ],
+     "albums": [
+      "HL 7310"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 18, 1950",
+   "details": "17:00-20:00; Job #H 4067",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Jabbo Arrington",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Billy Robinson",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "5",
+     "masters": [
+      "NASH 915",
+      "RHCO 4168"
+     ],
+     "title": "I Betcha My Heart I Love You",
+     "writers": [
+      "Esther Van Sciver",
+      "Bob Miller"
+     ],
+     "singles": [
+      "Columbia 20741-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "6",
+     "masters": [
+      "NASH 916",
+      "RHCO 4169"
+     ],
+     "title": "I Overlooked An Orchid (While Searching For A Rose)",
+     "writers": [
+      "Carl Story",
+      "Carl Smith",
+      "Shirly Lyn"
+     ],
+     "singles": [
+      "Columbia 20741-4",
+      "Columbia EP B 2801"
+     ],
+     "albums": [
+      "HL 9023",
+      "FC 38906"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "7",
+     "masters": [
+      "NASH 917",
+      "RHCO 4170"
+     ],
+     "title": "This Side Of Heaven",
+     "writers": [
+      "Autry Inman",
+      "Carl Smith",
+      "Shirly Lyn"
+     ],
+     "singles": [
+      "Columbia 20765-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "8",
+     "masters": [
+      "NASH 918",
+      "RHCO 4171"
+     ],
+     "title": "I Won't Be At Home",
+     "writers": [
+      "Autry Inman",
+      "Carl Smith",
+      "Shirly Lyn"
+     ],
+     "singles": [
+      "Columbia 20765-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 30, 1951",
+   "details": "14:00-17:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Bob Foster",
+     "role": "steel guitar"
+    },
+    {
+     "name": "poss. Harold 'Hal' Smith",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "9",
+     "masters": [
+      "NASH 998",
+      "CO 45224"
+     ],
+     "title": "Mr. Moon",
+     "writers": [
+      "Autry Inman",
+      "Carl Smith",
+      "Shirly Lyn"
+     ],
+     "singles": [
+      "Columbia 20825-4"
+     ],
+     "albums": [
+      "HL 9023"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "9A",
+     "masters": [
+      "NASH 998-alt",
+      "CO 45224"
+     ],
+     "title": "Mr. Moon",
+     "writers": [
+      "Autry Inman",
+      "Carl Smith",
+      "Shirly Lyn"
+     ],
+     "albums": [
+      "FC 38906"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book lists only FC 38906 for this alternate. Bear Family's track list for BCD 15849 also has \"Mr. Moon (alt)\", after Before I Met You (no. 89)."
+      }
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "NASH 999",
+      "CO 45225"
+     ],
+     "title": "If Teardrops Were Pennies",
+     "writers": [
+      "Carl Butler"
+     ],
+     "singles": [
+      "Columbia 20825-4",
+      "Columbia EP B 2801"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "11",
+     "masters": [
+      "NASH 1000",
+      "CO 45226"
+     ],
+     "title": "There's Nothing As Sweet As My Baby",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Columbia 20796-4"
+     ],
+     "albums": [
+      "HL 7310"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "12",
+     "masters": [
+      "NASH 1001",
+      "CO 45227"
+     ],
+     "title": "Let's Live A Little",
+     "writers": [
+      "Ruth E. Coletharp"
+     ],
+     "singles": [
+      "Columbia 20796-4"
+     ],
+     "albums": [
+      "HL 9023",
+      "FC 38906"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 8, 1951",
+   "details": "13:00-16:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Bob Foster",
+     "role": "steel guitar"
+    },
+    {
+     "name": "poss. Harold 'Hal' Smith",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "13",
+     "masters": [
+      "NASH 1256",
+      "CO 46367"
+     ],
+     "title": "Me And My Broken Heart",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Columbia 20862-4",
+      "Columbia EP B 2801"
+     ],
+     "albums": [
+      "HL 7310"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "14",
+     "masters": [
+      "NASH 1257",
+      "CO 46368"
+     ],
+     "title": "(When You Feel Like You're In Love) Don't Just Stand There",
+     "writers": [
+      "Ernest Tubb",
+      "Cherokee Jack Henley"
+     ],
+     "singles": [
+      "Columbia 20893-4",
+      "Columbia 20942-4",
+      "Columbia EP B 2810"
+     ],
+     "albums": [
+      "HL 9023",
+      "FC 38906"
+     ],
+     "cds": [
+      "BCD 15849"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints B 2810 in the LP and CD column. It is an EP number (see nos. 36, 37 and 41) and is shown here with the 45s."
+      }
+     ]
+    },
+    {
+     "number": "15",
+     "masters": [
+      "NASH 1258",
+      "CO 46369"
+     ],
+     "title": "Please Come Back Home",
+     "writers": [
+      "Autry Inman"
+     ],
+     "singles": [
+      "Columbia EP B 1022-3"
+     ],
+     "albums": [
+      "CL 1022"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "16",
+     "masters": [
+      "NASH 1259",
+      "CO 46370"
+     ],
+     "title": "There'll Never Be Another Mary",
+     "writers": [
+      "Vic McAlpin"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 4, 1951",
+   "details": "14:00-17:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Bob Foster",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold 'Hal' Smith",
+     "role": "bass"
+    },
+    {
+     "name": "Hugh Gordon Stoker",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "17",
+     "masters": [
+      "NASH 1283",
+      "CO 46809"
+     ],
+     "title": "My Lonely Heart's Runnin' Wild",
+     "writers": [
+      "E.C. 'Mac' Carty"
+     ],
+     "singles": [
+      "Columbia 21051-4"
+     ],
+     "albums": [
+      "HL 7310"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "18",
+     "masters": [
+      "NASH 1284",
+      "CO 46810"
+     ],
+     "title": "Let Old Mother Nature Have Her Way",
+     "writers": [
+      "Loys Sutherland",
+      "Louise Clark"
+     ],
+     "singles": [
+      "Columbia 20862-4",
+      "Columbia EP B 2801"
+     ],
+     "albums": [
+      "HL 9023"
+     ],
+     "cds": [
+      "BCD 15849"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Both Sides Now's track list for CL 1257 also has this title. The book does not list that LP here."
+      }
+     ]
+    },
+    {
+     "number": "19",
+     "masters": [
+      "NASH 1285",
+      "CO 46811"
+     ],
+     "title": "The Little Girl In My Home Town",
+     "writers": [
+      "Carl Smith"
+     ],
+     "singles": [
+      "Columbia 20893-4"
+     ],
+     "albums": [
+      "HL 7310"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "20",
+     "masters": [
+      "NASH 1286",
+      "CO 46812"
+     ],
+     "title": "I Just Dropped In To Say Goodbye",
+     "writers": [
+      "Jimmie Davis"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 5, 1952",
+   "details": "14:00-17:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Grady Thomas Martin",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold 'Hal' Smith",
+     "role": "bass"
+    },
+    {
+     "name": "Hugh Gordon Stoker",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "21",
+     "masters": [
+      "NASH 1404",
+      "CO 47662"
+     ],
+     "title": "Are You Teasing Me",
+     "writers": [
+      "Ira & Charles Louvin"
+     ],
+     "singles": [
+      "Columbia 20922-4",
+      "Columbia 20942-4"
+     ],
+     "albums": [
+      "HL 9023",
+      "FC 38906"
+     ],
+     "cds": [
+      "BCD 15849"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives Columbia 20942 to this title and no. 14. Praguefrank's discography gives it to nos. 14 and 22."
+      }
+     ]
+    },
+    {
+     "number": "22",
+     "masters": [
+      "NASH 1405",
+      "CO 47663"
+     ],
+     "title": "It's A Lovely, Lovely World",
+     "writers": [
+      "Boudleaux Bryant"
+     ],
+     "singles": [
+      "Columbia 20922-4"
+     ],
+     "albums": [
+      "HL 9023",
+      "HS 11317"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "23",
+     "masters": [
+      "NASH 1406",
+      "CO 47664"
+     ],
+     "title": "That's The Kind Of Love I'm Looking For",
+     "writers": [
+      "Johnny Masters"
+     ],
+     "singles": [
+      "Columbia 21051-4"
+     ],
+     "albums": [
+      "HL 7310"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 9, 1952",
+   "details": "12:00-15:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Mother Maybelle, Anita, Helen & June Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Thomas Martin",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold 'Hal' Smith",
+     "role": "bass"
+    },
+    {
+     "name": "Hugh Gordon Stoker",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "24",
+     "masters": [
+      "NASH 1447",
+      "CO 47792"
+     ],
+     "title": "The Nail-Scarred Hand",
+     "writers": [
+      "B.B. McKinney"
+     ],
+     "singles": [
+      "Columbia 21110-4"
+     ],
+     "albums": [
+      "HL 9026"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "25",
+     "masters": [
+      "NASH 1448",
+      "CO 47793"
+     ],
+     "title": "We Shall Meet Some Day",
+     "writers": [
+      "Tillit S. Teddlie"
+     ],
+     "singles": [
+      "Columbia 21110-4"
+     ],
+     "albums": [
+      "HL 9026"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "26",
+     "masters": [
+      "NASH 1449",
+      "CO 47794"
+     ],
+     "title": "How About You",
+     "writers": [
+      "Thomas A. Dorsey"
+     ],
+     "singles": [
+      "Columbia 21192-4"
+     ],
+     "albums": [
+      "HL 9026"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "27",
+     "masters": [
+      "NASH 1450",
+      "CO 47795"
+     ],
+     "title": "The Blood That Stained The Old Rugged Cross",
+     "writers": [
+      "A.E. Brumley"
+     ],
+     "singles": [
+      "Columbia 21040-4"
+     ],
+     "albums": [
+      "HL 9026"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 11, 1952",
+   "details": "10:30-13:30",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Mother Maybelle, Anita, Helen & June Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Thomas Martin",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold 'Hal' Smith",
+     "role": "bass"
+    },
+    {
+     "name": "Hugh Gordon Stoker",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "28",
+     "masters": [
+      "NASH 1459",
+      "CO 47804"
+     ],
+     "title": "Gethsemane",
+     "writers": [
+      "W.B. Waldrop",
+      "Robinson"
+     ],
+     "singles": [
+      "Columbia 21040-4"
+     ],
+     "albums": [
+      "HL 9026"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "29",
+     "masters": [
+      "NASH 1460",
+      "CO 47805"
+     ],
+     "title": "Softly And Tenderly",
+     "writers": [
+      "W.L. Thompson"
+     ],
+     "singles": [
+      "Columbia 20986-4"
+     ],
+     "albums": [
+      "HL 9026",
+      "FC 38906"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "30",
+     "masters": [
+      "NASH 1461",
+      "CO 47806"
+     ],
+     "title": "Amazing Grace",
+     "writers": [
+      "Newton Walker"
+     ],
+     "singles": [
+      "Columbia 20986-4"
+     ],
+     "albums": [
+      "HL 9026",
+      "FC 38906"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "31",
+     "masters": [
+      "NASH 1462",
+      "CO 47807"
+     ],
+     "title": "I'll Be List'ning",
+     "writers": [
+      "arr. V.O. Stamps"
+     ],
+     "singles": [
+      "Columbia 21192-4"
+     ],
+     "albums": [
+      "HL 9026"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 8, 1952",
+   "details": "13:00-16:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Grady Thomas Martin",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold 'Hal' Smith",
+     "role": "bass"
+    },
+    {
+     "name": "Hugh Gordon Stoker",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "32",
+     "masters": [
+      "NASH 1504",
+      "CO 48212"
+     ],
+     "title": "Our Honeymoon",
+     "writers": [
+      "Boudleaux Bryant",
+      "Carl Smith"
+     ],
+     "singles": [
+      "Columbia 21008-4"
+     ],
+     "albums": [
+      "HL 9023"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "33",
+     "masters": [
+      "NASH 1505",
+      "CO 48213"
+     ],
+     "title": "Sing Her A Love Song",
+     "writers": [
+      "Arthur Smith",
+      "L.A. Jones"
+     ],
+     "singles": [
+      "Columbia 21008-4"
+     ],
+     "albums": [
+      "CL 2579"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "34",
+     "masters": [
+      "NASH 1506",
+      "CO 48214"
+     ],
+     "title": "Lovin' Is Livin'",
+     "writers": [
+      "Boudleaux Bryant"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "35",
+     "masters": [
+      "NASH 1507",
+      "CO 48215"
+     ],
+     "title": "I Want To Take My Baby Home With Me",
+     "writers": [
+      "Carl Smith"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 18, 1953",
+   "details": "14:00-17:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Velma Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold 'Hal' Smith",
+     "role": "bass"
+    },
+    {
+     "name": "Hugh Gordon Stoker",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "36",
+     "masters": [
+      "NASH 1622",
+      "CO 49026"
+     ],
+     "title": "Trademark",
+     "writers": [
+      "Porter Wagoner",
+      "Gary Walker"
+     ],
+     "singles": [
+      "Columbia 21119-4",
+      "Columbia EP B 2810"
+     ],
+     "albums": [
+      "CL 2579"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "37",
+     "masters": [
+      "NASH 1623",
+      "CO 49027"
+     ],
+     "title": "This Orchid Means Goodbye (Orchids Mean Goodbye)",
+     "writers": [
+      "Buck Bryant",
+      "Mark Webb"
+     ],
+     "singles": [
+      "Columbia 21087-4",
+      "Columbia EP B 2810"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "38",
+     "masters": [
+      "NASH 1624",
+      "CO 49028"
+     ],
+     "title": "Just Wait 'Til I Get You Alone",
+     "writers": [
+      "Felice & Boudleaux Bryant"
+     ],
+     "singles": [
+      "Columbia 21087-4"
+     ],
+     "albums": [
+      "HL 7310"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "39",
+     "masters": [
+      "NASH 1625",
+      "CO 49029"
+     ],
+     "title": "Do I Like It?",
+     "writers": [
+      "Cy Coben"
+     ],
+     "singles": [
+      "Columbia 21119-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 19, 1953",
+   "details": "19:00-22:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Velma Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold Smith",
+     "role": "bass"
+    },
+    {
+     "name": "Hugh Gordon Stoker",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "40",
+     "masters": [
+      "NASH 1677",
+      "CO 49434"
+     ],
+     "title": "Darlin' Am I The One",
+     "writers": [
+      "Floyd Wilson"
+     ],
+     "singles": [
+      "Columbia 21129-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "41",
+     "masters": [
+      "NASH 1678",
+      "CO 49435"
+     ],
+     "title": "Hey Joe!",
+     "writers": [
+      "Boudleaux Bryant"
+     ],
+     "singles": [
+      "Columbia 21129-4",
+      "Columbia 4-33052",
+      "Columbia EP B 2810"
+     ],
+     "albums": [
+      "CL 1257"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "42",
+     "masters": [
+      "NASH 1679",
+      "CO 49436"
+     ],
+     "title": "If You Tried As Hard To Love Me (As You Do To Break My Heart)",
+     "writers": [
+      "J.D. Miller"
+     ],
+     "singles": [
+      "Columbia 21226-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 20, 1953",
+   "details": "19:00-22:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "June Carter",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Velma Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold Smith",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "'Papa' John Gordy",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "43",
+     "masters": [
+      "NASH 1685",
+      "CO 49449"
+     ],
+     "title": "Love Oh Crazy Love",
+     "writers": [
+      "Dexter"
+     ],
+     "singles": [
+      "Columbia 21233-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "44",
+     "masters": [
+      "NASH 1686",
+      "CO 49450"
+     ],
+     "title": "Time's A Wastin'",
+     "writers": [
+      "Bryant"
+     ],
+     "singles": [
+      "Columbia 21233-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 19, 1953",
+   "details": "10:00-13:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "James Marion 'Jimmy' Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Neill S. Owen",
+     "role": "drums"
+    },
+    {
+     "name": "Hugh Gordon Stoker",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "45",
+     "masters": [
+      "NASH 1701",
+      "CO 49550"
+     ],
+     "title": "No Second Chance",
+     "writers": [
+      "Pete Pyle",
+      "Carl Smith",
+      "Jerry Organ"
+     ],
+     "albums": [
+      "FC 38906"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "46",
+     "masters": [
+      "NASH 1702",
+      "CO 49551"
+     ],
+     "title": "Satisfaction Guaranteed",
+     "writers": [
+      "Kay Twomey",
+      "Fred Wise",
+      "Ben Weisman"
+     ],
+     "singles": [
+      "Columbia 21166-4"
+     ],
+     "albums": [
+      "CL 2579"
+     ],
+     "cds": [
+      "BCD 15849"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints CL 2579 in the master number column, before CO 49551. It is an LP number (see nos. 33, 36, 61, 76 and 82) and is shown here with the LPs."
+      }
+     ]
+    },
+    {
+     "number": "47",
+     "masters": [
+      "NASH 1703",
+      "CO 49552"
+     ],
+     "title": "The House That Love Built",
+     "writers": [
+      "Vic McAlpin",
+      "Nellie Smith"
+     ],
+     "singles": [
+      "Columbia EP B 1022-3"
+     ],
+     "albums": [
+      "CL 1022"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "48",
+     "masters": [
+      "NASH 1704",
+      "CO 49553"
+     ],
+     "title": "Who'll Buy My Heartaches",
+     "writers": [
+      "Frances Kane",
+      "Kay Twomey",
+      "Fred Wise",
+      "Ben Weisman"
+     ],
+     "singles": [
+      "Columbia 21166-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 30, 1953",
+   "details": "13:00-16:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "James M. 'Jimmy' Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "Hugh Gordon Stoker",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "49",
+     "masters": [
+      "NASH 1737",
+      "CO 50358"
+     ],
+     "title": "Oh, No!",
+     "writers": [
+      "Boudleaux Bryant"
+     ],
+     "singles": [
+      "Columbia EP B 1022-1"
+     ],
+     "albums": [
+      "CL 1022"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "50",
+     "masters": [
+      "NASH 1738",
+      "CO 50359"
+     ],
+     "title": "What Am I Going To Do With You",
+     "writers": [
+      "Jim Denny"
+     ],
+     "singles": [
+      "Columbia 21197-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "51",
+     "masters": [
+      "NASH 1739",
+      "CO 50360"
+     ],
+     "title": "Dog-Gone It, Baby, I'm In Love",
+     "writers": [
+      "Arrett 'Rusty' Keefer",
+      "Jack Amway"
+     ],
+     "singles": [
+      "Columbia 21197-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "52",
+     "masters": [
+      "NASH 1740",
+      "CO 50361"
+     ],
+     "title": "If I Could Hold Back The Dawn",
+     "writers": [
+      "Carl Butler"
+     ],
+     "singles": [
+      "Columbia EP B 1022-2"
+     ],
+     "albums": [
+      "CL 1022"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 29, 1953",
+   "details": "10:00-13:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "James M. 'Jimmy' Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "'Papa' John Gordy",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "53",
+     "masters": [
+      "NASH 1758",
+      "CO 50701"
+     ],
+     "title": "Back Up Buddy",
+     "writers": [
+      "Boudleaux Bryant"
+     ],
+     "singles": [
+      "Columbia 21226-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "54",
+     "masters": [
+      "NASH 1759",
+      "CO 50702"
+     ],
+     "title": "Look What Thoughts Done To Me",
+     "writers": [
+      "Buddy Bain"
+     ],
+     "singles": [
+      "Columbia EP B 1022-3"
+     ],
+     "albums": [
+      "CL 1022"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "55",
+     "masters": [
+      "NASH 1760",
+      "CO 50703"
+     ],
+     "title": "I Just Dropped In To Say Goodbye",
+     "writers": [
+      "Jimmie Davis"
+     ],
+     "albums": [
+      "FC 38906"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "56",
+     "masters": [
+      "NASH 1761",
+      "CO 50704"
+     ],
+     "title": "Lovin' Is Livin'",
+     "writers": [
+      "Boudleaux Bryant"
+     ],
+     "singles": [
+      "Columbia EP B 1022-1"
+     ],
+     "albums": [
+      "CL 1022"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 13, 1954",
+   "details": "14:00-17:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "James M. 'Jimmy' Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Hugh Gordon Stoker",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "57",
+     "masters": [
+      "NASH 1850",
+      "CO 51569"
+     ],
+     "title": "Go, Boy Go",
+     "writers": [
+      "Floyd Wilson"
+     ],
+     "singles": [
+      "Columbia 21266-4"
+     ],
+     "albums": [
+      "HL 7310"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "58",
+     "masters": [
+      "NASH 1851",
+      "CO 51570"
+     ],
+     "title": "More Than Anything Else In The World",
+     "writers": [
+      "Leon Payne"
+     ],
+     "singles": [
+      "Columbia 21317-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "59",
+     "masters": [
+      "NASH 1852",
+      "CO 51571"
+     ],
+     "title": "If You Saw Her Through My Eyes (You'd See Her Differently)",
+     "writers": [
+      "Danny Dill",
+      "Carl Smith"
+     ],
+     "singles": [
+      "Columbia 21266-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "60",
+     "masters": [
+      "NASH 1853",
+      "CO 51572"
+     ],
+     "title": "No, I Don't Believe I Will",
+     "writers": [
+      "Jean Crowe",
+      "Jim Denny"
+     ],
+     "singles": [
+      "Columbia 21340-4"
+     ],
+     "albums": [
+      "HL 7310"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 5, 1954",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "James M. 'Jimmy' Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "'Papa' John Gordy",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "61",
+     "masters": [
+      "NASH 1902",
+      "CO 51901"
+     ],
+     "title": "Loose Talk",
+     "writers": [
+      "Ann Lucas",
+      "Freddie Hart"
+     ],
+     "singles": [
+      "Columbia 21317-4",
+      "Columbia 4-33052"
+     ],
+     "albums": [
+      "CL 2579",
+      "CL 1257"
+     ],
+     "cds": [
+      "BCD 15849"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Loose Talk was recorded at the above date, but added to the following session to meet the AFM requirements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 29, 1954",
+   "details": "14:00-17:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "James M. 'Jimmy' Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "'Papa' John Gordy",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "62",
+     "masters": [
+      "NASH 1934",
+      "CO 52676"
+     ],
+     "title": "Time Changes Everything",
+     "writers": [
+      "Tommy Duncan"
+     ],
+     "singles": [
+      "Columbia EP B 1022-1"
+     ],
+     "albums": [
+      "CL 1022"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "63",
+     "masters": [
+      "NASH 1935",
+      "CO 52677"
+     ],
+     "title": "Baby I'm Ready",
+     "writers": [
+      "Floyd Wilson"
+     ],
+     "albums": [
+      "FC 38906"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "64",
+     "masters": [
+      "NASH 1936",
+      "CO 52678"
+     ],
+     "title": "Kisses Don't Lie",
+     "writers": [
+      "Pearl Butler",
+      "George Sherry"
+     ],
+     "singles": [
+      "Columbia 21340-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 21, 1955",
+   "details": "19:00-22:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "James M. 'Jimmy' Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "65",
+     "masters": [
+      "NASH 1960",
+      "CO 52979"
+     ],
+     "title": "Wait A Little Longer Please, Jesus",
+     "writers": [
+      "Hazel Houser",
+      "Chester Smith"
+     ],
+     "singles": [
+      "Columbia 21368-4"
+     ],
+     "albums": [
+      "CL 959"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "66",
+     "masters": [
+      "NASH 1961",
+      "CO 52980"
+     ],
+     "title": "Works Of The Lord",
+     "writers": [
+      "Danny Dill"
+     ],
+     "singles": [
+      "Columbia 21368-4",
+      "Columbia EP B 959-1"
+     ],
+     "albums": [
+      "CL 959"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "67",
+     "masters": [
+      "NASH 1962",
+      "CO 52981"
+     ],
+     "title": "Answers",
+     "writers": [
+      "W. Walker"
+     ],
+     "singles": [
+      "Columbia 21507-4"
+     ],
+     "albums": [
+      "CL 959"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "68",
+     "masters": [
+      "NASH 1963",
+      "CO 52982"
+     ],
+     "title": "I Dreamed Of The Old Rugged Cross",
+     "writers": [
+      "Carl Smith",
+      "Jerry Organ"
+     ],
+     "singles": [
+      "Columbia 21507-4"
+     ],
+     "albums": [
+      "CL 959"
+     ],
+     "cds": [
+      "BCD 15849"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Bear Family's track list for BCD 15849 and Both Sides Now's for CL 959 give the title as My Dream Of The Old Rugged Cross."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 2, 1955",
+   "details": "19:30-22:30",
+   "place": "Jim Beck Studio, 1101 Ross Avenue, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "James M. 'Jimmy' Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    },
+    {
+     "name": "William 'Bill' Simmons",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "69",
+     "masters": [
+      "JB 263",
+      "CO 53124"
+     ],
+     "title": "I Just Don't Care Any More",
+     "writers": [
+      "Sallis"
+     ],
+     "singles": [
+      "Columbia 21411-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank's discography gives the address of the Jim Beck studio as 1914 Forest Avenue for this session and the next."
+      }
+     ]
+    },
+    {
+     "number": "70",
+     "masters": [
+      "JB 264",
+      "CO 53125"
+     ],
+     "title": "Oh Stop!",
+     "writers": [
+      "B. Reid",
+      "K. Bauman"
+     ],
+     "singles": [
+      "Columbia 21386-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "71",
+     "masters": [
+      "JB 265",
+      "CO 53126"
+     ],
+     "title": "Baby I'm Ready",
+     "writers": [
+      "Wilson"
+     ],
+     "singles": [
+      "Columbia 21411-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "72",
+     "masters": [
+      "JB 266",
+      "CO 53127"
+     ],
+     "title": "There's A Bottle Where She Used To Be",
+     "writers": [
+      "Worth",
+      "Driftwood"
+     ],
+     "singles": [
+      "Columbia 21386-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 3, 1955",
+   "details": "19:00-22:00",
+   "place": "Jim Beck Studio, 1101 Ross Avenue, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "James M. 'Jimmy' Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "73",
+     "masters": [
+      "JB 267",
+      "CO 53128"
+     ],
+     "title": "Wicked Lies",
+     "writers": [
+      "Joe H. Brewster",
+      "Pearl D. Jones/Butler"
+     ],
+     "singles": [
+      "Columbia 21552-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "74",
+     "masters": [
+      "JB 268",
+      "CO 53129"
+     ],
+     "title": "Old Lonesome Times",
+     "writers": [
+      "Sonny James",
+      "Hazel Pitts"
+     ],
+     "singles": [
+      "Columbia 21382-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "75",
+     "masters": [
+      "JB 269",
+      "CO 53130"
+     ],
+     "title": "I've Changed",
+     "writers": [
+      "Danny Dill"
+     ],
+     "singles": [
+      "Columbia 21493-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "76",
+     "masters": [
+      "JB 270",
+      "CO 53131"
+     ],
+     "title": "There She Goes",
+     "writers": [
+      "Eddie Miller",
+      "Durwood Haddock"
+     ],
+     "singles": [
+      "Columbia 21382-4"
+     ],
+     "albums": [
+      "CL 2579",
+      "FC 38906"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "77",
+     "masters": [
+      "JB 271",
+      "CO 53132"
+     ],
+     "title": "No Second Chance",
+     "writers": [
+      "Pete Pyle"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 22, 1955",
+   "details": "20:00-23:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "James M. 'Jimmy' Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "78",
+     "masters": [
+      "OB 1005",
+      "CO 53581"
+     ],
+     "title": "Come Back To Me",
+     "writers": [
+      "Sonny James",
+      "John Skye"
+     ],
+     "singles": [
+      "Columbia EP B 1022-3"
+     ],
+     "albums": [
+      "CL 1022"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "79",
+     "masters": [
+      "OB 1006",
+      "CO 53582"
+     ],
+     "title": "Don't Tease Me",
+     "writers": [
+      "Carl Smith"
+     ],
+     "singles": [
+      "Columbia 21429-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "80",
+     "masters": [
+      "OB 1007",
+      "CO 53583"
+     ],
+     "title": "If You Do Dear",
+     "writers": [
+      "Bill Miller"
+     ],
+     "singles": [
+      "Columbia 21493-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "81",
+     "masters": [
+      "OB 1008",
+      "CO 53584"
+     ],
+     "title": "I Just Dropped In To Say Goodbye",
+     "writers": [
+      "Jimmie Davis"
+     ],
+     "singles": [
+      "Columbia 21429-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 21, 1955",
+   "details": "22:00-01:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "James M. 'Jimmy' Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "mandolin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "82",
+     "masters": [
+      "OB 1050",
+      "CO 54054"
+     ],
+     "title": "I Feel Like Cryin'",
+     "writers": [
+      "Werly Fairburn"
+     ],
+     "singles": [
+      "Columbia 21462-4"
+     ],
+     "albums": [
+      "CL 2579"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "83",
+     "masters": [
+      "OB 1051",
+      "CO 54055"
+     ],
+     "title": "You're Free To Go",
+     "writers": [
+      "Don Robertson",
+      "Lou Herscher"
+     ],
+     "singles": [
+      "Columbia 21462-4"
+     ],
+     "albums": [
+      "FC 38906"
+     ],
+     "cds": [
+      "BCD 15849"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints KC 38906. The other eleven entries for this LP have FC 38906, which is shown here."
+      }
+     ]
+    },
+    {
+     "number": "84",
+     "masters": [
+      "OB 1052",
+      "CO 54056"
+     ],
+     "title": "Outlaw",
+     "writers": [
+      "Johnny Sibert"
+     ],
+     "singles": [
+      "Columbia 21485-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "85",
+     "masters": [
+      "OB 1053",
+      "CO 54057"
+     ],
+     "title": "Snowdeer",
+     "writers": [
+      "arr. Johnny Sibert"
+     ],
+     "singles": [
+      "Columbia 21485-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 26, 1956",
+   "details": "13:30-16:30",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Johnny Bond",
+     "role": "guitar"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. Adams",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "86",
+     "masters": [
+      "RHCO 33705"
+     ],
+     "title": "Doorstep To Heaven",
+     "writers": [
+      "Leon Payne"
+     ],
+     "singles": [
+      "Columbia 21522-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "87",
+     "masters": [
+      "RHCO 33706"
+     ],
+     "title": "You Are The One",
+     "writers": [
+      "Patterson"
+     ],
+     "singles": [
+      "Columbia 21522-4",
+      "Columbia EP B 2131"
+     ],
+     "albums": [
+      "CL 1048",
+      "CL 1257"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "88",
+     "masters": [
+      "RHCO 33707"
+     ],
+     "title": "If You Want It, I've Got It",
+     "writers": [
+      "Woody Hill"
+     ],
+     "singles": [
+      "Columbia EP B 1022-2"
+     ],
+     "albums": [
+      "CL 1022"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "89",
+     "masters": [
+      "RHCO 33708"
+     ],
+     "title": "Before I Met You",
+     "writers": [
+      "Charles Seatz",
+      "Joe Lewis",
+      "Elmar Rader"
+     ],
+     "singles": [
+      "Columbia 21552-4",
+      "Columbia EP B 2131"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 27, 1956",
+   "details": "13:30-17:30",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal"
+    },
+    {
+     "name": "Gene Autry, Don Cherry, Rosemary Clooney, The Collins Kids",
+     "role": "vocal*"
+    },
+    {
+     "name": "Johnny Bond",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Lawrence Collins",
+     "role": "guitar"
+    },
+    {
+     "name": "Lawrencine Collins",
+     "role": "guitar"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. Adams",
+     "role": "drums"
+    },
+    {
+     "name": "Otis W. 'Joe' Maphis",
+     "role": "fiddle"
+    },
+    {
+     "name": "Margie Ann Warren",
+     "role": "fiddle"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "90",
+     "masters": [
+      "RHCO 33709"
+     ],
+     "title": "San Antonio Rose",
+     "writers": [
+      "Bob Wills"
+     ],
+     "singles": [
+      "Columbia EP B 894-1",
+      "Columbia EP B 1022-1"
+     ],
+     "albums": [
+      "CL 894",
+      "CL 1022"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "91",
+     "masters": [
+      "RHCO 33710"
+     ],
+     "title": "Live And Let Live",
+     "writers": [
+      "Wiley Walker",
+      "Gene Sullivan"
+     ],
+     "singles": [
+      "Columbia EP B 894-2",
+      "Columbia EP B 1022-2"
+     ],
+     "albums": [
+      "CL 894",
+      "CL 1022"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "92",
+     "masters": [
+      "RHCO 33711"
+     ],
+     "title": "You Are My Sunshine*",
+     "writers": [
+      "Jimmie Davis",
+      "Charles Mitchell"
+     ],
+     "singles": [
+      "Columbia 4-40760",
+      "Columbia EP B 894-3"
+     ],
+     "albums": [
+      "CL 894",
+      "HS 11317"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "93",
+     "masters": [
+      "RHCO 33722"
+     ],
+     "title": "Steel Guitar Rag",
+     "writers": [
+      "Merle Travis",
+      "Cliffie Stone",
+      "Leon McAuliffe"
+     ],
+     "singles": [
+      "Columbia EP B 894-1"
+     ],
+     "albums": [
+      "CL 894"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 30, 1956",
+   "details": "14:00-17:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith Trio (Velma E. Williams Smith, Roy M. 'Junior' Huskey, Carl Smith)",
+     "role": "vocal"
+    },
+    {
+     "name": "Carl Smith",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "James M. 'Jimmy' Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "'Mother' Maybelle Carter",
+     "role": "autoharp"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "94",
+     "masters": [
+      "OB 1194",
+      "CO 56933"
+     ],
+     "title": "This World Is Not My Home",
+     "writers": [
+      "Public Domain"
+     ],
+     "singles": [
+      "Columbia EP B 2821"
+     ],
+     "albums": [
+      "CL 959"
+     ],
+     "cds": [
+      "BCD 15849"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The date may be a misprint for September 30, 1956. The master numbers follow those of September 24 (OB 1190 to 1193, CO 56929 to 56932) and come just before those of October 4 (OB 1198, CO 56937). Praguefrank's discography has September 30."
+      }
+     ]
+    },
+    {
+     "number": "95",
+     "masters": [
+      "OB 1195",
+      "CO 56934"
+     ],
+     "title": "Standing On The Promises",
+     "writers": [
+      "R.K. Carter/Public Domain"
+     ],
+     "singles": [
+      "Columbia EP B 959-1"
+     ],
+     "albums": [
+      "CL 959"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "96",
+     "masters": [
+      "OB 1196",
+      "CO 56935"
+     ],
+     "title": "Old Camp Meeting Days",
+     "writers": [
+      "Public Domain"
+     ],
+     "albums": [
+      "CL 959"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "97",
+     "masters": [
+      "OB 1197",
+      "CO 56936"
+     ],
+     "title": "When The Roll Is Called Up Yonder",
+     "writers": [
+      "J.M. Black/Public Domain"
+     ],
+     "singles": [
+      "Columbia EP B 2821"
+     ],
+     "albums": [
+      "CL 959"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 24, 1956",
+   "details": "14:00-17:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Velma Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "98",
+     "masters": [
+      "OB 1190",
+      "CO 56929"
+     ],
+     "title": "You Can't Hurt Me Anymore",
+     "writers": [
+      "Lee Emerson"
+     ],
+     "singles": [
+      "Columbia 40823-4",
+      "Columbia EP B 2131"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "99",
+     "masters": [
+      "OB 1191",
+      "CO 56930"
+     ],
+     "title": "That's The Way I Like You Best",
+     "writers": [
+      "Bill Johnson"
+     ],
+     "singles": [
+      "Columbia 40823-4",
+      "Columbia EP B 2131"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "100",
+     "masters": [
+      "OB 1192",
+      "CO 56931"
+     ],
+     "title": "I Won't Be Mad, I'll Be Glad",
+     "writers": [
+      "J.D. Miller",
+      "Mike Miller",
+      "Merle Bert"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "OB 1193",
+      "CO 56932"
+     ],
+     "title": "That's What You Think",
+     "writers": [
+      "Roland Johnson",
+      "Earl Nunn"
+     ],
+     "singles": [
+      "Columbia EP B 1022-2"
+     ],
+     "albums": [
+      "CL 1022"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 4, 1956",
+   "details": "14:00-17:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith Trio",
+     "role": "vocal"
+    },
+    {
+     "name": "Carl Smith",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Velma Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "'Mother' Maybelle Carter",
+     "role": "autoharp"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "102",
+     "masters": [
+      "OB 1198",
+      "CO 56937"
+     ],
+     "title": "Pass Me Not",
+     "writers": [
+      "Crosby",
+      "Deane/Public Domain"
+     ],
+     "singles": [
+      "Columbia EP B 959-1"
+     ],
+     "albums": [
+      "CL 959"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "OB 1199",
+      "CO 56938"
+     ],
+     "title": "Glory Land Way",
+     "writers": [
+      "Public Domain"
+     ],
+     "singles": [
+      "Columbia EP B 959-1"
+     ],
+     "albums": [
+      "CL 959"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "OB 1200",
+      "CO 56939"
+     ],
+     "title": "Anywhere Is Home",
+     "writers": [
+      "Public Domain"
+     ],
+     "albums": [
+      "CL 959",
+      "HS 11317"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "OB 1201",
+      "CO 56940"
+     ],
+     "title": "When They Ring Them Golden Bells",
+     "writers": [
+      "D. DeMarbelle/Public Domain"
+     ],
+     "singles": [
+      "Columbia EP B 2821"
+     ],
+     "albums": [
+      "CL 959"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 10, 1957",
+   "details": "21:15-00:15",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Velma Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "106",
+     "masters": [
+      "OB 1334",
+      "CO 57816"
+     ],
+     "title": "No Trespassing",
+     "writers": [
+      "George 'Speedy' Krise"
+     ],
+     "cds": [
+      "BCD 15849"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book lists no single for this title or for Happy Street (no. 109). Praguefrank's discography has both on Columbia 4-40970, July 1957."
+      }
+     ]
+    },
+    {
+     "number": "107",
+     "masters": [
+      "OB 1335",
+      "CO 57817"
+     ],
+     "title": "Try To Take It Like Man",
+     "writers": [
+      "Wayne Walker",
+      "George Sherry"
+     ],
+     "singles": [
+      "Columbia 40918-4"
+     ],
+     "albums": [
+      "CL 1048",
+      "HS 11317"
+     ],
+     "cds": [
+      "BCD 15849"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Printed without \"A\". Both Sides Now's track list for CL 1048 has Try To Take It Like A Man."
+      }
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "OB 1336",
+      "CO 57818"
+     ],
+     "title": "Mr. Lost",
+     "writers": [
+      "Roy Baham"
+     ],
+     "singles": [
+      "Columbia 40918-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "OB 1337",
+      "CO 57819"
+     ],
+     "title": "Happy Street",
+     "writers": [
+      "Don Winters"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 27, 1957",
+   "details": "19:00-22:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "'Bun' Wilson",
+     "role": "drums"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "fiddle/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "110",
+     "masters": [
+      "OB 1388",
+      "CO 58482"
+     ],
+     "title": "Amazing Grace",
+     "writers": [
+      "Public Domain"
+     ],
+     "singles": [
+      "Columbia EP B 2821"
+     ],
+     "albums": [
+      "CL 1048"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 12, 1957",
+   "details": "21:30-00:30",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Walter 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Floyd T. 'Lightnin' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    },
+    {
+     "name": "The Jordanaires, Mildred 'Millie' Kirham",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "111",
+     "masters": [
+      "OB 1403",
+      "CO 58497"
+     ],
+     "title": "Why, Why",
+     "writers": [
+      "Wayne Walker",
+      "Mel Tillis"
+     ],
+     "singles": [
+      "Columbia 40984-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "OB 1404",
+      "CO 58498"
+     ],
+     "title": "Emotions",
+     "writers": [
+      "Ramsey Kearney"
+     ],
+     "singles": [
+      "Columbia 40984-4"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 10, 1957",
+   "details": "19:00-22:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "113",
+     "masters": [
+      "OB 1455",
+      "CO 59288"
+     ],
+     "title": "You're So Easy To Love",
+     "writers": [
+      "Wayne Walker",
+      "Mel Tillis",
+      "Carl Smith"
+     ],
+     "singles": [
+      "Columbia 4-41092"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "114",
+     "masters": [
+      "OB 1456",
+      "CO 59289"
+     ],
+     "title": "Your Name Is Beautiful",
+     "writers": [
+      "Diane Lampert",
+      "John Gluck"
+     ],
+     "singles": [
+      "Columbia 4-41092"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "115",
+     "masters": [
+      "OB 1457",
+      "CO 59290"
+     ],
+     "title": "Dry Your Darling's Eyes",
+     "writers": [
+      "Lee Ross"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 14, 1958",
+   "details": "14:30-17:30",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Walter 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Tom Pritchard",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "116",
+     "masters": [
+      "OB 1502",
+      "CO 60263"
+     ],
+     "title": "The Best Years Of Your Life",
+     "writers": [
+      "Keith Lloyd"
+     ],
+     "singles": [
+      "Columbia 4-41290",
+      "Columbia EP B 1172-1"
+     ],
+     "albums": [
+      "CL 1172"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "117",
+     "masters": [
+      "OB 1503",
+      "CO 60264"
+     ],
+     "title": "Slowly",
+     "writers": [
+      "Tommy Hill",
+      "Webb Pierce"
+     ],
+     "albums": [
+      "CL 1172"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "OB 1504",
+      "CO 60265"
+     ],
+     "title": "More And More",
+     "writers": [
+      "Webb Pierce",
+      "Merle Kilgore"
+     ],
+     "albums": [
+      "CL 1172"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "119",
+     "masters": [
+      "OB 1505",
+      "CO 60266"
+     ],
+     "title": "I Overlooked An Orchid (While Searching For A Rose)",
+     "writers": [
+      "Carl Story",
+      "Carl Smith",
+      "Shirly Lyn"
+     ],
+     "albums": [
+      "CL 1172"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "OB 1506",
+      "CO 60267"
+     ],
+     "title": "Let's Live A Little",
+     "writers": [
+      "Ruth E. Coletharp"
+     ],
+     "singles": [
+      "Columbia EP B 1172-1"
+     ],
+     "albums": [
+      "CL 1172"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 14, 1958",
+   "details": "19:00-22:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Walter 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas A. Pritchard",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "121",
+     "masters": [
+      "OB 1507",
+      "CO 60268"
+     ],
+     "title": "Mr. Moon",
+     "writers": [
+      "Autry Inman",
+      "Carl Smith",
+      "Shirly Lyn"
+     ],
+     "singles": [
+      "Columbia 4-41290",
+      "Columbia EP B 1172-1"
+     ],
+     "albums": [
+      "CL 1172"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "122",
+     "masters": [
+      "OB 1508",
+      "CO 60269"
+     ],
+     "title": "Night Train To Memphis",
+     "writers": [
+      "Owen Bradley",
+      "Marvin Hughes",
+      "Beasley Smith"
+     ],
+     "singles": [
+      "Columbia EP B 1172-1"
+     ],
+     "albums": [
+      "CL 1172"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "123",
+     "masters": [
+      "OB 1509",
+      "CO 60270"
+     ],
+     "title": "Honky-Tonk Man",
+     "writers": [
+      "Johnny Horton",
+      "Tillman Franks",
+      "Howard Hausey"
+     ],
+     "albums": [
+      "CL 1172"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "124",
+     "masters": [
+      "OB 1510",
+      "CO 60271"
+     ],
+     "title": "Hang Your Head In Shame",
+     "writers": [
+      "Fred Rose",
+      "Ed G. Nelson",
+      "Steve Nelson"
+     ],
+     "albums": [
+      "CL 1172"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "125",
+     "masters": [
+      "OB 1511",
+      "CO 60272"
+     ],
+     "title": "I Love You A Thousand Ways",
+     "writers": [
+      "Lefty Frizzell",
+      "Jim Beck"
+     ],
+     "albums": [
+      "CL 1172"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "126",
+     "masters": [
+      "OB 1512",
+      "CO 60273"
+     ],
+     "title": "Sweet Little Miss Blue Eyes",
+     "writers": [
+      "Don Helms",
+      "Merle Taylor"
+     ],
+     "albums": [
+      "CL 1172"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "127",
+     "masters": [
+      "OB 1513",
+      "CO 60274"
+     ],
+     "title": "If Teardrops Were Pennies",
+     "writers": [
+      "Carl Butler"
+     ],
+     "albums": [
+      "CL 1172"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 28, 1958",
+   "details": "09:00-24:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Walter 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas A. Pritchard",
+     "role": "bass"
+    },
+    {
+     "name": "Delwyn B. Murphy",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "128",
+     "masters": [
+      "OB 1540",
+      "CO 60805"
+     ],
+     "title": "We're Not Going Steady Anymore",
+     "writers": [
+      "Warren Roberts"
+     ],
+     "cds": [
+      "BCD 15849"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The session time is printed 09:00-24:00. It is probably a misprint for 21:00-24:00, the time in Praguefrank's discography. Nearly all the other sessions run three hours."
+      }
+     ]
+    },
+    {
+     "number": "129",
+     "masters": [
+      "OB 1541",
+      "CO 60806"
+     ],
+     "title": "Guess I've Been Around Too Long",
+     "writers": [
+      "Wayne Walker",
+      "Mel Tillis"
+     ],
+     "singles": [
+      "Columbia 4-41170"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "130",
+     "masters": [
+      "OB 1542",
+      "CO 60807"
+     ],
+     "title": "Goodnight Mister Sun",
+     "writers": [
+      "Danny Wolfe"
+     ],
+     "singles": [
+      "Columbia 4-41170"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 30, 1958",
+   "details": "14:00-17:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "131",
+     "masters": [
+      "OB 1633",
+      "CO 60627"
+     ],
+     "title": "Walking The Slow Walk",
+     "writers": [
+      "Mel Tillis"
+     ],
+     "singles": [
+      "Columbia 4-41243"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "132",
+     "masters": [
+      "OB 1634",
+      "CO 60628"
+     ],
+     "title": "A Love Was Born",
+     "writers": [
+      "Wayne Walker"
+     ],
+     "singles": [
+      "Columbia 4-41243"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 13, 1958",
+   "details": "19:00-22:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Thomas A. Pritchard",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "133",
+     "masters": [
+      "OB 1705",
+      "CO 61847"
+     ],
+     "title": "It's All My Heartache",
+     "writers": [
+      "Mel Tillis",
+      "Bill Phillips"
+     ],
+     "singles": [
+      "Columbia 4-41344"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "OB 1706",
+      "CO 61848"
+     ],
+     "title": "Lonely Girl",
+     "writers": [
+      "Mel Tillis",
+      "Wayne Walker"
+     ],
+     "singles": [
+      "Columbia 4-43124"
+     ],
+     "albums": [
+      "CS 9410"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "135",
+     "masters": [
+      "OB 1707",
+      "CO 61849"
+     ],
+     "title": "I'll Kiss The Past Goodbye",
+     "writers": [
+      "Wayne Walker",
+      "Mel Tillis"
+     ],
+     "singles": [
+      "Columbia 4-41344"
+     ],
+     "albums": [
+      "CS 8161",
+      "KH 31389"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "136",
+     "masters": [
+      "OB 1708",
+      "CO 61850"
+     ],
+     "title": "Be Good To Her",
+     "writers": [
+      "Marvin Rainwater"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 21, 1959",
+   "details": "10:45-13:45",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "137",
+     "masters": [
+      "OB 1876",
+      "CO 63461"
+     ],
+     "title": "Ten Thousand Drums",
+     "writers": [
+      "Mel Tillis",
+      "Carl Smith"
+     ],
+     "singles": [
+      "Columbia 4-41417"
+     ],
+     "albums": [
+      "CS 8777"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "138",
+     "masters": [
+      "OB 1877",
+      "CO 63462"
+     ],
+     "title": "The Tall, Tall Gentleman",
+     "writers": [
+      "Carl Smith"
+     ],
+     "singles": [
+      "Columbia 4-41417"
+     ],
+     "albums": [
+      "CS 8891"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 26, 1959",
+   "details": "14:30-17:30",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas A. Pritchard",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "139",
+     "masters": [
+      "OB 1944",
+      "CO 62934"
+     ],
+     "title": "I'll Walk With You (All The Way)",
+     "writers": [
+      "C.D. Cedar",
+      "Larry Moeller"
+     ],
+     "singles": [
+      "Columbia 4-41489"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "140",
+     "masters": [
+      "OB 1945",
+      "CO 62935"
+     ],
+     "title": "Tomorrow Night",
+     "writers": [
+      "Sam Coslow",
+      "Will Grosz"
+     ],
+     "singles": [
+      "Columbia 4-41489"
+     ],
+     "albums": [
+      "CS 8777"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 20, 1959",
+   "details": "14:00-17:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Carl Smith",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Samuel K. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "141",
+     "masters": [
+      "OB 2032",
+      "CO 63847"
+     ],
+     "title": "Make The Waterwheel Roll",
+     "writers": [
+      "Marijohn Wilkin",
+      "Mel Tillis"
+     ],
+     "singles": [
+      "Columbia 4-41557"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    },
+    {
+     "number": "142",
+     "masters": [
+      "OB 2033",
+      "CO 63848"
+     ],
+     "title": "Past",
+     "writers": [
+      "Wayne Walker"
+     ],
+     "singles": [
+      "Columbia 4-41557"
+     ],
+     "albums": [
+      "CS 8332"
+     ],
+     "cds": [
+      "BCD 15849"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "HL 9023": "Sentimental Songs (10-inch LP)",
+  "HL 9026": "Softly And Tenderly (10-inch LP)",
+  "CL 2579": "Carl Smith (10-inch LP)",
+  "CL 894": "Country Spectacular (various artists)",
+  "CL 959": "Sunday Down South",
+  "CL 1022": "Smith's The Name",
+  "CL 1048": "The Philip Morris Country Music Show (various artists)",
+  "CL 1172": "Let's Live A Little",
+  "CL 1257": "Greatest Western Hits, Vol. 1 (various artists)",
+  "CS 8161": "The Big Hits! (various artists)",
+  "CS 8332": "The Carl Smith Touch",
+  "CS 8777": "Greatest Western Hits, Number 2 (various artists)",
+  "CS 8891": "The Tall, Tall Gentleman",
+  "CS 9410": "The Country Gentleman",
+  "HL 7310": "Carl Smith's Best",
+  "HS 11317": "Take It Like A Man",
+  "KH 31389": "The Great Country Folk, Volume 2 (various artists)",
+  "FC 38906": "Columbia Historic Edition",
+  "BCD 15849": "Satisfaction Guaranteed"
+ }
+}

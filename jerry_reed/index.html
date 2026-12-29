@@ -77,6 +77,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Jerry Reed</h1>
 <p>Discography, 1955–1986: Capitol, NRC, Columbia and RCA Victor. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters. From four BGO CD booklets and web sources (see Notes).</p>
+<p><a href="jerry_reed.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -96,6 +97,7 @@ N|note taken from the list
 E|note added by the editor
 A|LP or CD number|album title                (end of file)
 Several values in one field: separated by "; ". Writers: separated by " - ".
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|Capitol, 1955–1958|Capitol 1955–58
@@ -1092,6 +1094,19 @@ A|ST 103|W.W. And The Dixie Dancekings (Original Motion Picture Soundtrack)
 A|ST-12444|What Comes Around
 A|ST-12492|Looking At You
 A|UA-LA646-G|Gator (soundtrack)
+L|F, B|Capitol single
+L|4-|Columbia single
+L|47-, 74-, SP, APBO, PB|RCA Victor single
+L|447-, GB|RCA Victor single, reissue
+L|H, ST|Capitol LP
+L|LPM, LSP, APL, AHL, CPL, AYL|RCA Victor LP
+L|CAS, ACL|RCA Camden LP
+L|MCA|MCA LP
+L|UA-LA|United Artists LP
+L|JS|Hilltop LP
+L|BGOCD|BGO CD
+L|RCA|RCA Victor CD
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -1126,6 +1141,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), by:f[7], s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

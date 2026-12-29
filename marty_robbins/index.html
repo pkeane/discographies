@@ -77,6 +77,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Marty Robbins</h1>
 <p>Discography of the western recordings on the CD set <i>Under Western Skies</i>, 1958–1979: Columbia and MCA. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters. The session data is from a web list (see Notes).</p>
+<p><a href="marty_robbins.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -95,6 +96,7 @@ T|number|masters|title|writers|45s and EPs|LPs|CDs
 E|note added by the editor
 A|LP or CD number|album title                (end of file)
 Several values in one field: separated by "; ". Writers: separated by " - ".
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|Under Western Skies: recordings of 1958–1979|1958–1979
@@ -339,6 +341,15 @@ A|BFX 15146|In The Wild West, Vol. 2
 A|BFX 15147|In The Wild West, Vol. 3
 A|BFX 15183|In The Wild West, Vol. 4
 A|BFX 15213|In The Wild West, Vol. 5
+L|Co|Columbia
+L|B|Columbia EP
+L|MCA|MCA
+L|CL, CS, C, KC, KG, GP, JC|Columbia LP
+L|HS, H, KH|Harmony LP
+L|DS|Columbia Record Club LP
+L|BFX|Bear Family LP
+L|BCD|Bear Family CD
+L|C2K, CK|Columbia CD
 </script>
 
 <script>
@@ -373,6 +384,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), by:f[7], s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

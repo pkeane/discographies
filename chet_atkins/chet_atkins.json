@@ -1,0 +1,9143 @@
+{
+ "title": "Chet Atkins",
+ "page": "https://pkeane.github.io/discographies/chet_atkins/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Galloping Guitar: The Early Years",
+   "number": "BCD 15714",
+   "period": "mid-1940s to 1954",
+   "compilers": [
+    "Dave Samuelson",
+    "Richard Weize"
+   ]
+  },
+  {
+   "title": "Mr. Guitar: The Complete Recordings 1955–1960",
+   "number": "BCD 16539",
+   "period": "1955–1960",
+   "compilers": [
+    "Richard Weize"
+   ]
+  }
+ ],
+ "labels": {
+  "20-": "RCA Victor single, 20 and 21 on 78 rpm, 47 and 48 on 45 rpm",
+  "21-": "RCA Victor single, 20 and 21 on 78 rpm, 47 and 48 on 45 rpm",
+  "47-": "RCA Victor single, 20 and 21 on 78 rpm, 47 and 48 on 45 rpm",
+  "48-": "RCA Victor single, 20 and 21 on 78 rpm, 47 and 48 on 45 rpm",
+  "61-": "RCA Victor single, 20 and 21 on 78 rpm, 47 and 48 on 45 rpm",
+  "420-": "RCA Victor single, reissue",
+  "447-": "RCA Victor single, reissue",
+  "EPA": "RCA Victor EP",
+  "EPB": "RCA Victor EP",
+  "P/EPB": "RCA Victor album set",
+  "LPC": "RCA Victor 33 rpm single with four titles",
+  "AD": "SESAC EP",
+  "A": "SESAC LP",
+  "LPM": "RCA Victor LP",
+  "LSP": "RCA Victor LP",
+  "CPL": "RCA Victor LP",
+  "VPSX": "RCA Victor LP",
+  "CAL": "RCA Camden LP",
+  "CAS": "RCA Camden LP",
+  "BFX": "Bear Family LP",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "c. mid 1940s",
+   "place": "WNOX Studio, Knoxville 24, Tennessee",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Unknown",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "masters": [
+      "none"
+     ],
+     "title": "Why Don't You Leave Me Alone",
+     "writers": [
+      "Bill Stephens"
+     ],
+     "singles": [
+      "acetate"
+     ],
+     "cds": [
+      "BCD 16539-7/27"
+     ]
+    },
+    {
+     "number": "002",
+     "masters": [
+      "none"
+     ],
+     "title": "Empty Slippers",
+     "writers": [
+      "Bill Stephens",
+      "Jerry Collins"
+     ],
+     "singles": [
+      "acetate"
+     ],
+     "cds": [
+      "BCD 16539-7/28"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The 1955-1960 book lists nos. 001 and 002 again at the end, numbered 1 and 2, with \"Unidentified\" for the pianist. The CD numbers come from there. The first book says they are not in its CD set."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "c. mid 1946",
+   "place": "WSM Studio B, Nashville, Tennessee",
+   "producer": "Jim Bulleit",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Louis Innis",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Roy Lanham",
+     "role": "guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar/vocal*"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "E.R. 'Dutch' McMillin",
+     "role": "clarinet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "003",
+     "masters": [
+      "none"
+     ],
+     "title": "Guitar Blues (Pickin' The Blues)",
+     "writers": [
+      "Atkins"
+     ],
+     "singles": [
+      "Bullet 617"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "004",
+     "masters": [
+      "none"
+     ],
+     "title": "Brown Eyes Cryin' In The Rain*",
+     "writers": [
+      "Fowler",
+      "Kinsey"
+     ],
+     "singles": [
+      "Bullet 617"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The above record was issued as 'Chester Atkins And The All-Star Hillbillies'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "August 11, 1947",
+   "details": "09:30-12:30",
+   "place": "RCA Studio C, Chicago, Illinois",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "vocal*/guitar/leader"
+    },
+    {
+     "name": "George Warren Barnes",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Siegel",
+     "role": "bass"
+    },
+    {
+     "name": "Charles Hurta",
+     "role": "fiddle"
+    },
+    {
+     "name": "August P. 'Augie' Klein",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "005",
+     "masters": [
+      "D7-VB-0780"
+     ],
+     "title": "Ain'tcha Tired Of Makin' Me Blue*",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "20-2587"
+     ],
+     "albums": [
+      "CPL1 2503"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "006",
+     "masters": [
+      "D7-VB-0781"
+     ],
+     "title": "I'm Gonna Get Tight*",
+     "writers": [
+      "Jerry Irby"
+     ],
+     "singles": [
+      "20-3006"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "007",
+     "masters": [
+      "D7-VB-0782"
+     ],
+     "title": "Canned Heat",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "20-2472"
+     ],
+     "albums": [
+      "VPSX 6079"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "008",
+     "masters": [
+      "D7-VB-0783"
+     ],
+     "title": "Standing Room Only*",
+     "writers": [
+      "Cy Coben",
+      "Charles Grean"
+     ],
+     "singles": [
+      "20-2587"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Colorado Mountain Boys'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "August 11, 1947",
+   "details": "13:40-16:40",
+   "place": "RCA Studio C, Chicago, Illinois",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "vocal*/guitar/leader"
+    },
+    {
+     "name": "George Warren Barnes",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Siegel",
+     "role": "bass"
+    },
+    {
+     "name": "Charles Hurta",
+     "role": "fiddle"
+    },
+    {
+     "name": "August P. 'Augie' Klein",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "009",
+     "masters": [
+      "D7-VB-0784"
+     ],
+     "title": "Don't Hand Me That Line*",
+     "writers": [
+      "Maurice Kregal",
+      "Dallas Turner"
+     ],
+     "singles": [
+      "20-3294"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "010",
+     "masters": [
+      "D7-VB-0785"
+     ],
+     "title": "Bug Dance",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "20-2692"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "011",
+     "masters": [
+      "D7-VB-0786"
+     ],
+     "title": "(I Know My Baby Loves Me) In Her Own Peculiar Way*",
+     "writers": [
+      "Riley Shepard",
+      "Don Canton"
+     ],
+     "singles": [
+      "20-2472"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "012",
+     "masters": [
+      "D7-VB-0787"
+     ],
+     "title": "The Nashville Jump",
+     "writers": [
+      "Chet Atkins",
+      "Lowell Tennis"
+     ],
+     "singles": [
+      "20-3294"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Colorado Mountain Boys'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "November 11, 1947",
+   "details": "09:30-13:00",
+   "place": "RCA Studio 1, New York City",
+   "producer": "Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "vocal*/guitar/leader"
+    },
+    {
+     "name": "James 'Jimmy' Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Ben 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Joe Biviano",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "013",
+     "masters": [
+      "D7-VB-2029"
+     ],
+     "title": "My Guitar Is My Sweetheart*",
+     "writers": [
+      "David Rhodes",
+      "Alfio Bargnesi"
+     ],
+     "singles": [
+      "20-2692"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "014",
+     "masters": [
+      "D7-VB-2030"
+     ],
+     "title": "I'm Pickin' The Blues*",
+     "writers": [
+      "Chet Atkins",
+      "Jimmy Atkins"
+     ],
+     "singles": [
+      "20-3164"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "015",
+     "masters": [
+      "D7-VB-2031"
+     ],
+     "title": "Gone, Gone, Gone*",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "016",
+     "masters": [
+      "D7-VB-2032"
+     ],
+     "title": "Barnyard Shuffle",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "20-3164"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Colorado Mountain Boys'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "November 19, 1947",
+   "details": "14:00-17:30",
+   "place": "RCA Studio 1, New York City",
+   "producer": "Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "vocal*/guitar/leader"
+    },
+    {
+     "name": "James 'Jimmy' Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Ben 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Joe Biviano",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "017",
+     "masters": [
+      "D7-VB-2206"
+     ],
+     "title": "Save Your Money*",
+     "writers": [
+      "Chet Atkins",
+      "Jim Atkins"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "018",
+     "masters": [
+      "D7-VB-2207"
+     ],
+     "title": "(I May Be Color Blind But) I Know When I'm Blue*",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "20-2876"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "019",
+     "masters": [
+      "D7-VB-2208"
+     ],
+     "title": "I've Been Working On The Guitar",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "20-2876"
+     ],
+     "albums": [
+      "CPL1 2503"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "020",
+     "masters": [
+      "D7-VB-2209"
+     ],
+     "title": "Dizzy Strings",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "20-3006"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Colorado Mountain Boys'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "February 3, 1949",
+   "details": "17:45-19:50",
+   "place": "Fox Theatre Building, 660 Peach Tree Street, N.E., Atlanta, Georgia",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "vocal*/guitar/leader"
+    },
+    {
+     "name": "'Sister' Billie Rose Atkins",
+     "role": "vocal**"
+    },
+    {
+     "name": "Henry D. 'Homer' Haynes",
+     "role": "guitar"
+    },
+    {
+     "name": "Kenneth C. 'Jethro' Burns",
+     "role": "mandolin"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Trio",
+     "role": "vocal chorus***"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "021",
+     "masters": [
+      "D9-VB-0872"
+     ],
+     "title": "Money, Marbles And Chalk*/***",
+     "writers": [
+      "Pop Eckler"
+     ],
+     "singles": [
+      "21-0021"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "022",
+     "masters": [
+      "D9-VB-0873"
+     ],
+     "title": "Wednesday Night Waltz*/**",
+     "writers": [
+      "Spencer Williams"
+     ],
+     "singles": [
+      "21-0139/48-0142"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "023",
+     "masters": [
+      "D9-VB-0874"
+     ],
+     "title": "Guitar Waltz*/**",
+     "writers": [
+      "Zeke Clements"
+     ],
+     "singles": [
+      "21-0067/48-0062"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "024",
+     "masters": [
+      "D9-VB-0875"
+     ],
+     "title": "Telling My Troubles To My Old Guitar*",
+     "writers": [
+      "Don Weston"
+     ],
+     "singles": [
+      "21-0090/48-0089"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Guitar Pickers'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "February 3, 1949",
+   "details": "21:00-22:10",
+   "place": "Fox Theatre Building, 660 Peach Tree Street, N.E., Atlanta, Georgia",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Henry D. 'Homer' Haynes",
+     "role": "guitar"
+    },
+    {
+     "name": "Kenneth C. 'Jethro' Burns",
+     "role": "mandolin"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "025",
+     "masters": [
+      "D9-VB-0876"
+     ],
+     "title": "Dance Of The Goldenrod",
+     "writers": [
+      "John H. Tower"
+     ],
+     "singles": [
+      "21-0090/48-0089"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "026",
+     "masters": [
+      "D9-VB-0877"
+     ],
+     "title": "Galloping On The Guitar",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "21-0021",
+      "20/47-4922",
+      "447-0454",
+      "P/EPB 3079"
+     ],
+     "albums": [
+      "LPM 3079",
+      "LPM 1236",
+      "VPSX 6079"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "027",
+     "masters": [
+      "D9-VB-0878"
+     ],
+     "title": "Barber Shop Rag",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "21-0067/48-0062",
+      "20/47-5565"
+     ],
+     "albums": [
+      "CAL 659",
+      "CPL1 2503"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "028",
+     "masters": [
+      "D9-VB-0879"
+     ],
+     "title": "Centipede Boogie",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "21-0139/48-0142",
+      "20/47-5565"
+     ],
+     "albums": [
+      "CAL 659"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Guitar Pickers'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "October 12, 1949",
+   "details": "17:30-20:30",
+   "place": "RCA Studio A, Chicago, Illinois",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Helen Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Henry D. 'Homer' Haynes",
+     "role": "guitar"
+    },
+    {
+     "name": "Kenneth C. 'Jethro' Burns",
+     "role": "mandolin"
+    },
+    {
+     "name": "Anita Carter",
+     "role": "vocal/bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "029",
+     "masters": [
+      "D9-VB-1964"
+     ],
+     "title": "Under The Hickory Nut Tree",
+     "writers": [
+      "Anita, Helen, June Carter"
+     ],
+     "singles": [
+      "21/48-0329"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "030",
+     "masters": [
+      "D9-VB-1965"
+     ],
+     "title": "I Was Bitten By The Same Bug Twice",
+     "writers": [
+      "Helen Carter"
+     ],
+     "singles": [
+      "21/48-0367"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "031",
+     "masters": [
+      "D9-VB-1966"
+     ],
+     "title": "One More Chance",
+     "writers": [
+      "Margaret Taylor",
+      "Smokey Rogers"
+     ],
+     "singles": [
+      "21-0165/48-0173"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "032",
+     "masters": [
+      "D9-VB-1967"
+     ],
+     "title": "The Old Buck Dance",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "21-0165/48-0173"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Guitar Pickers'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "October 13, 1949",
+   "details": "15:00-18:00",
+   "place": "RCA Studio A, Chicago, Illinois",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry D. 'Homer' Haynes",
+     "role": "guitar"
+    },
+    {
+     "name": "Kenneth C. 'Jethro' Burns",
+     "role": "mandolin/leader"
+    },
+    {
+     "name": "Anita Carter",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "033",
+     "masters": [
+      "D9-VB-1976"
+     ],
+     "title": "Boogie Man Boogie",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "21/48-0367"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "034",
+     "masters": [
+      "D9-VB-1977"
+     ],
+     "title": "Main Street Breakdown",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "21/48-0329",
+      "EPB 3163"
+     ],
+     "albums": [
+      "LPM 3163",
+      "LPM 1236",
+      "VPSX 6079"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints LPM 3163 twice for this title."
+      },
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Guitar Pickers'."
+      },
+      {
+       "from": "source",
+       "text": "This was a split session with Homer & Jethro."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "August 22, 1950",
+   "details": "16:30-19:30",
+   "place": "Brown Radio Productions, 240 1/2 4th Avenue North, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Billie Rose Atkins",
+     "role": "vocal"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Anita Kerr",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "035",
+     "masters": [
+      "E0-VB-5514-D"
+     ],
+     "title": "Confusin'",
+     "writers": [
+      "Louis Innis"
+     ],
+     "singles": [
+      "21/48-0402"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "036",
+     "masters": [
+      "E0-VB-5515-C"
+     ],
+     "title": "Music In My Heart",
+     "writers": [
+      "Helen Carter"
+     ],
+     "singles": [
+      "21/48-0428"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Guitar Pickers'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "August 23, 1950",
+   "details": "12:30-17:00",
+   "place": "Brown Radio Productions, 240 1/2 4th Avenue North, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "'Papa' John Gordy",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "037",
+     "masters": [
+      "E0-VB-5520"
+     ],
+     "title": "Indian Love Call",
+     "writers": [
+      "Harbach",
+      "Hammerstein"
+     ],
+     "singles": [
+      "21/48-0428",
+      "EPB 3163"
+     ],
+     "albums": [
+      "LPM 3163"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "038",
+     "masters": [
+      "E0-VB-5521-C"
+     ],
+     "title": "Birth Of The Blues",
+     "writers": [
+      "DeSylva",
+      "Brown",
+      "Henderson"
+     ],
+     "singles": [
+      "21/48-0402"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Guitar Pickers'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "January 31, 1951",
+   "details": "18:00-21:00",
+   "place": "Brown Radio Productions, 240 1/2 4th Avenue North, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Danny Dill",
+     "role": "vocal*"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano/organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "039",
+     "masters": [
+      "E1-VB-0923-G"
+     ],
+     "title": "Mountain Melody",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "21/48-0440"
+     ],
+     "albums": [
+      "CAL 659"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "040",
+     "masters": [
+      "E1-VB-0924-C"
+     ],
+     "title": "You're Always Brand New*",
+     "writers": [
+      "Stuart Hamblen"
+     ],
+     "singles": [
+      "21/48-0440"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "041",
+     "masters": [
+      "E1-VB-0925-B"
+     ],
+     "title": "My Crazy Heart*",
+     "writers": [
+      "Helen Carter",
+      "Chet Atkins"
+     ],
+     "singles": [
+      "21/48-0471"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "042",
+     "masters": [
+      "E1-VB-0926-G"
+     ],
+     "title": "Hybrid Corn",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "21/48-0500"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Guitar Pickers', except #42, which was issued as 'Chet Atkins - electric guitar with bass'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "April 23, 1951",
+   "place": "RCA Studio 1, New York City",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/bass/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "043",
+     "masters": [
+      "E1-VB-2037"
+     ],
+     "title": "Jitterbug Waltz",
+     "writers": [
+      "Fats Waller"
+     ],
+     "singles": [
+      "21/48-0471"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original record was issued as 'Chet Atkins - playing all instruments'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "April 26, 1951",
+   "details": "13:30-16:30",
+   "place": "RCA Studio 1, New York City",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "044",
+     "masters": [
+      "E1-VB-2038-D"
+     ],
+     "title": "One Man Boogie",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "044A",
+     "masters": [
+      "E1-VB-2038-H"
+     ],
+     "title": "One Man Boogie",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "045",
+     "masters": [
+      "E1-VB-2053-1"
+     ],
+     "title": "Crazy Rhythm",
+     "writers": [
+      "Caesar",
+      "Meyer",
+      "Kahn"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "045A",
+     "masters": [
+      "E1-VB-2053-2"
+     ],
+     "title": "Crazy Rhythm",
+     "writers": [
+      "Caesar",
+      "Meyer",
+      "Kahn"
+     ],
+     "singles": [
+      "21/48-0500"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "E1-VB-2053: The master take (dash-1) is take F, which is used as basic track for the vocal overdub. The overdubbed take that finally has been used from the second session (dash-2) is take B."
+      },
+      {
+       "from": "source",
+       "text": "The original record was issued as 'Chet Atkins with vocal refrain by the Beaver Valley Sweethearts'."
+      }
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Overdub session (E1-VB 2053-2): June 15, 1951 (2 hours); RCA Studio A, Chicago, Illinois; Producer: Stephen H. Sholes",
+     "personnel": [
+      {
+       "name": "Beaver Valley Sweethearts (Colleen and Donna Wilson)",
+       "role": "vocal duet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "September 25, 1951",
+   "details": "11:00-14:00",
+   "place": "RCA Studio 1, New York City",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "James 'Jimmy' Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Frank Carroll",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "046",
+     "masters": [
+      "E1-VB-3668-E"
+     ],
+     "title": "Rustic Dance",
+     "singles": [
+      "20/47-5010"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "047",
+     "masters": [
+      "E1-VB-3669-D"
+     ],
+     "title": "Rainbow",
+     "writers": [
+      "Bryan",
+      "Wenrich"
+     ],
+     "singles": [
+      "20/47-4491"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Galloping Guitar'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "September 27, 1951",
+   "details": "13:00-16:30",
+   "place": "RCA Studio 1, New York City",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "James 'Jimmy' Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Frank Carroll",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "048",
+     "masters": [
+      "E1-VB-3705"
+     ],
+     "title": "In The Mood",
+     "writers": [
+      "Razaf",
+      "Garland"
+     ],
+     "singles": [
+      "20/47-4377"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "049",
+     "masters": [
+      "E1-VB-3706"
+     ],
+     "title": "Spanish Fandango",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "20/47-4684"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Galloping Guitar'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "October 11/12, 1951",
+   "details": "20:15-01:15",
+   "place": "Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Jerry Byrd",
+     "role": "guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano/organ"
+    },
+    {
+     "name": "The Beasley Singers",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "050",
+     "masters": [
+      "E1-VB-4031"
+     ],
+     "title": "Midnight",
+     "writers": [
+      "Boudleaux Bryant",
+      "Chet Atkins"
+     ],
+     "singles": [
+      "20/47-5010"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "051",
+     "masters": [
+      "E1-VB-4032"
+     ],
+     "title": "Good-Bye Blues",
+     "writers": [
+      "McHugh",
+      "Fields",
+      "Johnson"
+     ],
+     "singles": [
+      "20/47-4491"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "052",
+     "masters": [
+      "E1-VB-4033-E"
+     ],
+     "title": "Your Mean Little Heart",
+     "writers": [
+      "Boudleaux Bryant"
+     ],
+     "singles": [
+      "20/47-4684"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "053",
+     "masters": [
+      "E1-VB-4034-E"
+     ],
+     "title": "Sweet Bunch Of Daisies",
+     "writers": [
+      "Boudleaux Bryant",
+      "Chet Atkins"
+     ],
+     "singles": [
+      "20/47-4377"
+     ],
+     "albums": [
+      "VPSX 6079"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Galloping Guitar with vocal refrain by The Beasley Singers'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "May 16, 1952",
+   "details": "15:00-18:00",
+   "place": "Brown Radio Productions, 240 1/2 4th Avenue North, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "054",
+     "masters": [
+      "E2-VB-6258"
+     ],
+     "title": "Blue Gypsy",
+     "writers": [
+      "Boudleaux Bryant",
+      "Chet Atkins"
+     ],
+     "singles": [
+      "EPB 3163"
+     ],
+     "albums": [
+      "LPM 3163"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "055",
+     "masters": [
+      "E2-VB-6259"
+     ],
+     "title": "The 3rd Man Theme",
+     "writers": [
+      "Anton Karas"
+     ],
+     "singles": [
+      "20/47-4925",
+      "P/EPB 3079"
+     ],
+     "albums": [
+      "LPM 3079"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "056",
+     "masters": [
+      "E2-VB-6260"
+     ],
+     "title": "St. Louis Blues",
+     "writers": [
+      "W.C. Handy"
+     ],
+     "singles": [
+      "20/47-4923",
+      "P/EPB 3079"
+     ],
+     "albums": [
+      "LPM 3079"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "057",
+     "masters": [
+      "E2-VB-6261"
+     ],
+     "title": "Nobody's Sweetheart",
+     "writers": [
+      "Elmer Schoebel",
+      "Ernie Erdman",
+      "Gus Kahn",
+      "Billy Meyers"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "058",
+     "masters": [
+      "E2-VB-6266"
+     ],
+     "title": "Lover Come Back To Me",
+     "writers": [
+      "Sigmund Romberg"
+     ],
+     "singles": [
+      "20/47-4924",
+      "P/EPB 3079"
+     ],
+     "albums": [
+      "LPM 3079"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Galloping Guitar'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "July 29/30, 1952",
+   "details": "22:00-01:00",
+   "place": "RCA Studio 2, New York City",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "059",
+     "masters": [
+      "E2-VB-6843-D"
+     ],
+     "title": "Stephen Foster Medley",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "20/47-4922",
+      "P/EPB 3079"
+     ],
+     "albums": [
+      "LPM 3079",
+      "CAL 659"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "060",
+     "masters": [
+      "E2-VB-6844-C"
+     ],
+     "title": "Hangover Blues",
+     "writers": [
+      "Chet Atkins",
+      "Boudleaux Bryant"
+     ],
+     "singles": [
+      "20/47-4923",
+      "P/EPB 3079"
+     ],
+     "albums": [
+      "LPM 3079"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "061",
+     "masters": [
+      "E2-VB-6845-G"
+     ],
+     "title": "Imagination",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "20/47-4925",
+      "P/EPB 3079"
+     ],
+     "albums": [
+      "LPM 3079"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "062",
+     "masters": [
+      "E2-VB-6846-C"
+     ],
+     "title": "Black Mountain Rag",
+     "writers": [
+      "Tommy Magness"
+     ],
+     "singles": [
+      "20/47-4924",
+      "447-0455",
+      "P/EPB 3079"
+     ],
+     "albums": [
+      "LPM 3079"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Galloping Guitar'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "July 30, 1952",
+   "details": "10:00-15:00",
+   "place": "RCA Studio, New York City",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Rosalie Allen",
+     "role": "vocal*"
+    },
+    {
+     "name": "Al Chernet",
+     "role": "guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Marty Gold",
+     "role": "piano/organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "063",
+     "masters": [
+      "E2-VB-6856-F"
+     ],
+     "title": "Guitar Polka*",
+     "singles": [
+      "20/47-5100"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "064",
+     "masters": [
+      "E2-VB-6857-D"
+     ],
+     "title": "Dream Train*",
+     "singles": [
+      "20/47-5100"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "065",
+     "masters": [
+      "E2-VB-6858"
+     ],
+     "title": "Meet Mr. Callaghan",
+     "writers": [
+      "Eric Spear"
+     ],
+     "singles": [
+      "20/47-4896"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "066",
+     "masters": [
+      "E2-VB-6859"
+     ],
+     "title": "Chinatown, My Chinatown",
+     "writers": [
+      "Jerome",
+      "Schwartz"
+     ],
+     "singles": [
+      "20/47-4896",
+      "EPA 5052"
+     ],
+     "albums": [
+      "VPSX 6079",
+      "CPL1 2503"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Galloping Guitar' (# 63/64 with Rosalie Allen)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "October 16, 1952",
+   "details": "19:00-22:00",
+   "place": "Brown Radio Productions, 240 1/2 4th Avenue North, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Henry D. 'Homer' Haynes",
+     "role": "guitar"
+    },
+    {
+     "name": "Kenneth C. 'Jethro' Burns",
+     "role": "mandolin"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "067",
+     "masters": [
+      "E2-VB-7643-C"
+     ],
+     "title": "High Rockin' Swing",
+     "writers": [
+      "Joe Avants",
+      "Archie Tennant"
+     ],
+     "singles": [
+      "20/47-5181"
+     ],
+     "albums": [
+      "CAL 659"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "068",
+     "masters": [
+      "E2-VB-7644-C"
+     ],
+     "title": "Fig Leaf Rag",
+     "writers": [
+      "Chet Atkins",
+      "Boudleaux Bryant"
+     ],
+     "singles": [
+      "20/47-5181",
+      "420/447-0450"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This was a split session between Homer & Jethro & The Country All Stars. High Rocking Swing was originally listed as Untitled No. 1. Then original record was issued as 'Chet Atkins And His Galloping Guitar'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "March 18, 1953",
+   "details": "18:30-21:30",
+   "place": "RCA Studio 1, New York City",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar (20:00-21:30)"
+    },
+    {
+     "name": "Jerry Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Phil Kraus",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "069",
+     "masters": [
+      "E3-VB-0867"
+     ],
+     "title": "Oh By Jingo!",
+     "writers": [
+      "Brown",
+      "von Tilzer"
+     ],
+     "singles": [
+      "EPB 3163"
+     ],
+     "albums": [
+      "LPM 3163"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "070",
+     "masters": [
+      "E3-VB-0870"
+     ],
+     "title": "Hello Ma Baby",
+     "writers": [
+      "Howard",
+      "Emerson"
+     ],
+     "singles": [
+      "EPB 3163"
+     ],
+     "albums": [
+      "LPM 3163"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "071",
+     "masters": [
+      "E3-VB-0871-F/G"
+     ],
+     "title": "The Bells Of St. Mary's",
+     "writers": [
+      "Adams",
+      "Furber"
+     ],
+     "singles": [
+      "20/47-5300"
+     ],
+     "albums": [
+      "CAL 659"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Galloping Guitar'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "March 20, 1953",
+   "details": "10:45-13:45",
+   "place": "RCA Studio 2, New York City",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Henry D. 'Homer' Haynes",
+     "role": "guitar"
+    },
+    {
+     "name": "Kenneth C. 'Jethro' Burns",
+     "role": "mandolin"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "072",
+     "masters": [
+      "E3-VB-0879-C/E"
+     ],
+     "title": "Country Gentleman",
+     "writers": [
+      "Chet Atkins",
+      "Boudleaux Bryant"
+     ],
+     "singles": [
+      "20/47-5300",
+      "47-9229",
+      "420/447-0450"
+     ],
+     "albums": [
+      "VPSX 6079",
+      "LPM 6015"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "073",
+     "masters": [
+      "E3-VB-0880"
+     ],
+     "title": "Memphis Blues",
+     "writers": [
+      "W.C. Handy"
+     ],
+     "singles": [
+      "EPB 3163"
+     ],
+     "albums": [
+      "LPM 3163"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "074",
+     "masters": [
+      "E3-VB-0881"
+     ],
+     "title": "Alice Blue Gown",
+     "writers": [
+      "Tierney",
+      "McCarthy"
+     ],
+     "singles": [
+      "EPB 3163"
+     ],
+     "albums": [
+      "LPM 3163"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "075",
+     "masters": [
+      "E3-VB-0882"
+     ],
+     "title": "12th Street Rag",
+     "writers": [
+      "Bowman"
+     ],
+     "singles": [
+      "EPB 3163"
+     ],
+     "albums": [
+      "LPM 3163",
+      "LPM 1236"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Galloping Guitar'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "September 17, 1953",
+   "details": "20:00-23:00",
+   "place": "Thomas Productions, 109 13th Avenue North, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Louis Innis",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry Byrd",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "076",
+     "masters": [
+      "E3-VB-2201-C"
+     ],
+     "title": "Peeping Tom",
+     "writers": [
+      "Chet Atkins",
+      "Boudleaux Bryant"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "077",
+     "masters": [
+      "E3-VB-2202-M"
+     ],
+     "title": "Three O'Clock In The Morning",
+     "writers": [
+      "Dorothy Terriss",
+      "Julian Robeldo"
+     ],
+     "singles": [
+      "20/47-5484"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "078",
+     "masters": [
+      "E3-V4B-2203-D"
+     ],
+     "title": "Georgia Camp Meeting",
+     "writers": [
+      "Public Domain"
+     ],
+     "singles": [
+      "20/47-5650",
+      "P/EPB 3192"
+     ],
+     "albums": [
+      "LPM 3192"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Master number as printed. The other numbers in this session begin E3-VB, so \"V4B\" is probably a misprint."
+      }
+     ]
+    },
+    {
+     "number": "079",
+     "masters": [
+      "E3-VB-2204-I"
+     ],
+     "title": "City Slicker",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "20/47-5484"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Galloping Guitar'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "November 20, 1953",
+   "details": "20:45-23:45",
+   "place": "Thomas Productions, 109 13th Avenue North, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Henry D. 'Homer' Haynes",
+     "role": "guitar"
+    },
+    {
+     "name": "Kenneth C. 'Jethro' Burns",
+     "role": "mandolin"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "080",
+     "masters": [
+      "E3-6B-2657"
+     ],
+     "title": "Dill Pickle Rag",
+     "writers": [
+      "Public Domain"
+     ],
+     "albums": [
+      "CAL 659"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Master number as printed. The other numbers in this session begin E3-VB, so \"6B\" is probably a misprint."
+      }
+     ]
+    },
+    {
+     "number": "081",
+     "masters": [
+      "E3-VB-2658-alt"
+     ],
+     "title": "Rubber Doll Rag",
+     "writers": [
+      "Bud Landress"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "081A",
+     "masters": [
+      "E3-VB-2658"
+     ],
+     "title": "Rubber Doll Rag",
+     "writers": [
+      "Bud Landress"
+     ],
+     "albums": [
+      "CAL 659"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "082",
+     "masters": [
+      "E3-VB-2659"
+     ],
+     "title": "Beautiful Ohio",
+     "writers": [
+      "McDonald",
+      "Earl"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Galloping Guitar'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "December 24, 1953",
+   "place": "Thomas Productions, 109 13th Avenue North, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Louis Innis",
+     "role": "guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "083",
+     "masters": [
+      "E3-VB-2997"
+     ],
+     "title": "Kentucky Derby",
+     "writers": [
+      "Chet Atkins",
+      "Boudleaux Bryant"
+     ],
+     "singles": [
+      "20/47-5704"
+     ],
+     "albums": [
+      "CAL 659"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "084",
+     "masters": [
+      "E3-VB-2998"
+     ],
+     "title": "Wildwood Flower",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "20/47-5638",
+      "447-0454"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "085",
+     "masters": [
+      "E3-VB-2999"
+     ],
+     "title": "Guitars On Parade",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "086",
+     "masters": [
+      "E3-VB-3000"
+     ],
+     "title": "Simple Simon",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "20/47-5638"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Galloping Guitar'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "March 8, 1954",
+   "details": "14:00-17:00",
+   "place": "RCA Studio, Chicago, Illinois",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/vocal*"
+    },
+    {
+     "name": "Henry D. 'Homer' Haynes",
+     "role": "guitar"
+    },
+    {
+     "name": "Kenneth C. 'Jethro' Burns",
+     "role": "mandolin/leader"
+    },
+    {
+     "name": "Arthur E. 'Holly' Swanson",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "087",
+     "masters": [
+      "E4-VB-3227"
+     ],
+     "title": "Get Up And Go*",
+     "writers": [
+      "Mac McCarthy"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "088",
+     "masters": [
+      "E4-VB-3228-E"
+     ],
+     "title": "Pagan Love Song",
+     "writers": [
+      "Freed",
+      "Brown"
+     ],
+     "singles": [
+      "EPA 588"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This is a split session with Homer & Jethro."
+      },
+      {
+       "from": "source",
+       "text": "The original record was issued as 'Chet Atkins And His Galloping Guitar'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "March 9, 1954",
+   "details": "10:30-13:30",
+   "place": "RCA Studio, Chicago, Illinois",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Henry D. 'Homer' Haynes",
+     "role": "guitar"
+    },
+    {
+     "name": "Kenneth C. 'Jethro' Burns",
+     "role": "mandolin"
+    },
+    {
+     "name": "Arthur E. 'Holly' Swanson",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "089",
+     "masters": [
+      "E3-VB-2659-2"
+     ],
+     "title": "Beautiful Ohio",
+     "writers": [
+      "MacDonald",
+      "Earl"
+     ],
+     "singles": [
+      "EPA 588"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "090",
+     "masters": [
+      "E4-VB-3229-B"
+     ],
+     "title": "Downhill Drag",
+     "writers": [
+      "Chet Atkins",
+      "Boudleaux Bryant"
+     ],
+     "singles": [
+      "20/47-5704"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "091",
+     "masters": [
+      "E4-VB-3230"
+     ],
+     "title": "Avalon",
+     "writers": [
+      "Jolson",
+      "DeSylva",
+      "Rose"
+     ],
+     "singles": [
+      "EPA 588"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "092",
+     "masters": [
+      "E4-VB-3231"
+     ],
+     "title": "Sunrise Serenade",
+     "writers": [
+      "Carle"
+     ],
+     "singles": [
+      "EPA 588"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original records were issued as 'Chet Atkins And His Galloping Guitar'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "May 9, 1954",
+   "place": "Robinson Memorial Auditorium, Little Rock, Arkansas",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "'Bud' Isaacs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Don Slayman",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "000",
+     "masters": [
+      "E4-VH-0661"
+     ],
+     "title": "Downhill Drag",
+     "writers": [
+      "Chet Atkins",
+      "Boudleux Bryant"
+     ],
+     "singles": [
+      "EPB 3220"
+     ],
+     "albums": [
+      "LPM 3220",
+      "BFX 15276"
+     ]
+    },
+    {
+     "number": "000",
+     "masters": [
+      "E4-VH-0661"
+     ],
+     "title": "Yankee Doodle / Dixie",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "EPB 3220"
+     ],
+     "albums": [
+      "LPM 3220",
+      "BFX 15276"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "June 20, 1954",
+   "details": "21:00-00:00",
+   "place": "Owen Bradley Studio, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Louis Innis",
+     "role": "guitar/harmony vocal**"
+    },
+    {
+     "name": "Jerry Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Eddie 'Red' Kirk",
+     "role": "vocal*/lead vocal**"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "093",
+     "masters": [
+      "E4-VB-4715-6"
+     ],
+     "title": "San Antonio Rose",
+     "writers": [
+      "Bob Wills"
+     ],
+     "singles": [
+      "20/47-5813",
+      "EPA 5052",
+      "420/447-0451"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "094",
+     "masters": [
+      "E4-VB-4716-3"
+     ],
+     "title": "Set A Spell*",
+     "writers": [
+      "Chet Atkins",
+      "Louis Innis"
+     ],
+     "singles": [
+      "20/47-5956"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "095",
+     "masters": [
+      "E4-VB-4717-5C"
+     ],
+     "title": "Mister Misery**",
+     "writers": [
+      "Chet Atkins",
+      "Louis Innis"
+     ],
+     "singles": [
+      "20/47-5813"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "096",
+     "masters": [
+      "E4-VB-4718-6"
+     ],
+     "title": "Get Up And Go*",
+     "writers": [
+      "Mac McCarthy"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "September 26, 1954",
+   "details": "20:00-23:00",
+   "place": "Thomas Productions, 109 13th Avenue North, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "'Bud' Isaacs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    },
+    {
+     "name": "'Papa' John Gordy",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "097",
+     "masters": [
+      "E4-VB-5526"
+     ],
+     "title": "South",
+     "writers": [
+      "Moten",
+      "Hayes",
+      "Charles"
+     ],
+     "singles": [
+      "EPB 1090"
+     ],
+     "albums": [
+      "LPM 1090"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "098",
+     "masters": [
+      "E4-VB-5527"
+     ],
+     "title": "Alabama Jubilee",
+     "writers": [
+      "Cobb",
+      "Yellen"
+     ],
+     "singles": [
+      "EPB 1090"
+     ],
+     "albums": [
+      "LPM 1090"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "099",
+     "masters": [
+      "E4-VB-5528"
+     ],
+     "title": "Corrine, Corrina",
+     "writers": [
+      "Williams",
+      "Chatman",
+      "Parish"
+     ],
+     "albums": [
+      "LPM 1090"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "100",
+     "masters": [
+      "E4-VB-5529"
+     ],
+     "title": "Indiana (Back Home In Indiana)",
+     "writers": [
+      "Henley",
+      "MacDonald"
+     ],
+     "singles": [
+      "EPB 1090"
+     ],
+     "albums": [
+      "LPM 1090"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "September 27, 1954",
+   "details": "14:00-17:00",
+   "place": "Thomas Productions, 109 13th Avenue North, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "'Bud' Isaacs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    },
+    {
+     "name": "'Papa' John Gordy",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "101",
+     "masters": [
+      "E4-VB-5530"
+     ],
+     "title": "Red Wing",
+     "writers": [
+      "Mills",
+      "Chattaway"
+     ],
+     "albums": [
+      "LPM 1090"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "102",
+     "masters": [
+      "E4-VB-5531"
+     ],
+     "title": "Frankie And Johnnie",
+     "writers": [
+      "Public Domain"
+     ],
+     "singles": [
+      "EPB 1090"
+     ],
+     "albums": [
+      "LPM 1090"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "E4-VB-5532"
+     ],
+     "title": "A Gay Ranchero",
+     "writers": [
+      "Tuvin",
+      "Luban",
+      "Espinosa"
+     ],
+     "singles": [
+      "EPB 1090"
+     ],
+     "albums": [
+      "LPM 1090"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "E4-VB-5533-C"
+     ],
+     "title": "Ballin' The Jack",
+     "writers": [
+      "Smith",
+      "Burris"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "E4-VB-5534"
+     ],
+     "title": "Honeysuckle Rose",
+     "writers": [
+      "Fats Waller"
+     ],
+     "albums": [
+      "LPM 1090"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "October 3, 1954",
+   "details": "14:00-18:00",
+   "place": "Thomas Productions, 109 13th Avenue North, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Clarence E. 'Hank' Snow",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "106",
+     "masters": [
+      "E4-VB-5572-H"
+     ],
+     "title": "Darktown Strutters Ball",
+     "writers": [
+      "Shelton Brooks"
+     ],
+     "cds": [
+      "BCD 15476",
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "107",
+     "masters": [
+      "E4-VB-5573-F"
+     ],
+     "title": "The Old Spinning Wheel",
+     "writers": [
+      "Billy Hill"
+     ],
+     "singles": [
+      "20/47-5995"
+     ],
+     "cds": [
+      "BCD 15476",
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "E4-VB-5574-C"
+     ],
+     "title": "Silver Bell",
+     "writers": [
+      "Percy Wenrich",
+      "Edward Madden"
+     ],
+     "singles": [
+      "20/47-5995"
+     ],
+     "cds": [
+      "BCD 15476",
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "E4-VB-5575-E"
+     ],
+     "title": "Under The Double Eagle",
+     "writers": [
+      "J.F. Wagner"
+     ],
+     "cds": [
+      "BCD 15476",
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original record was issued as 'Chet Atkins and Hank Snow Guitar Duet'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "November 16, 1954",
+   "details": "19:15-22:15",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "'Bud' Isaacs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    },
+    {
+     "name": "'Papa' John Gordy",
+     "role": "piano/celeste*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "110",
+     "masters": [
+      "E4-VB-6013"
+     ],
+     "title": "The Birth Of The Blues",
+     "writers": [
+      "DeSylva",
+      "Brown",
+      "Henderson"
+     ],
+     "singles": [
+      "EPB 1090"
+     ],
+     "albums": [
+      "LPM 1090"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "111",
+     "masters": [
+      "E4-VB-6014"
+     ],
+     "title": "Have You Ever Been Lonely",
+     "writers": [
+      "Brown",
+      "deRose"
+     ],
+     "singles": [
+      "EPB 1090"
+     ],
+     "albums": [
+      "LPM 1090"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "E4-VB-6015"
+     ],
+     "title": "Caravan*",
+     "writers": [
+      "Tizol",
+      "Ellington",
+      "Mills"
+     ],
+     "singles": [
+      "EPB 1090"
+     ],
+     "albums": [
+      "LPM 1090"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "113",
+     "masters": [
+      "E4-VB-6016"
+     ],
+     "title": "Old Man River",
+     "writers": [
+      "Hammerstein",
+      "Kern"
+     ],
+     "albums": [
+      "LPM 1090"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Bullet and RCA Victor recordings, 1940s–1954",
+   "date": "November 17, 1954",
+   "details": "19:45-23:15",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "'Bud' Isaacs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin Hughes",
+     "role": "piano/celeste"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "114",
+     "masters": [
+      "E4-VB-6023"
+     ],
+     "title": "Mister Sandman",
+     "writers": [
+      "Pat Ballard"
+     ],
+     "singles": [
+      "20/47-5956",
+      "447-0453"
+     ],
+     "albums": [
+      "CAL 781"
+     ],
+     "cds": [
+      "BCD 15714"
+     ]
+    },
+    {
+     "number": "115",
+     "masters": [
+      "E4-VB-6024"
+     ],
+     "title": "New Spanish Two Step",
+     "writers": [
+      "Tommy Duncan",
+      "Bob Wills"
+     ],
+     "cds": [
+      "BCD 15714"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This is a split session with Ruby Wells."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "March 7, 1955",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "116",
+     "masters": [
+      "F2-WB-0277"
+     ],
+     "title": "Cherry Pink And Apple Blossom White",
+     "writers": [
+      "J. Larue",
+      "Jack David",
+      "Louiguy"
+     ],
+     "singles": [
+      "EPA 594"
+     ],
+     "cds": [
+      "BCD 16539-1/1"
+     ]
+    },
+    {
+     "number": "117",
+     "masters": [
+      "F2-WB-0278"
+     ],
+     "title": "(The Wallflower) Dance With Me, Henry",
+     "writers": [
+      "J. Etta",
+      "P. Otis"
+     ],
+     "singles": [
+      "EPA 594"
+     ],
+     "cds": [
+      "BCD 16539-1/2"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "F2-WB-0279"
+     ],
+     "title": "Darling, Je Vous Aime Beaucoup",
+     "writers": [
+      "Anna Sosenko"
+     ],
+     "singles": [
+      "EPA 594"
+     ],
+     "albums": [
+      "CAL 659"
+     ],
+     "cds": [
+      "BCD 16539-1/3"
+     ]
+    },
+    {
+     "number": "119",
+     "masters": [
+      "F2-WB-0280"
+     ],
+     "title": "Tweedle Dee",
+     "writers": [
+      "Winfield Scott"
+     ],
+     "singles": [
+      "EPA 594"
+     ],
+     "cds": [
+      "BCD 16539-1/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "April 7, 1955",
+   "details": "11:00-14:30",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Jerry L. Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr, Donald Austin Footrell, Mildred 'Millie' Kirkham, Brock Speer",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "120",
+     "masters": [
+      "F2-WB-2207"
+     ],
+     "title": "Hey, Mr. Guitar (Hey, Mr. Banjo)",
+     "writers": [
+      "Freddy Morgan",
+      "Norman Malkin"
+     ],
+     "singles": [
+      "20/47-6108"
+     ],
+     "cds": [
+      "BCD 16539-1/5"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This is a split session with 'Nita, Rita and Ruby'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "April 8, 1955",
+   "details": "11:00-16:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "121",
+     "masters": [
+      "F2-WB-2212"
+     ],
+     "title": "Unchained Melody",
+     "writers": [
+      "Hy Zaret",
+      "Alex North"
+     ],
+     "singles": [
+      "20/47-6108"
+     ],
+     "cds": [
+      "BCD 16539-1/6"
+     ]
+    },
+    {
+     "number": "122",
+     "masters": [
+      "F2-WB-2229"
+     ],
+     "title": "Tennessee Polka",
+     "writers": [
+      "Erwin King"
+     ],
+     "cds": [
+      "BCD 16539-1/7"
+     ]
+    },
+    {
+     "number": "123",
+     "masters": [
+      "F2-WB-2230"
+     ],
+     "title": "Blues In The Night",
+     "writers": [
+      "Harold Arlen",
+      "Johnny Mercer"
+     ],
+     "singles": [
+      "EPA 686"
+     ],
+     "albums": [
+      "LPM 1197"
+     ],
+     "cds": [
+      "BCD 16539-1/8"
+     ]
+    },
+    {
+     "number": "124",
+     "masters": [
+      "F2-WB-2231"
+     ],
+     "title": "Black Mountain Rag",
+     "writers": [
+      "Tom Magness"
+     ],
+     "singles": [
+      "EPA 796"
+     ],
+     "albums": [
+      "LPM 1236"
+     ],
+     "cds": [
+      "BCD 16539-1/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "June 29, 1955",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Johnnie deGeorge",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "125",
+     "masters": [
+      "F2-WB-3939"
+     ],
+     "title": "Somebody Stole My Gal",
+     "writers": [
+      "Leo Woods"
+     ],
+     "singles": [
+      "20/47-6199"
+     ],
+     "cds": [
+      "BCD 16539-1/10"
+     ]
+    },
+    {
+     "number": "126",
+     "masters": [
+      "F2-WB-3940"
+     ],
+     "title": "Shine On Harvest Moon",
+     "writers": [
+      "Jack Norworth",
+      "Nora Bayes"
+     ],
+     "singles": [
+      "20/47-6199"
+     ],
+     "cds": [
+      "BCD 16539-1/11"
+     ]
+    },
+    {
+     "number": "127",
+     "masters": [
+      "F2-WB-3941"
+     ],
+     "title": "Show Me The Way To Go Home",
+     "writers": [
+      "Irving King"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "F2-WB-3942"
+     ],
+     "title": "The Blue Danube",
+     "writers": [
+      "Johann Strauss, Jr"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "October 16, 1955",
+   "details": "19:00-22:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "poss. Merle Atkins",
+     "role": "vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "129",
+     "masters": [
+      "F2-WB-7224"
+     ],
+     "title": "Jingle Bells",
+     "singles": [
+      "20/47-6314"
+     ],
+     "cds": [
+      "BCD 16539-1/12"
+     ]
+    },
+    {
+     "number": "130",
+     "masters": [
+      "F2-WB-7402"
+     ],
+     "title": "Christmas Carols",
+     "singles": [
+      "20/47-6314"
+     ],
+     "cds": [
+      "BCD 16539-1/13"
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "F2-WB-7403"
+     ],
+     "title": "Cecilia",
+     "writers": [
+      "Harry Ruby",
+      "Dave Dreyer"
+     ],
+     "singles": [
+      "20/47-6550",
+      "EPA 5154"
+     ],
+     "cds": [
+      "BCD 16539-1/14"
+     ]
+    },
+    {
+     "number": "132",
+     "masters": [
+      "F2-WB-7404"
+     ],
+     "title": "Arrivederci, Roma",
+     "writers": [
+      "Carl Sigman",
+      "Renato Ranucci"
+     ],
+     "cds": [
+      "BCD 16539-1/15"
+     ]
+    },
+    {
+     "number": "133",
+     "masters": [
+      "F2-WB-7405"
+     ],
+     "title": "Sleigh Bells, Reindeer And Snow*",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "cds": [
+      "BCD 16539-1/16"
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "F2-WB-7593"
+     ],
+     "title": "New Spanish Two Step",
+     "writers": [
+      "Tommy Duncan",
+      "Bob Wills"
+     ],
+     "cds": [
+      "BCD 16539-1/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "October 26, 1955",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "135",
+     "masters": [
+      "F2-WB-6551"
+     ],
+     "title": "Intermezzo",
+     "writers": [
+      "Provost"
+     ],
+     "singles": [
+      "EPA 687"
+     ],
+     "albums": [
+      "LPM 1197"
+     ],
+     "cds": [
+      "BCD 16539-1/18"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Master numbers for nos. 135-145 run against the dates: the October 26 session has 6551-6553, October 27 has 6547-6550 and October 28 has 6543-6546."
+      }
+     ]
+    },
+    {
+     "number": "136",
+     "masters": [
+      "F2-WB-6552"
+     ],
+     "title": "Tenderly",
+     "writers": [
+      "Walter Grosz",
+      "Jack Lawrence"
+     ],
+     "singles": [
+      "EPA 686"
+     ],
+     "albums": [
+      "LPM 1197"
+     ],
+     "cds": [
+      "BCD 16539-1/19"
+     ]
+    },
+    {
+     "number": "137",
+     "masters": [
+      "F2-WB-6553"
+     ],
+     "title": "Minute Waltz",
+     "writers": [
+      "Chopin"
+     ],
+     "singles": [
+      "EPA 687"
+     ],
+     "albums": [
+      "LPM 1197"
+     ],
+     "cds": [
+      "BCD 16539-1/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "October 27, 1955",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "138",
+     "masters": [
+      "F2-WB-6547"
+     ],
+     "title": "Minuet - From French Harpsichord Suite, Prelude From Six Short Preludes",
+     "writers": [
+      "J. S. Bach"
+     ],
+     "singles": [
+      "EPA 687"
+     ],
+     "albums": [
+      "LPM 1197"
+     ],
+     "cds": [
+      "BCD 16539-1/21"
+     ]
+    },
+    {
+     "number": "139",
+     "masters": [
+      "F2-WB-6548"
+     ],
+     "title": "Schön Rosmarien",
+     "writers": [
+      "Fritz Kreisler"
+     ],
+     "singles": [
+      "EPA 687"
+     ],
+     "albums": [
+      "LPM 1197"
+     ],
+     "cds": [
+      "BCD 16539-1/22"
+     ]
+    },
+    {
+     "number": "140",
+     "masters": [
+      "F2-WB-6549"
+     ],
+     "title": "Tip-Toe Through The Tulips With Me",
+     "writers": [
+      "Al Dubin",
+      "Joe Burke"
+     ],
+     "singles": [
+      "EPA 686"
+     ],
+     "albums": [
+      "LPM 1197"
+     ],
+     "cds": [
+      "BCD 16539-1/23"
+     ]
+    },
+    {
+     "number": "141",
+     "masters": [
+      "F2-WB-6550"
+     ],
+     "title": "Arkansaw Traveler",
+     "writers": [
+      "arr. Roy Lanham"
+     ],
+     "singles": [
+      "EPA 685"
+     ],
+     "albums": [
+      "LPM 1197"
+     ],
+     "cds": [
+      "BCD 16539-1/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "October 28, 1955",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "142",
+     "masters": [
+      "F2-WB-6543"
+     ],
+     "title": "Little Rock Getaway",
+     "writers": [
+      "Joe Sullivan"
+     ],
+     "singles": [
+      "EPA 686"
+     ],
+     "albums": [
+      "LPM 1197"
+     ],
+     "cds": [
+      "BCD 16539-1/25"
+     ]
+    },
+    {
+     "number": "143",
+     "masters": [
+      "F2-WB-6544"
+     ],
+     "title": "Ochi Chornya (Dark Eyes)",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EPA 685"
+     ],
+     "albums": [
+      "LPM 1197"
+     ],
+     "cds": [
+      "BCD 16539-1/26"
+     ]
+    },
+    {
+     "number": "144",
+     "masters": [
+      "F2-WB-6545"
+     ],
+     "title": "Londonderry Air",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EPA 685"
+     ],
+     "albums": [
+      "LPM 1197"
+     ],
+     "cds": [
+      "BCD 16539-1/27"
+     ]
+    },
+    {
+     "number": "145",
+     "masters": [
+      "F2-WB-6546"
+     ],
+     "title": "La Golondrina (The Swallow)",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EPA 685"
+     ],
+     "albums": [
+      "LPM 1197"
+     ],
+     "cds": [
+      "BCD 16539-1/28"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "November 22, 1955",
+   "details": "19:30-22:30",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "146",
+     "masters": [
+      "F2-WB-6554"
+     ],
+     "title": "The Poor People Of Paris (Jean's Song) (Version 2)",
+     "writers": [
+      "Marguerite Monnot"
+     ],
+     "singles": [
+      "20/47-6366"
+     ],
+     "cds": [
+      "BCD 16539-1/31"
+     ]
+    },
+    {
+     "number": "146A",
+     "masters": [
+      "F2-WB-6554-2"
+     ],
+     "title": "The Poor People Of Paris (Jean's Song) (Version 1)",
+     "writers": [
+      "Marguerite Monnot"
+     ],
+     "singles": [
+      "20/47-6366",
+      "EPA 5052"
+     ],
+     "cds": [
+      "BCD 16539-1/29"
+     ]
+    },
+    {
+     "number": "147",
+     "masters": [
+      "F2-WB-6555"
+     ],
+     "title": "Honey (Version 2)",
+     "writers": [
+      "Gillespie",
+      "Whiting",
+      "Simons"
+     ],
+     "singles": [
+      "20/47-6366"
+     ],
+     "cds": [
+      "BCD 16539-1/32"
+     ]
+    },
+    {
+     "number": "147A",
+     "masters": [
+      "F2-WB-6555-2"
+     ],
+     "title": "Honey (Version 1)",
+     "writers": [
+      "Gillespie",
+      "Whiting",
+      "Simons"
+     ],
+     "singles": [
+      "20/47-6366"
+     ],
+     "cds": [
+      "BCD 16539-1/30"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The re-recordings may have been recorded at a later date."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "March 20, 1956",
+   "details": "19:00-22:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Clarence E. 'Hank' Snow",
+     "role": "guitar*"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "148",
+     "masters": [
+      "G2-WB-0251"
+     ],
+     "title": "The Lady Loves Me",
+     "writers": [
+      "Klaus Peter Moesser",
+      "Paul Giese",
+      "Wolf Peterson",
+      "Shorty Long",
+      "Susan Heather"
+     ],
+     "singles": [
+      "20/47-6550"
+     ],
+     "cds": [
+      "BCD 16539-2/1"
+     ]
+    },
+    {
+     "number": "149",
+     "masters": [
+      "G2-WB-0252"
+     ],
+     "title": "New Spanish Two Step*",
+     "writers": [
+      "Bob Wills"
+     ],
+     "singles": [
+      "20/47-6558"
+     ],
+     "cds": [
+      "BCD 16539-2/2"
+     ]
+    },
+    {
+     "number": "150",
+     "masters": [
+      "G2-WB-0253"
+     ],
+     "title": "Reminiscing*",
+     "writers": [
+      "Clarence E. Snow"
+     ],
+     "singles": [
+      "20/47-6558"
+     ],
+     "cds": [
+      "BCD 16539-2/3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "May 22, 1956",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "G2-WB-0283"
+     ],
+     "title": "Warm All Over (from 'The Most Happy Fella')",
+     "writers": [
+      "Frank Loesser"
+     ],
+     "singles": [
+      "EPA 900"
+     ],
+     "cds": [
+      "BCD 16539-7/23"
+     ]
+    },
+    {
+     "number": "2",
+     "masters": [
+      "G2-WB-0284"
+     ],
+     "title": "Big D (from 'The Most Happy Fella')",
+     "writers": [
+      "Frank Loesser"
+     ],
+     "singles": [
+      "EPA 900"
+     ],
+     "cds": [
+      "BCD 16539-7/24"
+     ]
+    },
+    {
+     "number": "3",
+     "masters": [
+      "G2-WB-0285"
+     ],
+     "title": "Don't Cry (from 'The Most Happy Fella')",
+     "writers": [
+      "Frank Loesser"
+     ],
+     "singles": [
+      "EPA 900"
+     ],
+     "cds": [
+      "BCD 16539-7/25"
+     ]
+    },
+    {
+     "number": "4",
+     "masters": [
+      "G2-WB-0286"
+     ],
+     "title": "Standing On The Corner (from 'The Most Happy Fella')",
+     "writers": [
+      "Frank Loesser"
+     ],
+     "singles": [
+      "EPA 900"
+     ],
+     "cds": [
+      "BCD 16539-7/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "June 20, 1956",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "151",
+     "masters": [
+      "G2-WB-0287"
+     ],
+     "title": "Memphis Blues",
+     "writers": [
+      "W. C. Handy"
+     ],
+     "singles": [
+      "EPA 796",
+      "EPB 1236"
+     ],
+     "albums": [
+      "LPM 1236"
+     ],
+     "cds": [
+      "BCD 16539-2/4"
+     ]
+    },
+    {
+     "number": "152",
+     "masters": [
+      "G2-WB-0288"
+     ],
+     "title": "Oh! By Jingo",
+     "writers": [
+      "Brown",
+      "Von Tilzer"
+     ],
+     "singles": [
+      "EPB 1236"
+     ],
+     "albums": [
+      "LPM 1236"
+     ],
+     "cds": [
+      "BCD 16539-2/5"
+     ]
+    },
+    {
+     "number": "153",
+     "masters": [
+      "G2-WB-0289"
+     ],
+     "title": "Hello Ma Baby",
+     "writers": [
+      "Howard",
+      "Emerson"
+     ],
+     "albums": [
+      "LPM 1236"
+     ],
+     "cds": [
+      "BCD 16539-2/6"
+     ]
+    },
+    {
+     "number": "154",
+     "masters": [
+      "G2-WB-0290"
+     ],
+     "title": "Indian Love Call",
+     "writers": [
+      "R. Friml"
+     ],
+     "singles": [
+      "EPA 796",
+      "EPB 1236"
+     ],
+     "albums": [
+      "LPM 1236"
+     ],
+     "cds": [
+      "BCD 16539-2/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "June 20, 1956",
+   "details": "19:00-22:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "155",
+     "masters": [
+      "G2-WB-0291"
+     ],
+     "title": "Alice Blue Gown",
+     "writers": [
+      "H. Tierney"
+     ],
+     "singles": [
+      "EPB 1236"
+     ],
+     "albums": [
+      "LPM 1236"
+     ],
+     "cds": [
+      "BCD 16539-2/8"
+     ]
+    },
+    {
+     "number": "156",
+     "masters": [
+      "G2-WB-0292"
+     ],
+     "title": "The Third Man Theme",
+     "writers": [
+      "Anton Karas"
+     ],
+     "singles": [
+      "EPB 1236"
+     ],
+     "albums": [
+      "LPM 1236"
+     ],
+     "cds": [
+      "BCD 16539-2/9"
+     ]
+    },
+    {
+     "number": "157",
+     "masters": [
+      "G2-WB-0396"
+     ],
+     "title": "Blue Gypsy",
+     "writers": [
+      "Atkins",
+      "Bryant"
+     ],
+     "albums": [
+      "LPM 1236"
+     ],
+     "cds": [
+      "BCD 16539-2/10"
+     ]
+    },
+    {
+     "number": "158",
+     "masters": [
+      "G2-WB-0397"
+     ],
+     "title": "St. Louis Blues",
+     "writers": [
+      "W. C. Handy"
+     ],
+     "singles": [
+      "EPA 796",
+      "EPB 1236"
+     ],
+     "albums": [
+      "LPM 1236"
+     ],
+     "cds": [
+      "BCD 16539-2/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "October 22, 1956",
+   "details": "09:00-12:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "159",
+     "masters": [
+      "G2-WB-5380"
+     ],
+     "title": "Dance Of The Golden Rod",
+     "writers": [
+      "John H. Tower"
+     ],
+     "albums": [
+      "LPM 1383"
+     ],
+     "cds": [
+      "BCD 16539-2/12"
+     ]
+    },
+    {
+     "number": "160",
+     "masters": [
+      "G2-WB-5381"
+     ],
+     "title": "Unchained Melody",
+     "writers": [
+      "Hy Zaret",
+      "Alex North"
+     ],
+     "singles": [
+      "EPA1 1383"
+     ],
+     "albums": [
+      "LPM 1383"
+     ],
+     "cds": [
+      "BCD 16539-2/13"
+     ]
+    },
+    {
+     "number": "161",
+     "masters": [
+      "G2-WB-5382"
+     ],
+     "title": "Gavotte In D",
+     "writers": [
+      "Gossee"
+     ],
+     "albums": [
+      "LPM 1383"
+     ],
+     "cds": [
+      "BCD 16539-2/14"
+     ]
+    },
+    {
+     "number": "162",
+     "masters": [
+      "G2-WB-5383"
+     ],
+     "title": "Malaguena",
+     "writers": [
+      "Ernesto Lecuona"
+     ],
+     "singles": [
+      "EPA2 1383",
+      "EPA 5154"
+     ],
+     "albums": [
+      "LPM 1383"
+     ],
+     "cds": [
+      "BCD 16539-2/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "October 22, 1956",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "163",
+     "masters": [
+      "G2-WB-5376"
+     ],
+     "title": "Glow Worm",
+     "writers": [
+      "Lincke"
+     ],
+     "singles": [
+      "EPA2 1383"
+     ],
+     "albums": [
+      "LPM 1383"
+     ],
+     "cds": [
+      "BCD 16539-2/16"
+     ]
+    },
+    {
+     "number": "164",
+     "masters": [
+      "G2-WB-5377"
+     ],
+     "title": "In The Mood",
+     "writers": [
+      "Andy Razaf",
+      "Joe Garland"
+     ],
+     "albums": [
+      "LPM 1383"
+     ],
+     "cds": [
+      "BCD 16539-2/17"
+     ]
+    },
+    {
+     "number": "165",
+     "masters": [
+      "G2-WB-5378"
+     ],
+     "title": "Heartaches",
+     "writers": [
+      "John Klenner",
+      "Al Hoffman"
+     ],
+     "singles": [
+      "EPA2 1383"
+     ],
+     "albums": [
+      "LPM 1383"
+     ],
+     "cds": [
+      "BCD 16539-2/18"
+     ]
+    },
+    {
+     "number": "166",
+     "masters": [
+      "G2-WB-5379"
+     ],
+     "title": "Swedish Rhapsody",
+     "writers": [
+      "Hugo Alfven"
+     ],
+     "singles": [
+      "EPA1 1383"
+     ],
+     "albums": [
+      "LPM 1383"
+     ],
+     "cds": [
+      "BCD 16539-2/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "October 22, 1956",
+   "details": "19:00-22:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "167",
+     "masters": [
+      "G2-WB-5384"
+     ],
+     "title": "Waltz In A-Flat",
+     "writers": [
+      "Brahms"
+     ],
+     "singles": [
+      "EPA2 1383"
+     ],
+     "albums": [
+      "LPM 1383"
+     ],
+     "cds": [
+      "BCD 16539-2/20"
+     ]
+    },
+    {
+     "number": "168",
+     "masters": [
+      "G2-WB-5385"
+     ],
+     "title": "Adelita",
+     "writers": [
+      "Tarrera"
+     ],
+     "albums": [
+      "LPM 1383"
+     ],
+     "cds": [
+      "BCD 16539-2/21"
+     ]
+    },
+    {
+     "number": "169",
+     "masters": [
+      "G2-WB-5386"
+     ],
+     "title": "Petite Waltz",
+     "writers": [
+      "Joe Heyne"
+     ],
+     "singles": [
+      "EPA1 1383"
+     ],
+     "albums": [
+      "LPM 1383"
+     ],
+     "cds": [
+      "BCD 16539-2/22"
+     ]
+    },
+    {
+     "number": "170",
+     "masters": [
+      "G2-WB-5387"
+     ],
+     "title": "Liza",
+     "writers": [
+      "Gus Kahn",
+      "Ira & George Gershwin"
+     ],
+     "singles": [
+      "EPA1 1383"
+     ],
+     "albums": [
+      "LPM 1383"
+     ],
+     "cds": [
+      "BCD 16539-2/23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "November 29, 1956",
+   "details": "11:00-14:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "James L. 'Jimmy' Riddle",
+     "role": "harmonica/leader"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "171",
+     "masters": [
+      "G2-WB-5433"
+     ],
+     "title": "Trambone",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "20/47-6796",
+      "EPA 5154"
+     ],
+     "cds": [
+      "BCD 16539-2/24"
+     ]
+    },
+    {
+     "number": "172",
+     "masters": [
+      "G2-WB-5434"
+     ],
+     "title": "Peanut Vendor*",
+     "writers": [
+      "M. Simons",
+      "L. Wolfe Gilbert",
+      "Marion Sunshine"
+     ],
+     "singles": [
+      "20/47-6808"
+     ],
+     "cds": [
+      "BCD 16539-2/25"
+     ]
+    },
+    {
+     "number": "173",
+     "masters": [
+      "G2-WB-5451"
+     ],
+     "title": "Blue Echo",
+     "writers": [
+      "Chet Atkins",
+      "Boudleaux Bryant"
+     ],
+     "singles": [
+      "20/47-6796",
+      "EPA 5125"
+     ],
+     "cds": [
+      "BCD 16539-2/26"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "* Issued as by The Rhythm Rockers, featuring: Chet Atkins."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "January 9, 1957",
+   "details": "19:00-23:30",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "174",
+     "masters": [
+      "H2-WB-0613"
+     ],
+     "title": "Tricky",
+     "writers": [
+      "Gus Jenkins"
+     ],
+     "singles": [
+      "20/47-6808"
+     ],
+     "cds": [
+      "BCD 16539-2/27"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Records issued as by the Rhythm Rockers, featuring: Chet Atkins."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "April 17, 1957",
+   "details": "10:00-13:30",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Murray H. Hughes",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "175",
+     "masters": [
+      "H2-WB-0687"
+     ],
+     "title": "Martinique*",
+     "writers": [
+      "Wilbur deParis"
+     ],
+     "singles": [
+      "20/47-6919"
+     ],
+     "cds": [
+      "BCD 16539-2/28"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The organist is printed as \"Murray H. Hughes\". Marvin H. Hughes plays keyboards on other sessions in both books, so this may be a misprint. The names are not merged in the People view."
+      }
+     ]
+    },
+    {
+     "number": "176",
+     "masters": [
+      "H2-WB-0688"
+     ],
+     "title": "Dig These Blues*",
+     "writers": [
+      "Chatman Bros",
+      "X. Greene",
+      "Marshall"
+     ],
+     "singles": [
+      "20/47-6919"
+     ],
+     "cds": [
+      "BCD 16539-2/29"
+     ]
+    },
+    {
+     "number": "177",
+     "masters": [
+      "H2-WB-0689"
+     ],
+     "title": "Colonial Ballroom",
+     "writers": [
+      "Chick Thompson",
+      "Chet Atkins"
+     ],
+     "singles": [
+      "20/47-7048"
+     ],
+     "cds": [
+      "BCD 16539-2/30"
+     ]
+    },
+    {
+     "number": "178",
+     "masters": [
+      "H2-WB-0690"
+     ],
+     "title": "Midnight",
+     "writers": [
+      "Chet Atkins",
+      "Boudleaux Bryant"
+     ],
+     "cds": [
+      "BCD 16539-2/31"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "* Records issued as by the Rhythm Rockers, featuring: Chet Atkins."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "June 22, 1957",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "179",
+     "masters": [
+      "H2-WB-0747"
+     ],
+     "title": "El Cumbanchero",
+     "writers": [
+      "Rafael Hernandez"
+     ],
+     "singles": [
+      "EPA 5154"
+     ],
+     "albums": [
+      "LPM 1577"
+     ],
+     "cds": [
+      "BCD 16539-3/1"
+     ]
+    },
+    {
+     "number": "180",
+     "masters": [
+      "H2-WB-0748"
+     ],
+     "title": "Anna",
+     "writers": [
+      "Girodana",
+      "Vatro"
+     ],
+     "albums": [
+      "LPM 1577"
+     ],
+     "cds": [
+      "BCD 16539-3/2"
+     ]
+    },
+    {
+     "number": "181",
+     "masters": [
+      "H2-WB-0749"
+     ],
+     "title": "Tiger Rag",
+     "writers": [
+      "Sbarbarro",
+      "Edwards",
+      "Ragas",
+      "Shields",
+      "Larocca",
+      "De Costa"
+     ],
+     "singles": [
+      "EPA1 1577"
+     ],
+     "albums": [
+      "LPM 1577"
+     ],
+     "cds": [
+      "BCD 16539-3/3"
+     ]
+    },
+    {
+     "number": "182",
+     "masters": [
+      "H2-WB-0750"
+     ],
+     "title": "Jitterbug Waltz",
+     "writers": [
+      "Thomas 'Fats' Waller"
+     ],
+     "cds": [
+      "BCD 16539-3/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "July 10, 1957",
+   "details": "10:00-17:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr, Winifred Breast, Dorothy Ann 'Dottie' Dillard, Karl Garvin, James Louis Hall, Mildred 'Millie' Kirkham, Louis Dean Nunley, William Guilford Wright, Jr",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "183",
+     "masters": [
+      "2266"
+     ],
+     "title": "Lullaby",
+     "writers": [
+      "Neumann",
+      "Perper",
+      "Whitney",
+      "Blake"
+     ],
+     "cds": [
+      "BCD 16539-3/5"
+     ]
+    },
+    {
+     "number": "184",
+     "masters": [
+      "2268"
+     ],
+     "title": "August Moon",
+     "writers": [
+      "Cunow",
+      "Bradley"
+     ],
+     "albums": [
+      "A 1151"
+     ],
+     "cds": [
+      "BCD 16539-3/6"
+     ]
+    },
+    {
+     "number": "185",
+     "masters": [
+      "2274"
+     ],
+     "title": "Beloved",
+     "writers": [
+      "Richards",
+      "Santesi",
+      "Goddard"
+     ],
+     "singles": [
+      "AD 13"
+     ],
+     "cds": [
+      "BCD 16539-3/7"
+     ]
+    },
+    {
+     "number": "186",
+     "masters": [
+      "2275"
+     ],
+     "title": "I Feel It In My Soul",
+     "writers": [
+      "Speer"
+     ],
+     "singles": [
+      "AD 48"
+     ],
+     "cds": [
+      "BCD 16539-3/8"
+     ]
+    },
+    {
+     "number": "187",
+     "masters": [
+      "2276"
+     ],
+     "title": "The Lord Done Brought Him Out",
+     "writers": [
+      "Stanphill"
+     ],
+     "cds": [
+      "BCD 16539-3/9"
+     ]
+    },
+    {
+     "number": "188",
+     "masters": [
+      "2277"
+     ],
+     "title": "The Red Leaves Of Autumn",
+     "writers": [
+      "O'Connell"
+     ],
+     "albums": [
+      "A 1151"
+     ],
+     "cds": [
+      "BCD 16539-3/10"
+     ]
+    },
+    {
+     "number": "189",
+     "masters": [
+      "2278"
+     ],
+     "title": "Because",
+     "writers": [
+      "Stanphill"
+     ],
+     "cds": [
+      "BCD 16539-3/11"
+     ]
+    },
+    {
+     "number": "190",
+     "masters": [
+      "2279"
+     ],
+     "title": "No Greater Love",
+     "writers": [
+      "Durham"
+     ],
+     "singles": [
+      "AD 48"
+     ],
+     "cds": [
+      "BCD 16539-3/12"
+     ]
+    },
+    {
+     "number": "191",
+     "masters": [
+      "2281"
+     ],
+     "title": "It's About Time",
+     "writers": [
+      "Hoff"
+     ],
+     "singles": [
+      "AD 13"
+     ],
+     "albums": [
+      "A 1151"
+     ],
+     "cds": [
+      "BCD 16539-3/13"
+     ]
+    },
+    {
+     "number": "192",
+     "masters": [
+      "2282"
+     ],
+     "title": "Don't Tease My Heart",
+     "writers": [
+      "Stoalting",
+      "Allan"
+     ],
+     "albums": [
+      "A 1151"
+     ],
+     "cds": [
+      "BCD 16539-3/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "July 11, 1957",
+   "details": "10:15-17:15",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr, Winifred Breast, Dorothy Ann 'Dottie' Dillard, Karl Garvin, James Louis Hall, Mildred 'Millie' Kirkham, Louis Dean Nunley, William Guilford Wright, Jr",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "193",
+     "masters": [
+      "2264"
+     ],
+     "title": "Fascinating Melody",
+     "writers": [
+      "O'Connell"
+     ],
+     "singles": [
+      "AD 13"
+     ],
+     "albums": [
+      "A 1151"
+     ],
+     "cds": [
+      "BCD 16539-3/15"
+     ]
+    },
+    {
+     "number": "194",
+     "masters": [
+      "2265"
+     ],
+     "title": "Moon Over Burma",
+     "writers": [
+      "Livernash"
+     ],
+     "cds": [
+      "BCD 16539-3/16"
+     ]
+    },
+    {
+     "number": "195",
+     "masters": [
+      "2267"
+     ],
+     "title": "A Great Love",
+     "writers": [
+      "O'Connell"
+     ],
+     "albums": [
+      "A 1151"
+     ],
+     "cds": [
+      "BCD 16539-3/17"
+     ]
+    },
+    {
+     "number": "196",
+     "masters": [
+      "2269"
+     ],
+     "title": "My Love Will Never Grow Old",
+     "writers": [
+      "Johnson"
+     ],
+     "cds": [
+      "BCD 16539-3/18"
+     ]
+    },
+    {
+     "number": "197",
+     "masters": [
+      "2270"
+     ],
+     "title": "Saw Mill River Road",
+     "writers": [
+      "O'Connell"
+     ],
+     "albums": [
+      "A 1151"
+     ],
+     "cds": [
+      "BCD 16539-3/19"
+     ]
+    },
+    {
+     "number": "198",
+     "masters": [
+      "2271"
+     ],
+     "title": "Delightful Interlude",
+     "writers": [
+      "O'Connell"
+     ],
+     "albums": [
+      "A 1151"
+     ],
+     "cds": [
+      "BCD 16539-3/20"
+     ]
+    },
+    {
+     "number": "199",
+     "masters": [
+      "2272"
+     ],
+     "title": "Head Over Heels",
+     "writers": [
+      "Stone"
+     ],
+     "albums": [
+      "A 1151"
+     ],
+     "cds": [
+      "BCD 16539-3/21"
+     ]
+    },
+    {
+     "number": "200",
+     "masters": [
+      "2273"
+     ],
+     "title": "I Must Be Losing My Heart",
+     "writers": [
+      "Sterling"
+     ],
+     "albums": [
+      "A 1151"
+     ],
+     "cds": [
+      "BCD 16539-3/22"
+     ]
+    },
+    {
+     "number": "201",
+     "masters": [
+      "2280"
+     ],
+     "title": "I Won't Cry Anymore",
+     "writers": [
+      "Miller",
+      "Allan"
+     ],
+     "singles": [
+      "AD 13"
+     ],
+     "albums": [
+      "A 1151"
+     ],
+     "cds": [
+      "BCD 16539-3/23"
+     ]
+    },
+    {
+     "number": "202",
+     "masters": [
+      "2283"
+     ],
+     "title": "When It's Cherry Blossom Time",
+     "writers": [
+      "Bradley"
+     ],
+     "albums": [
+      "A 1151"
+     ],
+     "cds": [
+      "BCD 16539-3/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "July 14, 1957",
+   "details": "13:30-16:30",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "203",
+     "masters": [
+      "H2-WB-0783"
+     ],
+     "title": "Portuguese Washerwoman",
+     "writers": [
+      "Roger Lucchesi",
+      "André Popp"
+     ],
+     "singles": [
+      "EPA1 1577"
+     ],
+     "albums": [
+      "LPM 1577"
+     ],
+     "cds": [
+      "BCD 16539-3/25"
+     ]
+    },
+    {
+     "number": "204",
+     "masters": [
+      "H2-WB-0784"
+     ],
+     "title": "You Do Something To Me",
+     "writers": [
+      "Cole Porter"
+     ],
+     "cds": [
+      "BCD 16539-3/26"
+     ]
+    },
+    {
+     "number": "205",
+     "masters": [
+      "H2-WB-0785"
+     ],
+     "title": "Shadow Waltz",
+     "writers": [
+      "Harry Warren",
+      "Al Dubin"
+     ],
+     "albums": [
+      "LPM 1577"
+     ],
+     "cds": [
+      "BCD 16539-3/27"
+     ]
+    },
+    {
+     "number": "206",
+     "masters": [
+      "H2-WB-0786"
+     ],
+     "title": "Walk Don't Run",
+     "writers": [
+      "Johnny Smith"
+     ],
+     "albums": [
+      "LPM 1577"
+     ],
+     "cds": [
+      "BCD 16539-3/28"
+     ]
+    },
+    {
+     "number": "207",
+     "masters": [
+      "H2-WB-0787"
+     ],
+     "title": "Tara's Theme",
+     "writers": [
+      "Max Steiner"
+     ],
+     "albums": [
+      "LPM 1577"
+     ],
+     "cds": [
+      "BCD 16539-3/29"
+     ]
+    },
+    {
+     "number": "208",
+     "masters": [
+      "H2-WB-0788"
+     ],
+     "title": "Lullaby Of The Leaves",
+     "writers": [
+      "Bernice Pitkere",
+      "Joseph Young"
+     ],
+     "albums": [
+      "LPM 1577"
+     ],
+     "cds": [
+      "BCD 16539-3/30"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "August 12, 1957",
+   "details": "19:30-22:30",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "209",
+     "masters": [
+      "H2-WB-5612"
+     ],
+     "title": "Ain't Misbehavin'",
+     "writers": [
+      "Thomas 'Fats' Waller",
+      "Andy Razaf"
+     ],
+     "singles": [
+      "EPA1 1577"
+     ],
+     "albums": [
+      "LPM 1577"
+     ],
+     "cds": [
+      "BCD 16539-4/1"
+     ]
+    },
+    {
+     "number": "210",
+     "masters": [
+      "H2-WB-5613"
+     ],
+     "title": "Avorada",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "EPA1 1577"
+     ],
+     "albums": [
+      "LPM 1577"
+     ],
+     "cds": [
+      "BCD 16539-4/2"
+     ]
+    },
+    {
+     "number": "211",
+     "masters": [
+      "H2-WB-5614"
+     ],
+     "title": "Bourrée",
+     "writers": [
+      "Johann Sebastian Bach"
+     ],
+     "albums": [
+      "LPM 1577"
+     ],
+     "cds": [
+      "BCD 16539-4/3"
+     ]
+    },
+    {
+     "number": "212",
+     "masters": [
+      "H2-WB-5622"
+     ],
+     "title": "Johnson Rag",
+     "writers": [
+      "Guy Hall",
+      "Henry Kleinkauf",
+      "Jack Lawrence"
+     ],
+     "albums": [
+      "LPM 1577"
+     ],
+     "cds": [
+      "BCD 16539-4/4"
+     ]
+    },
+    {
+     "number": "213",
+     "masters": [
+      "H2-WB-5623"
+     ],
+     "title": "Yesterdays",
+     "writers": [
+      "Jerome Kern",
+      "Otto Harbach"
+     ],
+     "albums": [
+      "LPM 1577"
+     ],
+     "cds": [
+      "BCD 16539-4/5"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "August 27, 1957",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Chester B. 'Chet' Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "214",
+     "masters": [
+      "H2-WB-5645"
+     ],
+     "title": "Hidden Charm",
+     "writers": [
+      "James Rich"
+     ],
+     "singles": [
+      "20/47-7048",
+      "EPA 5125"
+     ],
+     "albums": [
+      "CAL 753"
+     ],
+     "cds": [
+      "BCD 16539-4/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "December 4, 1957",
+   "details": "13:30-16:30",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "215",
+     "masters": [
+      "H2-WB-8505"
+     ],
+     "title": "You're Just In Love",
+     "writers": [
+      "Irving Berlin"
+     ],
+     "singles": [
+      "EPA 4194"
+     ],
+     "albums": [
+      "LPM 1544"
+     ],
+     "cds": [
+      "BCD 16539-4/7"
+     ]
+    },
+    {
+     "number": "216",
+     "masters": [
+      "H2-WB-8506"
+     ],
+     "title": "Don't Blame Me",
+     "writers": [
+      "Dorothy Fields",
+      "Jimmy McHugh"
+     ],
+     "cds": [
+      "BCD 16539-4/8"
+     ]
+    },
+    {
+     "number": "217",
+     "masters": [
+      "H2-WB-8507"
+     ],
+     "title": "Jungle Drums",
+     "writers": [
+      "E. Lecuona"
+     ],
+     "albums": [
+      "LPM 1544"
+     ],
+     "cds": [
+      "BCD 16539-4/9"
+     ]
+    },
+    {
+     "number": "218",
+     "masters": [
+      "H2-WB-8508"
+     ],
+     "title": "Czardas",
+     "writers": [
+      "Monti"
+     ],
+     "albums": [
+      "LPM 1544"
+     ],
+     "cds": [
+      "BCD 16539-4/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "January 9, 1958",
+   "details": "19:00-22:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "219",
+     "masters": [
+      "J2-WB-0323"
+     ],
+     "title": "Martha",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "LPM 1544"
+     ],
+     "cds": [
+      "BCD 16539-4/11"
+     ]
+    },
+    {
+     "number": "220",
+     "masters": [
+      "J2-WB-0324"
+     ],
+     "title": "Sophisticated Lady",
+     "writers": [
+      "Ellington",
+      "Parish",
+      "Mills"
+     ],
+     "albums": [
+      "LPM 1544"
+     ],
+     "cds": [
+      "BCD 16539-4/12"
+     ]
+    },
+    {
+     "number": "221",
+     "masters": [
+      "J2-WB-0325"
+     ],
+     "title": "April In Portugal",
+     "writers": [
+      "Paul Ferrai"
+     ],
+     "singles": [
+      "EPA 5125"
+     ],
+     "albums": [
+      "LPM 1544"
+     ],
+     "cds": [
+      "BCD 16539-4/13"
+     ]
+    },
+    {
+     "number": "222",
+     "masters": [
+      "J2-WB-0326"
+     ],
+     "title": "Nagasaki",
+     "writers": [
+      "Warren",
+      "Dixon"
+     ],
+     "albums": [
+      "LPM 1544"
+     ],
+     "cds": [
+      "BCD 16539-4/14"
+     ]
+    },
+    {
+     "number": "223",
+     "masters": [
+      "J2-WB-0327"
+     ],
+     "title": "Muskrat Ramble",
+     "writers": [
+      "Kid Ory"
+     ],
+     "cds": [
+      "BCD 16539-4/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "January 30, 1958",
+   "details": "14:30-17:30",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Horace J. 'Aychie' Burns",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "224",
+     "masters": [
+      "J2-WB-0369"
+     ],
+     "title": "Say 'Si Si'",
+     "writers": [
+      "Lecuona"
+     ],
+     "singles": [
+      "EPA 4194"
+     ],
+     "albums": [
+      "LPM 1544"
+     ],
+     "cds": [
+      "BCD 16539-4/16"
+     ]
+    },
+    {
+     "number": "225",
+     "masters": [
+      "J2-WB-0370"
+     ],
+     "title": "Ay Ay Ay",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "LPM 1544"
+     ],
+     "cds": [
+      "BCD 16539-4/17"
+     ]
+    },
+    {
+     "number": "226",
+     "masters": [
+      "J2-WB-0371"
+     ],
+     "title": "Yankee Doodle Dixie",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "albums": [
+      "LPM 1544",
+      "LPM 2887"
+     ],
+     "cds": [
+      "BCD 16539-4/18"
+     ]
+    },
+    {
+     "number": "227",
+     "masters": [
+      "J2-WB-0372"
+     ],
+     "title": "In The Chapel In The Moonlight",
+     "writers": [
+      "Billy Hill"
+     ],
+     "albums": [
+      "LPM 1544"
+     ],
+     "cds": [
+      "BCD 16539-4/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "February 6, 1958",
+   "details": "14:30-17:30",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "228",
+     "masters": [
+      "J2-WB-0379"
+     ],
+     "title": "Vilia",
+     "writers": [
+      "P.D."
+     ],
+     "singles": [
+      "EPA 4194"
+     ],
+     "albums": [
+      "LPM 1544"
+     ],
+     "cds": [
+      "BCD 16539-4/20"
+     ]
+    },
+    {
+     "number": "229",
+     "masters": [
+      "J2-WB-0380"
+     ],
+     "title": "Yankee Doodle Dixie",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "EPA 4194"
+     ],
+     "cds": [
+      "BCD 16539-4/21"
+     ]
+    },
+    {
+     "number": "230",
+     "masters": [
+      "J2-WB-0381"
+     ],
+     "title": "Siesta",
+     "writers": [
+      "James Rich",
+      "Chet Atkins"
+     ],
+     "albums": [
+      "LPM 2103"
+     ],
+     "cds": [
+      "BCD 16539-4/22"
+     ]
+    },
+    {
+     "number": "231",
+     "masters": [
+      "J2-WB-0382"
+     ],
+     "title": "Bopra",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "RCA unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "May 3, 1958",
+   "details": "13:30-16:30",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "232",
+     "masters": [
+      "J2-WB-3206"
+     ],
+     "title": "Jessie",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "LPM 2103"
+     ],
+     "cds": [
+      "BCD 16539-4/23"
+     ]
+    },
+    {
+     "number": "233",
+     "masters": [
+      "J2-WB-3210"
+     ],
+     "title": "Slinkey",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "47/61-7747"
+     ],
+     "albums": [
+      "LPM 2103"
+     ],
+     "cds": [
+      "BCD 16539-4/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "July 24, 1958",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Jim Atkins",
+     "role": "rhythm guitar/vocal"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "234",
+     "masters": [
+      "J2-WB-3296"
+     ],
+     "title": "Asleep In The Deep",
+     "writers": [
+      "Arthur J. Lamb",
+      "H. W. Petrie"
+     ],
+     "cds": [
+      "BCD 16539-4/25"
+     ]
+    },
+    {
+     "number": "235",
+     "masters": [
+      "J2-WB-3297"
+     ],
+     "title": "Out Of Nowhere",
+     "writers": [
+      "J. W. Green",
+      "Edward Hayman"
+     ],
+     "albums": [
+      "CAS 753"
+     ],
+     "cds": [
+      "BCD 16539-4/26"
+     ]
+    },
+    {
+     "number": "236",
+     "masters": [
+      "J2-WB-3298"
+     ],
+     "title": "Even Tho'",
+     "writers": [
+      "Jones",
+      "Peeples",
+      "Pierce"
+     ],
+     "albums": [
+      "CAS 753"
+     ],
+     "cds": [
+      "BCD 16539-4/27"
+     ]
+    },
+    {
+     "number": "237",
+     "masters": [
+      "J2-WB-3299"
+     ],
+     "title": "When Day Is Done",
+     "writers": [
+      "Katscher",
+      "DeSylva"
+     ],
+     "albums": [
+      "CAS 753"
+     ],
+     "cds": [
+      "BCD 16539-4/28"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This is Chet Atkins' first Stereo session."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "July 24, 1958",
+   "details": "15:00-18:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Jim Atkins",
+     "role": "rhythm guitar/vocal"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "238",
+     "masters": [
+      "J2-WB-3300"
+     ],
+     "title": "I'll Be With You In Apple Blossom Time",
+     "writers": [
+      "Neville Fleeson",
+      "Albert Von Tiltzer"
+     ],
+     "albums": [
+      "CAS 753"
+     ],
+     "cds": [
+      "BCD 16539-4/29"
+     ]
+    },
+    {
+     "number": "239",
+     "masters": [
+      "J2-WB-3301"
+     ],
+     "title": "Swanee River",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "albums": [
+      "CAS 753"
+     ],
+     "cds": [
+      "BCD 16539-4/30"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "July 24, 1958",
+   "details": "15:00-18:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "240",
+     "masters": [
+      "J2-WB-3359"
+     ],
+     "title": "My Funny Valentine",
+     "writers": [
+      "Richard Rodgers",
+      "Lorenz Hart"
+     ],
+     "cds": [
+      "BCD 16539-5/1"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "This session has the same date and times as the one before it, but different personnel, and the master numbers skip from 3301 to 3359. The date or the times may be a misprint."
+      }
+     ]
+    },
+    {
+     "number": "241",
+     "masters": [
+      "J2-WB-3360"
+     ],
+     "title": "I Know That You Know",
+     "writers": [
+      "Caldwell",
+      "Youmans"
+     ],
+     "albums": [
+      "LSP 2103"
+     ],
+     "cds": [
+      "BCD 16539-5/2"
+     ]
+    },
+    {
+     "number": "242",
+     "masters": [
+      "J2-WB-3361"
+     ],
+     "title": "Zing Went The Strings Of My Heart",
+     "writers": [
+      "James F. Hanley"
+     ],
+     "cds": [
+      "BCD 16539-5/3"
+     ]
+    },
+    {
+     "number": "243",
+     "masters": [
+      "J2-WB-3362"
+     ],
+     "title": "I'm Forever Blowing Bubbles",
+     "writers": [
+      "Kenbrovin",
+      "Kellette"
+     ],
+     "albums": [
+      "LSP 2103"
+     ],
+     "cds": [
+      "BCD 16539-5/4"
+     ]
+    },
+    {
+     "number": "244",
+     "masters": [
+      "J2-WB-3363"
+     ],
+     "title": "Country Style",
+     "writers": [
+      "Burke",
+      "Van Heusen"
+     ],
+     "albums": [
+      "LSP 2103"
+     ],
+     "cds": [
+      "BCD 16539-5/5"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "October 23, 1958",
+   "details": "14:00-17:30",
+   "place": "Radio Recorders Annex Studios, 1032 North Sycamore Street, Hollywood 38, California",
+   "producer": "R. H. Peirce",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Dennis Farnon",
+     "role": "leader"
+    },
+    {
+     "name": "Benjamin Barrett",
+     "role": "contractor"
+    },
+    {
+     "name": "Howard Mancel Roberts",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifford A. Hils",
+     "role": "bass"
+    },
+    {
+     "name": "Lawrence B. 'Larry' Bunker",
+     "role": "drums"
+    },
+    {
+     "name": "Jack Sperling",
+     "role": "drums"
+    },
+    {
+     "name": "Geoffrey Clarkson",
+     "role": "piano"
+    },
+    {
+     "name": "John W. Cave",
+     "role": "French horn"
+    },
+    {
+     "name": "Victor Gottlieb",
+     "role": "cello"
+    },
+    {
+     "name": "Edgar 'Ed' Lustgarten",
+     "role": "cello"
+    },
+    {
+     "name": "Kathryn Julye",
+     "role": "harp"
+    },
+    {
+     "name": "Joseph DeFiore",
+     "role": "viola"
+    },
+    {
+     "name": "Cecil Figelski",
+     "role": "viola"
+    },
+    {
+     "name": "Virginia Majewski",
+     "role": "viola"
+    },
+    {
+     "name": "Milton Thomas",
+     "role": "viola"
+    },
+    {
+     "name": "Sam Albert",
+     "role": "violin"
+    },
+    {
+     "name": "Israel Baker",
+     "role": "violin"
+    },
+    {
+     "name": "Jacques Gasselin",
+     "role": "violin"
+    },
+    {
+     "name": "James Getzoff",
+     "role": "violin"
+    },
+    {
+     "name": "Murray Kellner",
+     "role": "violin"
+    },
+    {
+     "name": "Carl LaMagna",
+     "role": "violin"
+    },
+    {
+     "name": "Alfred Lustgarten",
+     "role": "violin"
+    },
+    {
+     "name": "Amerigo Marino",
+     "role": "violin"
+    },
+    {
+     "name": "Eudice Shapiro",
+     "role": "violin"
+    },
+    {
+     "name": "Jack Shulman",
+     "role": "violin"
+    },
+    {
+     "name": "Henry Sugar",
+     "role": "violin"
+    },
+    {
+     "name": "Gerald Vinci",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "245",
+     "masters": [
+      "J2-PB-5829"
+     ],
+     "title": "Estrellita",
+     "writers": [
+      "Manuel M. Pearce"
+     ],
+     "albums": [
+      "LSP 1993"
+     ],
+     "cds": [
+      "BCD 16539-5/6"
+     ]
+    },
+    {
+     "number": "246",
+     "masters": [
+      "J2-PB-5830"
+     ],
+     "title": "Little Old Lady",
+     "writers": [
+      "Hoagy Carmichael",
+      "Stanley Adams"
+     ],
+     "albums": [
+      "LSP 1993"
+     ],
+     "cds": [
+      "BCD 16539-5/7"
+     ]
+    },
+    {
+     "number": "247",
+     "masters": [
+      "J2-PB-5831"
+     ],
+     "title": "Scarlet Ribbons",
+     "writers": [
+      "Jack Segal",
+      "Evelyn Danzig"
+     ],
+     "singles": [
+      "RCA unissued/lost"
+     ]
+    },
+    {
+     "number": "248",
+     "masters": [
+      "J2-PB-5832"
+     ],
+     "title": "Let It Be Me",
+     "writers": [
+      "Mann",
+      "Curtis",
+      "Gilbert Becaud"
+     ],
+     "albums": [
+      "LSP 1993"
+     ],
+     "cds": [
+      "BCD 16539-5/8"
+     ]
+    },
+    {
+     "number": "249",
+     "masters": [
+      "J2-PB-5833"
+     ],
+     "title": "Meet Mister Callaghan",
+     "writers": [
+      "Eric Spear"
+     ],
+     "singles": [
+      "LPC 124"
+     ],
+     "albums": [
+      "LSP 1993"
+     ],
+     "cds": [
+      "BCD 16539-5/9"
+     ]
+    },
+    {
+     "number": "250",
+     "masters": [
+      "J2-PB-5834"
+     ],
+     "title": "Santa Lucia",
+     "writers": [
+      "Don Titman",
+      "arr. A. Fassio"
+     ],
+     "albums": [
+      "LSP 1993"
+     ],
+     "cds": [
+      "BCD 16539-5/10"
+     ]
+    },
+    {
+     "number": "251",
+     "masters": [
+      "J2-PB-5835"
+     ],
+     "title": "Armen's Theme",
+     "writers": [
+      "Ross Bagdasarian"
+     ],
+     "albums": [
+      "LSP 1993"
+     ],
+     "cds": [
+      "BCD 16539-5/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "October 23, 1958",
+   "details": "20:00-24:00",
+   "place": "Radio Recorders Annex Studios, 1032 North Sycamore Street, Hollywood 38, California",
+   "producer": "R. H. Peirce",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Dennis Farnon",
+     "role": "leader"
+    },
+    {
+     "name": "Benjamin Barrett",
+     "role": "contractor"
+    },
+    {
+     "name": "Howard Mancel Roberts",
+     "role": "guitar"
+    },
+    {
+     "name": "George Sylvester 'Red' Callender",
+     "role": "bass"
+    },
+    {
+     "name": "Lawrence B. 'Larry' Bunker",
+     "role": "drums"
+    },
+    {
+     "name": "Jack Sperling",
+     "role": "drums"
+    },
+    {
+     "name": "Geoffrey Clarkson",
+     "role": "piano"
+    },
+    {
+     "name": "John W. Cave",
+     "role": "French horn"
+    },
+    {
+     "name": "Victor Gottlieb",
+     "role": "cello"
+    },
+    {
+     "name": "Edgar 'Ed' Lustgarten",
+     "role": "cello"
+    },
+    {
+     "name": "Kathryn Julye",
+     "role": "harp"
+    },
+    {
+     "name": "Joseph DeFiore",
+     "role": "viola"
+    },
+    {
+     "name": "Cecil Figelski",
+     "role": "viola"
+    },
+    {
+     "name": "Alexander Neiman",
+     "role": "viola"
+    },
+    {
+     "name": "Milton Thomas",
+     "role": "viola"
+    },
+    {
+     "name": "Leonard Atkins",
+     "role": "violin"
+    },
+    {
+     "name": "Jacques Gasselin",
+     "role": "violin"
+    },
+    {
+     "name": "James Getzoff",
+     "role": "violin"
+    },
+    {
+     "name": "Murray Kellner",
+     "role": "violin"
+    },
+    {
+     "name": "Carl LaMagna",
+     "role": "violin"
+    },
+    {
+     "name": "Marvin Limonick",
+     "role": "violin"
+    },
+    {
+     "name": "Alfred Lustgarten",
+     "role": "violin"
+    },
+    {
+     "name": "Eudice Shapiro",
+     "role": "violin"
+    },
+    {
+     "name": "Jack Shulman",
+     "role": "violin"
+    },
+    {
+     "name": "Henry Sugar",
+     "role": "violin"
+    },
+    {
+     "name": "Robert J. Sushel",
+     "role": "violin"
+    },
+    {
+     "name": "Gerald Vinci",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "252",
+     "masters": [
+      "J2-PB-5836"
+     ],
+     "title": "Theme From 'Picnic'",
+     "writers": [
+      "George W. Duning"
+     ],
+     "singles": [
+      "LPC 124"
+     ],
+     "albums": [
+      "LSP 1993"
+     ],
+     "cds": [
+      "BCD 16539-5/12"
+     ]
+    },
+    {
+     "number": "253",
+     "masters": [
+      "J2-PB-5837"
+     ],
+     "title": "The Three Bells",
+     "writers": [
+      "Bert Reisfeld",
+      "Jean Villard"
+     ],
+     "albums": [
+      "LSP 1993"
+     ],
+     "cds": [
+      "BCD 16539-5/13"
+     ]
+    },
+    {
+     "number": "254",
+     "masters": [
+      "J2-PB-5838"
+     ],
+     "title": "The Theme From 'Limelight'",
+     "writers": [
+      "Charles Chaplin"
+     ],
+     "singles": [
+      "LPC 124"
+     ],
+     "albums": [
+      "LSP 1993"
+     ],
+     "cds": [
+      "BCD 16539-5/14"
+     ]
+    },
+    {
+     "number": "255",
+     "masters": [
+      "J2-PB-5839"
+     ],
+     "title": "Greensleeves",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "LSP 1993"
+     ],
+     "cds": [
+      "BCD 16539-5/15"
+     ]
+    },
+    {
+     "number": "256",
+     "masters": [
+      "J2-PB-5840"
+     ],
+     "title": "Theme From 'A Dream'",
+     "writers": [
+      "Boudleaux Bryant"
+     ],
+     "albums": [
+      "LSP 1993"
+     ],
+     "cds": [
+      "BCD 16539-5/16"
+     ]
+    },
+    {
+     "number": "257",
+     "masters": [
+      "J2-PB-5841"
+     ],
+     "title": "Jitterbug Waltz",
+     "writers": [
+      "Thomas 'Fats' Waller"
+     ],
+     "albums": [
+      "LSP 1993"
+     ],
+     "cds": [
+      "BCD 16539-5/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "January 2, 1959",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr, Mary Bolles, Dorothy Ann 'Dottie' Dillard, James L. Hall, Douglas G. Kirkham, Mildred 'Millie' Kirkham, Louis Dean Nunley, William Guilford Wright, Jr",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "258",
+     "masters": [
+      "K2-WB-0401"
+     ],
+     "title": "Peek A Boo Moon",
+     "writers": [
+      "Mort Garson",
+      "Earl Shuman"
+     ],
+     "albums": [
+      "CAL 659"
+     ],
+     "cds": [
+      "BCD 16539-5/18"
+     ]
+    },
+    {
+     "number": "259",
+     "masters": [
+      "K2-WB-0402"
+     ],
+     "title": "Backwoods",
+     "writers": [
+      "James Rich"
+     ],
+     "albums": [
+      "LSP 2103"
+     ],
+     "cds": [
+      "BCD 16539-5/19"
+     ]
+    },
+    {
+     "number": "260",
+     "masters": [
+      "K2-WB-0403"
+     ],
+     "title": "Walkin' The Strings",
+     "writers": [
+      "Merle Travis"
+     ],
+     "albums": [
+      "CAL 659"
+     ],
+     "cds": [
+      "BCD 16539-5/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "February 1, 1959",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry Byrd",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Winford Breast, James L. Hall, Hoyt H. Hawkins, Mildred 'Millie' Kirkham, Neal Matthews, Jr, Hugh Gordon Stoker, Bobby Sykes, Raymond C. Walker",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "261",
+     "masters": [
+      "K2-WB-0437"
+     ],
+     "title": "Beautiful Brown Eyes",
+     "writers": [
+      "Arthur Smith",
+      "Alton Delmore"
+     ],
+     "albums": [
+      "LSP 2025"
+     ],
+     "cds": [
+      "BCD 16539-5/21"
+     ]
+    },
+    {
+     "number": "262",
+     "masters": [
+      "K2-WB-0438"
+     ],
+     "title": "Tennessee Waltz",
+     "writers": [
+      "Redd Stewart",
+      "Pee Wee King"
+     ],
+     "albums": [
+      "LSP 2025"
+     ],
+     "cds": [
+      "BCD 16539-5/22"
+     ]
+    },
+    {
+     "number": "263",
+     "masters": [
+      "K2-WB-0439"
+     ],
+     "title": "Birmingham Jail",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "LSP 2025"
+     ],
+     "cds": [
+      "BCD 16539-5/23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "February 3, 1959",
+   "details": "09:00-12:30",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Winford Breast, James L. Hall, Hoyt H. Hawkins, Mildred 'Millie' Kirkham, Neal Matthews, Jr, Hugh Gordon Stoker, Bobby Sykes, Raymond C. Walker",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "264",
+     "masters": [
+      "K2-WB-0440"
+     ],
+     "title": "The Prisoner's Song",
+     "writers": [
+      "Guy Massey"
+     ],
+     "albums": [
+      "LSP 2025"
+     ],
+     "cds": [
+      "BCD 16539-5/24"
+     ]
+    },
+    {
+     "number": "265",
+     "masters": [
+      "K2-WB-0441"
+     ],
+     "title": "In The Good Old Summertime",
+     "writers": [
+      "R. Shields",
+      "G. Evans"
+     ],
+     "singles": [
+      "EPA 4343"
+     ],
+     "albums": [
+      "LSP 2025"
+     ],
+     "cds": [
+      "BCD 16539-5/25"
+     ]
+    },
+    {
+     "number": "266",
+     "masters": [
+      "K2-WB-0442"
+     ],
+     "title": "Titanic",
+     "writers": [
+      "Dean Hudson"
+     ],
+     "albums": [
+      "LSP 2025"
+     ],
+     "cds": [
+      "BCD 16539-5/26"
+     ]
+    },
+    {
+     "number": "267",
+     "masters": [
+      "K2-WB-0443"
+     ],
+     "title": "Cold Cold Heart",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "LSP 2025"
+     ],
+     "cds": [
+      "BCD 16539-5/27"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "February 3, 1959",
+   "details": "15:00-18:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Winford Breast, James L. Hall, Hoyt H. Hawkins, Mildred 'Millie' Kirkham, Neal Matthews, Jr, Hugh Gordon Stoker, Bobby Sykes, Raymond C. Walker",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "268",
+     "masters": [
+      "K2-WB-0444"
+     ],
+     "title": "John Henry",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EPA 4343"
+     ],
+     "albums": [
+      "LSP 2025"
+     ],
+     "cds": [
+      "BCD 16539-5/28"
+     ]
+    },
+    {
+     "number": "269",
+     "masters": [
+      "K2-WB-0445"
+     ],
+     "title": "Goodnight Irene",
+     "writers": [
+      "Huddie Ledbetter",
+      "John Lomax"
+     ],
+     "albums": [
+      "LSP 2025"
+     ],
+     "cds": [
+      "BCD 16539-5/29"
+     ]
+    },
+    {
+     "number": "270",
+     "masters": [
+      "K2-WB-0446"
+     ],
+     "title": "Music! Music! Music!",
+     "writers": [
+      "Stephan Weiss",
+      "Bernie Baum"
+     ],
+     "albums": [
+      "LSP 2025"
+     ],
+     "cds": [
+      "BCD 16539-5/30"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "February 5, 1959",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Winford Breast, James L. Hall, Hoyt H. Hawkins, Mildred 'Millie' Kirkham, Neal Matthews, Jr, Hugh Gordon Stoker, Bobby Sykes, Raymond C. Walker",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "271",
+     "masters": [
+      "K2-WB-0454"
+     ],
+     "title": "Bill Bailey",
+     "writers": [
+      "Hughie Cannon"
+     ],
+     "singles": [
+      "EPA 4343"
+     ],
+     "albums": [
+      "LSP 2025"
+     ],
+     "cds": [
+      "BCD 16539-6/1"
+     ]
+    },
+    {
+     "number": "272",
+     "masters": [
+      "K2-WB-0455"
+     ],
+     "title": "Sweet Bunch Of Daisies",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EPA 4343"
+     ],
+     "albums": [
+      "LSP 2025"
+     ],
+     "cds": [
+      "BCD 16539-6/2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "June 10, 1959",
+   "details": "09:30-12:30",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Walter 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "273",
+     "masters": [
+      "K2-WB-0555"
+     ],
+     "title": "Hello Bluebird",
+     "writers": [
+      "Cliff Friend"
+     ],
+     "albums": [
+      "LSP 2103"
+     ],
+     "cds": [
+      "BCD 16539-6/3"
+     ]
+    },
+    {
+     "number": "274",
+     "masters": [
+      "K2-WB-0556"
+     ],
+     "title": "Rainbow",
+     "writers": [
+      "Percy Wenrich",
+      "Alfred Bryan"
+     ],
+     "albums": [
+      "LSP 2103"
+     ],
+     "cds": [
+      "BCD 16539-6/4"
+     ]
+    },
+    {
+     "number": "275",
+     "masters": [
+      "K2-WB-0557"
+     ],
+     "title": "Country Gentleman",
+     "writers": [
+      "Chet Atkins",
+      "Boudleaux Bryant"
+     ],
+     "albums": [
+      "LSP 2103"
+     ],
+     "cds": [
+      "BCD 16539-6/5"
+     ]
+    },
+    {
+     "number": "276",
+     "masters": [
+      "K2-WB-0558"
+     ],
+     "title": "Piano Concerto In B-Flat Minor",
+     "writers": [
+      "Tschaikowsky"
+     ],
+     "albums": [
+      "LSP 2103"
+     ],
+     "cds": [
+      "BCD 16539-6/6"
+     ]
+    },
+    {
+     "number": "277",
+     "masters": [
+      "K2-WB-0559"
+     ],
+     "title": "Show Me The Way To Go Home",
+     "writers": [
+      "Irving King"
+     ],
+     "albums": [
+      "LSP 2103"
+     ],
+     "cds": [
+      "BCD 16539-6/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "July 1, 1959",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Walter 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "James 'Spider' Rich",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Homer Louis 'Boots' Randolph",
+     "role": "saxophone/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "278",
+     "masters": [
+      "K2-WB-0597"
+     ],
+     "title": "Django's Castle (Manoir de mes reves)",
+     "writers": [
+      "Django Reinhardt"
+     ],
+     "singles": [
+      "47-7589"
+     ],
+     "albums": [
+      "LSP 2161"
+     ],
+     "cds": [
+      "BCD 16539-6/8"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Split Session with Boots Randolph."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "July 21, 1959",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "John D. Loudermilk",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Raymond C. Walker",
+     "role": "vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "279",
+     "masters": [
+      "K2-WB-1423"
+     ],
+     "title": "Blackjack*",
+     "writers": [
+      "John D. Loudermilk"
+     ],
+     "albums": [
+      "CAS 753"
+     ],
+     "cds": [
+      "BCD 16539-6/9"
+     ]
+    },
+    {
+     "number": "280",
+     "masters": [
+      "K2-WB-1425"
+     ],
+     "title": "Boo Boo Stick Beat",
+     "writers": [
+      "Harman",
+      "John D. Loudermilk"
+     ],
+     "cds": [
+      "BCD 16539-6/10"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Split Session with Floyd Cramer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "July 25, 1959",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "281",
+     "masters": [
+      "K2-WB-1438"
+     ],
+     "title": "Boo Boo Stick Beat",
+     "writers": [
+      "Harman",
+      "John D. Loudermilk"
+     ],
+     "singles": [
+      "47-7589"
+     ],
+     "albums": [
+      "LSP 2161"
+     ],
+     "cds": [
+      "BCD 16539-6/11"
+     ]
+    },
+    {
+     "number": "282",
+     "masters": [
+      "K2-WB-1439"
+     ],
+     "title": "Tricky",
+     "writers": [
+      "Gus Jenkins"
+     ],
+     "singles": [
+      "RCA unissued/lost"
+     ]
+    },
+    {
+     "number": "283",
+     "masters": [
+      "K2-WB-1441"
+     ],
+     "title": "Peanut Vendor",
+     "writers": [
+      "Moises Simons"
+     ],
+     "singles": [
+      "RCA unissued/lost"
+     ]
+    },
+    {
+     "number": "284",
+     "masters": [
+      "K2-WB-1443"
+     ],
+     "title": "El Cumbanchero",
+     "writers": [
+      "Rafael Hernandez"
+     ],
+     "singles": [
+      "RCA unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "October 7, 1959",
+   "details": "13:30-17:30",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr, Dorothy Ann 'Dottie' Dillard, Louis Dean Nunley, William Guilford Wright, Jr",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "285",
+     "masters": [
+      "K2-WB-1506"
+     ],
+     "title": "Blue Rhapsody",
+     "writers": [
+      "Wayne Cogswell"
+     ],
+     "cds": [
+      "BCD 16539-6/12"
+     ]
+    },
+    {
+     "number": "286",
+     "masters": [
+      "K2-WB-1507"
+     ],
+     "title": "'Til There Was You",
+     "writers": [
+      "Meredith Willson"
+     ],
+     "cds": [
+      "BCD 16539-6/13"
+     ]
+    },
+    {
+     "number": "287",
+     "masters": [
+      "K2-WB-1508"
+     ],
+     "title": "High Noon",
+     "writers": [
+      "Ned Washington",
+      "Dimitri Tiomkin"
+     ],
+     "cds": [
+      "BCD 16539-6/14"
+     ]
+    },
+    {
+     "number": "288",
+     "masters": [
+      "K2-WB-1509"
+     ],
+     "title": "Take A Message To Mary",
+     "writers": [
+      "Boudleaux & Felice Bryant"
+     ],
+     "albums": [
+      "LSP 2161"
+     ],
+     "cds": [
+      "BCD 16539-6/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "October 9, 1959",
+   "details": "14:30-17:30",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Homer Louis 'Boots' Randolph",
+     "role": "saxophone*"
+    },
+    {
+     "name": "Anita Kerr, Dorothy Ann 'Dottie' Dillard, Louis Dean Nunley, William Guilford Wright, Jr",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "289",
+     "masters": [
+      "K2-WB-1514"
+     ],
+     "title": "Sleep Walk",
+     "writers": [
+      "Ann, Santo & Johnny Farina"
+     ],
+     "albums": [
+      "LSP 2161"
+     ],
+     "cds": [
+      "BCD 16539-6/16"
+     ]
+    },
+    {
+     "number": "290",
+     "masters": [
+      "K2-WB-1515"
+     ],
+     "title": "Night Train",
+     "writers": [
+      "J. Forrest",
+      "O. Washington",
+      "L. C. Simpkins"
+     ],
+     "singles": [
+      "EPA 4356"
+     ],
+     "albums": [
+      "LSP 2161"
+     ],
+     "cds": [
+      "BCD 16539-6/17"
+     ]
+    },
+    {
+     "number": "291",
+     "masters": [
+      "K2-WB-1516"
+     ],
+     "title": "One Mint Julep",
+     "writers": [
+      "Rudolph Toombs"
+     ],
+     "singles": [
+      "47/61-7684"
+     ],
+     "albums": [
+      "LSP 2161"
+     ],
+     "cds": [
+      "BCD 16539-6/18"
+     ]
+    },
+    {
+     "number": "292",
+     "masters": [
+      "K2-WB-1517"
+     ],
+     "title": "Come Softly To Me",
+     "writers": [
+      "Troxel",
+      "Christopher",
+      "Ellis"
+     ],
+     "albums": [
+      "LSP 2161"
+     ],
+     "cds": [
+      "BCD 16539-6/19"
+     ]
+    },
+    {
+     "number": "293",
+     "masters": [
+      "K2-WB-1518"
+     ],
+     "title": "White Silver Sands",
+     "writers": [
+      "C. G. Matthews"
+     ],
+     "singles": [
+      "EPA 4356"
+     ],
+     "albums": [
+      "LSP 2161"
+     ],
+     "cds": [
+      "BCD 16539-6/20"
+     ]
+    },
+    {
+     "number": "294",
+     "masters": [
+      "K2-WB-1519"
+     ],
+     "title": "Hot Toddy*",
+     "writers": [
+      "Ralph Flanagan"
+     ],
+     "cds": [
+      "BCD 16539-6/21"
+     ]
+    },
+    {
+     "number": "294A",
+     "masters": [
+      "K2-WB-1519"
+     ],
+     "title": "Hot Toddy* (different take)",
+     "writers": [
+      "Ralph Flanagan"
+     ],
+     "singles": [
+      "EPA 4356"
+     ],
+     "albums": [
+      "LSP 2161"
+     ],
+     "cds": [
+      "BCD 16539-6/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "October 13, 1959",
+   "details": "09:30-12:30",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr, Dorothy Ann 'Dottie' Dillard, Louis Dean Nunley, William Guilford Wright, Jr",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "295",
+     "masters": [
+      "K2-WB-1520"
+     ],
+     "title": "Till There Was You",
+     "writers": [
+      "Meredith Wilson"
+     ],
+     "singles": [
+      "EPA 4356"
+     ],
+     "albums": [
+      "LSP 2161"
+     ],
+     "cds": [
+      "BCD 16539-6/23"
+     ]
+    },
+    {
+     "number": "296",
+     "masters": [
+      "K2-WB-1521"
+     ],
+     "title": "Teensville",
+     "writers": [
+      "Cogswell"
+     ],
+     "singles": [
+      "47/61-7684"
+     ],
+     "albums": [
+      "LSP 2161"
+     ],
+     "cds": [
+      "BCD 16539-6/24"
+     ]
+    },
+    {
+     "number": "297",
+     "masters": [
+      "K2-WB-1522"
+     ],
+     "title": "Oh, Lonesome Me",
+     "writers": [
+      "Don Gibson"
+     ],
+     "albums": [
+      "LSP 2161",
+      "LSP 3558"
+     ],
+     "cds": [
+      "BCD 16539-6/25"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "December 8, 1959",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Douglas G. Kirkham",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "298",
+     "masters": [
+      "K2-WB-1574"
+     ],
+     "title": "Delicado",
+     "writers": [
+      "Waldyr Asevedo"
+     ],
+     "albums": [
+      "LSP 2175"
+     ],
+     "cds": [
+      "BCD 16539-6/26"
+     ]
+    },
+    {
+     "number": "299",
+     "masters": [
+      "K2-WB-1575"
+     ],
+     "title": "Sabrosa",
+     "writers": [
+      "Rene Touset"
+     ],
+     "albums": [
+      "LSP 2175"
+     ],
+     "cds": [
+      "BCD 16539-6/27"
+     ]
+    },
+    {
+     "number": "300",
+     "masters": [
+      "K2-WB-1576"
+     ],
+     "title": "Maria Elena",
+     "writers": [
+      "William H. Heagney",
+      "Lorenzo Barcelata"
+     ],
+     "albums": [
+      "LSP 2175"
+     ],
+     "cds": [
+      "BCD 16539-6/28"
+     ]
+    },
+    {
+     "number": "301",
+     "masters": [
+      "K2-WB-1577"
+     ],
+     "title": "Peanut Vendor",
+     "writers": [
+      "M. Simons",
+      "L. Wolfe Gilbert",
+      "Marion Sunshine"
+     ],
+     "albums": [
+      "LSP 2175"
+     ],
+     "cds": [
+      "BCD 16539-6/29"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "December 12, 1959",
+   "details": "09:30-12:30",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "302",
+     "masters": [
+      "K2-WB-1586"
+     ],
+     "title": "Marcheta",
+     "writers": [
+      "V. Schertzinger"
+     ],
+     "albums": [
+      "LSP 2175"
+     ],
+     "cds": [
+      "BCD 16539-6/30"
+     ]
+    },
+    {
+     "number": "303",
+     "masters": [
+      "K2-WB-1587"
+     ],
+     "title": "Begin The Beguine",
+     "writers": [
+      "Cole Porter"
+     ],
+     "albums": [
+      "LSP 2175"
+     ],
+     "cds": [
+      "BCD 16539-6/31"
+     ]
+    },
+    {
+     "number": "304",
+     "masters": [
+      "K2-WB-1588"
+     ],
+     "title": "Poinciana (Song Of The Tree)",
+     "writers": [
+      "Nat Simon",
+      "Buddy Bernier"
+     ],
+     "albums": [
+      "LSP 2175"
+     ],
+     "cds": [
+      "BCD 16539-6/32"
+     ]
+    },
+    {
+     "number": "305",
+     "masters": [
+      "K2-WB-1589"
+     ],
+     "title": "Yours",
+     "writers": [
+      "Roig",
+      "J. Sherp"
+     ],
+     "albums": [
+      "LSP 2175"
+     ],
+     "cds": [
+      "BCD 16539-6/33"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "January 5, 1960",
+   "details": "19:00-22:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "306",
+     "masters": [
+      "L2-WB-0005"
+     ],
+     "title": "Siboney",
+     "writers": [
+      "Ernesto Lecuona"
+     ],
+     "albums": [
+      "LSP 2175"
+     ],
+     "cds": [
+      "BCD 16539-7/1"
+     ]
+    },
+    {
+     "number": "307",
+     "masters": [
+      "L2-WB-0006"
+     ],
+     "title": "El Relicario",
+     "writers": [
+      "Sanchez Jose Padilla"
+     ],
+     "albums": [
+      "LSP 2175"
+     ],
+     "cds": [
+      "BCD 16539-7/2"
+     ]
+    },
+    {
+     "number": "308",
+     "masters": [
+      "L2-WB-0007"
+     ],
+     "title": "Tzena, Tzena, Tzena",
+     "writers": [
+      "Issachar Myron",
+      "Julius Grossman",
+      "Mitchell Parish"
+     ],
+     "albums": [
+      "LSP 2175"
+     ],
+     "cds": [
+      "BCD 16539-7/3"
+     ]
+    },
+    {
+     "number": "309",
+     "masters": [
+      "L2-WB-0008"
+     ],
+     "title": "The Streets Of Laredo",
+     "writers": [
+      "PD"
+     ],
+     "albums": [
+      "LSP 2175"
+     ],
+     "cds": [
+      "BCD 16539-7/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "February 23, 1960",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "310",
+     "masters": [
+      "L2-WB-0072"
+     ],
+     "title": "Lambeth Walk",
+     "writers": [
+      "Noel Gay",
+      "Douglas Furber"
+     ],
+     "albums": [
+      "LSP 2232"
+     ],
+     "cds": [
+      "BCD 16539-7/5"
+     ]
+    },
+    {
+     "number": "311",
+     "masters": [
+      "L2-WB-0073"
+     ],
+     "title": "In A Little Spanish Town",
+     "writers": [
+      "Samuel M. Lewis",
+      "Joseph Young",
+      "Mabel Wayne"
+     ],
+     "albums": [
+      "LSP 2232"
+     ],
+     "cds": [
+      "BCD 16539-7/6"
+     ]
+    },
+    {
+     "number": "312",
+     "masters": [
+      "L2-WB-0074"
+     ],
+     "title": "Lullaby Of Birdland",
+     "writers": [
+      "George Shearing"
+     ],
+     "albums": [
+      "LSP 2232"
+     ],
+     "cds": [
+      "BCD 16539-7/7"
+     ]
+    },
+    {
+     "number": "313",
+     "masters": [
+      "L2-WB-0075"
+     ],
+     "title": "Hot Mocking Bird",
+     "writers": [
+      "arr. Forrest 'Bud' Isaacs"
+     ],
+     "singles": [
+      "37/47-7847"
+     ],
+     "albums": [
+      "LSP 2232"
+     ],
+     "cds": [
+      "BCD 16539-7/8"
+     ]
+    },
+    {
+     "number": "315",
+     "masters": [
+      "L2-WB-0076"
+     ],
+     "title": "Tammy",
+     "writers": [
+      "Jay Livingston",
+      "Ray Evans"
+     ],
+     "albums": [
+      "LSP 2232"
+     ],
+     "cds": [
+      "BCD 16539-7/9"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book has no entry 314. The master numbers and CD positions run on without a gap, so no recording appears to be missing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "February 24, 1960",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "316",
+     "masters": [
+      "L2-WB-0077"
+     ],
+     "title": "Goofus",
+     "writers": [
+      "William Harold",
+      "Wayne King",
+      "Gus Kahn"
+     ],
+     "albums": [
+      "LSP 2232"
+     ],
+     "cds": [
+      "BCD 16539-7/10"
+     ]
+    },
+    {
+     "number": "317",
+     "masters": [
+      "L2-WB-0078"
+     ],
+     "title": "Theme From 'A Summer Place'",
+     "writers": [
+      "Max Steiner"
+     ],
+     "albums": [
+      "LSP 2232"
+     ],
+     "cds": [
+      "BCD 16539-7/11"
+     ]
+    },
+    {
+     "number": "318",
+     "masters": [
+      "L2-WB-0079"
+     ],
+     "title": "Whispering",
+     "writers": [
+      "Schonberger",
+      "Coburn",
+      "Rose"
+     ],
+     "albums": [
+      "LSP 2232"
+     ],
+     "cds": [
+      "BCD 16539-7/12"
+     ]
+    },
+    {
+     "number": "319",
+     "masters": [
+      "L2-WB-0080"
+     ],
+     "title": "Marie",
+     "writers": [
+      "Irving Berlin"
+     ],
+     "albums": [
+      "LSP 2232"
+     ],
+     "cds": [
+      "BCD 16539-7/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "March 31, 1960",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Douglas G. Kirkham",
+     "role": "Boo Boo sticks"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr, Dorothy Ann 'Dottie' Dillard, Louis Dean Nunley, William Guilford Wright, Jr",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "320",
+     "masters": [
+      "L2-WB-0091"
+     ],
+     "title": "Boo Boo Rhapsody",
+     "writers": [
+      "Buddy Killen",
+      "Wayne Cogswell"
+     ],
+     "singles": [
+      "RCA unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "April 14, 1960",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "321",
+     "masters": [
+      "L2-WB-0132"
+     ],
+     "title": "Bonita",
+     "writers": [
+      "James Rich"
+     ],
+     "albums": [
+      "LSP 2232"
+     ],
+     "cds": [
+      "BCD 16539-7/14"
+     ]
+    },
+    {
+     "number": "322",
+     "masters": [
+      "L2-WB-0133"
+     ],
+     "title": "Whatever Will Be, Will Be",
+     "writers": [
+      "Jay Livingston",
+      "Ray Evans"
+     ],
+     "albums": [
+      "LSP 2232"
+     ],
+     "cds": [
+      "BCD 16539-7/15"
+     ]
+    },
+    {
+     "number": "323",
+     "masters": [
+      "L2-WB-0134"
+     ],
+     "title": "Sleep",
+     "writers": [
+      "E. Lebieg"
+     ],
+     "albums": [
+      "LSP 2232"
+     ],
+     "cds": [
+      "BCD 16539-7/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "April 28, 1960",
+   "details": "09:00-12:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "William D. 'Buddy' Killen",
+     "role": "Boo Boo sticks"
+    },
+    {
+     "name": "Douglas G. Kirkham",
+     "role": "Boo Boo sticks"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr, Dorothy Ann 'Dottie' Dillard, Louis Dean Nunley, William Guilford Wright, Jr",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "324",
+     "masters": [
+      "L2-WB-0142"
+     ],
+     "title": "Rainbow's End",
+     "writers": [
+      "Buddy Killen",
+      "Wayne Cogswell"
+     ],
+     "singles": [
+      "47/61-7747"
+     ],
+     "cds": [
+      "BCD 16539-7/17"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This is very likely a remake of L2-WB-0091 Boo Boo Rhapsody."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "September 6, 1960",
+   "details": "19:00-23:30",
+   "place": "RCA Victor Studio 1, Hollywood, California",
+   "producer": "Neely Plumb & Dick Peirce",
+   "personnel": [
+    {
+     "name": "Robert 'Bob' Thompson",
+     "role": "leader"
+    },
+    {
+     "name": "Benjamin Barrett",
+     "role": "contractor"
+    },
+    {
+     "name": "Alton R. 'Al' Hendrickson",
+     "role": "guitar"
+    },
+    {
+     "name": "Alfred Viola",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph E. 'Joe' Mondragon",
+     "role": "bass"
+    },
+    {
+     "name": "Richard C. 'Dick' Shanahan",
+     "role": "drums"
+    },
+    {
+     "name": "Lawrence B. 'Larry' Bunker",
+     "role": "vibes"
+    },
+    {
+     "name": "Ernest A. 'Ernie' Freeman, Jr",
+     "role": "piano"
+    },
+    {
+     "name": "Arthur Gleghorn",
+     "role": "flute"
+    },
+    {
+     "name": "Arthur F. Briegleb",
+     "role": "French horn"
+    },
+    {
+     "name": "Vincent DeRosa",
+     "role": "French horn"
+    },
+    {
+     "name": "Arthur Maebe",
+     "role": "French horn"
+    },
+    {
+     "name": "Richard E. Perissi",
+     "role": "French horn"
+    },
+    {
+     "name": "Theodore M. 'Ted' Nash",
+     "role": "saxophone"
+    },
+    {
+     "name": "Jesse Ehrlich",
+     "role": "cello"
+    },
+    {
+     "name": "Edgar 'Ed' Lustgarten",
+     "role": "cello"
+    },
+    {
+     "name": "George Neikrug",
+     "role": "cello"
+    },
+    {
+     "name": "Emmet Sargeant",
+     "role": "cello"
+    },
+    {
+     "name": "Eleanor Aller Slatkin",
+     "role": "cello"
+    },
+    {
+     "name": "Olga Zundell",
+     "role": "cello"
+    },
+    {
+     "name": "Israel Baker",
+     "role": "violin"
+    },
+    {
+     "name": "Bobby Bruce",
+     "role": "violin"
+    },
+    {
+     "name": "Herman Clebanoff",
+     "role": "violin"
+    },
+    {
+     "name": "Eliott Fisher",
+     "role": "violin"
+    },
+    {
+     "name": "James Getzoff",
+     "role": "violin"
+    },
+    {
+     "name": "Ben 'Benny' Gill",
+     "role": "violin"
+    },
+    {
+     "name": "Leonard Malarsky",
+     "role": "violin"
+    },
+    {
+     "name": "Erno Neufeld",
+     "role": "violin"
+    },
+    {
+     "name": "Louis Raderman",
+     "role": "violin"
+    },
+    {
+     "name": "Nathan Ross",
+     "role": "violin"
+    },
+    {
+     "name": "Ambrose Russo",
+     "role": "violin"
+    },
+    {
+     "name": "Ralph Schaefer",
+     "role": "violin"
+    },
+    {
+     "name": "Sidney Sharp",
+     "role": "violin"
+    },
+    {
+     "name": "Darrell Terwillinger",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "325",
+     "masters": [
+      "L2-PB-3343"
+     ],
+     "title": "Theme From 'The Dark At The Top Of The Stairs'",
+     "writers": [
+      "Max Steiner"
+     ],
+     "singles": [
+      "47/61-7796",
+      "LPC 124"
+     ],
+     "albums": [
+      "LSP 2332"
+     ],
+     "cds": [
+      "BCD 16539-7/18"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Overdub: September 1960; RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee; Producer: Chester B. Atkins",
+     "personnel": [
+      {
+       "name": "Chester B. 'Chet' Atkins",
+       "role": "electric guitar/leader"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "September 8, 1960",
+   "details": "09:00-12:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "James 'Spider' Rich",
+     "role": "guitar"
+    },
+    {
+     "name": "Howard Riley",
+     "role": "guitar"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "William D. 'Buddy' Killen",
+     "role": "Boo Boo sticks"
+    },
+    {
+     "name": "Douglas G. Kirkham",
+     "role": "Boo Boo sticks"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "326",
+     "masters": [
+      "L2-WW-0271"
+     ],
+     "title": "Hocus Pocus",
+     "writers": [
+      "James 'Spider' Rich"
+     ],
+     "singles": [
+      "47/61-7796"
+     ],
+     "cds": [
+      "BCD 16539-7/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "RCA Victor and SESAC recordings, 1955–1960",
+   "date": "November 8, 1960",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr, Dorothy Ann 'Dottie' Dillard, Louis Dean Nunley, William Guilford Wright, Jr",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "327",
+     "masters": [
+      "L2-WW-5008"
+     ],
+     "title": "Blue Moon Of Kentucky",
+     "writers": [
+      "Bill Monroe"
+     ],
+     "cds": [
+      "BCD 16539-7/20"
+     ]
+    },
+    {
+     "number": "328",
+     "masters": [
+      "L2-WW-5009"
+     ],
+     "title": "Heartbreak Hotel",
+     "writers": [
+      "Axton",
+      "Durden",
+      "Presley"
+     ],
+     "albums": [
+      "CAS 753"
+     ],
+     "cds": [
+      "BCD 16539-7/21"
+     ]
+    },
+    {
+     "number": "329",
+     "masters": [
+      "L2-WW-5010"
+     ],
+     "title": "It's Now Or Never",
+     "writers": [
+      "Aaron Schroeder",
+      "Wally Gold"
+     ],
+     "albums": [
+      "CAS 753"
+     ],
+     "cds": [
+      "BCD 16539-7/22"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "LPM 3079": "Gallopin' Guitar",
+  "LPM 3163": "Stringin' Along With Chet Atkins (10-inch)",
+  "LPM 3192": "Tennessee Jamboree (various artists)",
+  "LPM 3220": "Country Western Caravan (various artists)",
+  "LPM 1090": "A Session With Chet Atkins",
+  "LPM 1197": "Chet Atkins In Three Dimensions",
+  "LPM 1236": "Stringin' Along With Chet Atkins (12-inch)",
+  "LPM 1383": "Finger-Style Guitar",
+  "LPM 1544": "Chet Atkins At Home",
+  "LPM 1577": "Hi-Fi In Focus",
+  "LSP 1993": "Chet Atkins In Hollywood",
+  "LSP 2025": "Hum & Strum Along With Chet Atkins",
+  "LPM/LSP 2103": "Mister Guitar",
+  "LSP 2161": "Teensville",
+  "LSP 2175": "The Other Chet Atkins",
+  "LSP 2232": "Chet Atkins' Workshop",
+  "LSP 2332": "12 Big Ones (various artists)",
+  "LPM 2887": "The Best Of Chet Atkins",
+  "LSP 3558": "The Best Of Chet Atkins Volume 2",
+  "LPM 6015": "Stars Of The Grand Ole Opry (various artists)",
+  "CPL1 2503": "A Legendary Performer, Volume 1",
+  "VPSX 6079": "Now And... Then",
+  "CAL 659": "Chet Atkins And His Guitar",
+  "CAL/CAS 753": "The Guitar Genius",
+  "CAL 781": "The Greatest! Stars And Songs (various artists)",
+  "BFX 15276": "Country & Western Caravan 1954 (various artists)",
+  "BCD 15714": "Galloping Guitar: The Early Years",
+  "BCD 16539": "Mr. Guitar: The Complete Recordings 1955-1960",
+  "BCD 15476": "Hank Snow: The Singing Ranger, Vol. 2"
+ },
+ "parts": [
+  {
+   "heading": "Bullet and RCA Victor recordings, 1940s–1954",
+   "short": "1940s–1954"
+  },
+  {
+   "heading": "RCA Victor and SESAC recordings, 1955–1960",
+   "short": "1955–1960"
+  }
+ ]
+}

@@ -1,0 +1,4458 @@
+{
+ "title": "Red Simpson",
+ "page": "https://pkeane.github.io/discographies/red_simpson/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Hello, I’m Red Simpson",
+   "number": "BCD 16944",
+   "period": "1957–1984",
+   "compilers": [
+    "Scott B. Bomar",
+    "Russ Wapensky"
+   ]
+  }
+ ],
+ "labels": {
+  "four digits": "Capitol single",
+  "ST": "Capitol LP",
+  "51-West": "51 West LP",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "date": "October, 1957",
+   "place": "Tally Studio, Baker Street, Bakersfield, California",
+   "producer": "Fuzzy Owen, Lewis Talley",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Glen Ayers",
+     "role": "drums"
+    },
+    {
+     "name": "Roy Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Ernie Kelly",
+     "role": "piano"
+    },
+    {
+     "name": "Bonnie Owens",
+     "role": "female vocal"
+    },
+    {
+     "name": "The Keynotes Choral Group",
+     "role": "background vocals"
+    },
+    {
+     "name": "poss. Lewis Talley",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "55372-11"
+     ],
+     "title": "Sweet Love",
+     "writers": [
+      "Glen Ayers",
+      "Red Simpson"
+     ],
+     "singles": [
+      "Tally 112"
+     ],
+     "cds": [
+      "BCD 16944: 1/1"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Master 55372-11 is printed for both no. 1 and no. 7. It falls in the 1965 Capitol sequence of no. 7, so it is probably a misprint here."
+      }
+     ]
+    },
+    {
+     "number": "2",
+     "title": "Dolly Blues",
+     "writers": [
+      "Glen Ayers",
+      "Red Simpson"
+     ],
+     "singles": [
+      "Tally 112"
+     ],
+     "cds": [
+      "BCD 16944: 1/2"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The label lists the artist as Glen Ayers featuring Red Simpson with The Keynotes; vocal by Red Simpson"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May, 1962",
+   "place": "Los Angeles, California",
+   "producer": "Leon Hart",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "3",
+     "title": "Big Bank Robbery",
+     "writers": [
+      "Red Simpson",
+      "Bill Woods"
+     ],
+     "singles": [
+      "Lute 6201"
+     ],
+     "cds": [
+      "BCD 16944: 1/3"
+     ]
+    },
+    {
+     "number": "4",
+     "title": "Big Bank Robbery, Part 2",
+     "writers": [
+      "Red Simpson",
+      "Bill Woods"
+     ],
+     "singles": [
+      "Lute 6201"
+     ],
+     "cds": [
+      "BCD 16944: 1/4"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1963",
+   "place": "Los Angeles, California",
+   "producer": "Leon Hart",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "5",
+     "title": "One Day With My Baby",
+     "writers": [
+      "Earl Greene",
+      "Carl Montgomery",
+      "Red Simpson"
+     ],
+     "singles": [
+      "Millie 101"
+     ],
+     "cds": [
+      "BCD 16944: 1/5"
+     ]
+    },
+    {
+     "number": "6",
+     "title": "Dippy Daddle Love",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Millie 101"
+     ],
+     "cds": [
+      "BCD 16944: 1/6"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 18, 1965",
+   "details": "Session 12616: 14:00 - 17:00",
+   "place": "Capitol Recording Studio, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Jim Alley",
+     "role": "guitar"
+    },
+    {
+     "name": "William Robert 'Billy' Mize",
+     "role": "guitar"
+    },
+    {
+     "name": "Gene 'Denver' Moles",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Salter",
+     "role": "guitar"
+    },
+    {
+     "name": "Leo LeBlanc",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Morris",
+     "role": "bass"
+    },
+    {
+     "name": "Melvin King",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "7",
+     "masters": [
+      "55372-11"
+     ],
+     "title": "Jeannie With The Light Brown Cadillac",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "singles": [
+      "5881"
+     ],
+     "albums": [
+      "ST 2829"
+     ],
+     "cds": [
+      "BCD 16944: 1/7"
+     ]
+    },
+    {
+     "number": "8",
+     "masters": [
+      "55373-22"
+     ],
+     "title": "George For A Day",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "albums": [
+      "ST 2829"
+     ],
+     "cds": [
+      "BCD 16944: 1/8"
+     ]
+    },
+    {
+     "number": "9",
+     "masters": [
+      "55374-9"
+     ],
+     "title": "I've Just Lost You",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "singles": [
+      "5881"
+     ],
+     "albums": [
+      "ST 2829"
+     ],
+     "cds": [
+      "BCD 16944: 1/9"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "55375-14"
+     ],
+     "title": "Ukulele Bailey",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "singles": [
+      "lost"
+     ]
+    },
+    {
+     "number": "10A",
+     "masters": [
+      "55375-5A"
+     ],
+     "title": "Ukulele Bailey*",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "albums": [
+      "ST 2829"
+     ],
+     "cds": [
+      "BCD 16944: 1/10"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub session: August 8, 1967 (Session 12616-A: 15:00 - 16:00), Los Angeles",
+     "personnel": [
+      {
+       "name": "Glen Campbell",
+       "role": "ukulele/leader"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 6, 1965",
+   "details": "Session 12636: 16:00 - 19:00",
+   "place": "Capitol Recording Studio, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Durham",
+     "role": "guitar"
+    },
+    {
+     "name": "Gene 'Denver' Moles",
+     "role": "guitar"
+    },
+    {
+     "name": "Leo LeBlanc",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ray Salter",
+     "role": "bass"
+    },
+    {
+     "name": "Melvin Lee 'Mel' King",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "11",
+     "masters": [
+      "55401-14"
+     ],
+     "title": "Truck Drivin' Man",
+     "writers": [
+      "Terry Fell"
+     ],
+     "albums": [
+      "ST 2468"
+     ],
+     "cds": [
+      "BCD 16944: 1/11"
+     ]
+    },
+    {
+     "number": "12",
+     "masters": [
+      "55402-11"
+     ],
+     "title": "Truck Driver's Blues",
+     "writers": [
+      "Ted Daffan"
+     ],
+     "albums": [
+      "ST 2468"
+     ],
+     "cds": [
+      "BCD 16944: 1/12"
+     ]
+    },
+    {
+     "number": "13",
+     "masters": [
+      "55403-4"
+     ],
+     "title": "Six Days On The Road",
+     "writers": [
+      "Earl Green",
+      "Carl Montgomery"
+     ],
+     "albums": [
+      "ST 2468"
+     ],
+     "cds": [
+      "BCD 16944: 1/13"
+     ]
+    },
+    {
+     "number": "14",
+     "masters": [
+      "55404-15"
+     ],
+     "title": "Give Me Forty Acres",
+     "writers": [
+      "Earl Green",
+      "John Greene"
+     ],
+     "albums": [
+      "ST 2468"
+     ],
+     "cds": [
+      "BCD 16944: 1/14"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 7, 1965",
+   "details": "Session 12637: 16:00 - 19:00",
+   "place": "Capitol Recording Studio, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Durham",
+     "role": "guitar"
+    },
+    {
+     "name": "Gene 'Denver' Moles",
+     "role": "guitar"
+    },
+    {
+     "name": "Scotty Turner",
+     "role": "guitar"
+    },
+    {
+     "name": "Leo LeBlanc",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ray Salter",
+     "role": "bass"
+    },
+    {
+     "name": "Melvin Lee 'Mel' King",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "15",
+     "masters": [
+      "55405-8"
+     ],
+     "title": "Nitro Express",
+     "writers": [
+      "Chris Roberts",
+      "Scotty Turner",
+      "Jim Thornton"
+     ],
+     "albums": [
+      "ST 2468",
+      "ST 881"
+     ],
+     "cds": [
+      "BCD 16944: 1/15"
+     ]
+    },
+    {
+     "number": "16",
+     "masters": [
+      "55406-9"
+     ],
+     "title": "My Baby's Waitin'",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "albums": [
+      "ST 2468"
+     ],
+     "cds": [
+      "BCD 16944: 1/16"
+     ]
+    },
+    {
+     "number": "17",
+     "masters": [
+      "55407-20"
+     ],
+     "title": "Motivatin' Man",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "albums": [
+      "ST 2468",
+      "ST 881"
+     ],
+     "cds": [
+      "BCD 16944: 1/17"
+     ]
+    },
+    {
+     "number": "18",
+     "masters": [
+      "55408-4"
+     ],
+     "title": "Highway Man",
+     "writers": [
+      "Curtis Leach"
+     ],
+     "albums": [
+      "ST 2468"
+     ],
+     "cds": [
+      "BCD 16944: 1/18"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 8, 1965",
+   "details": "Session 12642: 16:00 - 19:00",
+   "place": "Capitol Recording Studio, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Durham",
+     "role": "guitar"
+    },
+    {
+     "name": "Gene 'Denver' Moles",
+     "role": "guitar"
+    },
+    {
+     "name": "Scotty Turner",
+     "role": "guitar"
+    },
+    {
+     "name": "Leo LeBlanc",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ray Salter?",
+     "role": "bass"
+    },
+    {
+     "name": "Melvin Lee 'Mel' King",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "19",
+     "masters": [
+      "55409-22"
+     ],
+     "title": "Big Mack",
+     "writers": [
+      "June Davis"
+     ],
+     "singles": [
+      "5637"
+     ],
+     "albums": [
+      "ST 2468",
+      "ST 881"
+     ],
+     "cds": [
+      "BCD 16944: 1/19"
+     ]
+    },
+    {
+     "number": "20",
+     "masters": [
+      "55410-5"
+     ],
+     "title": "Happy Go Lucky Truck Driver",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "albums": [
+      "ST 2468"
+     ],
+     "cds": [
+      "BCD 16944: 1/20"
+     ]
+    },
+    {
+     "number": "21",
+     "masters": [
+      "55411-14"
+     ],
+     "title": "Runaway Truck",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "singles": [
+      "5577"
+     ],
+     "albums": [
+      "ST 2468",
+      "ST 881"
+     ],
+     "cds": [
+      "BCD 16944: 1/21"
+     ]
+    },
+    {
+     "number": "22",
+     "masters": [
+      "55412-12"
+     ],
+     "title": "Roll Truck Roll",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "5577"
+     ],
+     "albums": [
+      "ST 2468",
+      "ST 881"
+     ],
+     "cds": [
+      "BCD 16944: 1/22"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 8, 1966",
+   "details": "Session 12783: 13:00 - 16:00",
+   "place": "Capitol Recording Studio, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Durham",
+     "role": "guitar"
+    },
+    {
+     "name": "Gene 'Denver' Moles",
+     "role": "guitar"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "guitar"
+    },
+    {
+     "name": "Leo LeBlanc",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Morris",
+     "role": "bass"
+    },
+    {
+     "name": "Melvin Lee 'Mel' King",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "23",
+     "masters": [
+      "55795-15"
+     ],
+     "title": "The Highway Patrol",
+     "writers": [
+      "Dennis Payne",
+      "Ray Rush",
+      "Red Simpson"
+     ],
+     "singles": [
+      "5637"
+     ],
+     "albums": [
+      "ST 2569",
+      "ST 11093"
+     ],
+     "cds": [
+      "BCD 16944: 1/23"
+     ]
+    },
+    {
+     "number": "24",
+     "masters": [
+      "55796-16"
+     ],
+     "title": "The City Police",
+     "writers": [
+      "Dennis Payne",
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 2569"
+     ],
+     "cds": [
+      "BCD 16944: 1/24"
+     ]
+    },
+    {
+     "number": "25",
+     "masters": [
+      "55797-20"
+     ],
+     "title": "Sidewalk Patrol",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "5717"
+     ],
+     "albums": [
+      "ST 2569"
+     ],
+     "cds": [
+      "BCD 16944: 1/25"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 9, 1966",
+   "details": "Session 12788: 13:00 - 16:00",
+   "place": "Capitol Recording Studio, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Durham",
+     "role": "guitar"
+    },
+    {
+     "name": "Gene 'Denver' Moles",
+     "role": "guitar"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "guitar"
+    },
+    {
+     "name": "Leo LeBlanc",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Morris",
+     "role": "bass"
+    },
+    {
+     "name": "Melvin Lee 'Mel' King",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "26",
+     "masters": [
+      "55799-16"
+     ],
+     "title": "Rules Of The Road",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 2569"
+     ],
+     "cds": [
+      "BCD 16944: 1/26"
+     ]
+    },
+    {
+     "number": "27",
+     "masters": [
+      "55800-14"
+     ],
+     "title": "Dreams Are Made For Fools",
+     "writers": [
+      "Frank Morgan",
+      "Jim Alley"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 1/27"
+     ]
+    },
+    {
+     "number": "28",
+     "masters": [
+      "55801-7"
+     ],
+     "title": "I Fell In Love With You",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "albums": [
+      "ST 2829"
+     ],
+     "cds": [
+      "BCD 16944: 1/28"
+     ]
+    },
+    {
+     "number": "29",
+     "masters": [
+      "55802-4"
+     ],
+     "title": "I'm Gonna Write Momma For Money",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "5783"
+     ],
+     "albums": [
+      "ST 2829"
+     ],
+     "cds": [
+      "BCD 16944: 1/29"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 10, 1966",
+   "details": "Session 12789: 13:00 - 16:00",
+   "place": "Capitol Recording Studio, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Durham",
+     "role": "guitar"
+    },
+    {
+     "name": "Gene 'Denver' Moles",
+     "role": "guitar"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "guitar"
+    },
+    {
+     "name": "Leo LeBlanc",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Morris",
+     "role": "bass"
+    },
+    {
+     "name": "Melvin Lee 'Mel' King",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "30",
+     "masters": [
+      "55804-12"
+     ],
+     "title": "I'm Actin' Like My Old Self Again",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 2829"
+     ],
+     "cds": [
+      "BCD 16944: 1/30"
+     ]
+    },
+    {
+     "number": "31",
+     "masters": [
+      "55805-4"
+     ],
+     "title": "I Just Cry A Little",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 2829"
+     ],
+     "cds": [
+      "BCD 16944: 1/31"
+     ]
+    },
+    {
+     "number": "32",
+     "masters": [
+      "55806-9"
+     ],
+     "title": "It's My Last Night In Town",
+     "writers": [
+      "Red Simpson",
+      "Bill Woods"
+     ],
+     "albums": [
+      "ST 2829"
+     ],
+     "cds": [
+      "BCD 16944: 1/32"
+     ]
+    },
+    {
+     "number": "33",
+     "masters": [
+      "55807-4"
+     ],
+     "title": "There Ain't Nothin' Happenin' To Me",
+     "writers": [
+      "Cliff Crofford"
+     ],
+     "albums": [
+      "ST 2829"
+     ],
+     "cds": [
+      "BCD 16944: 1/33"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Break in Master Numbers"
+      }
+     ]
+    },
+    {
+     "number": "34",
+     "masters": [
+      "55814"
+     ],
+     "title": "The Big Bank Robbery",
+     "writers": [
+      "Red Simpson",
+      "Bill Woods"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 1/34"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 26, 1966",
+   "details": "Session 12902: 12:00 - 15:00",
+   "place": "Capitol Recording Studio, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Doyle Holly",
+     "role": "guitar"
+    },
+    {
+     "name": "William Robert 'Billy' Mize",
+     "role": "guitar"
+    },
+    {
+     "name": "Gene 'Denver' Moles",
+     "role": "guitar"
+    },
+    {
+     "name": "Leo LeBlanc",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Dennis Payne",
+     "role": "bass"
+    },
+    {
+     "name": "James R. 'Jimmy' Phillips",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "35",
+     "masters": [
+      "56032-7"
+     ],
+     "title": "You're Under Arrest",
+     "writers": [
+      "Red Simpson",
+      "Ken Nelson"
+     ],
+     "albums": [
+      "ST 2569"
+     ],
+     "cds": [
+      "BCD 16944: 2/1"
+     ]
+    },
+    {
+     "number": "36",
+     "masters": [
+      "56033-14"
+     ],
+     "title": "County Sheriff",
+     "writers": [
+      "Dennis Payne"
+     ],
+     "albums": [
+      "ST 2569"
+     ],
+     "cds": [
+      "BCD 16944: 2/2"
+     ]
+    },
+    {
+     "number": "37",
+     "masters": [
+      "56034-7"
+     ],
+     "title": "Workin' For The Highway Patrol",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 2569"
+     ],
+     "cds": [
+      "BCD 16944: 2/3"
+     ]
+    },
+    {
+     "number": "38",
+     "masters": [
+      "56035-22"
+     ],
+     "title": "Johnny Law",
+     "writers": [
+      "Red Simpson",
+      "Doyle Holly"
+     ],
+     "singles": [
+      "lost"
+     ]
+    },
+    {
+     "number": "38A",
+     "masters": [
+      "56035-5"
+     ],
+     "title": "Johnny Law*",
+     "writers": [
+      "Red Simpson",
+      "Doyle Holly"
+     ],
+     "albums": [
+      "ST 2569"
+     ],
+     "cds": [
+      "BCD 16944: 2/4"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub session: June 16, 1966 (Session 12902-A: 00:00 - 00:00), Capitol Recording Studio, 1750 N. Vine Street, Hollywood 28, California. Producer: Ken Nelson",
+     "personnel": [
+      {
+       "name": "vocal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 27, 1966",
+   "details": "Session 12905: 13:00 - 17:00",
+   "place": "Capitol Recording Studio, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Doyle Holly",
+     "role": "guitar"
+    },
+    {
+     "name": "William Robert 'Billy' Mize",
+     "role": "guitar"
+    },
+    {
+     "name": "Gene 'Denver' Moles",
+     "role": "guitar"
+    },
+    {
+     "name": "Leo LeBlanc",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Dennis Payne",
+     "role": "bass"
+    },
+    {
+     "name": "James R. 'Jimmy' Phillips",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "39",
+     "masters": [
+      "56043-9"
+     ],
+     "title": "Sheriff Sam",
+     "writers": [
+      "Frank Morgan",
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 2569"
+     ],
+     "cds": [
+      "BCD 16944: 2/5"
+     ]
+    },
+    {
+     "number": "40",
+     "masters": [
+      "56044-8"
+     ],
+     "title": "Bad Man Highway Patrol",
+     "writers": [
+      "Ned Miller"
+     ],
+     "albums": [
+      "ST 2569"
+     ],
+     "cds": [
+      "BCD 16944: 2/6"
+     ]
+    },
+    {
+     "number": "41",
+     "masters": [
+      "56045-6"
+     ],
+     "title": "I'm Turnin' In My Star",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "5717"
+     ],
+     "albums": [
+      "ST 2569"
+     ],
+     "cds": [
+      "BCD 16944: 2/7"
+     ]
+    },
+    {
+     "number": "42",
+     "masters": [
+      "56046-7"
+     ],
+     "title": "25 Years On Patrol",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 2569"
+     ],
+     "cds": [
+      "BCD 16944: 2/8"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 6, 1966",
+   "details": "Session 12917: 15:00 - 19:00",
+   "place": "Capitol Recording Studio, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Durham",
+     "role": "guitar"
+    },
+    {
+     "name": "Doyle Holly",
+     "role": "guitar"
+    },
+    {
+     "name": "William Robert 'Billy' Mize",
+     "role": "guitar"
+    },
+    {
+     "name": "Gene 'Denver' Moles",
+     "role": "guitar"
+    },
+    {
+     "name": "Leo LeBlanc",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Dennis Payne",
+     "role": "bass"
+    },
+    {
+     "name": "James R. 'Jimmy' Phillips",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "43",
+     "masters": [
+      "56070-7"
+     ],
+     "title": "Diesel Smoke, Dangerous Curves",
+     "writers": [
+      "Cal Martin"
+     ],
+     "singles": [
+      "5783"
+     ],
+     "albums": [
+      "ST 2691"
+     ],
+     "cds": [
+      "BCD 16944: 2/9"
+     ]
+    },
+    {
+     "number": "44",
+     "masters": [
+      "56071-6"
+     ],
+     "title": "Black Smoke A-Blowin' Over 18 Wheels (That's Home Sweet Home)",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 2691",
+      "ST 881"
+     ],
+     "cds": [
+      "BCD 16944: 2/10"
+     ]
+    },
+    {
+     "number": "45",
+     "masters": [
+      "56072-4"
+     ],
+     "title": "Truck Daddy",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "albums": [
+      "ST 2691"
+     ],
+     "cds": [
+      "BCD 16944: 2/11"
+     ]
+    },
+    {
+     "number": "46",
+     "masters": [
+      "56073-18"
+     ],
+     "title": "I'll Be Goin' Home To Momma",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 2691"
+     ],
+     "cds": [
+      "BCD 16944: 2/12"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 13, 1966",
+   "details": "Session 12932: 15:00 - 18:00",
+   "place": "Capitol Recording Studio, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Durham",
+     "role": "guitar"
+    },
+    {
+     "name": "Doyle Holly",
+     "role": "guitar"
+    },
+    {
+     "name": "William Robert 'Billy' Mize",
+     "role": "guitar"
+    },
+    {
+     "name": "Gene 'Denver' Moles",
+     "role": "guitar"
+    },
+    {
+     "name": "Leo LeBlanc",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Dennis Payne",
+     "role": "bass"
+    },
+    {
+     "name": "James R. 'Jimmy' Phillips",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "47",
+     "masters": [
+      "56100-4"
+     ],
+     "title": "A Tombstone Every Mile",
+     "writers": [
+      "Daniel B. Fulkerson"
+     ],
+     "albums": [
+      "ST 2691"
+     ],
+     "cds": [
+      "BCD 16944: 2/13"
+     ]
+    },
+    {
+     "number": "48",
+     "masters": [
+      "56101-8"
+     ],
+     "title": "Piggyback Blues",
+     "writers": [
+      "Steve Graham"
+     ],
+     "albums": [
+      "ST 2691"
+     ],
+     "cds": [
+      "BCD 16944: 2/14"
+     ]
+    },
+    {
+     "number": "49",
+     "masters": [
+      "56102-2"
+     ],
+     "title": "Take Me Home",
+     "writers": [
+      "Red Simpson",
+      "Gene Moles"
+     ],
+     "albums": [
+      "ST 2691",
+      "ST 881"
+     ],
+     "cds": [
+      "BCD 16944: 2/15"
+     ]
+    },
+    {
+     "number": "50",
+     "masters": [
+      "56103-10"
+     ],
+     "title": "Born To Be A Trucker",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 2691"
+     ],
+     "cds": [
+      "BCD 16944: 2/16"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 15, 1966",
+   "details": "Session 12933: 15:00 - 18:30",
+   "place": "Capitol Recording Studio, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Durham",
+     "role": "guitar"
+    },
+    {
+     "name": "Doyle Holly",
+     "role": "guitar"
+    },
+    {
+     "name": "William Robert 'Billy' Mize",
+     "role": "guitar"
+    },
+    {
+     "name": "Gene 'Denver' Moles",
+     "role": "guitar"
+    },
+    {
+     "name": "Leo LeBlanc",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Morris",
+     "role": "bass"
+    },
+    {
+     "name": "James R. 'Jimmy' Phillips",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "51",
+     "masters": [
+      "56106-12"
+     ],
+     "title": "Jacknife",
+     "writers": [
+      "Roy Baham"
+     ],
+     "albums": [
+      "ST 2691"
+     ],
+     "cds": [
+      "BCD 16944: 2/17"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The front cover of ST 2691, reproduced in the book, spells this \"Jackknife\"."
+      }
+     ]
+    },
+    {
+     "number": "52",
+     "masters": [
+      "56107-10"
+     ],
+     "title": "Truck Drivin' Fool",
+     "writers": [
+      "Red Simpson",
+      "Dennis Payne"
+     ],
+     "albums": [
+      "ST 2691"
+     ],
+     "cds": [
+      "BCD 16944: 2/18"
+     ]
+    },
+    {
+     "number": "53",
+     "masters": [
+      "56108-16"
+     ],
+     "title": "Sleeper, Five-By-Two",
+     "writers": [
+      "Billy Mize"
+     ],
+     "albums": [
+      "ST 2691"
+     ],
+     "cds": [
+      "BCD 16944: 2/19"
+     ]
+    },
+    {
+     "number": "54",
+     "masters": [
+      "56109-6"
+     ],
+     "title": "Old Sam",
+     "writers": [
+      "Jim Thornton",
+      "Scotty Turner"
+     ],
+     "albums": [
+      "ST 2691",
+      "ST 881"
+     ],
+     "cds": [
+      "BCD 16944: 2/20"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 17, 1967",
+   "details": "Session 14415: 13:30 - 17:00",
+   "place": "Capitol Recording Studio, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar/fiddle"
+    },
+    {
+     "name": "Glenn David Keener",
+     "role": "guitar"
+    },
+    {
+     "name": "Jimmy Gene Smith",
+     "role": "guitar?"
+    },
+    {
+     "name": "J. R. 'Jelly' Sanders",
+     "role": "fiddle/guitar"
+    },
+    {
+     "name": "Jeremiah Ott",
+     "role": "bass?"
+    },
+    {
+     "name": "Tommy Ash",
+     "role": "drums"
+    },
+    {
+     "name": "Earl P. Ball",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "55",
+     "masters": [
+      "57634-10"
+     ],
+     "title": "He Reminds Me A Whole Lot Of Me",
+     "writers": [
+      "Doc Cunningham",
+      "Red Simpson"
+     ],
+     "singles": [
+      "2035"
+     ],
+     "cds": [
+      "BCD 16944: 2/21"
+     ]
+    },
+    {
+     "number": "56",
+     "masters": [
+      "57635-4"
+     ],
+     "title": "Party Girl",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "5956"
+     ],
+     "albums": [
+      "ST 2829"
+     ],
+     "cds": [
+      "BCD 16944: 2/22"
+     ]
+    },
+    {
+     "number": "57",
+     "masters": [
+      "57636-9"
+     ],
+     "title": "Mini-Skirt Minnie",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "5956"
+     ],
+     "albums": [
+      "ST 2829"
+     ],
+     "cds": [
+      "BCD 16944: 2/23"
+     ]
+    },
+    {
+     "number": "58",
+     "masters": [
+      "57637-10"
+     ],
+     "title": "Honky Tonk Women",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "2035"
+     ],
+     "cds": [
+      "BCD 16944: 2/24"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Undated",
+   "place": "Hollywood, California",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "59",
+     "title": "A Little Bit Of Her",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/19"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This is a demo recorded for Central Songs."
+      },
+      {
+       "from": "editor",
+       "text": "The book gives no date. It lists this between the May 1967 and 1968 sessions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1968",
+   "place": "Hollywood, California",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "60",
+     "title": "You Put My World Back Together",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/20"
+     ]
+    },
+    {
+     "number": "61",
+     "title": "Living For You",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/21"
+     ]
+    },
+    {
+     "number": "62",
+     "title": "World Full Of Love",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/22"
+     ]
+    },
+    {
+     "number": "63",
+     "title": "You're A Better Man Than Me",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/23"
+     ]
+    },
+    {
+     "number": "64",
+     "title": "Poco",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/24"
+     ]
+    },
+    {
+     "number": "65",
+     "title": "The Lonely G.I.",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/25"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "These are demos recorded for Central Songs."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1970",
+   "place": "Central Songs Demo Studio, 1804 Ivar Avenue, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "66",
+     "title": "Ship Of Love",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/26"
+     ]
+    },
+    {
+     "number": "67",
+     "title": "I Ain't Found Me One",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/27"
+     ]
+    },
+    {
+     "number": "68",
+     "title": "Play The Guitar Softly",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/28"
+     ]
+    },
+    {
+     "number": "69",
+     "title": "Honky Tonks And Heartaches",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/29"
+     ]
+    },
+    {
+     "number": "70",
+     "title": "Walkin' Out Backwards",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/30"
+     ]
+    },
+    {
+     "number": "71",
+     "title": "If I Have To Live Without You",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/31"
+     ]
+    },
+    {
+     "number": "72",
+     "title": "I'm Gettin' Over A Heartache",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/32"
+     ]
+    },
+    {
+     "number": "73",
+     "title": "Here Again, Gone Again",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/33"
+     ]
+    },
+    {
+     "number": "74",
+     "title": "I Don't Think I Will",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/34"
+     ]
+    },
+    {
+     "number": "75",
+     "title": "Here Today Gone Tomorrow Daddy",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/35"
+     ]
+    },
+    {
+     "number": "76",
+     "title": "She Belongs To You",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 5/36"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "These are demos recorded for Central Songs."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1970",
+   "place": "Buck Owens Studio, 1213 N. Chester Ave., Bakersfield, California",
+   "producer": "Red Simpson",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Al Bruno",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Mel King",
+     "role": "drums"
+    },
+    {
+     "name": "poss. Jerry Ward",
+     "role": "bass"
+    },
+    {
+     "name": "poss. Bobby Durham",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "poss. Billy Mize",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "pedal steel guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "77",
+     "title": "The Lonely Old House",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Portland 1001"
+     ],
+     "cds": [
+      "BCD 16944: 2/25"
+     ]
+    },
+    {
+     "number": "78",
+     "title": "Happy Travelin' Man",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Portland 1001"
+     ],
+     "cds": [
+      "BCD 16944: 2/26"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "poss. September 1971",
+   "details": "Session 19716",
+   "place": "Ripcord Studio, 4009 E. 18th St., Vancouver, Washington",
+   "producer": "Gene Breeden",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Gene Breeden",
+     "role": "guitar and bass"
+    },
+    {
+     "name": "Joe Lewellen",
+     "role": "drums"
+    },
+    {
+     "name": "Gene 'Geno Keys' Lanholm",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "79",
+     "masters": [
+      "77592"
+     ],
+     "title": "I'm A Truck",
+     "writers": [
+      "Bob Stanton"
+     ],
+     "singles": [
+      "Portland 1002",
+      "3236",
+      "Cougar 003"
+     ],
+     "albums": [
+      "ST 881",
+      "Corral 106",
+      "Portland SLP 1003",
+      "Frontline FLR 7003",
+      "Las Posas 116"
+     ],
+     "cds": [
+      "BCD 16944: 2/27"
+     ]
+    },
+    {
+     "number": "80",
+     "masters": [
+      "77593"
+     ],
+     "title": "Where Love Used To Be",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Portland 1002",
+      "3236"
+     ],
+     "albums": [
+      "ST 881"
+     ],
+     "cds": [
+      "BCD 16944: 2/28"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "purchased by Capitol on October 29, 1971."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1971",
+   "place": "Ripcord Studio, 4009 E. 18th St., Vancouver, Washington",
+   "producer": "Gene Breeden",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Gene Breeden",
+     "role": "guitar, steel guitar"
+    },
+    {
+     "name": "David Dixon",
+     "role": "guitar, drums"
+    },
+    {
+     "name": "Don Turner",
+     "role": "guitar"
+    },
+    {
+     "name": "Gene Brown",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ron Stephens",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ellis Miller",
+     "role": "banjo, bass"
+    },
+    {
+     "name": "Dan Breeden",
+     "role": "drums"
+    },
+    {
+     "name": "Gene 'Geno Keys' Lanholm",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "81",
+     "title": "Knights Of The Road",
+     "writers": [
+      "Pete Beck"
+     ],
+     "albums": [
+      "Portland SLP 1003"
+     ],
+     "cds": [
+      "BCD 16944: 2/29"
+     ]
+    },
+    {
+     "number": "82",
+     "title": "Drugstore Truck Driver",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "Portland SLP 1003"
+     ],
+     "cds": [
+      "BCD 16944: 2/30"
+     ]
+    },
+    {
+     "number": "83",
+     "title": "Road Rhythm",
+     "writers": [
+      "Pete Beck"
+     ],
+     "albums": [
+      "Portland SLP 1003"
+     ],
+     "cds": [
+      "BCD 16944: 2/31"
+     ]
+    },
+    {
+     "number": "84",
+     "title": "Motel Joe",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Portland 029"
+     ],
+     "albums": [
+      "Portland SLP 1003"
+     ],
+     "cds": [
+      "BCD 16944: 2/32"
+     ]
+    },
+    {
+     "number": "85",
+     "title": "Good Old Truckin' Girl",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "Portland SLP 1003"
+     ],
+     "cds": [
+      "BCD 16944: 3/1"
+     ]
+    },
+    {
+     "number": "86",
+     "title": "Truckin' Man",
+     "writers": [
+      "Bill Smith"
+     ],
+     "singles": [
+      "Corral 1003"
+     ],
+     "albums": [
+      "Portland SLP 1003",
+      "Corral 106",
+      "Frontline FLR 7003",
+      "Las Posas 116"
+     ],
+     "cds": [
+      "BCD 16944: 3/2"
+     ]
+    },
+    {
+     "number": "87",
+     "title": "Just Kept On Truckin'",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "Portland SLP 1003"
+     ],
+     "cds": [
+      "BCD 16944: 3/3"
+     ]
+    },
+    {
+     "number": "88",
+     "title": "Gas, Food And Lodging",
+     "writers": [
+      "Buddy Mize"
+     ],
+     "albums": [
+      "Portland SLP 1003"
+     ],
+     "cds": [
+      "BCD 16944: 3/4"
+     ]
+    },
+    {
+     "number": "89",
+     "title": "Lady Of The Road",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "Portland SLP 1003"
+     ],
+     "cds": [
+      "BCD 16944: 3/5"
+     ]
+    },
+    {
+     "number": "89A",
+     "title": "Lady Of The Road",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "Corral 106",
+      "Frontline FLR 7003",
+      "Las Posas 116"
+     ],
+     "cds": [
+      "BCD 16944: 5/18"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "89A is a different mix with overdubs"
+      }
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Overdub session",
+     "personnel": [
+      {
+       "name": "Don Turner",
+       "role": "guitar"
+      },
+      {
+       "name": "Gene Brown",
+       "role": "steel guitar"
+      },
+      {
+       "name": "Ron Stephens",
+       "role": "steel guitar"
+      },
+      {
+       "name": "Ellis Miller",
+       "role": "banjo/bass"
+      },
+      {
+       "name": "Dan Breeden",
+       "role": "drums"
+      },
+      {
+       "name": "Gene Keyes",
+       "role": "keyboards"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Early 1972",
+   "details": "Session 19869",
+   "place": "Ripcord Studio, 4009 E. 18th St., Vancouver, Washington",
+   "producer": "Gene Breeden",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Gene Breeden",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. David Dixon",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Don Turner",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Helen Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Ellis Miller",
+     "role": "bass"
+    },
+    {
+     "name": "Dan Breeden",
+     "role": "drums"
+    },
+    {
+     "name": "Gene 'Geno Keys' Lanholm",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "90",
+     "masters": [
+      "78099"
+     ],
+     "title": "Country Western Truck Drivin' Singer",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "3298"
+     ],
+     "albums": [
+      "ST 11093"
+     ],
+     "cds": [
+      "BCD 16944: 3/6"
+     ]
+    },
+    {
+     "number": "91",
+     "masters": [
+      "78100"
+     ],
+     "title": "You're The First",
+     "writers": [
+      "Gene Breeden"
+     ],
+     "singles": [
+      "3298"
+     ],
+     "albums": [
+      "ST 11093"
+     ],
+     "cds": [
+      "BCD 16944: 3/7"
+     ]
+    },
+    {
+     "number": "92",
+     "masters": [
+      "78101"
+     ],
+     "title": "Truckin' On Down The Road",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "3364"
+     ],
+     "albums": [
+      "ST 11093"
+     ],
+     "cds": [
+      "BCD 16944: 3/8"
+     ]
+    },
+    {
+     "number": "93",
+     "masters": [
+      "78102"
+     ],
+     "title": "Ole Ben",
+     "writers": [
+      "Darrel Reed",
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 11093"
+     ],
+     "cds": [
+      "BCD 16944: 3/9"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Submitted to Capitol on February 15, 1972"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "poss. May 1972",
+   "details": "Session 20004",
+   "place": "Ripcord Studio, 4009 E. 18th St., Vancouver, Washington",
+   "producer": "Gene Breeden",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Gene Breeden",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. David Dixon",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Don Turner",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Helen Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Ellis Miller",
+     "role": "bass"
+    },
+    {
+     "name": "Dan Breeden",
+     "role": "drums"
+    },
+    {
+     "name": "Gene 'Geno Keys' Lanholm",
+     "role": "piano"
+    },
+    {
+     "name": "Danny Sneed",
+     "role": "steel guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "94",
+     "masters": [
+      "78689"
+     ],
+     "title": "Hold On Ma'm (You Got Yourself A Honker)",
+     "writers": [
+      "Alex Harvey"
+     ],
+     "singles": [
+      "3364"
+     ],
+     "albums": [
+      "ST 11093"
+     ],
+     "cds": [
+      "BCD 16944: 3/10"
+     ]
+    },
+    {
+     "number": "95",
+     "masters": [
+      "78690"
+     ],
+     "title": "Fur Coats And Fancy Clothes",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 11093"
+     ],
+     "cds": [
+      "BCD 16944: 3/11"
+     ]
+    },
+    {
+     "number": "96",
+     "masters": [
+      "78691"
+     ],
+     "title": "Certainly",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "3807"
+     ],
+     "albums": [
+      "ST 11093"
+     ],
+     "cds": [
+      "BCD 16944: 3/12"
+     ]
+    },
+    {
+     "number": "97",
+     "masters": [
+      "78692"
+     ],
+     "title": "The Ballad Of Billy Jones",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 11093"
+     ],
+     "cds": [
+      "BCD 16944: 3/13"
+     ]
+    },
+    {
+     "number": "98",
+     "masters": [
+      "78693"
+     ],
+     "title": "Those Forgotten Trains*",
+     "writers": [
+      "Norman \"Smiley Monroe\" Mongold",
+      "John Cunningham"
+     ],
+     "singles": [
+      "3495"
+     ],
+     "cds": [
+      "BCD 16944: 3/14"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Submitted to Capitol on May 24, 1972"
+      }
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub session: October 31, 1972, Los Angeles",
+     "personnel": []
+    }
+   ]
+  },
+  {
+   "date": "May, 1972",
+   "details": "Session 20027",
+   "place": "Ripcord Studio, 4009 E. 18th St., Vancouver, Washington",
+   "producer": "Gene Breeden",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Gene Breeden",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. David Dixon",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Don Turner",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Helen Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Ellis Miller",
+     "role": "bass"
+    },
+    {
+     "name": "Dan Breeden",
+     "role": "drums"
+    },
+    {
+     "name": "Gene 'Geno Keys' Lanholm",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "99",
+     "masters": [
+      "78756"
+     ],
+     "title": "You're All Over My Mind",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 11093"
+     ],
+     "cds": [
+      "BCD 16944: 3/15"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Submitted to Capitol on June 8, 1972"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Fall, 1972",
+   "details": "Session 20163",
+   "place": "Ripcord Studio, 4009 E. 18th St., Vancouver, Washington",
+   "producer": "Gene Breeden",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Gene Breeden",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. David Dixon",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Don Turner",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Helen Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Ellis Miller",
+     "role": "bass"
+    },
+    {
+     "name": "Dan Breeden",
+     "role": "drums"
+    },
+    {
+     "name": "Gene 'Geno Keys' Lanholm",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "100",
+     "masters": [
+      "79215"
+     ],
+     "title": "Jericho Jones",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 3/16"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Submitted to Capitol on October 8, 1972"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Fall, 1972",
+   "details": "Session 20185",
+   "place": "Ripcord Studio, 4009 E. 18th St., Vancouver, Washington",
+   "producer": "Gene Breeden",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Gene Breeden",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. David Dixon",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Don Turner",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Helen Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Ellis Miller",
+     "role": "bass"
+    },
+    {
+     "name": "Dan Breeden",
+     "role": "drums"
+    },
+    {
+     "name": "Gene 'Geno Keys' Lanholm",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "101",
+     "masters": [
+      "79299"
+     ],
+     "title": "Milesaver Man",
+     "writers": [
+      "Walt Woodward"
+     ],
+     "singles": [
+      "3495"
+     ],
+     "cds": [
+      "BCD 16944: 3/17"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Submitted to Capitol on November 6, 1972"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March, 1973",
+   "details": "Session 20338",
+   "place": "Ripcord Studio, 4009 E. 18th St., Vancouver, Washington",
+   "producer": "Gene Breeden",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Gene Breeden",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. David Dixon",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Don Turner",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Helen Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Ellis Miller",
+     "role": "bass"
+    },
+    {
+     "name": "Dan Breeden",
+     "role": "drums"
+    },
+    {
+     "name": "Gene 'Geno Keys' Lanholm",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "102",
+     "masters": [
+      "79946"
+     ],
+     "title": "Awful Lot To Learn About Truck Drivin'",
+     "writers": [
+      "Glen Goza"
+     ],
+     "singles": [
+      "3616"
+     ],
+     "cds": [
+      "BCD 16944: 3/18"
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "79947"
+     ],
+     "title": "You Still Got A Hold On Me",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "3616"
+     ],
+     "cds": [
+      "BCD 16944: 3/19"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "79948"
+     ],
+     "title": "Gas, Food And Lodging",
+     "writers": [
+      "Buddy Mize"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 3/20"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "79949"
+     ],
+     "title": "Feelin' Like Tarzan",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 3/21"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Submitted to Capitol on April 1, 1973"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 13-15, 1973",
+   "details": "Session 20494",
+   "place": "Ripcord Studio, 4009 E. 18th St., Vancouver, Washington",
+   "producer": "Gene Breeden",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Gene Breeden",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. David Dixon",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Don Turner",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Helen Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Ellis Miller",
+     "role": "bass"
+    },
+    {
+     "name": "Dan Breeden",
+     "role": "drums"
+    },
+    {
+     "name": "Gene 'Geno Keys' Lanholm",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "106",
+     "masters": [
+      "90483"
+     ],
+     "title": "Truckin' Trees For Christmas",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "3778"
+     ],
+     "albums": [
+      "ST 11231"
+     ],
+     "cds": [
+      "BCD 16944: 3/22"
+     ]
+    },
+    {
+     "number": "107",
+     "masters": [
+      "90484"
+     ],
+     "title": "Blue Blue Christmas (For This Truck Drivin' Man)",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "3778"
+     ],
+     "albums": [
+      "ST 11231"
+     ],
+     "cds": [
+      "BCD 16944: 3/23"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints the 45 number for no. 107 as 3378. Shown here as 3778, the number printed for no. 106, on the assumption that the two are sides of one single."
+      }
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "90485"
+     ],
+     "title": "Christmas Wheels",
+     "writers": [
+      "Red Simpson",
+      "Gene Keys"
+     ],
+     "albums": [
+      "ST 11231"
+     ],
+     "cds": [
+      "BCD 16944: 3/24"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "90486"
+     ],
+     "title": "The Old Christmas Truck",
+     "writers": [
+      "Red Simpson",
+      "Bernadine Simpson"
+     ],
+     "albums": [
+      "ST 11231"
+     ],
+     "cds": [
+      "BCD 16944: 3/25"
+     ]
+    },
+    {
+     "number": "110",
+     "masters": [
+      "90487"
+     ],
+     "title": "Toys For Tots",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 11231"
+     ],
+     "cds": [
+      "BCD 16944: 3/26"
+     ]
+    },
+    {
+     "number": "111",
+     "masters": [
+      "90488"
+     ],
+     "title": "Santa's Comin' In A Big Ol' Truck",
+     "writers": [
+      "Don Rich",
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 11231"
+     ],
+     "cds": [
+      "BCD 16944: 3/27"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "90489"
+     ],
+     "title": "Dad Will Be Home For Christmas",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 11231"
+     ],
+     "cds": [
+      "BCD 16944: 3/28"
+     ]
+    },
+    {
+     "number": "113",
+     "masters": [
+      "90490"
+     ],
+     "title": "Little Toy Trucks",
+     "writers": [
+      "Red Simpson",
+      "Gene Breeden"
+     ],
+     "albums": [
+      "ST 11231"
+     ],
+     "cds": [
+      "BCD 16944: 3/29"
+     ]
+    },
+    {
+     "number": "114",
+     "masters": [
+      "90491"
+     ],
+     "title": "Gone Home For Christmas",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 11231"
+     ],
+     "cds": [
+      "BCD 16944: 3/30"
+     ]
+    },
+    {
+     "number": "115",
+     "masters": [
+      "90492"
+     ],
+     "title": "Out On The Road For Christmas",
+     "writers": [
+      "Archie Francis"
+     ],
+     "albums": [
+      "ST 11231"
+     ],
+     "cds": [
+      "BCD 16944: 3/31"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July, 1973",
+   "details": "Session 20497",
+   "place": "Ripcord Studio, 4009 E. 18th St., Vancouver, Washington",
+   "producer": "Gene Breeden",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Gene Breeden",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. David Dixon",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Don Turner",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Helen Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Ellis Miller",
+     "role": "bass"
+    },
+    {
+     "name": "Dan Breeden",
+     "role": "drums"
+    },
+    {
+     "name": "Gene 'Geno Keys' Lanholm",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "116",
+     "masters": [
+      "90499"
+     ],
+     "title": "Bull-Shippers",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 4/2"
+     ]
+    },
+    {
+     "number": "117",
+     "masters": [
+      "90500"
+     ],
+     "title": "Bill Woods From Bakersfield",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "3745"
+     ],
+     "cds": [
+      "BCD 16944: 4/1"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Submitted to Capitol on July 23, 1973"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1973",
+   "details": "Session 20548",
+   "place": "Ripcord Studio, 4009 E. 18th St., Vancouver, Washington",
+   "producer": "Gene Breeden & Steve Stone",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Gene Breeden",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. David Dixon",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Don Turner",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Helen Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Ellis Miller",
+     "role": "bass"
+    },
+    {
+     "name": "Dan Breeden",
+     "role": "drums"
+    },
+    {
+     "name": "Gene 'Geno Keys' Lanholm",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "118",
+     "masters": [
+      "90698"
+     ],
+     "title": "I'm A Pretty Good Man",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "3745"
+     ],
+     "cds": [
+      "BCD 16944: 4/3"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Submitted to Capitol on September 11, 1973"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November, 1973",
+   "details": "Session 20610",
+   "place": "Capitol Recording Studio, 1750 N. Vine Street, Hollywood 28, California",
+   "producer": "Gene Breeden & Steve Stone",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Larry Muhoberac",
+     "role": "keyboards/arranger/leader"
+    },
+    {
+     "name": "Al Casey",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Walker, Jr.",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Jay Dee Maness",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joe Osborne",
+     "role": "bass"
+    },
+    {
+     "name": "Ronnie Tutt",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "119",
+     "masters": [
+      "90860"
+     ],
+     "title": "Blackboard Of My Heart",
+     "writers": [
+      "Lyle Gaston",
+      "Hank Thompson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 4/4"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "90861"
+     ],
+     "title": "Honky Tonk Ladies Loverman",
+     "writers": [
+      "Mitch Johnson"
+     ],
+     "singles": [
+      "3872"
+     ],
+     "cds": [
+      "BCD 16944: 4/5"
+     ]
+    },
+    {
+     "number": "121",
+     "masters": [
+      "90862"
+     ],
+     "title": "Squirmin'",
+     "writers": [
+      "Charles \"Chick\" Rains"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 16944: 4/6"
+     ]
+    },
+    {
+     "number": "122",
+     "masters": [
+      "90863"
+     ],
+     "title": "Yip Yip",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "3872"
+     ],
+     "cds": [
+      "BCD 16944: 4/7"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Submitted to Capitol on November 20, 1973"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November, 1973",
+   "details": "Session 20639",
+   "place": "Ripcord Studio, 4009 E. 18th St., Vancouver, Washington",
+   "producer": "Gene Breeden & Steve Stone",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Gene Breeden",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. David Dixon",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Don Turner",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Helen Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Ellis Miller",
+     "role": "bass"
+    },
+    {
+     "name": "Dan Breeden",
+     "role": "drums"
+    },
+    {
+     "name": "Gene 'Geno Keys' Lanholm",
+     "role": "piano"
+    },
+    {
+     "name": "Hobert Eugene 'Gene' Brown",
+     "role": "steel guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "123",
+     "masters": [
+      "90945"
+     ],
+     "title": "If The World Ran Out Of Diesel",
+     "writers": [
+      "Hobert Eugene \"Gene\" Brown"
+     ],
+     "singles": [
+      "3807"
+     ],
+     "cds": [
+      "BCD 16944: 4/8"
+     ]
+    },
+    {
+     "number": "124",
+     "masters": [
+      "90946"
+     ],
+     "title": "You Took The You Out Of Us",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "unissued/lost"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Submitted to Capitol on November 29, 1973"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Unknown dates, 1974-1976",
+   "place": "Ripcord Studio, 4009 E. 18th St., Vancouver, Washington",
+   "producer": "Gene Breeden",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Lorraine Walden",
+     "role": "duet vocal*"
+    },
+    {
+     "name": "Gene Breeden",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. David Dixon",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Don Turner",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Helen Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Ellis Miller",
+     "role": "bass"
+    },
+    {
+     "name": "Dan Breeden",
+     "role": "drums"
+    },
+    {
+     "name": "Gene 'Geno Keys' Lanholm",
+     "role": "piano"
+    },
+    {
+     "name": "poss. Hobert Eugene 'Gene' Brown",
+     "role": "steel guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "125",
+     "title": "Gordon's Grocery Store",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Portland 029"
+     ],
+     "cds": [
+      "BCD 16944: 4/9"
+     ]
+    },
+    {
+     "number": "126",
+     "title": "Truck Drivin' Man And Wife*",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Portland 030"
+     ],
+     "cds": [
+      "BCD 16944: 4/10"
+     ]
+    },
+    {
+     "number": "127",
+     "title": "Your Truck Drivin' Man's Comin' Home*",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Portland 030"
+     ],
+     "cds": [
+      "BCD 16944: 4/11"
+     ]
+    },
+    {
+     "number": "128",
+     "title": "Streakin' The Opryland Park",
+     "writers": [
+      "Oran Reeves"
+     ],
+     "singles": [
+      "Portland 034"
+     ],
+     "cds": [
+      "BCD 16944: 4/12"
+     ]
+    },
+    {
+     "number": "129",
+     "title": "Love Has Never Done A Lot For Me",
+     "writers": [
+      "Lorraine Walden"
+     ],
+     "singles": [
+      "Portland 034"
+     ],
+     "cds": [
+      "BCD 16944: 4/13"
+     ]
+    },
+    {
+     "number": "130",
+     "title": "Bull-Shippers",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Portland 038"
+     ],
+     "albums": [
+      "Corral 106",
+      "Frontline FLR 7003",
+      "Las Posas 116"
+     ],
+     "cds": [
+      "BCD 16944: 4/14"
+     ]
+    },
+    {
+     "number": "131",
+     "title": "Message From Home*",
+     "writers": [
+      "Lloyd E. Martin"
+     ],
+     "singles": [
+      "Portland 038"
+     ],
+     "cds": [
+      "BCD 16944: 4/15"
+     ]
+    },
+    {
+     "number": "132",
+     "title": "Inflation",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Portland 045"
+     ],
+     "cds": [
+      "BCD 16944: 4/16"
+     ]
+    },
+    {
+     "number": "133",
+     "title": "It Ain't Even Halloween",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Portland 045",
+      "Warner Bros 8259"
+     ],
+     "cds": [
+      "BCD 16944: 4/17"
+     ]
+    },
+    {
+     "number": "134",
+     "title": "Truck Driver's Heaven",
+     "writers": [
+      "Hal Southern",
+      "Eddie Dean",
+      "Red Simpson"
+     ],
+     "singles": [
+      "Portland 046",
+      "Warner Bros 8259"
+     ],
+     "cds": [
+      "BCD 16944: 4/18"
+     ]
+    },
+    {
+     "number": "135",
+     "title": "The Flying Saucer Man And The Truck Driver",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Portland 050"
+     ],
+     "cds": [
+      "BCD 16944: 4/19"
+     ]
+    },
+    {
+     "number": "135A",
+     "title": "The Flying Saucer Man And The Truck Driver",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "K.E.Y. 102"
+     ],
+     "cds": [
+      "BCD 16944: 5/17"
+     ]
+    },
+    {
+     "number": "136",
+     "title": "I Miss You A Little",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Portland 050",
+      "K.E.Y. 102"
+     ],
+     "cds": [
+      "BCD 16944: 4/20"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "135A is a different mix with overdubs."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1977",
+   "place": "Ripcord Studio, 4009 E. 18th St., Vancouver, Washington",
+   "producer": "Gene Breeden",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Gene Breeden",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. David Dixon",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Don Turner",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Helen Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Ellis Miller",
+     "role": "bass"
+    },
+    {
+     "name": "Dan Breeden",
+     "role": "drums"
+    },
+    {
+     "name": "Gene 'Geno Keys' Lanholm",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "137",
+     "title": "Six Days On The Road",
+     "writers": [
+      "Earl Green",
+      "Carl Montgomery"
+     ],
+     "albums": [
+      "Corral 106",
+      "Frontline FLR 7003",
+      "Las Posas 116"
+     ]
+    },
+    {
+     "number": "138",
+     "title": "Truck Drivin' Man",
+     "writers": [
+      "Terry Fell"
+     ],
+     "albums": [
+      "Corral 106",
+      "Frontline FLR 7003",
+      "Las Posas 116"
+     ]
+    },
+    {
+     "number": "139",
+     "title": "Give Me Forty Acres",
+     "writers": [
+      "Earl Green",
+      "John Greene"
+     ],
+     "singles": [
+      "Corral 1003"
+     ],
+     "albums": [
+      "Corral 106",
+      "Frontline FLR 7003",
+      "Las Posas 116"
+     ]
+    },
+    {
+     "number": "140",
+     "title": "Longest Run",
+     "writers": [
+      "Jimmy Simpson"
+     ],
+     "albums": [
+      "Corral 106",
+      "Frontline FLR 7003",
+      "Las Posas 116"
+     ],
+     "cds": [
+      "BCD 16944: 4/21"
+     ]
+    },
+    {
+     "number": "141",
+     "title": "Benny And Me",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "Corral 106",
+      "Frontline FLR 7003",
+      "Las Posas 116"
+     ],
+     "cds": [
+      "BCD 16944: 4/22"
+     ]
+    },
+    {
+     "number": "142",
+     "title": "Roll, Truck, Roll",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "albums": [
+      "Corral 106",
+      "Frontline FLR 7003",
+      "Las Posas 116"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "approx. 1978",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "143",
+     "title": "Sam's Place",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "albums": [
+      "Frontline FLR 7007",
+      "Las Posas 117"
+     ],
+     "cds": [
+      "BCD 16944: 4/23"
+     ]
+    },
+    {
+     "number": "144",
+     "title": "Take Me Into Your World",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "Frontline FLR 7007",
+      "Las Posas 117"
+     ],
+     "cds": [
+      "BCD 16944: 4/24"
+     ]
+    },
+    {
+     "number": "145",
+     "title": "The World Keeps Turning Around",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "Frontline FLR 7007",
+      "Las Posas 117"
+     ],
+     "cds": [
+      "BCD 16944: 4/25"
+     ]
+    },
+    {
+     "number": "146",
+     "title": "We're Back To Strangers Again",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "Frontline FLR 7007",
+      "Las Posas 117"
+     ],
+     "cds": [
+      "BCD 16944: 4/26"
+     ]
+    },
+    {
+     "number": "147",
+     "title": "Gonna Have Love",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "albums": [
+      "Frontline FLR 7007",
+      "Las Posas 117"
+     ],
+     "cds": [
+      "BCD 16944: 4/27"
+     ]
+    },
+    {
+     "number": "148",
+     "title": "Ain't It Something",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "Frontline FLR 7007",
+      "Las Posas 117"
+     ],
+     "cds": [
+      "BCD 16944: 4/28"
+     ]
+    },
+    {
+     "number": "149",
+     "title": "Close All The Honky Tonks",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "Frontline FLR 7007",
+      "Las Posas 117"
+     ],
+     "cds": [
+      "BCD 16944: 4/29"
+     ]
+    },
+    {
+     "number": "150",
+     "title": "We Split The Blanket",
+     "writers": [
+      "Red Simpson",
+      "Buck Owens"
+     ],
+     "albums": [
+      "Frontline FLR 7007",
+      "Las Posas 117"
+     ],
+     "cds": [
+      "BCD 16944: 4/30"
+     ]
+    },
+    {
+     "number": "151",
+     "title": "I Had A Girl Like Her One Time",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "Frontline FLR 7007",
+      "Las Posas 117"
+     ],
+     "cds": [
+      "BCD 16944: 4/31"
+     ]
+    },
+    {
+     "number": "152",
+     "title": "Kansas City Romeo",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "Frontline FLR 7007",
+      "Las Posas 117"
+     ],
+     "cds": [
+      "BCD 16944: 4/32"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1980",
+   "place": "Ripcord Studio, 4009 E. 18th St., Vancouver, Washington",
+   "producer": "Gene Breeden & Jack Rivers",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "153",
+     "title": "Just Call Me Texas",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Ambassador 1000"
+     ],
+     "cds": [
+      "BCD 16944: 5/1"
+     ]
+    },
+    {
+     "number": "154",
+     "title": "Trophies",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Ambassador 1000"
+     ],
+     "cds": [
+      "BCD 16944: 5/2"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1980",
+   "place": "Ron Roy Studio, North Hollywood, CA",
+   "producer": "Jack Rivers",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "155",
+     "title": "Buffalo Beauty",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Ambassador 1002"
+     ],
+     "cds": [
+      "BCD 16944: 5/3"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1981",
+   "place": "Bakersfield, CA",
+   "producer": "Lillian Richardson",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "156",
+     "title": "Don't Touch My Hat",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Cougar 001"
+     ],
+     "cds": [
+      "BCD 16944: 5/4"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1981",
+   "producer": "Gene Breeden",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Gene Breeden",
+     "role": "lead guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "157",
+     "title": "Lady Lookin' For Love",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Cougar 001",
+      "Cougar 003"
+     ],
+     "cds": [
+      "BCD 16944: 5/5"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1982",
+   "place": "Audio Media Recorders, Nashville, Tennessee",
+   "producer": "Jack Jackson and David Thompson",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "Mark Casstevens",
+     "role": "guitar"
+    },
+    {
+     "name": "Paul Worley",
+     "role": "guitar"
+    },
+    {
+     "name": "Sonny Garish",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Larry Sasser",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Jack Jackson",
+     "role": "bass"
+    },
+    {
+     "name": "Eddie Bayers",
+     "role": "drums"
+    },
+    {
+     "name": "Dennis Burnside",
+     "role": "keyboards"
+    },
+    {
+     "name": "Doug Clements, Al Henson, Donna Sheridan, Karen Taylor",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "158",
+     "title": "Me And Ole CB",
+     "writers": [
+      "Dave Dudley",
+      "Randall J. Rogers"
+     ],
+     "albums": [
+      "51-West 16253"
+     ],
+     "cds": [
+      "BCD 16944: 5/6"
+     ]
+    },
+    {
+     "number": "159",
+     "title": "Looking At The World Through A Windshield",
+     "writers": [
+      "Jerry Chesnut",
+      "Mike Hoyer"
+     ],
+     "albums": [
+      "51-West 16253"
+     ],
+     "cds": [
+      "BCD 16944: 5/7"
+     ]
+    },
+    {
+     "number": "160",
+     "title": "I'll Have Another Cup Of Coffee (Then I'll Go)",
+     "writers": [
+      "Bill Brock"
+     ],
+     "albums": [
+      "51-West 16253"
+     ],
+     "cds": [
+      "BCD 16944: 5/8"
+     ]
+    },
+    {
+     "number": "161",
+     "title": "Movin' On",
+     "writers": [
+      "Merle Haggard"
+     ],
+     "albums": [
+      "51-West 16253"
+     ],
+     "cds": [
+      "BCD 16944: 5/9"
+     ]
+    },
+    {
+     "number": "162",
+     "title": "18 Wheels Hummin' Home Sweet Home",
+     "writers": [
+      "Jim Fagan"
+     ],
+     "albums": [
+      "51-West 16253"
+     ],
+     "cds": [
+      "BCD 16944: 5/10"
+     ]
+    },
+    {
+     "number": "163",
+     "title": "Truck Drivin' Son Of A Gun",
+     "writers": [
+      "Dixie Deen",
+      "Ray King"
+     ],
+     "albums": [
+      "51-West 16253"
+     ],
+     "cds": [
+      "BCD 16944: 5/11"
+     ]
+    },
+    {
+     "number": "164",
+     "title": "Drivin' My Life Away",
+     "writers": [
+      "David Malloy",
+      "Eddie Rabbit",
+      "Even Stevens"
+     ],
+     "albums": [
+      "51-West 16253"
+     ],
+     "cds": [
+      "BCD 16944: 5/12"
+     ]
+    },
+    {
+     "number": "165",
+     "title": "Six Days On The Road",
+     "writers": [
+      "Earl Green",
+      "Carl Montgomery"
+     ],
+     "albums": [
+      "51-West 16253"
+     ]
+    },
+    {
+     "number": "166",
+     "title": "Truck Drivin' Man",
+     "writers": [
+      "Terry Fell"
+     ],
+     "albums": [
+      "51-West 16253"
+     ]
+    },
+    {
+     "number": "167",
+     "title": "Give Me Forty Acres",
+     "writers": [
+      "Earl Green",
+      "John Greene"
+     ],
+     "albums": [
+      "51-West 16253"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1982",
+   "place": "Bakersfield, CA",
+   "producer": "David Bell",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "168",
+     "title": "Dear Mr. President",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Doo-Dah 1000"
+     ],
+     "cds": [
+      "BCD 16944: 5/13"
+     ]
+    },
+    {
+     "number": "169",
+     "title": "Ronnie, Baby",
+     "writers": [
+      "Ed James",
+      "Carl Moore"
+     ],
+     "singles": [
+      "Doo-Dah 1000"
+     ],
+     "cds": [
+      "BCD 16944: 5/14"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1984",
+   "place": "Buck Owens Studio, 1213 N. Chester Ave., Bakersfield, California",
+   "producer": "Fuzzy Owen",
+   "personnel": [
+    {
+     "name": "Red Simpson",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Gene 'Denver' Moles",
+     "role": "guitar"
+    },
+    {
+     "name": "Eugene Moles",
+     "role": "guitar"
+    },
+    {
+     "name": "Larry Petree",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Jelly Sanders",
+     "role": "fiddle"
+    },
+    {
+     "name": "Mel Lawrence",
+     "role": "bass"
+    },
+    {
+     "name": "Oscar Whittington",
+     "role": "fiddle"
+    },
+    {
+     "name": "James R. 'Jimmy' Phillips",
+     "role": "drums"
+    },
+    {
+     "name": "Mark Yeary",
+     "role": "piano, keyboards"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "170",
+     "title": "Lucky Ole Colorado",
+     "writers": [
+      "Red Simpson"
+     ],
+     "singles": [
+      "Cougar 005"
+     ],
+     "cds": [
+      "BCD 16944: 5/15"
+     ]
+    },
+    {
+     "number": "171",
+     "title": "Time Changes Everything",
+     "writers": [
+      "Tommy Duncan"
+     ],
+     "singles": [
+      "Cougar 005"
+     ],
+     "cds": [
+      "BCD 16944: 5/16"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "Capitol ST 2468": "Roll, Truck, Roll",
+  "Capitol ST 2569": "The Man Behind The Badge",
+  "Capitol ST 2829": "A Bakersfield Dozen",
+  "Capitol ST 2691": "Truck Drivin' Fool",
+  "Capitol ST 881": "I'm A Truck",
+  "Portland SLP 1003": "Hello, I'm A Truck",
+  "Capitol ST 11093": "The Very Real Red Simpson",
+  "Capitol ST 11231": "Truckers' Christmas",
+  "Frontline FLR 7003": "I'm A Truck",
+  "Frontline FLR 7007": "Sam's Place",
+  "51-West 16253": "Ramblin Road"
+ }
+}

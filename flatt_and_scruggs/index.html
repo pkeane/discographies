@@ -77,6 +77,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Flatt &amp; Scruggs</h1>
 <p>Discography, 1948–1969: Mercury and Columbia. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters. Sessions from August 1959 are from a web list (see Notes).</p>
+<p><a href="flatt_and_scruggs.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -96,6 +97,7 @@ N|note printed in the book
 E|note added by the editor
 A|LP or CD number|album title                (end of file)
 Several values in one field: separated by "; ". Writers: separated by " - ".
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|Mercury recordings, 1948–1950|Mercury
@@ -779,6 +781,18 @@ A|CS 9945|Final Fling
 A|LPM 2530|Square Dance Party With Calls (Gordon Terry)
 A|CCLP 0103|Singles Collection, Vol. 1
 A|TLCW 04|Country & Western Classics: Flatt & Scruggs
+L|Mer|Mercury
+L|Co|Columbia
+L|Ok|OKeh
+L|B, EP|Columbia EP
+L|MG|Mercury LP
+L|HL|Harmony LP
+L|CL, CS, C, FC|Columbia LP
+L|LPM|RCA Victor LP
+L|CCLP|Copper Creek LP
+L|CCS|County LP
+L|TLCW|Time-Life LP
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -813,6 +827,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), by:f[7], s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

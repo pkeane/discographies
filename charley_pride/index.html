@@ -77,6 +77,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Charley Pride</h1>
 <p>Discography, 1958–1986: Sun demos and RCA Victor. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters. The session data is from a web list (see Notes).</p>
+<p><a href="charley_pride.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -96,6 +97,7 @@ N|note taken from the list
 E|note added by the editor
 A|LP or CD number|album title                (end of file)
 Several values in one field: separated by "; ". Writers: separated by " - ".
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|Sun demos, 1958|Sun, 1958
@@ -968,6 +970,14 @@ A|Decca DL 79185|Sometimes A Great Notion (soundtrack)
 A|Charly Sunbox 106|Sun Records: The Rocking Years
 A|BCD 17313|The Sun Rock Box 1954–1959
 A|United Artists SP-93|Selected Cuts For Airplay From A Musical Adaptation Of Mark Twain's "Tom Sawyer"
+L|47-, 74-, APBO, PB|RCA Victor single
+L|447-, GB|RCA Victor single, reissue
+L|LSP, APL, AHL, CPL, RCA PRS|RCA Victor LP
+L|CAS|RCA Camden LP
+L|BGOCD|BGO CD
+L|RCA|RCA Victor
+L|RGM|Real Gone Music CD
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -1002,6 +1012,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), by:f[7], s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

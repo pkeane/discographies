@@ -1,0 +1,5468 @@
+{
+ "title": "Bob Dylan in Nashville",
+ "page": "https://pkeane.github.io/discographies/bob_dylan_nashville/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Bob Dylan: The Recording Sessions, parts 1–3",
+   "number": "The Telegraph, on punkhart.com",
+   "period": "1966–1970",
+   "compilers": [
+    "Michael Krogsgaard"
+   ]
+  },
+  {
+   "title": "Still On The Road",
+   "number": "bobserve.com",
+   "period": "1966–1970",
+   "compilers": [
+    "Olof Björner"
+   ]
+  }
+ ],
+ "labels": {
+  "Co": "Columbia",
+  "C": "Columbia LP",
+  "CS": "Columbia LP",
+  "KCS": "Columbia LP",
+  "KG": "Columbia LP",
+  "KCL": "Columbia LP",
+  "PC": "Columbia LP"
+ },
+ "sessions": [
+  {
+   "part": "Blonde On Blonde, 1966",
+   "date": "February 14, 1966",
+   "details": "2–6 pm and 6–9:30 pm",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/piano/harmonica"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "guitar/bass/bass harmonica (on Fourth Time Around)"
+    },
+    {
+     "name": "Robbie Robertson",
+     "role": "guitar"
+    },
+    {
+     "name": "Wayne Moss",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry Kennedy",
+     "role": "guitar (6–9:30 pm)"
+    },
+    {
+     "name": "Joe South",
+     "role": "guitar/bass"
+    },
+    {
+     "name": "Al Kooper",
+     "role": "organ"
+    },
+    {
+     "name": "Hargus Robbins",
+     "role": "piano (6–9:30 pm)"
+    },
+    {
+     "name": "Bill Aikins",
+     "role": "unknown (2–6 pm)"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "masters": [
+      "NCO 83182"
+     ],
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 12/11"
+     ],
+     "take": "take 1, rehearsal"
+    },
+    {
+     "number": "002",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 12/12"
+     ],
+     "take": "take 2, breakdown"
+    },
+    {
+     "number": "003",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 12/13"
+     ],
+     "take": "take 3, rehearsal"
+    },
+    {
+     "number": "004",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 12/13"
+     ],
+     "take": "take 4, rehearsal"
+    },
+    {
+     "number": "005",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 12/14"
+     ],
+     "take": "take 5, complete"
+    },
+    {
+     "number": "006",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 12/15"
+     ],
+     "take": "take 6, rehearsal"
+    },
+    {
+     "number": "007",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 12/15"
+     ],
+     "take": "take 7, rehearsal"
+    },
+    {
+     "number": "008",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 12/16"
+     ],
+     "take": "take 8, rehearsal"
+    },
+    {
+     "number": "009",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 12/17"
+     ],
+     "take": "take 9, false start"
+    },
+    {
+     "number": "010",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 12/17"
+     ],
+     "take": "take 10, false start"
+    },
+    {
+     "number": "011",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/1",
+      "Cutting Edge 6CD: 5/12"
+     ],
+     "take": "take 11, complete"
+    },
+    {
+     "number": "012",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/2"
+     ],
+     "take": "take 12, false start"
+    },
+    {
+     "number": "013",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/2"
+     ],
+     "take": "take 13, false start"
+    },
+    {
+     "number": "014",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/3"
+     ],
+     "take": "take 14, false start"
+    },
+    {
+     "number": "015",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/3"
+     ],
+     "take": "take 15, false start"
+    },
+    {
+     "number": "016",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/3"
+     ],
+     "take": "take 16, false start"
+    },
+    {
+     "number": "017",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/4"
+     ],
+     "take": "take 17, false start"
+    },
+    {
+     "number": "018",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/4"
+     ],
+     "take": "take 18, false start"
+    },
+    {
+     "number": "019",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/5"
+     ],
+     "take": "take 19, breakdown"
+    },
+    {
+     "number": "020",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "C2S 841"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/6"
+     ],
+     "take": "take 19 again, released take"
+    },
+    {
+     "number": "021",
+     "masters": [
+      "NCO 83183"
+     ],
+     "title": "Visions Of Johanna",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/7"
+     ],
+     "take": "take 1, false start"
+    },
+    {
+     "number": "022",
+     "title": "Visions Of Johanna",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/8"
+     ],
+     "take": "take 2, breakdown"
+    },
+    {
+     "number": "023",
+     "title": "Visions Of Johanna",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/9"
+     ],
+     "take": "take 3, false start"
+    },
+    {
+     "number": "024",
+     "title": "Visions Of Johanna",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "C2S 841"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/10"
+     ],
+     "take": "take 4, released take"
+    },
+    {
+     "number": "025",
+     "masters": [
+      "NCO 83184"
+     ],
+     "title": "Leopard-Skin Pill-Box Hat",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/11"
+     ],
+     "take": "take 1, rehearsal"
+    },
+    {
+     "number": "026",
+     "title": "Leopard-Skin Pill-Box Hat",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/11"
+     ],
+     "take": "take 2, rehearsal"
+    },
+    {
+     "number": "027",
+     "title": "Leopard-Skin Pill-Box Hat",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/12",
+      "Cutting Edge 6CD: 5/13"
+     ],
+     "take": "take 3, complete"
+    },
+    {
+     "number": "028",
+     "title": "Leopard-Skin Pill-Box Hat",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/13"
+     ],
+     "take": "take 4, rehearsal"
+    },
+    {
+     "number": "029",
+     "title": "Leopard-Skin Pill-Box Hat",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/13"
+     ],
+     "take": "take 5, rehearsal"
+    },
+    {
+     "number": "030",
+     "title": "Leopard-Skin Pill-Box Hat",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/14"
+     ],
+     "take": "take 6, breakdown"
+    },
+    {
+     "number": "031",
+     "title": "Leopard-Skin Pill-Box Hat",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/15"
+     ],
+     "take": "take 6 again, rehearsal"
+    },
+    {
+     "number": "032",
+     "title": "Leopard-Skin Pill-Box Hat",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/16",
+      "Cutting Edge 6CD: 5/14",
+      "Cutting Edge 2CD: 2/10"
+     ],
+     "take": "take 8, complete"
+    },
+    {
+     "number": "033",
+     "title": "Leopard-Skin Pill-Box Hat",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/17"
+     ],
+     "take": "take 9, breakdown"
+    },
+    {
+     "number": "034",
+     "title": "Leopard-Skin Pill-Box Hat",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/18"
+     ],
+     "take": "take 10, false start"
+    },
+    {
+     "number": "035",
+     "title": "Leopard-Skin Pill-Box Hat",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/19"
+     ],
+     "take": "take 11, breakdown"
+    },
+    {
+     "number": "036",
+     "title": "Leopard-Skin Pill-Box Hat",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/20"
+     ],
+     "take": "take 12, false start"
+    },
+    {
+     "number": "037",
+     "title": "Leopard-Skin Pill-Box Hat",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/21"
+     ],
+     "take": "take 13, complete",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Krogsgaard has no take 8 of Leopard-Skin Pill-Box Hat but a complete take 7; the CD set has take 8 and no take 7."
+      }
+     ]
+    }
+   ],
+   "hours": [
+    {
+     "hours": "2–6 pm",
+     "recorded": "Fourth Time Around; Visions Of Johanna"
+    },
+    {
+     "hours": "6–9:30 pm",
+     "recorded": "Leopard-Skin Pill-Box Hat"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Robbie Robertson is in Björner’s list for this session but not in Krogsgaard’s."
+    }
+   ]
+  },
+  {
+   "part": "Blonde On Blonde, 1966",
+   "date": "February 15–16, 1966",
+   "details": "6–10 pm, 10 pm–1 am, 1–4 am and 4–5:30 am",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/harmonica"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "guitar"
+    },
+    {
+     "name": "Wayne Moss",
+     "role": "guitar"
+    },
+    {
+     "name": "Joe South",
+     "role": "guitar/bass"
+    },
+    {
+     "name": "Al Kooper",
+     "role": "organ"
+    },
+    {
+     "name": "Hargus Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "038",
+     "masters": [
+      "NCO 83185"
+     ],
+     "title": "I'll Keep It With Mine (instrumental)",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/22"
+     ],
+     "take": "take 1, rehearsal"
+    },
+    {
+     "number": "039",
+     "title": "I'll Keep It With Mine (instrumental)",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/23"
+     ],
+     "take": "take 2, rehearsal"
+    },
+    {
+     "number": "040",
+     "title": "I'll Keep It With Mine (instrumental)",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/24"
+     ],
+     "take": "take 3, rehearsal"
+    },
+    {
+     "number": "041",
+     "title": "I'll Keep It With Mine (instrumental)",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/25"
+     ],
+     "take": "take 4, rehearsal"
+    },
+    {
+     "number": "042",
+     "title": "I'll Keep It With Mine (instrumental)",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/26"
+     ],
+     "take": "take 5, rehearsal"
+    },
+    {
+     "number": "043",
+     "title": "I'll Keep It With Mine (instrumental)",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/27"
+     ],
+     "take": "take 6, rehearsal"
+    },
+    {
+     "number": "044",
+     "title": "I'll Keep It With Mine (instrumental)",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/27"
+     ],
+     "take": "take 7, rehearsal"
+    },
+    {
+     "number": "045",
+     "title": "I'll Keep It With Mine (instrumental)",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/28"
+     ],
+     "take": "take 8, rehearsal"
+    },
+    {
+     "number": "046",
+     "title": "I'll Keep It With Mine (instrumental)",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/29"
+     ],
+     "take": "take 8 again, complete"
+    },
+    {
+     "number": "047",
+     "title": "I'll Keep It With Mine (instrumental)",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 13/30"
+     ],
+     "take": "take 9, complete"
+    },
+    {
+     "number": "048",
+     "masters": [
+      "NCO 83186"
+     ],
+     "title": "Sad-Eyed Lady Of The Lowlands",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/1",
+      "Cutting Edge 6CD: 6/15"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "049",
+     "title": "Sad-Eyed Lady Of The Lowlands",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/2"
+     ],
+     "take": "take 2, rehearsal"
+    },
+    {
+     "number": "050",
+     "title": "Sad-Eyed Lady Of The Lowlands",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/3"
+     ],
+     "take": "take 3, complete"
+    },
+    {
+     "number": "051",
+     "title": "Sad-Eyed Lady Of The Lowlands",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "C2S 841"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/4"
+     ],
+     "take": "take 4, released take"
+    }
+   ],
+   "hours": [
+    {
+     "hours": "February 15, 6–10 pm and 10 pm–1 am",
+     "recorded": "no songs recorded"
+    },
+    {
+     "hours": "February 16, 1–4 am",
+     "recorded": "I’ll Keep It With Mine (instrumental)"
+    },
+    {
+     "hours": "February 16, 4–5:30 am",
+     "recorded": "Sad-Eyed Lady Of The Lowlands"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Krogsgaard has “no songs recorded” until 4 am and adds that I’ll Keep It With Mine was probably recorded in these hours; Björner gives 1–4 am."
+    },
+    {
+     "from": "source",
+     "text": "On I’ll Keep It With Mine, Krogsgaard says that Dylan is probably not playing and that the harmonica is probably by Charlie McCoy; Björner gives the harmonica to Dylan."
+    }
+   ]
+  },
+  {
+   "part": "Blonde On Blonde, 1966",
+   "date": "February 16–17, 1966",
+   "details": "6–10 pm, 10 pm–1 am, 1–4 am and 4–7 am",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/harmonica"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "guitar/bass"
+    },
+    {
+     "name": "Joe South",
+     "role": "guitar/bass"
+    },
+    {
+     "name": "Wayne Moss",
+     "role": "guitar"
+    },
+    {
+     "name": "Al Kooper",
+     "role": "organ"
+    },
+    {
+     "name": "Hargus Robbins",
+     "role": "piano (10 pm–7 am)"
+    },
+    {
+     "name": "Henry Strzelecki",
+     "role": "bass (10 pm–7 am)"
+    },
+    {
+     "name": "Bill Aikins",
+     "role": "unknown (6–10 pm)"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "052",
+     "masters": [
+      "NCO 83187"
+     ],
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/5",
+      "Cutting Edge 6CD: 6/1"
+     ],
+     "take": "take 1, rehearsal"
+    },
+    {
+     "number": "053",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/6",
+      "Cutting Edge 6CD: 6/2"
+     ],
+     "take": "rehearsal"
+    },
+    {
+     "number": "054",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/7"
+     ],
+     "take": "take 1, breakdown"
+    },
+    {
+     "number": "055",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/8"
+     ],
+     "take": "take 2, rehearsal"
+    },
+    {
+     "number": "056",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/8"
+     ],
+     "take": "take 3, rehearsal"
+    },
+    {
+     "number": "057",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/9"
+     ],
+     "take": "take 4, breakdown"
+    },
+    {
+     "number": "058",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/10"
+     ],
+     "take": "take 4 mis-slate, false start"
+    },
+    {
+     "number": "059",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/11",
+      "Cutting Edge 6CD: 6/3",
+      "No Direction Home: 2/9"
+     ],
+     "take": "take 5"
+    },
+    {
+     "number": "060",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/12"
+     ],
+     "take": "take 6, false start"
+    },
+    {
+     "number": "061",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/12"
+     ],
+     "take": "take 7, false start"
+    },
+    {
+     "number": "062",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/12"
+     ],
+     "take": "take 8, false start"
+    },
+    {
+     "number": "063",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/13"
+     ],
+     "take": "take 9, breakdown"
+    },
+    {
+     "number": "064",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/14"
+     ],
+     "take": "take 10, false start"
+    },
+    {
+     "number": "065",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/15"
+     ],
+     "take": "take 11, breakdown"
+    },
+    {
+     "number": "066",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/15"
+     ],
+     "take": "take 12, breakdown"
+    },
+    {
+     "number": "067",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 14/16",
+      "Cutting Edge 6CD: 6/4",
+      "Cutting Edge 2CD: 2/12"
+     ],
+     "take": "take 13, breakdown"
+    },
+    {
+     "number": "068",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/1",
+      "Cutting Edge 6CD: 6/5"
+     ],
+     "take": "take 14, complete"
+    },
+    {
+     "number": "069",
+     "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "C2S 841",
+      "KG 31120"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/2"
+     ],
+     "take": "take 15, released take",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Krogsgaard lists 20 takes with other numbers and marks; the numbers here are those of the CD set."
+      }
+     ]
+    }
+   ],
+   "hours": [
+    {
+     "hours": "February 16, 6–10 pm and 10 pm–1 am",
+     "recorded": "no songs recorded"
+    },
+    {
+     "hours": "February 17, 1–4 am",
+     "recorded": "no songs recorded"
+    },
+    {
+     "hours": "February 17, 4–7 am",
+     "recorded": "Stuck Inside Of Mobile With The Memphis Blues Again"
+    }
+   ]
+  },
+  {
+   "part": "Blonde On Blonde, 1966",
+   "date": "March 7–8, 1966",
+   "details": "9:30 am–1 am and 1–4 am",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/harmonica"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "guitar"
+    },
+    {
+     "name": "Robbie Robertson",
+     "role": "guitar (March 8)"
+    },
+    {
+     "name": "Wayne Moss",
+     "role": "guitar (March 8)"
+    },
+    {
+     "name": "Joe South",
+     "role": "guitar/bass"
+    },
+    {
+     "name": "Al Kooper",
+     "role": "organ"
+    },
+    {
+     "name": "Hargus Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Henry Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Mae Caydon",
+     "role": "unknown (March 7)"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "070",
+     "masters": [
+      "NCO 83259"
+     ],
+     "title": "Absolutely Sweet Marie",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/3"
+     ],
+     "take": "rehearsal"
+    },
+    {
+     "number": "071",
+     "title": "Absolutely Sweet Marie",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/4",
+      "Cutting Edge 6CD: 6/6",
+      "Cutting Edge 2CD: 2/13"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "072",
+     "title": "Absolutely Sweet Marie",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/5"
+     ],
+     "take": "take 2, false start"
+    },
+    {
+     "number": "073",
+     "title": "Absolutely Sweet Marie",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "C2S 841"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/6"
+     ],
+     "take": "take 3, released take"
+    },
+    {
+     "number": "074",
+     "title": "Absolutely Sweet Marie",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/7"
+     ],
+     "take": "insert",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“9:30 am - 1 am” is as printed by Krogsgaard. It would be a booking of 15 and a half hours, so it may be a misprint for 9:30 pm."
+      }
+     ]
+    }
+   ],
+   "hours": [
+    {
+     "hours": "March 7, 9:30 am–1 am",
+     "recorded": "no songs recorded"
+    },
+    {
+     "hours": "March 8, 1–4 am",
+     "recorded": "Absolutely Sweet Marie"
+    }
+   ]
+  },
+  {
+   "part": "Blonde On Blonde, 1966",
+   "date": "March 8, 1966",
+   "details": "2–6 pm, 6–9 pm and 9 pm–midnight",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/harmonica"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "guitar"
+    },
+    {
+     "name": "Robbie Robertson",
+     "role": "guitar (6 pm–midnight)"
+    },
+    {
+     "name": "Wayne Moss",
+     "role": "guitar"
+    },
+    {
+     "name": "Joe South",
+     "role": "guitar/bass"
+    },
+    {
+     "name": "Al Kooper",
+     "role": "organ"
+    },
+    {
+     "name": "Hargus Robbins",
+     "role": "piano (2–6 pm and 9 pm–midnight)"
+    },
+    {
+     "name": "Henry Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "075",
+     "masters": [
+      "NCO 83264"
+     ],
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/8",
+      "Cutting Edge 6CD: 6/7"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "076",
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/9"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "077",
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/10"
+     ],
+     "take": "take 3, complete"
+    },
+    {
+     "number": "078",
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/11",
+      "Cutting Edge 6CD: 6/8",
+      "Cutting Edge 2CD: 2/14"
+     ],
+     "take": "take 4, complete"
+    },
+    {
+     "number": "079",
+     "masters": [
+      "NCO 83265"
+     ],
+     "title": "Pledging My Time",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/12",
+      "Cutting Edge 6CD: 6/10",
+      "Cutting Edge 2CD: 2/15"
+     ],
+     "take": "take 1, breakdown"
+    },
+    {
+     "number": "080",
+     "title": "Pledging My Time",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/13"
+     ],
+     "take": "rehearsal"
+    },
+    {
+     "number": "081",
+     "title": "Pledging My Time",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/14"
+     ],
+     "take": "take 2, false start"
+    },
+    {
+     "number": "082",
+     "title": "Pledging My Time",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "Co 4-43592"
+     ],
+     "albums": [
+      "C2S 841"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/15"
+     ],
+     "take": "take 3, released take"
+    },
+    {
+     "number": "083",
+     "masters": [
+      "NCO 83264"
+     ],
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/16"
+     ],
+     "take": "take 5, false start"
+    },
+    {
+     "number": "084",
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 15/17"
+     ],
+     "take": "take 6, breakdown"
+    },
+    {
+     "number": "085",
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/1",
+      "Cutting Edge 6CD: 6/9"
+     ],
+     "take": "take 8, complete"
+    },
+    {
+     "number": "086",
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/2"
+     ],
+     "take": "take 9, false start"
+    },
+    {
+     "number": "087",
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/2"
+     ],
+     "take": "take 10, breakdown"
+    },
+    {
+     "number": "088",
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/3"
+     ],
+     "take": "take 11, rehearsal"
+    },
+    {
+     "number": "089",
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/3"
+     ],
+     "take": "take 12, rehearsal"
+    },
+    {
+     "number": "090",
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/4"
+     ],
+     "take": "take 13, breakdown"
+    },
+    {
+     "number": "091",
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/5"
+     ],
+     "take": "take 14, rehearsal"
+    },
+    {
+     "number": "092",
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/5"
+     ],
+     "take": "take 15, rehearsal"
+    },
+    {
+     "number": "093",
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/6"
+     ],
+     "take": "take 16, complete"
+    },
+    {
+     "number": "094",
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/7"
+     ],
+     "take": "take 17, breakdown"
+    },
+    {
+     "number": "095",
+     "title": "Just Like A Woman",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "Co 4-43792"
+     ],
+     "albums": [
+      "C2S 841",
+      "KCL 2663",
+      "C5X 38830"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/8"
+     ],
+     "take": "take 18, released take",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Björner has take 7 of Just Like A Woman as missing."
+      }
+     ]
+    }
+   ],
+   "hours": [
+    {
+     "hours": "2–6 pm",
+     "recorded": "Just Like A Woman, takes 1–4"
+    },
+    {
+     "hours": "6–9 pm",
+     "recorded": "Pledging My Time"
+    },
+    {
+     "hours": "9 pm–midnight",
+     "recorded": "Just Like A Woman, takes 5–18"
+    }
+   ]
+  },
+  {
+   "part": "Blonde On Blonde, 1966",
+   "date": "March 9–10, 1966",
+   "details": "6–9 pm, 9 pm–midnight, midnight–3 am and 3–7 am",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/harmonica"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "guitar/bass/trumpet/harmonica (on Obviously Five Believers)"
+    },
+    {
+     "name": "Robbie Robertson",
+     "role": "guitar"
+    },
+    {
+     "name": "Wayne Moss",
+     "role": "guitar"
+    },
+    {
+     "name": "Joe South",
+     "role": "guitar/bass"
+    },
+    {
+     "name": "Al Kooper",
+     "role": "organ"
+    },
+    {
+     "name": "Hargus Robbins",
+     "role": "piano (9 pm–7 am)"
+    },
+    {
+     "name": "Henry Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Wayne Butler",
+     "role": "trombone (midnight–3 am)"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "096",
+     "masters": [
+      "NCO 83274"
+     ],
+     "title": "Most Likely You Go Your Way (And I'll Go Mine)",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/9",
+      "Cutting Edge 6CD: 6/11"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "097",
+     "title": "Most Likely You Go Your Way (And I'll Go Mine)",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/10"
+     ],
+     "take": "take 2, rehearsal"
+    },
+    {
+     "number": "098",
+     "title": "Most Likely You Go Your Way (And I'll Go Mine)",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/11"
+     ],
+     "take": "take 3, rehearsal"
+    },
+    {
+     "number": "099",
+     "title": "Most Likely You Go Your Way (And I'll Go Mine)",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/12"
+     ],
+     "take": "take 4, rehearsal"
+    },
+    {
+     "number": "100",
+     "title": "Most Likely You Go Your Way (And I'll Go Mine)",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/13"
+     ],
+     "take": "take 5, breakdown"
+    },
+    {
+     "number": "101",
+     "title": "Most Likely You Go Your Way (And I'll Go Mine)",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "Co 4-44069"
+     ],
+     "albums": [
+      "C2S 841"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/14"
+     ],
+     "take": "take 6, released take"
+    },
+    {
+     "number": "102",
+     "masters": [
+      "NCO 83275"
+     ],
+     "title": "Temporary Like Achilles",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/15"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "103",
+     "title": "Temporary Like Achilles",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/16"
+     ],
+     "take": "take 2, false start"
+    },
+    {
+     "number": "104",
+     "title": "Temporary Like Achilles",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/17",
+      "Cutting Edge 6CD: 6/12"
+     ],
+     "take": "take 3, complete"
+    },
+    {
+     "number": "105",
+     "title": "Temporary Like Achilles",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "C2S 841"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/18"
+     ],
+     "take": "take 4, released take"
+    },
+    {
+     "number": "106",
+     "masters": [
+      "NCO 83276"
+     ],
+     "title": "Rainy Day Women #12 & 35",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/19",
+      "Cutting Edge 6CD: 5/15"
+     ],
+     "take": "rehearsal"
+    },
+    {
+     "number": "107",
+     "title": "Rainy Day Women #12 & 35",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "Co 4-43592"
+     ],
+     "albums": [
+      "C2S 841",
+      "KCL 2663"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 16/20",
+      "Cutting Edge 6CD: 5/15"
+     ],
+     "take": "take 1, released take"
+    },
+    {
+     "number": "108",
+     "masters": [
+      "NCO 83277"
+     ],
+     "title": "Obviously Five Believers",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 17/1"
+     ],
+     "take": "take 1, false start"
+    },
+    {
+     "number": "109",
+     "title": "Obviously Five Believers",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 17/2"
+     ],
+     "take": "take 2, breakdown"
+    },
+    {
+     "number": "110",
+     "title": "Obviously Five Believers",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 17/3",
+      "Cutting Edge 6CD: 6/13"
+     ],
+     "take": "take 3, complete"
+    },
+    {
+     "number": "111",
+     "title": "Obviously Five Believers",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "Co 4-43792"
+     ],
+     "albums": [
+      "C2S 841"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 17/4"
+     ],
+     "take": "take 4, released take"
+    },
+    {
+     "number": "112",
+     "masters": [
+      "NCO 83278"
+     ],
+     "title": "Leopard-Skin Pill-Box Hat",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "Co 4-44069"
+     ],
+     "albums": [
+      "C2S 841"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 17/5"
+     ],
+     "take": "take 1, released take"
+    },
+    {
+     "number": "113",
+     "masters": [
+      "NCO 83279"
+     ],
+     "title": "I Want You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 17/6"
+     ],
+     "take": "rehearsal"
+    },
+    {
+     "number": "114",
+     "title": "I Want You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 17/7"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "115",
+     "title": "I Want You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 17/8"
+     ],
+     "take": "take 2, breakdown"
+    },
+    {
+     "number": "116",
+     "title": "I Want You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 17/9"
+     ],
+     "take": "take 3, rehearsal, false start"
+    },
+    {
+     "number": "117",
+     "title": "I Want You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 17/10",
+      "Cutting Edge 6CD: 6/14",
+      "Cutting Edge 2CD: 2/16"
+     ],
+     "take": "take 4, complete"
+    },
+    {
+     "number": "118",
+     "title": "I Want You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "Co 4-43683"
+     ],
+     "albums": [
+      "C2S 841",
+      "KCL 2663",
+      "C5X 38830"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 17/11"
+     ],
+     "take": "take 5, released take"
+    },
+    {
+     "number": "119",
+     "title": "I Want You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Cutting Edge 18CD: 17/12"
+     ],
+     "take": "take 5b, insert, guitar overdub",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Björner thinks that the released version of I Want You may be take 5b, not take 5, because of the level of the organ."
+      }
+     ]
+    }
+   ],
+   "hours": [
+    {
+     "hours": "March 9, 6–9 pm",
+     "recorded": "Most Likely You Go Your Way (And I’ll Go Mine)"
+    },
+    {
+     "hours": "March 9, 9 pm–midnight",
+     "recorded": "Temporary Like Achilles"
+    },
+    {
+     "hours": "March 10, midnight–3 am",
+     "recorded": "Rainy Day Women #12 & 35; Obviously Five Believers; Leopard-Skin Pill-Box Hat"
+    },
+    {
+     "hours": "March 10, 3–7 am",
+     "recorded": "I Want You"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Charlie McCoy’s trumpet and bass are on Most Likely You Go Your Way and Rainy Day Women. Björner does not list Robbie Robertson on Rainy Day Women and I Want You."
+    },
+    {
+     "from": "source",
+     "text": "Wayne Butler: Krogsgaard has trumpet, Björner has trombone. Wikipedia’s page on the album also has trombone."
+    },
+    {
+     "from": "source",
+     "text": "Tape box and CO cards: Rainy Day Women is “A Long Haired Mule And A Porkepine”, Obviously Five Believers is “Black Dog Blues”."
+    }
+   ]
+  },
+  {
+   "part": "Blonde On Blonde, 1966",
+   "date": "June 16, 1966",
+   "details": "overdub session; hours not known",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Charlie McCoy",
+     "role": "harpsichord"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "120",
+     "masters": [
+      "NCO 83182"
+     ],
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "take": "take 1, short false start"
+    },
+    {
+     "number": "121",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "take": "take 2, short false start"
+    },
+    {
+     "number": "122",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "take": "take 3, short false start"
+    },
+    {
+     "number": "123",
+     "title": "Fourth Time Around",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "take": "take 4, complete",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "No hours are given for this session, which Björner does not list."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Overdub on the released take of February 14, 1966, made after the album was released. The studio diary for July 7, 1966, has only “Harpsichord rental”."
+    }
+   ]
+  },
+  {
+   "part": "John Wesley Harding, 1967",
+   "date": "October 17, 1967",
+   "details": "9 pm–midnight",
+   "place": "Studio A, Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/harmonica"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "bass"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "124",
+     "masters": [
+      "NCO 120927"
+     ],
+     "title": "Drifter's Escape",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 1/1"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "125",
+     "title": "Drifter's Escape",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "Co 4-44826"
+     ],
+     "albums": [
+      "CS 9604"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "126",
+     "title": "Drifter's Escape",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 3, short false start"
+    },
+    {
+     "number": "127",
+     "title": "Drifter's Escape",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 4, short false start"
+    },
+    {
+     "number": "128",
+     "title": "Drifter's Escape",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 5, complete"
+    },
+    {
+     "number": "129",
+     "masters": [
+      "NCO 120928"
+     ],
+     "title": "I Dreamed I Saw St. Augustine",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 1, long false start"
+    },
+    {
+     "number": "130",
+     "title": "I Dreamed I Saw St. Augustine",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 1/2"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "131",
+     "title": "I Dreamed I Saw St. Augustine",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 3, complete"
+    },
+    {
+     "number": "132",
+     "title": "I Dreamed I Saw St. Augustine",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "CS 9604"
+     ],
+     "take": "take 4, complete"
+    },
+    {
+     "number": "133",
+     "masters": [
+      "NCO 120929"
+     ],
+     "title": "The Ballad Of Frankie Lee And Judas Priest",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "CS 9604"
+     ],
+     "take": "take 1, complete"
+    }
+   ]
+  },
+  {
+   "part": "John Wesley Harding, 1967",
+   "date": "November 6, 1967",
+   "details": "6–9:30 pm",
+   "place": "Studio A, Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/harmonica"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "bass"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "134",
+     "masters": [
+      "NCO 120955"
+     ],
+     "title": "All Along The Watchtower",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 1, short false start"
+    },
+    {
+     "number": "135",
+     "title": "All Along The Watchtower",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "136",
+     "title": "All Along The Watchtower",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "CS 9604",
+      "KG 31120"
+     ],
+     "cds": [
+      "Travelin' Thru: 1/3"
+     ],
+     "take": "take 3, complete",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The album version is a splice of take 3 and take 2 of the insert (no. 138). Björner has take 2, not take 3, on Travelin’ Thru; the set itself and Wikipedia have take 3."
+      }
+     ]
+    },
+    {
+     "number": "137",
+     "title": "All Along The Watchtower",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "insert, take 1, short false start"
+    },
+    {
+     "number": "138",
+     "title": "All Along The Watchtower",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "CS 9604",
+      "KG 31120"
+     ],
+     "take": "insert, take 2, complete"
+    },
+    {
+     "number": "139",
+     "masters": [
+      "NCO 120956"
+     ],
+     "title": "John Wesley Harding",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 1/4"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "140",
+     "title": "John Wesley Harding",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "CS 9604"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "141",
+     "masters": [
+      "NCO 120957"
+     ],
+     "title": "As I Went Out One Morning",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 1/5"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "142",
+     "title": "As I Went Out One Morning",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "143",
+     "title": "As I Went Out One Morning",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 3, long false start"
+    },
+    {
+     "number": "144",
+     "title": "As I Went Out One Morning",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 4, short false start"
+    },
+    {
+     "number": "145",
+     "title": "As I Went Out One Morning",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "CS 9604"
+     ],
+     "take": "take 5, complete"
+    },
+    {
+     "number": "146",
+     "masters": [
+      "NCO 120958"
+     ],
+     "title": "I Pity The Poor Immigrant",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 1, short false start"
+    },
+    {
+     "number": "147",
+     "title": "I Pity The Poor Immigrant",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "148",
+     "title": "I Pity The Poor Immigrant",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 3, short false start"
+    },
+    {
+     "number": "149",
+     "title": "I Pity The Poor Immigrant",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 1/6"
+     ],
+     "take": "take 4, complete"
+    },
+    {
+     "number": "150",
+     "title": "I Pity The Poor Immigrant",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 5, long false start"
+    },
+    {
+     "number": "151",
+     "title": "I Pity The Poor Immigrant",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 6, long false start"
+    },
+    {
+     "number": "152",
+     "title": "I Pity The Poor Immigrant",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 7, short false start"
+    },
+    {
+     "number": "153",
+     "title": "I Pity The Poor Immigrant",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 8, long false start"
+    },
+    {
+     "number": "154",
+     "title": "I Pity The Poor Immigrant",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 9, long false start"
+    },
+    {
+     "number": "155",
+     "title": "I Pity The Poor Immigrant",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "CS 9604"
+     ],
+     "take": "take 10, complete"
+    },
+    {
+     "number": "156",
+     "masters": [
+      "NCO 120959"
+     ],
+     "title": "I Am A Lonesome Hobo",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "157",
+     "title": "I Am A Lonesome Hobo",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 2, short false start"
+    },
+    {
+     "number": "158",
+     "title": "I Am A Lonesome Hobo",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 3, complete"
+    },
+    {
+     "number": "159",
+     "title": "I Am A Lonesome Hobo",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 1/7"
+     ],
+     "take": "take 4, complete"
+    },
+    {
+     "number": "160",
+     "title": "I Am A Lonesome Hobo",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "CS 9604"
+     ],
+     "take": "take 5, complete",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Björner gives the hours as 6–9 pm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "John Wesley Harding, 1967",
+   "date": "November 29, 1967",
+   "details": "6–9 pm and 9 pm–midnight",
+   "place": "Studio A, Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/harmonica"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "bass"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar (9 pm–midnight)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "161",
+     "masters": [
+      "NCO 120960"
+     ],
+     "title": "The Wicked Messenger",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "CS 9604"
+     ]
+    },
+    {
+     "number": "162",
+     "masters": [
+      "NCO 120961"
+     ],
+     "title": "I'll Be Your Baby Tonight",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "CS 9604",
+      "KG 31120",
+      "C5X 38830"
+     ]
+    },
+    {
+     "number": "163",
+     "masters": [
+      "NCO 120962"
+     ],
+     "title": "Down Along The Cove",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "CS 9604"
+     ]
+    },
+    {
+     "number": "164",
+     "masters": [
+      "NCO 120963"
+     ],
+     "title": "Dear Landlord",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "CS 9604",
+      "C5X 38830"
+     ]
+    }
+   ],
+   "hours": [
+    {
+     "hours": "6–9 pm",
+     "recorded": "The Wicked Messenger; I’ll Be Your Baby Tonight"
+    },
+    {
+     "hours": "9 pm–midnight",
+     "recorded": "Down Along The Cove; Dear Landlord"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "The takes are not known: the tape was not available to Krogsgaard."
+    }
+   ]
+  },
+  {
+   "part": "Nashville Skyline and the sessions with Johnny Cash, 1969",
+   "date": "February 12, 1969",
+   "details": "6–10:30 pm",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Charlie McCoy",
+     "role": "bass"
+    },
+    {
+     "name": "Kelton D. Herston",
+     "role": "guitar?"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [],
+   "hours": [
+    {
+     "hours": "6–10:30 pm",
+     "recorded": "titles not known"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "No recording sheets and no titles are known for this session."
+    }
+   ]
+  },
+  {
+   "part": "Nashville Skyline and the sessions with Johnny Cash, 1969",
+   "date": "February 13, 1969",
+   "details": "6–9 pm and 9 pm–midnight",
+   "place": "Studio A, Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/harmonica"
+    },
+    {
+     "name": "Charlie Daniels",
+     "role": "guitar/dobro"
+    },
+    {
+     "name": "Norman Blake",
+     "role": "guitar"
+    },
+    {
+     "name": "Kelton D. Herston",
+     "role": "guitar?"
+    },
+    {
+     "name": "Wayne Moss",
+     "role": "guitar (9 pm–midnight)"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar (9 pm–midnight)"
+    },
+    {
+     "name": "Bob Wilson",
+     "role": "piano/organ"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "bass"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "165",
+     "masters": [
+      "NCO 98922"
+     ],
+     "title": "To Be Alone With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 1/9"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "166",
+     "title": "To Be Alone With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 2, short false start"
+    },
+    {
+     "number": "167",
+     "title": "To Be Alone With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 3, short false start"
+    },
+    {
+     "number": "168",
+     "title": "To Be Alone With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "KCS 9825"
+     ],
+     "take": "take 4, complete"
+    },
+    {
+     "number": "169",
+     "title": "To Be Alone With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 5, short false start"
+    },
+    {
+     "number": "170",
+     "title": "To Be Alone With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 6, complete"
+    },
+    {
+     "number": "171",
+     "title": "To Be Alone With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 7, long false start"
+    },
+    {
+     "number": "172",
+     "title": "To Be Alone With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 8, complete"
+    },
+    {
+     "number": "173",
+     "masters": [
+      "NCO 98923"
+     ],
+     "title": "I Threw It All Away",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 1/8",
+      "Another Self Portrait: 1/10"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "174",
+     "title": "I Threw It All Away",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 2, long false start"
+    },
+    {
+     "number": "175",
+     "title": "I Threw It All Away",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 3, short false start"
+    },
+    {
+     "number": "176",
+     "title": "I Threw It All Away",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "Co 4-44826"
+     ],
+     "albums": [
+      "KCS 9825"
+     ],
+     "take": "take 4, complete"
+    },
+    {
+     "number": "177",
+     "masters": [
+      "NCO 98926"
+     ],
+     "title": "Western Road",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 1/12"
+     ],
+     "take": "take 1, complete",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Krogsgaard has this title as “Blues”. Björner has “Blues” and “Western Road” as two entries and says that they are probably the same."
+      }
+     ]
+    },
+    {
+     "number": "178",
+     "masters": [
+      "NCO 98924"
+     ],
+     "title": "One More Night",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "179",
+     "title": "One More Night",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 1/11"
+     ],
+     "take": "take 2, long false start"
+    },
+    {
+     "number": "180",
+     "title": "One More Night",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 3, long false start"
+    },
+    {
+     "number": "181",
+     "title": "One More Night",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 4"
+    },
+    {
+     "number": "182",
+     "title": "One More Night",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 5, long false start"
+    },
+    {
+     "number": "183",
+     "title": "One More Night",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "KCS 9825"
+     ],
+     "take": "take 6, complete"
+    },
+    {
+     "number": "184",
+     "masters": [
+      "NCO 98925"
+     ],
+     "title": "Lay Lady Lay",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "185",
+     "title": "Lay Lady Lay",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 1/10"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "186",
+     "title": "Lay Lady Lay",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 3, long false start"
+    },
+    {
+     "number": "187",
+     "title": "Lay Lady Lay",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 4, complete",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The digital set 50th Anniversary 1969 has ten tracks from this session (1/1–1/10). They are not tied to takes here, because its take numbers and Krogsgaard’s do not agree."
+      }
+     ]
+    }
+   ],
+   "hours": [
+    {
+     "hours": "6–9 pm",
+     "recorded": "To Be Alone With You; I Threw It All Away; One More Night"
+    },
+    {
+     "hours": "9 pm–midnight",
+     "recorded": "Lay Lady Lay; Western Road"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Herston, Moss and Drake are in the musicians’ contracts but not on the track charts of the tape. Björner does not list Drake."
+    }
+   ]
+  },
+  {
+   "part": "Nashville Skyline and the sessions with Johnny Cash, 1969",
+   "date": "February 14, 1969",
+   "details": "6–9 pm and 9 pm–midnight",
+   "place": "Studio A, Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/harmonica"
+    },
+    {
+     "name": "Charlie Daniels",
+     "role": "guitar/dobro"
+    },
+    {
+     "name": "Norman Blake",
+     "role": "guitar"
+    },
+    {
+     "name": "Kelton D. Herston",
+     "role": "guitar?"
+    },
+    {
+     "name": "Wayne Moss",
+     "role": "guitar (9 pm–midnight)"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Wilson",
+     "role": "piano/organ"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "bass"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "188",
+     "masters": [
+      "NCO 98927"
+     ],
+     "title": "Peggy Day",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 1/13"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "189",
+     "title": "Peggy Day",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 2, long false start"
+    },
+    {
+     "number": "190",
+     "title": "Peggy Day",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "Co 4-44926"
+     ],
+     "albums": [
+      "KCS 9825"
+     ],
+     "take": "take 3, complete"
+    },
+    {
+     "number": "191",
+     "masters": [
+      "NCO 98928"
+     ],
+     "title": "Tell Me That It Isn't True",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 1, false start"
+    },
+    {
+     "number": "192",
+     "title": "Tell Me That It Isn't True",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 1/14"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "193",
+     "title": "Tell Me That It Isn't True",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "KCS 9825"
+     ],
+     "take": "take 3, complete"
+    },
+    {
+     "number": "194",
+     "title": "Tell Me That It Isn't True",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 4, false start"
+    },
+    {
+     "number": "195",
+     "title": "Tell Me That It Isn't True",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 5, false start"
+    },
+    {
+     "number": "196",
+     "title": "Tell Me That It Isn't True",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 6, complete"
+    },
+    {
+     "number": "197",
+     "title": "Tell Me That It Isn't True",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 7, false start"
+    },
+    {
+     "number": "198",
+     "title": "Tell Me That It Isn't True",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 8",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The take on Nashville Skyline is 3, 6 or 8; the sources do not say which. The LP number is shown at take 3 only to give it a place."
+      }
+     ]
+    },
+    {
+     "number": "199",
+     "masters": [
+      "NCO 98929"
+     ],
+     "title": "Country Pie",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Another Self Portrait: 2/6"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "200",
+     "title": "Country Pie",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "Co 4-45004"
+     ],
+     "albums": [
+      "KCS 9825"
+     ],
+     "cds": [
+      "Travelin' Thru: 1/15"
+     ],
+     "take": "take 2, complete",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Krogsgaard and Björner give take 2 as the album version; Travelin’ Thru has a take 2 that it calls an alternate version."
+      }
+     ]
+    },
+    {
+     "number": "201",
+     "masters": [
+      "NCO 98930"
+     ],
+     "title": "Lay Lady Lay",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "202",
+     "title": "Lay Lady Lay",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 2, breakdown"
+    },
+    {
+     "number": "203",
+     "title": "Lay Lady Lay",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 3, breakdown"
+    },
+    {
+     "number": "204",
+     "title": "Lay Lady Lay",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 4, complete"
+    },
+    {
+     "number": "205",
+     "title": "Lay Lady Lay",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "Co 4-44926"
+     ],
+     "albums": [
+      "KCS 9825",
+      "KG 31120",
+      "C5X 38830"
+     ],
+     "take": "take 5, complete",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The digital set 50th Anniversary 1969 has six tracks from this session (1/11–1/16), not tied to takes here."
+      }
+     ]
+    }
+   ],
+   "hours": [
+    {
+     "hours": "6–9 pm",
+     "recorded": "Peggy Day; Tell Me That It Isn’t True; Country Pie"
+    },
+    {
+     "hours": "9 pm–midnight",
+     "recorded": "Lay Lady Lay"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Herston and Moss are in the musicians’ contracts but not on the track charts of the tape."
+    }
+   ]
+  },
+  {
+   "part": "Nashville Skyline and the sessions with Johnny Cash, 1969",
+   "date": "February 17, 1969",
+   "details": "2–5 pm",
+   "place": "Studio A, Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/harmonica"
+    },
+    {
+     "name": "Johnny Cash",
+     "role": "vocal (3–5 pm)"
+    },
+    {
+     "name": "Charlie Daniels",
+     "role": "guitar"
+    },
+    {
+     "name": "Norman Blake",
+     "role": "guitar"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Wilson",
+     "role": "piano"
+    },
+    {
+     "name": "Hargus Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "bass"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "206",
+     "masters": [
+      "NCO 98931"
+     ],
+     "title": "Nashville Skyline Rag",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "207",
+     "title": "Nashville Skyline Rag",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "KCS 9825"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "208",
+     "masters": [
+      "NCO 98932"
+     ],
+     "title": "Tonight I'll Be Staying Here With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "209",
+     "title": "Tonight I'll Be Staying Here With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "210",
+     "title": "Tonight I'll Be Staying Here With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 3, short false start"
+    },
+    {
+     "number": "211",
+     "title": "Tonight I'll Be Staying Here With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 4, short false start"
+    },
+    {
+     "number": "212",
+     "title": "Tonight I'll Be Staying Here With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "singles": [
+      "Co 4-45004"
+     ],
+     "albums": [
+      "KCS 9825",
+      "KG 31120"
+     ],
+     "take": "take 5, complete"
+    },
+    {
+     "number": "213",
+     "title": "Tonight I'll Be Staying Here With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 6, long false start"
+    },
+    {
+     "number": "214",
+     "title": "Tonight I'll Be Staying Here With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 7, short false start"
+    },
+    {
+     "number": "215",
+     "title": "Tonight I'll Be Staying Here With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 8, complete"
+    },
+    {
+     "number": "216",
+     "title": "Tonight I'll Be Staying Here With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 9, short false start"
+    },
+    {
+     "number": "217",
+     "title": "Tonight I'll Be Staying Here With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 10, short false start"
+    },
+    {
+     "number": "218",
+     "title": "Tonight I'll Be Staying Here With You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 11, complete"
+    },
+    {
+     "number": "219",
+     "masters": [
+      "NCO 98933"
+     ],
+     "title": "One Too Many Mornings",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 1, long false start"
+    },
+    {
+     "number": "220",
+     "title": "One Too Many Mornings",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "221",
+     "title": "One Too Many Mornings",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 3, short false start"
+    },
+    {
+     "number": "222",
+     "title": "One Too Many Mornings",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 4, short false start"
+    },
+    {
+     "number": "223",
+     "title": "One Too Many Mornings",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 5, short false start"
+    },
+    {
+     "number": "224",
+     "title": "One Too Many Mornings",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 1 again, complete"
+    },
+    {
+     "number": "225",
+     "title": "One Too Many Mornings",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 2 again, short false start"
+    },
+    {
+     "number": "226",
+     "title": "One Too Many Mornings",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 3 again, short false start"
+    },
+    {
+     "number": "227",
+     "title": "One Too Many Mornings",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 4 again, long false start"
+    },
+    {
+     "number": "228",
+     "title": "One Too Many Mornings",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 5 again, complete"
+    },
+    {
+     "number": "229",
+     "title": "One Too Many Mornings",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 6 again, complete",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Krogsgaard: take 5 or 6 of the second series was released in the video “Johnny Cash, The Man And His Music”."
+      }
+     ]
+    },
+    {
+     "number": "230",
+     "masters": [
+      "NCO 98934"
+     ],
+     "title": "I Still Miss Someone",
+     "writers": [
+      "Johnny Cash",
+      "Roy Cash Jr."
+     ],
+     "take": "take 1, long false start"
+    },
+    {
+     "number": "231",
+     "title": "I Still Miss Someone",
+     "writers": [
+      "Johnny Cash",
+      "Roy Cash Jr."
+     ],
+     "take": "take 2, short false start"
+    },
+    {
+     "number": "232",
+     "title": "I Still Miss Someone",
+     "writers": [
+      "Johnny Cash",
+      "Roy Cash Jr."
+     ],
+     "take": "take 3, short false start"
+    },
+    {
+     "number": "233",
+     "title": "I Still Miss Someone",
+     "writers": [
+      "Johnny Cash",
+      "Roy Cash Jr."
+     ],
+     "take": "take 4, short false start"
+    },
+    {
+     "number": "234",
+     "title": "I Still Miss Someone",
+     "writers": [
+      "Johnny Cash",
+      "Roy Cash Jr."
+     ],
+     "cds": [
+      "Travelin' Thru: 2/1"
+     ],
+     "take": "take 5, complete"
+    },
+    {
+     "number": "235",
+     "title": "I Still Miss Someone",
+     "writers": [
+      "Johnny Cash",
+      "Roy Cash Jr."
+     ],
+     "take": "take 6, complete"
+    },
+    {
+     "number": "236",
+     "title": "I Still Miss Someone",
+     "writers": [
+      "Johnny Cash",
+      "Roy Cash Jr."
+     ],
+     "take": "take 7, complete"
+    },
+    {
+     "number": "237",
+     "title": "Don't Think Twice, It's All Right / Understand Your Man",
+     "writers": [
+      "Bob Dylan",
+      "Johnny Cash"
+     ],
+     "cds": [
+      "Travelin' Thru: 2/2"
+     ],
+     "take": "rehearsal"
+    },
+    {
+     "number": "238",
+     "masters": [
+      "NCO 98935"
+     ],
+     "title": "Don't Think Twice, It's All Right / Understand Your Man",
+     "writers": [
+      "Bob Dylan",
+      "Johnny Cash"
+     ],
+     "take": "take 1, short false start"
+    },
+    {
+     "number": "239",
+     "title": "Don't Think Twice, It's All Right / Understand Your Man",
+     "writers": [
+      "Bob Dylan",
+      "Johnny Cash"
+     ],
+     "take": "take 2, short false start"
+    },
+    {
+     "number": "240",
+     "title": "Don't Think Twice, It's All Right / Understand Your Man",
+     "writers": [
+      "Bob Dylan",
+      "Johnny Cash"
+     ],
+     "take": "take 3, complete",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Dylan sings Don’t Think Twice, It’s All Right and Cash sings Understand Your Man. The rehearsal is on Travelin’ Thru but not in Krogsgaard’s list; its place in the session is not known."
+      },
+      {
+       "from": "editor",
+       "text": "One Too Many Mornings (take 3) on Travelin' Thru, 2/3, is from this session or the next one. The digital set 50th Anniversary 1969 has eleven tracks from this session (1/17–1/27). None of these are tied to takes here."
+      }
+     ]
+    }
+   ],
+   "hours": [
+    {
+     "hours": "2–5 pm",
+     "recorded": "Nashville Skyline Rag; Tonight I’ll Be Staying Here With You; One Too Many Mornings; I Still Miss Someone; Don’t Think Twice, It’s All Right / Understand Your Man"
+    },
+    {
+     "hours": "3–5 pm",
+     "recorded": "Johnny Cash present"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "The hours of Johnny Cash are from Krogsgaard (“3 - 5: Johnny Cash (shared vocals)”), who does not say which titles were recorded in them."
+    }
+   ]
+  },
+  {
+   "part": "Nashville Skyline and the sessions with Johnny Cash, 1969",
+   "date": "February 18, 1969",
+   "details": "hours not known",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/harmonica"
+    },
+    {
+     "name": "Johnny Cash",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Carl Perkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob Wootton",
+     "role": "guitar"
+    },
+    {
+     "name": "Marshall Grant",
+     "role": "bass"
+    },
+    {
+     "name": "W.S. Holland",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "241",
+     "masters": [
+      "NCO 98938"
+     ],
+     "title": "One Too Many Mornings",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "242",
+     "title": "One Too Many Mornings",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "243",
+     "masters": [
+      "NCO 98939"
+     ],
+     "title": "Mountain Dew",
+     "writers": [
+      "Bascom Lamar Lunsford",
+      "Scott Wiseman"
+     ],
+     "cds": [
+      "Travelin' Thru: 2/4"
+     ],
+     "take": "take 1, short false start"
+    },
+    {
+     "number": "244",
+     "title": "Mountain Dew",
+     "writers": [
+      "Bascom Lamar Lunsford",
+      "Scott Wiseman"
+     ],
+     "cds": [
+      "Travelin' Thru: 2/5"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "245",
+     "masters": [
+      "NCO 98940"
+     ],
+     "title": "I Still Miss Someone",
+     "writers": [
+      "Johnny Cash",
+      "Roy Cash Jr."
+     ],
+     "take": "take 1, short false start"
+    },
+    {
+     "number": "246",
+     "title": "I Still Miss Someone",
+     "writers": [
+      "Johnny Cash",
+      "Roy Cash Jr."
+     ],
+     "cds": [
+      "Travelin' Thru: 2/6"
+     ],
+     "take": "take 2, short false start"
+    },
+    {
+     "number": "247",
+     "title": "I Still Miss Someone",
+     "writers": [
+      "Johnny Cash",
+      "Roy Cash Jr."
+     ],
+     "take": "take 3, short false start"
+    },
+    {
+     "number": "248",
+     "title": "I Still Miss Someone",
+     "writers": [
+      "Johnny Cash",
+      "Roy Cash Jr."
+     ],
+     "take": "take 4, complete"
+    },
+    {
+     "number": "249",
+     "masters": [
+      "NCO 98941"
+     ],
+     "title": "Careless Love",
+     "writers": [
+      "Traditional"
+     ],
+     "cds": [
+      "Travelin' Thru: 2/7"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "250",
+     "masters": [
+      "NCO 98942"
+     ],
+     "title": "Matchbox",
+     "writers": [
+      "Carl Perkins"
+     ],
+     "cds": [
+      "Travelin' Thru: 2/8"
+     ],
+     "take": "take 1, short false start"
+    },
+    {
+     "number": "251",
+     "title": "Matchbox",
+     "writers": [
+      "Carl Perkins"
+     ],
+     "take": "take 2, short false start"
+    },
+    {
+     "number": "252",
+     "title": "Matchbox",
+     "writers": [
+      "Carl Perkins"
+     ],
+     "take": "take 3, complete"
+    },
+    {
+     "number": "253",
+     "masters": [
+      "NCO 98943"
+     ],
+     "title": "That's All Right, Mama",
+     "writers": [
+      "Arthur Crudup"
+     ],
+     "cds": [
+      "Travelin' Thru: 2/9"
+     ],
+     "take": "take 1, short false start"
+    },
+    {
+     "number": "254",
+     "title": "That's All Right, Mama",
+     "writers": [
+      "Arthur Crudup"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "255",
+     "title": "Mystery Train / This Train Is Bound For Glory",
+     "writers": [
+      "Junior Parker; Traditional"
+     ],
+     "cds": [
+      "Travelin' Thru: 2/10"
+     ],
+     "take": "take 1, short false start"
+    },
+    {
+     "number": "256",
+     "masters": [
+      "NCO 98944"
+     ],
+     "title": "Big River",
+     "writers": [
+      "Johnny Cash"
+     ],
+     "cds": [
+      "Travelin' Thru: 2/11"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "257",
+     "title": "Big River",
+     "writers": [
+      "Johnny Cash"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "258",
+     "title": "Girl From The North Country",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 2/12"
+     ],
+     "take": "rehearsal"
+    },
+    {
+     "number": "259",
+     "masters": [
+      "NCO 98945"
+     ],
+     "title": "Girl From The North Country",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 2/13"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "260",
+     "title": "Girl From The North Country",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 2, short false start"
+    },
+    {
+     "number": "261",
+     "title": "Girl From The North Country",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "KCS 9825"
+     ],
+     "take": "take 3, complete",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Krogsgaard has take 1 or 3 on Nashville Skyline, Björner take 3; take 1 is on Travelin’ Thru as another version."
+      }
+     ]
+    },
+    {
+     "number": "262",
+     "masters": [
+      "NCO 98946"
+     ],
+     "title": "I Walk The Line",
+     "writers": [
+      "Johnny Cash"
+     ],
+     "take": "take 1, short false start"
+    },
+    {
+     "number": "263",
+     "title": "I Walk The Line",
+     "writers": [
+      "Johnny Cash"
+     ],
+     "cds": [
+      "Travelin' Thru: 2/14"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "264",
+     "title": "Five Feet High And Rising",
+     "writers": [
+      "Johnny Cash"
+     ],
+     "cds": [
+      "Travelin' Thru: 2/17"
+     ],
+     "take": "take 1, short false start",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“How Highs The Water Mo...d” on the recording sheet."
+      }
+     ]
+    },
+    {
+     "number": "265",
+     "masters": [
+      "NCO 98947"
+     ],
+     "title": "You Are My Sunshine",
+     "writers": [
+      "Jimmie Davis",
+      "Charles Mitchell"
+     ],
+     "cds": [
+      "Travelin' Thru: 2/18"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "266",
+     "masters": [
+      "NCO 98948"
+     ],
+     "title": "Ring Of Fire",
+     "writers": [
+      "June Carter",
+      "Merle Kilgore"
+     ],
+     "cds": [
+      "Travelin' Thru: 2/19"
+     ],
+     "take": "take 1, short false start"
+    },
+    {
+     "number": "267",
+     "title": "Ring Of Fire",
+     "writers": [
+      "June Carter",
+      "Merle Kilgore"
+     ],
+     "take": "take 2, short false start"
+    },
+    {
+     "number": "268",
+     "title": "Ring Of Fire",
+     "writers": [
+      "June Carter",
+      "Merle Kilgore"
+     ],
+     "take": "take 3, complete"
+    },
+    {
+     "number": "269",
+     "title": "Wanted Man",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 3/2"
+     ],
+     "take": "take 1, short false start"
+    },
+    {
+     "number": "270",
+     "title": "Guess Things Happen That Way",
+     "writers": [
+      "Jack Clement"
+     ],
+     "cds": [
+      "Travelin' Thru: 2/15"
+     ],
+     "take": "rehearsal"
+    },
+    {
+     "number": "271",
+     "masters": [
+      "NCO 98949"
+     ],
+     "title": "Guess Things Happen That Way",
+     "writers": [
+      "Jack Clement"
+     ],
+     "take": "take 1, short false start"
+    },
+    {
+     "number": "272",
+     "title": "Guess Things Happen That Way",
+     "writers": [
+      "Jack Clement"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "273",
+     "title": "Guess Things Happen That Way",
+     "writers": [
+      "Jack Clement"
+     ],
+     "cds": [
+      "Travelin' Thru: 2/16"
+     ],
+     "take": "take 3, short false start"
+    },
+    {
+     "number": "274",
+     "title": "Guess Things Happen That Way",
+     "writers": [
+      "Jack Clement"
+     ],
+     "take": "take 4, short false start"
+    },
+    {
+     "number": "275",
+     "title": "Guess Things Happen That Way",
+     "writers": [
+      "Jack Clement"
+     ],
+     "take": "take 5, complete"
+    },
+    {
+     "number": "276",
+     "title": "Amen",
+     "writers": [
+      "Jester Hairston"
+     ],
+     "cds": [
+      "Travelin' Thru: 3/3"
+     ],
+     "take": "rehearsal"
+    },
+    {
+     "number": "277",
+     "title": "Amen",
+     "writers": [
+      "Jester Hairston"
+     ],
+     "take": "take 1, short false start"
+    },
+    {
+     "number": "278",
+     "title": "Amen",
+     "writers": [
+      "Jester Hairston"
+     ],
+     "take": "take 2, short false start"
+    },
+    {
+     "number": "279",
+     "masters": [
+      "NCO 98950"
+     ],
+     "title": "Just A Closer Walk With Thee",
+     "writers": [
+      "Traditional"
+     ],
+     "cds": [
+      "Travelin' Thru: 3/4"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "280",
+     "masters": [
+      "NCO 98951"
+     ],
+     "title": "Jimmie Rodgers Medley No. 1",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "cds": [
+      "Travelin' Thru: 3/5"
+     ],
+     "take": "take 1, complete",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“T For Texas” on the recording sheet; Blue Yodel # 1 in Krogsgaard."
+      }
+     ]
+    },
+    {
+     "number": "281",
+     "masters": [
+      "NCO 98952"
+     ],
+     "title": "Jimmie Rodgers Medley No. 2",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "cds": [
+      "Travelin' Thru: 3/6"
+     ],
+     "take": "take 1, complete",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“Blue Youdle 4” on the recording sheet; Blue Yodel # 5 in Krogsgaard. The CD set calls it take 2."
+      },
+      {
+       "from": "editor",
+       "text": "Many takes that Krogsgaard marks as short false starts are tracks of 1:37 to 3:11 on Travelin’ Thru (Mountain Dew, I Still Miss Someone, Matchbox, That’s All Right, Mama, Mystery Train, Five Feet High And Rising, Ring Of Fire, Wanted Man, Guess Things Happen That Way). The CD positions here follow the take numbers of the set, which may not be those of the recording sheets."
+      },
+      {
+       "from": "editor",
+       "text": "The digital set 50th Anniversary 1969 has twelve tracks from this session (2/1–2/12), not tied to takes here. Travelin’ Thru 3/1 is studio talk."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Krogsgaard has no musicians and no hours for this session. The musicians are from Björner, who took them from the booklet of Travelin’ Thru and ties Perkins to nos. 250–255, 269 and 279–281, and Wootton, Grant and Holland to Girl From The North Country. The Johnny Cash page here, from the Bear Family book, has all four for the whole session, and Norman Blake on dobro."
+    }
+   ]
+  },
+  {
+   "part": "Nashville Skyline and the sessions with Johnny Cash, 1969",
+   "date": "February 19, 1969",
+   "details": "6–10:30 pm",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/harmonica"
+    },
+    {
+     "name": "Charlie Daniels",
+     "role": "guitar"
+    },
+    {
+     "name": "Norman Blake",
+     "role": "guitar"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Wilson",
+     "role": "piano"
+    },
+    {
+     "name": "Hargus Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "bass"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [],
+   "hours": [
+    {
+     "hours": "6–10:30 pm",
+     "recorded": "titles not known"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "No recording sheets and no titles are known for this session."
+    }
+   ]
+  },
+  {
+   "part": "Nashville Skyline and the sessions with Johnny Cash, 1969",
+   "date": "February 20, 1969",
+   "details": "1:45–4:45 pm and 6–10:30 pm",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/harmonica"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar (1:45–4:45 pm and 6–10:30 pm)"
+    },
+    {
+     "name": "Charlie Daniels",
+     "role": "guitar (6–10:30 pm)"
+    },
+    {
+     "name": "Norman Blake",
+     "role": "guitar (6–10:30 pm)"
+    },
+    {
+     "name": "Wayne Moss",
+     "role": "guitar (6–10:30 pm)"
+    },
+    {
+     "name": "Hargus Robbins",
+     "role": "piano (6–10:30 pm)"
+    },
+    {
+     "name": "Bob Wilson",
+     "role": "piano (6–10:30 pm)"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "bass (6–10:30 pm)"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums (6–10:30 pm)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "282",
+     "masters": [
+      "NCO 98930"
+     ],
+     "title": "Lay Lady Lay",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "probably overdub"
+    }
+   ],
+   "hours": [
+    {
+     "hours": "1:45–4:45 pm",
+     "recorded": "Lay Lady Lay (Pete Drake only)"
+    },
+    {
+     "hours": "6–10:30 pm",
+     "recorded": "titles not known"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Probably an overdub session."
+    }
+   ]
+  },
+  {
+   "part": "Nashville Skyline and the sessions with Johnny Cash, 1969",
+   "date": "February 21, 1969",
+   "details": "2–6 pm and 6–10:30 pm",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/harmonica"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums (2–6 pm and 6–10:30 pm)"
+    },
+    {
+     "name": "Charlie Daniels",
+     "role": "guitar (6–10:30 pm)"
+    },
+    {
+     "name": "Norman Blake",
+     "role": "guitar (6–10:30 pm)"
+    },
+    {
+     "name": "Wayne Moss",
+     "role": "guitar (6–10:30 pm)"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar (6–10:30 pm)"
+    },
+    {
+     "name": "Hargus Robbins",
+     "role": "piano (6–10:30 pm)"
+    },
+    {
+     "name": "Bob Wilson",
+     "role": "piano (6–10:30 pm)"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "bass (6–10:30 pm)"
+    }
+   ],
+   "tracks": [],
+   "hours": [
+    {
+     "hours": "2–6 pm",
+     "recorded": "titles not known (Kenneth Buttrey only)"
+    },
+    {
+     "hours": "6–10:30 pm",
+     "recorded": "titles not known"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "No recording sheets and no titles are known for this session."
+    }
+   ]
+  },
+  {
+   "part": "Self Portrait and The Johnny Cash Show, 1969",
+   "date": "April 24, 1969",
+   "details": "6–9 pm and 10 pm–1 am",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/piano"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "guitar"
+    },
+    {
+     "name": "Charlie Daniels",
+     "role": "guitar"
+    },
+    {
+     "name": "Fred Carter Jr.",
+     "role": "guitar (10 pm–1 am)"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Wilson",
+     "role": "piano"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "283",
+     "masters": [
+      "NCO 99064"
+     ],
+     "title": "Living The Blues",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 1, short false start"
+    },
+    {
+     "number": "284",
+     "title": "Living The Blues",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 2, complete"
+    },
+    {
+     "number": "285",
+     "title": "Living The Blues",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 3, complete"
+    },
+    {
+     "number": "286",
+     "title": "Living The Blues",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 1 again, long false start"
+    },
+    {
+     "number": "287",
+     "title": "Living The Blues",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "take 2 again, short false start"
+    },
+    {
+     "number": "288",
+     "title": "Living The Blues",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "take 3 again, complete"
+    },
+    {
+     "number": "289",
+     "masters": [
+      "NCO 99065"
+     ],
+     "title": "Spanish Is The Loving Tongue",
+     "writers": [
+      "Charles Badger Clark",
+      "Billy Simon"
+     ],
+     "take": "take 1, complete"
+    },
+    {
+     "number": "290",
+     "title": "Spanish Is The Loving Tongue",
+     "writers": [
+      "Charles Badger Clark",
+      "Billy Simon"
+     ],
+     "take": "take 2, short false start"
+    },
+    {
+     "number": "291",
+     "title": "Spanish Is The Loving Tongue",
+     "writers": [
+      "Charles Badger Clark",
+      "Billy Simon"
+     ],
+     "take": "take 3, short false start"
+    },
+    {
+     "number": "292",
+     "title": "Spanish Is The Loving Tongue",
+     "writers": [
+      "Charles Badger Clark",
+      "Billy Simon"
+     ],
+     "take": "take 4, short false start"
+    },
+    {
+     "number": "293",
+     "title": "Spanish Is The Loving Tongue",
+     "writers": [
+      "Charles Badger Clark",
+      "Billy Simon"
+     ],
+     "take": "take 5, complete"
+    },
+    {
+     "number": "294",
+     "title": "Spanish Is The Loving Tongue",
+     "writers": [
+      "Charles Badger Clark",
+      "Billy Simon"
+     ],
+     "take": "take 6, short false start"
+    },
+    {
+     "number": "295",
+     "title": "Spanish Is The Loving Tongue",
+     "writers": [
+      "Charles Badger Clark",
+      "Billy Simon"
+     ],
+     "albums": [
+      "PC 32747"
+     ],
+     "take": "take 7",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Take 7 is “probably” the one on PC 32747, according to both sources."
+      },
+      {
+       "from": "editor",
+       "text": "The versions on Self Portrait and Dylan are overdubbed."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Charlie McCoy: Krogsgaard has guitar, Björner has bass."
+    }
+   ]
+  },
+  {
+   "part": "Self Portrait and The Johnny Cash Show, 1969",
+   "date": "April 26, 1969",
+   "details": "6–9 pm and 10 pm–1 am",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/piano"
+    },
+    {
+     "name": "Charlie Daniels",
+     "role": "guitar"
+    },
+    {
+     "name": "Norman Blake",
+     "role": "guitar"
+    },
+    {
+     "name": "Fred Carter Jr.",
+     "role": "guitar"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Wilson",
+     "role": "piano"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "bass"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "296",
+     "masters": [
+      "NCO 99066"
+     ],
+     "title": "Take Me As I Am (Or Let Me Go)",
+     "writers": [
+      "Boudleaux Bryant"
+     ],
+     "albums": [
+      "C2X 30050"
+     ]
+    },
+    {
+     "number": "297",
+     "masters": [
+      "NCO 99067"
+     ],
+     "title": "A Fool Such As I",
+     "writers": [
+      "Bill Trader"
+     ],
+     "singles": [
+      "Co 4-45982"
+     ],
+     "albums": [
+      "PC 32747"
+     ]
+    },
+    {
+     "number": "298",
+     "masters": [
+      "NCO 99068"
+     ],
+     "title": "I Forgot More Than You'll Ever Know",
+     "writers": [
+      "Cecil A. Null"
+     ],
+     "albums": [
+      "C2X 30050"
+     ]
+    },
+    {
+     "number": "299",
+     "masters": [
+      "NCO 99069"
+     ],
+     "title": "Let It Be Me",
+     "writers": [
+      "Pierre Delanoë",
+      "Gilbert Bécaud",
+      "Mann Curtis"
+     ],
+     "albums": [
+      "C2X 30050"
+     ]
+    },
+    {
+     "number": "300",
+     "masters": [
+      "NCO 99070"
+     ],
+     "title": "Running",
+     "cds": [
+      "50th Anniversary 1969: 2/13"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The versions on Self Portrait and Dylan are overdubbed. Neither source has a songwriter for Running."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "The takes are not known."
+    }
+   ]
+  },
+  {
+   "part": "Self Portrait and The Johnny Cash Show, 1969",
+   "date": "May 1, 1969",
+   "details": "The Johnny Cash Show; hours not known",
+   "place": "Ryman Auditorium, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Johnny Cash",
+     "role": "vocal/guitar (on Girl From The North Country)"
+    },
+    {
+     "name": "Charlie Daniels",
+     "role": "guitar"
+    },
+    {
+     "name": "Norman Blake",
+     "role": "guitar"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Wilson",
+     "role": "piano"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "bass"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "301",
+     "title": "I Threw It All Away",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 3/7"
+     ],
+     "take": "live"
+    },
+    {
+     "number": "302",
+     "title": "Living The Blues",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 3/8"
+     ],
+     "take": "live"
+    },
+    {
+     "number": "303",
+     "title": "Girl From The North Country",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Travelin' Thru: 3/9"
+     ],
+     "take": "live, with Johnny Cash"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Television show, broadcast by ABC on June 7, 1969. From Björner; Krogsgaard covers studio sessions only."
+    }
+   ]
+  },
+  {
+   "part": "Self Portrait and The Johnny Cash Show, 1969",
+   "date": "May 3, 1969",
+   "details": "4–7 pm and 7–10 pm",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Bob Dylan",
+     "role": "vocal/guitar/piano"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "guitar/bass/harmonica"
+    },
+    {
+     "name": "Charlie Daniels",
+     "role": "guitar/bass"
+    },
+    {
+     "name": "Norman Blake",
+     "role": "guitar"
+    },
+    {
+     "name": "Fred Carter Jr.",
+     "role": "guitar"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Wilson",
+     "role": "piano"
+    },
+    {
+     "name": "Doug Kershaw",
+     "role": "violin"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    },
+    {
+     "name": "Dolores Edgin",
+     "role": "vocal chorus"
+    },
+    {
+     "name": "Dottie Dillard",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "304",
+     "masters": [
+      "NCO 99083"
+     ],
+     "title": "Take A Message To Mary",
+     "writers": [
+      "Felice Bryant",
+      "Boudleaux Bryant"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "cds": [
+      "50th Anniversary 1969: 2/14"
+     ]
+    },
+    {
+     "number": "305",
+     "masters": [
+      "NCO 99084"
+     ],
+     "title": "Blue Moon",
+     "writers": [
+      "Lorenz Hart",
+      "Richard Rodgers"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "cds": [
+      "50th Anniversary 1969: 2/15",
+      "50th Anniversary 1969: 2/16"
+     ]
+    },
+    {
+     "number": "306",
+     "masters": [
+      "NCO 99085"
+     ],
+     "title": "Ring Of Fire",
+     "writers": [
+      "June Carter",
+      "Merle Kilgore"
+     ],
+     "cds": [
+      "Travelin' Thru: 3/10",
+      "50th Anniversary 1969: 2/17"
+     ]
+    },
+    {
+     "number": "307",
+     "masters": [
+      "NCO 99086"
+     ],
+     "title": "Folsom Prison Blues",
+     "writers": [
+      "Johnny Cash"
+     ],
+     "cds": [
+      "Travelin' Thru: 3/11"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The versions on Self Portrait are overdubbed. The 50th Anniversary set has two takes of Blue Moon."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "The takes are not known. From Björner only: the singers; Charlie McCoy on harmonica and Charlie Daniels on bass on Ring Of Fire; McCoy on bass on Folsom Prison Blues."
+    }
+   ]
+  },
+  {
+   "part": "Overdub sessions, 1970",
+   "date": "March 11, 1970",
+   "details": "overdub session; 10 am–1:30 pm and 2–5 pm",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Charlie McCoy",
+     "role": "guitar"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass (2–5 pm)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "308",
+     "masters": [
+      "CO 106648"
+     ],
+     "title": "Alberta",
+     "writers": [
+      "Traditional"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    },
+    {
+     "number": "309",
+     "masters": [
+      "CO 106649"
+     ],
+     "title": "All The Tired Horses",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    },
+    {
+     "number": "310",
+     "masters": [
+      "CO 106642"
+     ],
+     "title": "Days Of '49",
+     "writers": [
+      "Alan Lomax",
+      "John Lomax",
+      "Frank Warner"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    },
+    {
+     "number": "311",
+     "masters": [
+      "CO 106643"
+     ],
+     "title": "Little Sadie",
+     "writers": [
+      "Traditional"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "It is not known whether Alberta is Alberta #1 or #2, or whether Little Sadie is Little Sadie or In Search Of Little Sadie; the LP has all four."
+      }
+     ]
+    }
+   ],
+   "hours": [
+    {
+     "hours": "10 am–1:30 pm",
+     "recorded": "Alberta; All The Tired Horses"
+    },
+    {
+     "hours": "2–5 pm",
+     "recorded": "Days Of ’49; Little Sadie"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Overdubs on recordings made in New York on March 3–5, 1970. Björner also has strings."
+    }
+   ]
+  },
+  {
+   "part": "Overdub sessions, 1970",
+   "date": "March 12, 1970",
+   "details": "overdub session; 10 am–1 pm",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Fred Carter Jr.",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "312",
+     "masters": [
+      "CO 106644"
+     ],
+     "title": "Belle Isle",
+     "writers": [
+      "Traditional"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    },
+    {
+     "number": "313",
+     "masters": [
+      "CO 106645"
+     ],
+     "title": "The Boxer",
+     "writers": [
+      "Paul Simon"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    }
+   ]
+  },
+  {
+   "part": "Overdub sessions, 1970",
+   "date": "March 13, 1970",
+   "details": "overdub session; 10 am–2 pm and 2–5 pm",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Kenneth Buttrey",
+     "role": "bongos/congas"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "upright bass/harmonica (10 am–2 pm)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "314",
+     "masters": [
+      "CO 106646"
+     ],
+     "title": "Early Morning Rain",
+     "writers": [
+      "Gordon Lightfoot"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    },
+    {
+     "number": "315",
+     "masters": [
+      "CO 106647"
+     ],
+     "title": "Woogie Boogie",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    },
+    {
+     "number": "316",
+     "masters": [
+      "CO 106640"
+     ],
+     "title": "Copper Kettle",
+     "writers": [
+      "Albert Frank Beddoe"
+     ],
+     "singles": [
+      "Co 4-45199"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    },
+    {
+     "number": "317",
+     "masters": [
+      "CO 106641"
+     ],
+     "title": "Gotta Travel On",
+     "writers": [
+      "Paul Clayton",
+      "Larry Ehrlich",
+      "David Lazar",
+      "Tom Six"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    }
+   ],
+   "hours": [
+    {
+     "hours": "10 am–2 pm",
+     "recorded": "Early Morning Rain; Woogie Boogie"
+    },
+    {
+     "hours": "2–5 pm",
+     "recorded": "Copper Kettle; Gotta Travel On"
+    }
+   ]
+  },
+  {
+   "part": "Overdub sessions, 1970",
+   "date": "March 17, 1970",
+   "details": "overdub session; 9 pm–1:30 am",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Charlie Daniels",
+     "role": "guitar (9 pm–1 am)"
+    },
+    {
+     "name": "Bubba Fowler",
+     "role": "guitar (9 pm–1 am)"
+    },
+    {
+     "name": "Ron Cornelius",
+     "role": "guitar (9 pm–1 am)"
+    },
+    {
+     "name": "Karl T. Himmel",
+     "role": "saxophone/clarinet/trombone (9 pm–1 am)"
+    },
+    {
+     "name": "Bill Walker",
+     "role": "leader/arranger (10 pm–1:30 am)"
+    },
+    {
+     "name": "William Pursell",
+     "role": "piano (10 pm–1:30 am)"
+    },
+    {
+     "name": "Gene Mullins",
+     "role": "baritone horn (10 pm–1:30 am)"
+    },
+    {
+     "name": "Rex Peer",
+     "role": "trombone (10 pm–1:30 am)"
+    },
+    {
+     "name": "Dennis A. Good",
+     "role": "trombone (10 pm–1:30 am)"
+    },
+    {
+     "name": "Frank C. Smith",
+     "role": "trombone (10 pm–1:30 am)"
+    },
+    {
+     "name": "Martha McCrory",
+     "role": "cello (10 pm–1:30 am)"
+    },
+    {
+     "name": "Byron T. Bach",
+     "role": "cello (10 pm–1:30 am)"
+    },
+    {
+     "name": "Gary Van Osdale",
+     "role": "viola (10 pm–1:30 am)"
+    },
+    {
+     "name": "Lillian V. Hunt",
+     "role": "violin (10 pm–1:30 am)"
+    },
+    {
+     "name": "Sheldon Kurland",
+     "role": "violin (10 pm–1:30 am)"
+    },
+    {
+     "name": "Martin Katahn",
+     "role": "violin (10 pm–1:30 am)"
+    },
+    {
+     "name": "Marvin D. Chantry",
+     "role": "violin (10 pm–1:30 am)"
+    },
+    {
+     "name": "Brenton B. Banks",
+     "role": "violin (10 pm–1:30 am)"
+    },
+    {
+     "name": "George Binkley",
+     "role": "violin (10 pm–1:30 am)"
+    },
+    {
+     "name": "Solie I. Fott",
+     "role": "violin/viola (10 pm–1:30 am)"
+    },
+    {
+     "name": "Barry McDonald",
+     "role": "violin (10 pm–1:30 am)"
+    },
+    {
+     "name": "poss. Carol Montgomery",
+     "role": "vocal chorus"
+    },
+    {
+     "name": "poss. Dolores Edgin",
+     "role": "vocal chorus"
+    },
+    {
+     "name": "poss. June Page",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "318",
+     "masters": [
+      "CO 106646"
+     ],
+     "title": "Early Morning Rain",
+     "writers": [
+      "Gordon Lightfoot"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    },
+    {
+     "number": "319",
+     "masters": [
+      "CO 106647"
+     ],
+     "title": "Woogie Boogie",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    },
+    {
+     "number": "320",
+     "masters": [
+      "CO 106640"
+     ],
+     "title": "Copper Kettle",
+     "writers": [
+      "Albert Frank Beddoe"
+     ],
+     "singles": [
+      "Co 4-45199"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    },
+    {
+     "number": "321",
+     "masters": [
+      "CO 106644"
+     ],
+     "title": "Belle Isle",
+     "writers": [
+      "Traditional"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    },
+    {
+     "number": "322",
+     "masters": [
+      "CO 106649"
+     ],
+     "title": "All The Tired Horses",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    }
+   ],
+   "hours": [
+    {
+     "hours": "9 pm–1 am",
+     "recorded": "Early Morning Rain; Woogie Boogie"
+    },
+    {
+     "hours": "10 pm–1:30 am",
+     "recorded": "Copper Kettle; Belle Isle; All The Tired Horses"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Björner also has Kenneth Buttrey on drums, and gives other hours (10 am–2 pm and 2–5 pm), which are those of March 13."
+    }
+   ]
+  },
+  {
+   "part": "Overdub sessions, 1970",
+   "date": "March 30, 1970",
+   "details": "overdub session; 7–10 am",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Charlie Daniels",
+     "role": "guitar"
+    },
+    {
+     "name": "Karl T. Himmel",
+     "role": "saxophone/clarinet/trombone"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "323",
+     "masters": [
+      "CO 106640"
+     ],
+     "title": "Copper Kettle",
+     "writers": [
+      "Albert Frank Beddoe"
+     ],
+     "singles": [
+      "Co 4-45199"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    },
+    {
+     "number": "324",
+     "masters": [
+      "CO 106644"
+     ],
+     "title": "Belle Isle",
+     "writers": [
+      "Traditional"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    },
+    {
+     "number": "325",
+     "masters": [
+      "CO 106649"
+     ],
+     "title": "All The Tired Horses",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Björner also has Bubba Fowler on guitar, and gives the hours as 7 am–10 pm."
+    }
+   ]
+  },
+  {
+   "part": "Overdub sessions, 1970",
+   "date": "April 2, 1970",
+   "details": "overdub session; 6–9 pm and 10 pm–1 am",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Charlie McCoy",
+     "role": "guitar/vibes"
+    },
+    {
+     "name": "Kenneth Buttrey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "326",
+     "masters": [
+      "CO 106645"
+     ],
+     "title": "The Boxer",
+     "writers": [
+      "Paul Simon"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub"
+    },
+    {
+     "number": "327",
+     "masters": [
+      "CO 106642"
+     ],
+     "title": "Little Sadie",
+     "writers": [
+      "Traditional"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“Ball And Strike” in the contract. CO 106642 is the number of Days Of ’49 at the session of March 11; Little Sadie has CO 106643 there. It is not known whether this is Little Sadie or In Search Of Little Sadie."
+      }
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Björner has Charlie Daniels, not Charlie McCoy, on guitar and vibes."
+    }
+   ]
+  },
+  {
+   "part": "Overdub sessions, 1970",
+   "date": "April 3, 1970",
+   "details": "overdub session; 10 am–1 pm",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Charlie Daniels",
+     "role": "guitar"
+    },
+    {
+     "name": "Albert W. Butler",
+     "role": "saxophone/clarinet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "328",
+     "masters": [
+      "CO 106648"
+     ],
+     "title": "Alberta",
+     "writers": [
+      "Traditional"
+     ],
+     "albums": [
+      "C2X 30050"
+     ],
+     "take": "overdub",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Björner gives the hours as 10 pm–1 am. It is not known whether this is Alberta #1 or #2."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Overdub sessions, 1970",
+   "date": "July 23, 1970",
+   "details": "overdub session; 2–5 pm",
+   "place": "Columbia Recording Studios, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Charlie McCoy",
+     "role": "bass"
+    },
+    {
+     "name": "Charlie Daniels",
+     "role": "guitar/dobro"
+    },
+    {
+     "name": "Lloyd Green",
+     "role": "pedal steel guitar"
+    },
+    {
+     "name": "Buddy Spicher",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "329",
+     "masters": [
+      "CO 107276"
+     ],
+     "title": "Went To See The Gypsy",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "take": "overdub"
+    },
+    {
+     "number": "330",
+     "masters": [
+      "NCO 99065"
+     ],
+     "title": "Spanish Is The Loving Tongue",
+     "writers": [
+      "Charles Badger Clark",
+      "Billy Simon"
+     ],
+     "take": "overdub"
+    },
+    {
+     "number": "331",
+     "masters": [
+      "CO 104590"
+     ],
+     "title": "If Not For You",
+     "writers": [
+      "Bob Dylan"
+     ],
+     "cds": [
+      "Nashville Cats: 2/10"
+     ],
+     "take": "overdub"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Overdubs for New Morning, not used on that album. Krogsgaard has “Norman K. Spicher (?), Lloyd Green (?)”; the instruments are from Björner, who took them from the booklet of Nashville Cats. Björner has Daniels on bass and does not list McCoy."
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "C2S 841": "Blonde On Blonde",
+  "CS 9604": "John Wesley Harding",
+  "KCS 9825": "Nashville Skyline",
+  "C2X 30050": "Self Portrait",
+  "PC 32747": "Dylan",
+  "KCL 2663": "Bob Dylan's Greatest Hits",
+  "KG 31120": "Bob Dylan's Greatest Hits Vol. II",
+  "C5X 38830": "Biograph",
+  "Cutting Edge 18CD": "The Cutting Edge 1965–1966, Collector’s Edition (Bootleg Series 12, 88875124401)",
+  "Cutting Edge 6CD": "The Cutting Edge 1965–1966, Deluxe Edition (Bootleg Series 12, 88875124412)",
+  "Cutting Edge 2CD": "The Best Of The Cutting Edge 1965–1966 (Bootleg Series 12, 88875124422)",
+  "Travelin' Thru": "Travelin’ Thru, 1967–1969 (Bootleg Series 15, 19075981932)",
+  "50th Anniversary 1969": "50th Anniversary Collection 1969 (digital, 19075996512)",
+  "Another Self Portrait": "Another Self Portrait, 1969–1971, Deluxe Edition (Bootleg Series 10, 88883 73488 2)",
+  "No Direction Home": "No Direction Home: The Soundtrack (Bootleg Series 7, 520358 2)",
+  "Nashville Cats": "Dylan, Cash and the Nashville Cats (88875066552)"
+ },
+ "parts": [
+  {
+   "heading": "Blonde On Blonde, 1966",
+   "short": "Blonde On Blonde"
+  },
+  {
+   "heading": "John Wesley Harding, 1967",
+   "short": "John Wesley Harding"
+  },
+  {
+   "heading": "Nashville Skyline and the sessions with Johnny Cash, 1969",
+   "short": "Nashville Skyline"
+  },
+  {
+   "heading": "Self Portrait and The Johnny Cash Show, 1969",
+   "short": "Self Portrait"
+  },
+  {
+   "heading": "Overdub sessions, 1970",
+   "short": "Overdubs, 1970"
+  }
+ ]
+}

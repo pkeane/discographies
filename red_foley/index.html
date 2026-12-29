@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Red Foley</h1>
 <p>Discography, 1933–1950: ARC labels, Decca and World transcriptions. Recording sessions, personnel, master numbers, singles, transcription and CD releases, and songwriters.</p>
+<p><a href="red_foley.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -94,6 +95,7 @@ T|number|masters (;)|title|writers|singles (;)|World transcriptions (;)|CDs (;)
 N|note printed in the book
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 S|Tuesday, April 11, 1933||Chicago, Illinois|
@@ -397,6 +399,20 @@ T|179|NA 2284; 80 235|Music By The Angels|Arthur Altman - Marty Symes|De 46285||
 T|180|NA 2285; 80 236|Beyond The Sunset (Should You Go First)*|Virgil P. Brock|De ED 2207||
 A|BCD 16759|Old Shep: The Red Foley Recordings 1933–1950
 A|BCD 15498|Ernest Tubb: Let's Say Goodbye Like We Said Hello
+L|Ba|Banner
+L|Cq|Conqueror
+L|De|Decca
+L|Me|Melotone
+L|MeC|Melotone (Canada)
+L|Min|Minerva
+L|Or|Oriole
+L|Pe|Perfect
+L|Ro|Romeo
+L|RZ Au|Regal Zonophone (Australia)
+L|Vo|Vocalion
+L|ARC|American Record Corporation, numbers used on several of its labels
+L|World|World Broadcasting transcription disc
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -436,6 +452,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

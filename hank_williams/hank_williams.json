@@ -1,0 +1,6999 @@
+{
+ "title": "Hank Williams",
+ "page": "https://pkeane.github.io/discographies/hank_williams/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Hank Williams: The Biography, Appendix 3",
+   "number": "book",
+   "period": "circa 1939–1952",
+   "compilers": [
+    "Colin Escott"
+   ],
+   "other_credits": [
+    "with: George Merritt; William MacEwen",
+    "personnel researched by: Bob Pinson"
+   ]
+  }
+ ],
+ "labels": {
+  "CMF": "Country Music Foundation",
+  "ACM": "Anthology Of Country Music LP",
+  "MG": "MGM LP"
+ },
+ "sessions": [
+  {
+   "date": "Demos circa 1939–1940",
+   "personnel": [
+    {
+     "name": "Pee Wee Moultrie",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "title": "Marie (instrumental)",
+     "writers": [
+      "Irving Berlin"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "002",
+     "title": "Happy Roving Cowboy and Radio Demo",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Demos circa late 1940–1941",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "003",
+     "title": "San Antonio Rose",
+     "writers": [
+      "Bob Wills"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "004",
+     "title": "Freight Train Blues",
+     "writers": [
+      "Roy Acuff"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Circa April 1942",
+   "details": "WSFA shows",
+   "place": "Recorded at Highland Bridge Radio and Shoe Shop, Montgomery",
+   "personnel": [
+    {
+     "name": "possibly Boots Harris",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lum York",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "005",
+     "title": "I'm Not Coming Home Any More",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 847194"
+     ]
+    },
+    {
+     "number": "006",
+     "title": "Old Shep",
+     "writers": [
+      "Red Foley"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "007",
+     "title": "I Ain't Gonna Love You Any More",
+     "writers": [
+      "Ernest Tubb"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "008",
+     "title": "I'll Never Cry Over You",
+     "writers": [
+      "Unknown"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "009",
+     "title": "Rockin' Alone in an Old Rockin' Chair",
+     "writers": [
+      "Bob Miller"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "010",
+     "title": "Aunt Dinah's Quilting Party",
+     "writers": [
+      "Trad."
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "011",
+     "title": "Will the Circle Be Unbroken",
+     "writers": [
+      "Trad."
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "012",
+     "title": "The Last Letter",
+     "writers": [
+      "Rex Griffin"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "013",
+     "title": "Jesus Walked That Lonesome Valley",
+     "writers": [
+      "Trad."
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "014",
+     "title": "Beneath That Lonely Mound of Clay",
+     "writers": [
+      "Roy Acuff"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "015",
+     "title": "Happy Rovin' Cowboy",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 1946–fall 1948",
+   "details": "Demos for Acuff-Rose",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "016",
+     "title": "I'm Going Home (1) (\"Standing by the bedside . . .\")",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Arhoolie EP 548"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "See 1950 demos for another song with the same title."
+      }
+     ]
+    },
+    {
+     "number": "017",
+     "title": "I'm Going Home (2) (\"Standing by the bedside . . .\")",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "With mandolin, Dobro, guitar; dated by Bob Pinson to circa 1950."
+      }
+     ]
+    },
+    {
+     "number": "018",
+     "title": "Mother Is Gone (1)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Arhoolie EP 548"
+     ]
+    },
+    {
+     "number": "019",
+     "title": "Mother Is Gone (2)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 07"
+     ]
+    },
+    {
+     "number": "020",
+     "title": "Mother Is Gone (3)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11975"
+     ]
+    },
+    {
+     "number": "021",
+     "title": "A Home in Heaven (1)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Arhoolie EP 548"
+     ]
+    },
+    {
+     "number": "022",
+     "title": "A Home in Heaven (2)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Version 2 possibly recorded later, per Bob Pinson."
+      },
+      {
+       "from": "source",
+       "text": "This is the same song (except for one word) as \"Are You Building a Temple in Heaven?\""
+      }
+     ]
+    },
+    {
+     "number": "023",
+     "title": "Are You Building a Temple in Heaven? (1)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "MGM E-3850"
+     ]
+    },
+    {
+     "number": "024",
+     "title": "Are You Building a Temple in Heaven? (2)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "025",
+     "title": "In My Dreams You Still Belong to Me",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Arhoolie EP 548"
+     ]
+    },
+    {
+     "number": "026",
+     "title": "Won't You Sometimes Think of Me?",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 07"
+     ]
+    },
+    {
+     "number": "027",
+     "title": "Why Should I Cry?",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 07"
+     ]
+    },
+    {
+     "number": "028",
+     "title": "You Broke Your Own Heart (1)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 07"
+     ]
+    },
+    {
+     "number": "029",
+     "title": "You Broke Your Own Heart (2)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Version 2 with unknown band."
+      }
+     ]
+    },
+    {
+     "number": "030",
+     "title": "I Watched My Dream World Crumble Like Clay",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 07"
+     ]
+    },
+    {
+     "number": "031",
+     "title": "I Told a Lie to My Heart",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 07"
+     ]
+    },
+    {
+     "number": "032",
+     "title": "Calling You (1*)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 07"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "*With Audrey Williams (vocal)"
+      }
+     ]
+    },
+    {
+     "number": "033",
+     "title": "Calling You (2)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "034",
+     "title": "Pan American",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 07"
+     ]
+    },
+    {
+     "number": "035",
+     "title": "Wealth Won't Save Your Soul",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 07"
+     ]
+    },
+    {
+     "number": "036",
+     "title": "Singing Waterfall",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 07"
+     ]
+    },
+    {
+     "number": "037",
+     "title": "Honky Tonk Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 06"
+     ]
+    },
+    {
+     "number": "038",
+     "title": "I'm So Tired of It All",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "With unknown band."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 11, 1946",
+   "place": "WSM studios, Nashville",
+   "personnel": [
+    {
+     "name": "James \"Guy\" Willis",
+     "role": "guitar"
+    },
+    {
+     "name": "Vic Willis",
+     "role": "accordion"
+    },
+    {
+     "name": "Charles \"Skeeter\" Willis",
+     "role": "fiddle"
+    },
+    {
+     "name": "Charles \"Indian\" Wright",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "039",
+     "title": "Calling You",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Sterling 201"
+     ]
+    },
+    {
+     "number": "040",
+     "title": "Never Again (Will I Knock on Your Door)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Sterling 201"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "On label as \"Never Again (Will I Knock at Your Door).\""
+      }
+     ]
+    },
+    {
+     "number": "041",
+     "title": "Wealth Won't Save Your Soul",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Sterling 204"
+     ]
+    },
+    {
+     "number": "042",
+     "title": "When God Comes and Gathers His Jewels",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Sterling 204"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "On label as \"When God Comes and Fathers His Jewels.\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 13, 1947",
+   "place": "Probably WSM studio",
+   "personnel": [
+    {
+     "name": "Tommy Jackson",
+     "role": "fiddle"
+    },
+    {
+     "name": "Dale \"Smokey\" Lohman",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Zeke Turner",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Louis Innis",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "043",
+     "title": "I Don't Care (If Tomorrow Never Comes)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Sterling 208"
+     ]
+    },
+    {
+     "number": "044",
+     "title": "My Love for You (Has Turned to Hate)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Sterling 208"
+     ]
+    },
+    {
+     "number": "045",
+     "title": "Honky Tonkin'",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Sterling 210"
+     ]
+    },
+    {
+     "number": "046",
+     "title": "Pan American",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Sterling 210"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 21, 1947",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Tommy Jackson",
+     "role": "fiddle"
+    },
+    {
+     "name": "Dale \"Smokey\" Lohman",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Zeke Turner",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Louis Innis",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Brownie Reynolds",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "047",
+     "title": "Move It on Over",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10033"
+     ]
+    },
+    {
+     "number": "048",
+     "title": "I Saw the Light",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10271"
+     ]
+    },
+    {
+     "number": "049",
+     "title": "(Last Night) I Heard You Crying in Your Sleep",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10033"
+     ]
+    },
+    {
+     "number": "050",
+     "title": "Six More Miles (To the Graveyard)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10271"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 4, 1947",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "L. C. Crysel",
+     "role": "fiddle (except \"Pontchartrain\")"
+    },
+    {
+     "name": "Tommy Jackson",
+     "role": "fiddle (on \"Pontchartrain\")"
+    },
+    {
+     "name": "Herman Herron",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Sammy Pruett",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Slim Thomas",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Lum York",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "051",
+     "title": "Fly Trouble",
+     "writers": [
+      "Honey Wilds",
+      "Bunny Biggs",
+      "Fred Rose"
+     ],
+     "singles": [
+      "MGM 10073"
+     ]
+    },
+    {
+     "number": "052",
+     "title": "Honky Tonk Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    },
+    {
+     "number": "053",
+     "title": "I'm Satisfied with You",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "MGM 11768"
+     ]
+    },
+    {
+     "number": "054",
+     "title": "On the Banks of the Old Pontchartrain",
+     "writers": [
+      "Hank Williams",
+      "Ramona Vincent"
+     ],
+     "singles": [
+      "MGM 10073"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 6, 1947",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Robert \"Chubby\" Wise",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jerry Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Zeke Turner",
+     "role": "lead guitar"
+    },
+    {
+     "name": "probably Louis Innis",
+     "role": "bass"
+    },
+    {
+     "name": "possibly Fred Rose or Owen Bradley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "055",
+     "title": "Rootie Tootie",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "MGM 10124"
+     ]
+    },
+    {
+     "number": "056",
+     "title": "I Can't Get You Off of My Mind",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10328"
+     ]
+    },
+    {
+     "number": "057",
+     "title": "I'm a Long Gone Daddy",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10212"
+     ]
+    },
+    {
+     "number": "058",
+     "title": "Honky Tonkin'",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10171"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 7, 1947",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Robert \"Chubby\" Wise",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jerry Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Zeke Turner",
+     "role": "lead guitar"
+    },
+    {
+     "name": "probably Louis Innis",
+     "role": "bass"
+    },
+    {
+     "name": "possibly Fred Rose or Owen Bradley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "059",
+     "title": "My Sweet Love Ain't Around",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10124"
+     ]
+    },
+    {
+     "number": "060",
+     "title": "The Blues Come Around",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10212"
+     ]
+    },
+    {
+     "number": "061",
+     "title": "A Mansion on the Hill",
+     "writers": [
+      "Fred Rose",
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10328"
+     ]
+    },
+    {
+     "number": "062",
+     "title": "I'll Be a Bachelor 'Til I Die",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10171"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Personnel printed as \"Same personnel as previous session.\""
+    }
+   ]
+  },
+  {
+   "date": "December 22, 1948",
+   "place": "E. T. Herzog Studio, Cincinnati",
+   "personnel": [
+    {
+     "name": "Tommy Jackson",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jerry Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clyde Baum",
+     "role": "mandolin"
+    },
+    {
+     "name": "Zeke Turner",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Louis Innis",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Willie Thawl",
+     "role": "bass"
+    },
+    {
+     "name": "Audrey Williams",
+     "role": "duet vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "063",
+     "title": "Lost on the River*",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10434"
+     ]
+    },
+    {
+     "number": "064",
+     "title": "There'll Be No Teardrops Tonight",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10461"
+     ]
+    },
+    {
+     "number": "065",
+     "title": "I Heard My Mother Praying for Me*",
+     "writers": [
+      "Audrey Williams"
+     ],
+     "singles": [
+      "MGM 10813"
+     ]
+    },
+    {
+     "number": "066",
+     "title": "Lovesick Blues",
+     "writers": [
+      "Irving Mills",
+      "Cliff Friend"
+     ],
+     "singles": [
+      "MGM 10352"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "*Duet credited on label to \"Hank and Audrey.\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 1948–May 1949",
+   "details": "Shreveport radio recordings",
+   "place": "KWKH studio, Shreveport, Louisiana. Most are probably Johnnie Fair Syrup transcriptions",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "067",
+     "title": "You Caused It All by Telling Lies",
+     "writers": [
+      "Clyde Moody"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "068",
+     "title": "Please Don't Let Me Love You",
+     "writers": [
+      "Ralph Jones"
+     ],
+     "singles": [
+      "MGM 11928"
+     ]
+    },
+    {
+     "number": "069",
+     "title": "Faded Love and Winter Roses",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "MGM 11928"
+     ]
+    },
+    {
+     "number": "070",
+     "title": "There's No Room in My Heart for the Blues",
+     "writers": [
+      "Fred Rose",
+      "Zeb Turner"
+     ],
+     "singles": [
+      "MGM 12244"
+     ]
+    },
+    {
+     "number": "071",
+     "title": "The Little Paper Boy",
+     "writers": [
+      "Johnnie Wright",
+      "Jack Anglin"
+     ],
+     "albums": [
+      "Polydor 823695"
+     ]
+    },
+    {
+     "number": "072",
+     "title": "I Wish I Had a Nickel",
+     "writers": [
+      "Tommy Sutton",
+      "Sammy Barnhart"
+     ],
+     "singles": [
+      "MGM 12244"
+     ]
+    },
+    {
+     "number": "073",
+     "title": "Rockin' Chair Money",
+     "writers": [
+      "Lonnie Glosson",
+      "Bill Carlisle"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "074",
+     "title": "Tennessee Border",
+     "writers": [
+      "Jimmie Work"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "075",
+     "title": "My Main Trial Is Yet to Come",
+     "writers": [
+      "Pee Wee King",
+      "J. L. Frank"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "076",
+     "title": "The Devil's Train",
+     "writers": [
+      "Cliff Carlisle",
+      "Mel Foree"
+     ],
+     "albums": [
+      "MGM E-3850"
+     ]
+    },
+    {
+     "number": "077",
+     "title": "The Singing Waterfall",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 12332"
+     ]
+    },
+    {
+     "number": "078",
+     "title": "Cool Water",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "079",
+     "title": "The Waltz of the Wind",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "MGM 12535"
+     ]
+    },
+    {
+     "number": "080",
+     "title": "At the First Fall of Snow",
+     "writers": [
+      "Lorene Rose"
+     ],
+     "singles": [
+      "MGM 12077"
+     ]
+    },
+    {
+     "number": "081",
+     "title": "Dixie Cannonball",
+     "writers": [
+      "Gene Autry",
+      "Vaughn Horton"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "082",
+     "title": "I'm Free at Last",
+     "writers": [
+      "Ernest Tubb"
+     ],
+     "albums": [
+      "Polydor 825554"
+     ]
+    },
+    {
+     "number": "083",
+     "title": "Leave Me Alone with the Blues",
+     "writers": [
+      "Joe Pope"
+     ],
+     "singles": [
+      "MGM 12484"
+     ]
+    },
+    {
+     "number": "084",
+     "title": "It Just Don't Matter Now",
+     "writers": [
+      "Ernest Tubb"
+     ],
+     "albums": [
+      "Polydor 827531"
+     ]
+    },
+    {
+     "number": "085",
+     "title": "Swing Wide Your Gate of Love",
+     "writers": [
+      "Hank Thompson"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "086",
+     "title": "The Old Home",
+     "writers": [
+      "J. W. Earls"
+     ],
+     "albums": [
+      "MGM E-3803"
+     ]
+    },
+    {
+     "number": "087",
+     "title": "Alone and Forsaken",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 12029"
+     ]
+    },
+    {
+     "number": "088",
+     "title": "Someday You'll Call My Name",
+     "writers": [
+      "Jean Branch",
+      "Eddie Hill"
+     ],
+     "singles": [
+      "MGM 12077"
+     ]
+    },
+    {
+     "number": "089",
+     "title": "Thank God",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "MGM 12127"
+     ]
+    },
+    {
+     "number": "090",
+     "title": "Blue Love (In My Heart)",
+     "writers": [
+      "\"Floyd Jenkins,\" aka Fred Rose"
+     ],
+     "singles": [
+      "MGM 12332"
+     ]
+    },
+    {
+     "number": "091",
+     "title": "Roly Poly",
+     "writers": [
+      "Fred Rose"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "092",
+     "title": "The Battle of Armageddon",
+     "writers": [
+      "Roy Acuff",
+      "Odell McLeod"
+     ],
+     "singles": [
+      "MGM 12127"
+     ]
+    },
+    {
+     "number": "093",
+     "title": "We Live in Two Different Worlds",
+     "writers": [
+      "Fred Rose"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "094",
+     "title": "Wait for the Light to Shine",
+     "writers": [
+      "Fred Rose"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "095",
+     "title": "No One Will Ever Know",
+     "writers": [
+      "Fred Rose",
+      "Mel Foree"
+     ],
+     "singles": [
+      "MGM 12535"
+     ]
+    },
+    {
+     "number": "096",
+     "title": "With Tears in My Eyes",
+     "writers": [
+      "Paul Howard"
+     ],
+     "singles": [
+      "MGM 12484"
+     ]
+    },
+    {
+     "number": "097",
+     "title": "Rock My Cradle Once Again",
+     "writers": [
+      "Johnny Bond"
+     ],
+     "albums": [
+      "Polydor 825548"
+     ]
+    },
+    {
+     "number": "098",
+     "title": "First Year Blues",
+     "writers": [
+      "Ernest Tubb"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "099",
+     "title": "Sundown and Sorrow",
+     "writers": [
+      "Pee Wee King",
+      "J. L. Frank"
+     ],
+     "albums": [
+      "MGM E-3803"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Missing Johnnie Fair Masters",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "100",
+     "title": "The Prodigal Son",
+     "writers": [
+      "\"Floyd Jenkins,\" aka Fred Rose"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    },
+    {
+     "number": "101",
+     "title": "Tramp on the Street",
+     "writers": [
+      "Grady and Hazel Cole"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    },
+    {
+     "number": "102",
+     "title": "We Planted Roses on Our Darling's Grave",
+     "writers": [
+      "Roy Acuff",
+      "Odell Macleod"
+     ],
+     "singles": [
+      "unissued/lost"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The above three were logged into the MGM vaults in 1955, but have never been released. Versions of \"The Prodigal Son\" and \"Tramp on the Street\" were issued later, but derive from the Health and Happiness shows."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Shreveport-era song demos",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "103",
+     "title": "Heaven Holds All My Treasures",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 07"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Printed as CMF 07. Praguefrank and Mike Taylor both list this title on CMF-006 and not on CMF-007."
+      }
+     ]
+    },
+    {
+     "number": "104",
+     "title": "Lost on the River",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 06"
+     ]
+    },
+    {
+     "number": "105",
+     "title": "A House of Gold (1)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 833752"
+     ]
+    },
+    {
+     "number": "106",
+     "title": "A House of Gold (2)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 06"
+     ]
+    },
+    {
+     "number": "107",
+     "title": "When You're Tired of Breaking Others' Hearts",
+     "writers": [
+      "Hank Williams",
+      "Curley Williams"
+     ],
+     "albums": [
+      "Polydor 833749"
+     ]
+    },
+    {
+     "number": "108",
+     "title": "'Neath a Cold Gray Tomb of Stone",
+     "writers": [
+      "Hank Williams",
+      "Mel Foree"
+     ],
+     "albums": [
+      "Polydor 827531"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Full band performance, possibly from Shreveport."
+      }
+     ]
+    },
+    {
+     "number": "109",
+     "title": "No, Not Now",
+     "writers": [
+      "Hank Williams",
+      "Curley Williams",
+      "Mel Foree"
+     ],
+     "albums": [
+      "Polydor (UK) 2391.519"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The demo features a fiddle and a second vocalist on the refrain, possibly Curley Williams."
+      }
+     ]
+    },
+    {
+     "number": "110",
+     "title": "Honey, Do You Love Me, Huh?",
+     "writers": [
+      "Hank Williams",
+      "Curley Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "111",
+     "title": "Time Has Proven Me Wrong",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "1948/1949",
+   "details": "Radio performance with Johnnie Wright and Kitty Wells",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "112",
+     "title": "Dear Brother",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Circa 1948/1949",
+   "details": "Miscellaneous radio show",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "113",
+     "title": "Don't Do It, Darling",
+     "writers": [
+      "Zeke Manners"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 1, 1949",
+   "details": "7:30–10:30 p.m.",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Davis",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Zeb Turner",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Clyde Baum",
+     "role": "mandolin"
+    },
+    {
+     "name": "Jack Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "probably Ernie Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Audrey Williams",
+     "role": "duet vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "114",
+     "title": "Dear Brother*",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10434"
+     ]
+    },
+    {
+     "number": "115",
+     "title": "Jesus Remembered Me*",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10813"
+     ]
+    },
+    {
+     "number": "116",
+     "title": "Lost Highway",
+     "writers": [
+      "Leon Payne"
+     ],
+     "singles": [
+      "MGM 10506"
+     ]
+    },
+    {
+     "number": "117",
+     "title": "May You Never Be Alone",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10609"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "*Issued as \"Hank and Audrey\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 1–2, 1949",
+   "details": "11:00 p.m.–2:00 a.m.",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Davis",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Zeb Turner",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Clyde Baum",
+     "role": "mandolin"
+    },
+    {
+     "name": "Jack Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "probably Ernie Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Audrey Williams",
+     "role": "duet vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "118",
+     "title": "Honky Tonk Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 823695"
+     ]
+    },
+    {
+     "number": "119",
+     "title": "Mind Your Own Business",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10461"
+     ]
+    },
+    {
+     "number": "120",
+     "title": "You're Gonna Change (Or I'm Gonna Leave)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10506"
+     ]
+    },
+    {
+     "number": "121",
+     "title": "My Son Calls Another Man Daddy",
+     "writers": [
+      "Hank Williams",
+      "Jewell House"
+     ],
+     "albums": [
+      "Polydor 823695"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Personnel printed as \"Same personnel as previous session.\""
+    }
+   ]
+  },
+  {
+   "date": "March 20, 1949",
+   "details": "7:30–10:30 p.m.",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Davis",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Zeb Turner",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Jack Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Velma Williams",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "122",
+     "title": "Wedding Bells",
+     "writers": [
+      "Claude Boone"
+     ],
+     "singles": [
+      "MGM 10401"
+     ]
+    },
+    {
+     "number": "123",
+     "title": "I've Just Told Mama Goodbye",
+     "writers": [
+      "Sunshine Slim Sweet",
+      "Curley Kinsey"
+     ],
+     "singles": [
+      "MGM 10401"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 18, 1949",
+   "details": "Prince Albert Opry",
+   "personnel": [
+    {
+     "name": "Probably with Red Foley's band"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "124",
+     "title": "Lovesick Blues",
+     "writers": [
+      "Irving Mills",
+      "Cliff Friend"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 18, 1949",
+   "details": "Prince Albert Opry (on location in Germany)",
+   "personnel": [
+    {
+     "name": "Probably with Red Foley's band"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "125",
+     "title": "Move It on Over",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Demos probably recorded in Nashville, 1949",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "126",
+     "title": "Jesus Died for Me (1)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 825551"
+     ]
+    },
+    {
+     "number": "127",
+     "title": "Jesus Died for Me (2)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Version 2 with Audrey Williams."
+      }
+     ]
+    },
+    {
+     "number": "128",
+     "title": "We're Getting Closer to the Grave Each Day",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 825557"
+     ]
+    },
+    {
+     "number": "129",
+     "title": "Alabama Waltz",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 825554"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 30, 1949",
+   "details": "2:00–5:30 p.m.",
+   "place": "E. T. Herzog Studio, 811 Race Street, Cincinnati, Ohio",
+   "personnel": [
+    {
+     "name": "Tommy Jackson",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jerry Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Zeke Turner",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Louis Innis",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Ernie Newton",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "130",
+     "title": "I'm So Lonesome I Could Cry",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10560"
+     ]
+    },
+    {
+     "number": "131",
+     "title": "A House Without Love",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10696"
+     ]
+    },
+    {
+     "number": "132",
+     "title": "I Just Don't Like This Kind of Livin'",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10609"
+     ]
+    },
+    {
+     "number": "133",
+     "title": "My Bucket's Got a Hole in It (1)",
+     "writers": [
+      "Clarence Williams"
+     ],
+     "singles": [
+      "MGM 10560"
+     ]
+    },
+    {
+     "number": "134",
+     "title": "My Bucket's Got a Hole in It (2)",
+     "writers": [
+      "Clarence Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Version 2 is a vocal / guitar demo version for the band to learn the song."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 1949",
+   "details": "Health and Happiness Shows",
+   "place": "WSM studios",
+   "personnel": [
+    {
+     "name": "Audrey Williams",
+     "role": "vocals (shows 1–4)"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob McNett",
+     "role": "lead guitar"
+    },
+    {
+     "name": "possibly Jack Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Hillous Butrum",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "135",
+     "title": "Happy Rovin' Cowboy (Theme)",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 1"
+    },
+    {
+     "number": "136",
+     "title": "Wedding Bells",
+     "writers": [
+      "Claude Boone"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 1"
+    },
+    {
+     "number": "137",
+     "title": "Lovesick Blues",
+     "writers": [
+      "Irving Mills",
+      "Cliff Friend"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 1"
+    },
+    {
+     "number": "138",
+     "title": "Old Joe Clark (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 1"
+    },
+    {
+     "number": "139",
+     "title": "Where the Soul of Man Never Dies",
+     "writers": [
+      "William Golden"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 1"
+    },
+    {
+     "number": "140",
+     "title": "Sally Goodin (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 1"
+    },
+    {
+     "number": "141",
+     "title": "Happy Rovin' Cowboy",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 2"
+    },
+    {
+     "number": "142",
+     "title": "You're Gonna Change",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 2"
+    },
+    {
+     "number": "143",
+     "title": "(There's a) Bluebird on Your Windowsill (Audrey solo)",
+     "writers": [
+      "Elizabeth Clarke",
+      "Robert Mellin"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 2"
+    },
+    {
+     "number": "144",
+     "title": "Fire on the Mountain (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 2"
+    },
+    {
+     "number": "145",
+     "title": "Tramp on the Street",
+     "writers": [
+      "Grady and Hazel Cole"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 2"
+    },
+    {
+     "number": "146",
+     "title": "Sally Goodin (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 2"
+    },
+    {
+     "number": "147",
+     "title": "Happy Rovin' Cowboy",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 3"
+    },
+    {
+     "number": "148",
+     "title": "I'm a Long Gone Daddy",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 3"
+    },
+    {
+     "number": "149",
+     "title": "I'm Telling You (Audrey solo)",
+     "writers": [
+      "Audrey Williams"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 3"
+    },
+    {
+     "number": "150",
+     "title": "Bill Cheatam (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 3"
+    },
+    {
+     "number": "151",
+     "title": "When God Comes and Gathers His Jewels",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 3"
+    },
+    {
+     "number": "152",
+     "title": "Sally Goodin (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 3"
+    },
+    {
+     "number": "153",
+     "title": "Happy Rovin' Cowboy",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 4"
+    },
+    {
+     "number": "154",
+     "title": "Lost Highway",
+     "writers": [
+      "Leon Payne"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 4"
+    },
+    {
+     "number": "155",
+     "title": "I Want to Live and Love (Audrey solo)",
+     "writers": [
+      "Gene Sullivan",
+      "Wiley Walker"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 4"
+    },
+    {
+     "number": "156",
+     "title": "Bile Them Cabbage Down (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 4"
+    },
+    {
+     "number": "157",
+     "title": "I'll Have a New Body",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 4"
+    },
+    {
+     "number": "158",
+     "title": "Fingers on Fire (Bob McNett solo)",
+     "writers": [
+      "Arthur Smith"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 4"
+    },
+    {
+     "number": "159",
+     "title": "Sally Goodin (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 4"
+    },
+    {
+     "number": "160",
+     "title": "Happy Rovin' Cowboy",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 5"
+    },
+    {
+     "number": "161",
+     "title": "A Mansion on the Hill",
+     "writers": [
+      "Hank Williams",
+      "Fred Rose"
+     ],
+     "albums": [
+      "Polydor 422827531"
+     ],
+     "show": "Show 5",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "In shows 5 to 8 the book prints \"Polydor 422827531\" and \"Polydor 422823695\". Elsewhere it prints the same numbers without 422. They are treated here as the same albums; Praguefrank's track lists for 827 531 and 823 695 include these titles."
+      }
+     ]
+    },
+    {
+     "number": "162",
+     "title": "There'll Be No Teardrops Tonight",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 5"
+    },
+    {
+     "number": "163",
+     "title": "Wagner (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Polydor 422827531"
+     ],
+     "show": "Show 5"
+    },
+    {
+     "number": "164",
+     "title": "The Prodigal Son",
+     "writers": [
+      "\"Floyd Jenkins,\" aka Fred Rose"
+     ],
+     "albums": [
+      "MGM E-3850"
+     ],
+     "show": "Show 5"
+    },
+    {
+     "number": "165",
+     "title": "Sally Goodin (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 5"
+    },
+    {
+     "number": "166",
+     "title": "Happy Rovin' Cowboy",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 6"
+    },
+    {
+     "number": "167",
+     "title": "Pan American",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 422823695"
+     ],
+     "show": "Show 6"
+    },
+    {
+     "number": "168",
+     "title": "Lovesick Blues",
+     "writers": [
+      "Irving Mills",
+      "Cliff Friend"
+     ],
+     "albums": [
+      "Polydor 422823695"
+     ],
+     "show": "Show 6"
+    },
+    {
+     "number": "169",
+     "title": "Arkansas Traveler (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 6"
+    },
+    {
+     "number": "170",
+     "title": "I Saw the Light",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 422823695"
+     ],
+     "show": "Show 6"
+    },
+    {
+     "number": "171",
+     "title": "Sally Goodin (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 6"
+    },
+    {
+     "number": "172",
+     "title": "Happy Rovin' Cowboy",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 7"
+    },
+    {
+     "number": "173",
+     "title": "Mind Your Own Business",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 422823695"
+     ],
+     "show": "Show 7"
+    },
+    {
+     "number": "174",
+     "title": "Wedding Bells",
+     "writers": [
+      "Claude Boone"
+     ],
+     "albums": [
+      "Polydor 422827531"
+     ],
+     "show": "Show 7"
+    },
+    {
+     "number": "175",
+     "title": "Cotton-Eyed Joe (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Polydor 422827531"
+     ],
+     "show": "Show 7"
+    },
+    {
+     "number": "176",
+     "title": "I've Just Told Mama Goodbye",
+     "writers": [
+      "Curley Kinsey",
+      "Sunshine Slim Sweet"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 7"
+    },
+    {
+     "number": "177",
+     "title": "Sally Goodin (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 7"
+    },
+    {
+     "number": "178",
+     "title": "Happy Rovin' Cowboy",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 8"
+    },
+    {
+     "number": "179",
+     "title": "I Can't Get You Off of My Mind",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 422827531"
+     ],
+     "show": "Show 8"
+    },
+    {
+     "number": "180",
+     "title": "I'm So Lonesome I Could Cry",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 422827531"
+     ],
+     "show": "Show 8"
+    },
+    {
+     "number": "181",
+     "title": "Fisherman's Hornpipe (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 8"
+    },
+    {
+     "number": "182",
+     "title": "Thy Burdens Are Greater Than Mine",
+     "writers": [
+      "Pee Wee King",
+      "Redd Stewart"
+     ],
+     "albums": [
+      "Polydor 422827531"
+     ],
+     "show": "Show 8"
+    },
+    {
+     "number": "183",
+     "title": "Sally Goodin (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "albums": [
+      "Mercury 314517862"
+     ],
+     "show": "Show 8",
+     "notes": [
+      {
+       "from": "source",
+       "text": "These shows were overdubbed in 1961 and 1962 to form the core of two \"live\" albums. Occasionally, session masters were used in their place, overdubbed with applause. The issue numbers cited above are the first undubbed issues."
+      }
+     ]
+    }
+   ],
+   "shows": [
+    {
+     "heading": "Show 1",
+     "name": "Health and Happiness show 1"
+    },
+    {
+     "heading": "Show 2",
+     "name": "Health and Happiness show 2"
+    },
+    {
+     "heading": "Show 3",
+     "name": "Health and Happiness show 3"
+    },
+    {
+     "heading": "Show 4",
+     "name": "Health and Happiness show 4"
+    },
+    {
+     "heading": "Show 5",
+     "name": "Health and Happiness show 5"
+    },
+    {
+     "heading": "Show 6",
+     "name": "Health and Happiness show 6"
+    },
+    {
+     "heading": "Show 7",
+     "name": "Health and Happiness show 7"
+    },
+    {
+     "heading": "Show 8",
+     "name": "Health and Happiness show 8"
+    }
+   ]
+  },
+  {
+   "date": "November 12, 1949",
+   "details": "AFRS 103",
+   "personnel": [
+    {
+     "name": "Unknown band"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "184",
+     "title": "You're Gonna Change (Or I'm Gonna Leave)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "MGM MG-1-5019"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Demos probably recorded 1950",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "185",
+     "title": "I'm Going Home (1) (\"When my work here is o'er . . .\")",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "MGM E-3850"
+     ]
+    },
+    {
+     "number": "186",
+     "title": "I'm Going Home (2) (\"When my work here is o'er . . .\")",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "187",
+     "title": "Last Night I Dreamed of Heaven",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 831633"
+     ]
+    },
+    {
+     "number": "188",
+     "title": "How Can You Refuse Him Now?",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 833749"
+     ]
+    },
+    {
+     "number": "189",
+     "title": "Help Me Understand",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 06"
+     ]
+    },
+    {
+     "number": "190",
+     "title": "Jesus Is Calling",
+     "writers": [
+      "Hank Williams",
+      "Charles Monroe"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "191",
+     "title": "There's Nothing as Sweet as My Baby",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 06"
+     ]
+    },
+    {
+     "number": "192",
+     "title": "Wearin' Out Your Walkin' Shoes (1)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 833752"
+     ]
+    },
+    {
+     "number": "193",
+     "title": "Wearin' Out Your Walkin' Shoes (2)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "194",
+     "title": "Sing, Sing, Sing (aka I'm Gonna Sing, Sing, Sing)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "195",
+     "title": "Message to My Mother",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 831634"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 9, 1950",
+   "details": "2:00–5:00 p.m.",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob McNett",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Jack Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Ernie Newton",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "196",
+     "title": "Long Gone Lonesome Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10645"
+     ]
+    },
+    {
+     "number": "197",
+     "title": "Why Don't You Love Me?",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10696"
+     ]
+    },
+    {
+     "number": "198",
+     "title": "Why Should We Try Anymore?",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10760"
+     ]
+    },
+    {
+     "number": "199",
+     "title": "My Son Calls Another Man Daddy",
+     "singles": [
+      "MGM 10645"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 10, 1950",
+   "details": "2:00–5:00 p.m.",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Hillous Butrum",
+     "role": "bass"
+    },
+    {
+     "name": "probably Owen Bradley or Fred Rose",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "200",
+     "title": "Too Many Parties and Too Many Pals*",
+     "writers": [
+      "Billy Rose",
+      "Mort Dixon",
+      "Ray Henderson"
+     ],
+     "singles": [
+      "MGM 10718"
+     ]
+    },
+    {
+     "number": "201",
+     "title": "Beyond the Sunset*",
+     "writers": [
+      "Blanche Kerr Brock",
+      "Virgil P. Brock",
+      "Albert Kennedy Rowswell"
+     ],
+     "singles": [
+      "MGM 10630"
+     ]
+    },
+    {
+     "number": "202",
+     "title": "The Funeral*",
+     "writers": [
+      "Poem: Will Carleton; music: Fred Rose"
+     ],
+     "singles": [
+      "MGM 10630"
+     ]
+    },
+    {
+     "number": "203",
+     "title": "Everything's Okay*",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10718"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "*Issued under pseudonym \"Luke the Drifter — with Musical Accompaniment\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 18, 1950",
+   "details": "AFRS 116",
+   "personnel": [
+    {
+     "name": "Unknown band"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "204",
+     "title": "I Just Don't Like This Kind of Living",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "MGM MG-1-5019"
+     ]
+    },
+    {
+     "number": "205",
+     "title": "Lovesick Blues",
+     "writers": [
+      "Irving Mills",
+      "Cliff Friend"
+     ],
+     "albums": [
+      "MGM MG-1-5019"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 21, 1950",
+   "place": "Radio station WSLI, Jackson, Mississippi",
+   "personnel": [
+    {
+     "name": "Milton Beasley",
+     "role": "mandolin"
+    },
+    {
+     "name": "Red Pleasant",
+     "role": "rhythm"
+    },
+    {
+     "name": "Junior Stanley",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Miller Lowther",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Wayne \"Pedro\" Stanley",
+     "role": "bass"
+    },
+    {
+     "name": "\"Farmer Jim\" (James Houston Neal)",
+     "role": "emcee"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "206",
+     "title": "Lost Highway",
+     "writers": [
+      "Lone Payne"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "\"Lone Payne\" is a probable misprint for Leon Payne, the writer the book gives for this title at nos. 116 and 154."
+      },
+      {
+       "from": "source",
+       "text": "Conversation with Farmer Jim."
+      }
+     ]
+    },
+    {
+     "number": "207",
+     "title": "I'm a Long Gone Daddy",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Conversation with Farmer Jim."
+      }
+     ]
+    },
+    {
+     "number": "208",
+     "title": "Long Gone Lonesome Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Conversation with Farmer Jim."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 28, 1950",
+   "details": "Audrey Williams session",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Audrey Williams",
+     "role": "vocal"
+    },
+    {
+     "name": "Hugh Cherry",
+     "role": "vocal (on 76048)"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob McNett",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Jack Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Ernie Newton",
+     "role": "bass"
+    },
+    {
+     "name": "probably Hank Williams",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "209",
+     "masters": [
+      "76046"
+     ],
+     "title": "My Tightwad Daddy",
+     "writers": [
+      "Unknown"
+     ],
+     "singles": [
+      "Decca 46264"
+     ]
+    },
+    {
+     "number": "210",
+     "masters": [
+      "76047"
+     ],
+     "title": "Model T Love",
+     "writers": [
+      "Audrey Williams"
+     ],
+     "albums": [
+      "Bear Family BFX 15346"
+     ]
+    },
+    {
+     "number": "211",
+     "masters": [
+      "76048"
+     ],
+     "title": "Help Me Understand",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Decca 46275"
+     ]
+    },
+    {
+     "number": "212",
+     "masters": [
+      "76049"
+     ],
+     "title": "How Can You Refuse Him Now?",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Decca 46275"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Personnel printed as \"Same personnel as January 9, 1950, except Audrey Williams (vocal) and Hugh Cherry (vocal) on 76048; probably Hank Williams (guitar).\""
+    }
+   ]
+  },
+  {
+   "date": "April 1, 1950",
+   "details": "Audrey Williams session",
+   "personnel": [
+    {
+     "name": "Audrey Williams",
+     "role": "vocal"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob McNett",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Jack Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Ernie Newton",
+     "role": "bass"
+    },
+    {
+     "name": "probably Hank Williams",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "213",
+     "masters": [
+      "76066"
+     ],
+     "title": "What Put the Pep in Grandma",
+     "writers": [
+      "Jethro Burns",
+      "Mel Foree"
+     ],
+     "singles": [
+      "Decca 46233"
+     ]
+    },
+    {
+     "number": "214",
+     "masters": [
+      "76067"
+     ],
+     "title": "I Like That Kind",
+     "writers": [
+      "Audrey Williams"
+     ],
+     "singles": [
+      "Decca 46264"
+     ]
+    },
+    {
+     "number": "215",
+     "masters": [
+      "76068"
+     ],
+     "title": "Honky Tonkin'",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Decca 46233"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Personnel printed as \"As above, except Cherry out.\""
+    }
+   ]
+  },
+  {
+   "date": "June 10, 1950",
+   "details": "AFRS 130",
+   "personnel": [
+    {
+     "name": "Unknown band"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "216",
+     "title": "Long Gone Lonesome Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "MGM MG-1-5019"
+     ]
+    },
+    {
+     "number": "217",
+     "title": "Why Don't You Love Me?",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 14, 1950",
+   "details": "12:00–3:30 p.m.",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Sammy Pruett",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Jack Shook or Rusty Gabbard",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Ernie Newton",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "218",
+     "title": "They'll Never Take Her Love from Me",
+     "writers": [
+      "Leon Payne"
+     ],
+     "singles": [
+      "MGM 10760"
+     ]
+    },
+    {
+     "number": "219",
+     "title": "Honky Tonk Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Personnel printed as \"Same personnel as January 9, 1950, except Sammy Pruett replaces McNett. Jack Shook possibly replaced by Rusty Gabbard (rhythm guitar).\""
+    }
+   ]
+  },
+  {
+   "date": "August 4, 1950",
+   "details": "Radio show",
+   "personnel": [
+    {
+     "name": "With Red Foley"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "others unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "220",
+     "title": "They'll Never Take Her Love from Me",
+     "writers": [
+      "Leon Payne"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 12, 1950",
+   "details": "AFRS 139",
+   "personnel": [
+    {
+     "name": "Unknown band"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "221",
+     "title": "Why Don't You Love Me?",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "MGM MG-1-5019"
+     ]
+    },
+    {
+     "number": "222",
+     "title": "Dialogue with Minnie Pearl",
+     "albums": [
+      "MGM MG-1-5019"
+     ]
+    },
+    {
+     "number": "223",
+     "title": "They'll Never Take Her Love from Me",
+     "writers": [
+      "Leon Payne"
+     ],
+     "albums": [
+      "MGM MG-1-5019"
+     ]
+    },
+    {
+     "number": "224",
+     "title": "Dialogue with Minnie Pearl",
+     "albums": [
+      "MGM MG-1-5019"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 31, 1950",
+   "details": "2:00–5:00 p.m.",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Sammy Pruett",
+     "role": "electric guitar"
+    },
+    {
+     "name": "probably Jack Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Ernie Newton or \"Cedric Rainwater,\" aka Howard Watts",
+     "role": "bass"
+    },
+    {
+     "name": "Fred Rose or Owen Bradley",
+     "role": "organ"
+    },
+    {
+     "name": "possibly Farris Coursey",
+     "role": "drums (on \"Moanin' the Blues\")"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "225",
+     "title": "Nobody's Lonesome for Me",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10832"
+     ]
+    },
+    {
+     "number": "226",
+     "title": "Moanin' the Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10832"
+     ]
+    },
+    {
+     "number": "227",
+     "title": "Help Me Understand*",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10806"
+     ]
+    },
+    {
+     "number": "228",
+     "title": "No, No, Joe*",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "MGM 10806"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "*Issued under pseudonym \"Luke the Drifter — with Musical Accompaniment\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Probably October 1950",
+   "details": "AFRS (unknown show)",
+   "personnel": [
+    {
+     "name": "Unknown band"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "229",
+     "title": "Moanin' the Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 11, 1950",
+   "details": "AFRS 151",
+   "personnel": [
+    {
+     "name": "Unknown band"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "230",
+     "title": "Moanin' the Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "MGM MG-1-5019"
+     ]
+    },
+    {
+     "number": "231",
+     "title": "Nobody's Lonesome for Me",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "MGM MG-1-5019"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Probably fall 1950",
+   "details": "March of Dimes",
+   "place": "Unknown location, probably WSM",
+   "personnel": [
+    {
+     "name": "Ralph Christian",
+     "role": "announcer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "232",
+     "title": "Spoken pitch by Hank",
+     "albums": [
+      "ACM 3"
+     ]
+    },
+    {
+     "number": "233",
+     "title": "Moanin' the Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "ACM 3"
+     ]
+    },
+    {
+     "number": "234",
+     "title": "Help Me Understand*",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "ACM 3"
+     ]
+    },
+    {
+     "number": "235",
+     "title": "When God Dips His Love in My Heart",
+     "writers": [
+      "Cleavant Derricks"
+     ],
+     "albums": [
+      "ACM 3"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "*With Audrey Williams (vocal)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 21, 1950",
+   "details": "7:15–9:50 p.m.",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Sammy Pruett",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Chet Atkins",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Ernie Newton or \"Cedric Rainwater,\" aka Howard Watts",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "236",
+     "title": "Cold, Cold Heart",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10904"
+     ]
+    },
+    {
+     "number": "237",
+     "title": "Dear John",
+     "writers": [
+      "Tex Ritter",
+      "Aubrey Gass"
+     ],
+     "singles": [
+      "MGM 10904"
+     ]
+    },
+    {
+     "number": "238",
+     "title": "Just Waitin'*",
+     "writers": [
+      "Hank Williams",
+      "Bob Gazzaway"
+     ],
+     "singles": [
+      "MGM 10932"
+     ]
+    },
+    {
+     "number": "239",
+     "title": "Men with Broken Hearts*",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10932"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "*Issued under the pseudonym \"Luke the Drifter — with Musical Accompaniment\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January–March 1951, and possibly other dates",
+   "details": "Shows for Mother's Best Flour and other sponsors",
+   "personnel": [
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Sammy Pruett",
+     "role": "electric guitar"
+    },
+    {
+     "name": "\"Cedric Rainwater,\" aka Howard Watts",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "240",
+     "title": "The Blind Child",
+     "writers": [
+      "Ida B. Mercer"
+     ],
+     "show": "Show 1-A1"
+    },
+    {
+     "number": "241",
+     "title": "Blue Steel Blues (Don Helms solo)",
+     "writers": [
+      "Ted Daffan"
+     ],
+     "show": "Show 1-A1"
+    },
+    {
+     "number": "242",
+     "title": "When God Dips His Love in My Heart",
+     "writers": [
+      "Cleavant Derricks"
+     ],
+     "show": "Show 1-A1"
+    },
+    {
+     "number": "243",
+     "title": "Where the Old Red River Flows",
+     "writers": [
+      "Jimmie Davis"
+     ],
+     "show": "1-A2"
+    },
+    {
+     "number": "244",
+     "title": "Moonlight Waters (Don Helms solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "1-A2"
+    },
+    {
+     "number": "245",
+     "title": "How Can You Refuse Him Now?",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "1-A2"
+    },
+    {
+     "number": "246",
+     "title": "Moanin' the Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "1-B1"
+    },
+    {
+     "number": "247",
+     "title": "Honky Tonkin' (Audrey Williams solo)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "1-B1"
+    },
+    {
+     "number": "248",
+     "title": "I'll Have a New Body",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "1-B1"
+    },
+    {
+     "number": "249",
+     "title": "Alabama Waltz",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "1-B2"
+    },
+    {
+     "number": "250",
+     "title": "Fire on the Mountain (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "1-B2"
+    },
+    {
+     "number": "251",
+     "title": "Lord Build Me a Cabin",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "1-B2"
+    },
+    {
+     "number": "252",
+     "title": "Nobody's Lonesome for Me",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "2-1A",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The show heading \"2-1A\" is a probable misprint for 2-A1; every other show is numbered in the form 1-A1, 1-A2, 1-B1, 1-B2."
+      }
+     ]
+    },
+    {
+     "number": "253",
+     "title": "Twin Guitar Polka (Sammy Pruett and Don Helms solo)",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "2-1A"
+    },
+    {
+     "number": "254",
+     "title": "Gathering Flowers for the Master's Bouquet",
+     "writers": [
+      "M. D. Baumgardner"
+     ],
+     "show": "2-1A"
+    },
+    {
+     "number": "255",
+     "title": "Eighth of January (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "2-1A"
+    },
+    {
+     "number": "256",
+     "title": "A Mansion on the Hill",
+     "show": "2-A2"
+    },
+    {
+     "number": "257",
+     "title": "I Like That Kind (Audrey Williams solo)",
+     "writers": [
+      "Audrey Williams"
+     ],
+     "show": "2-A2"
+    },
+    {
+     "number": "258",
+     "title": "How Can You Refuse Him Now?",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "2-A2"
+    },
+    {
+     "number": "259",
+     "title": "Everything's Okay",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "2-B1"
+    },
+    {
+     "number": "260",
+     "title": "Why Should I Cry (Audrey Williams solo)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "2-B1"
+    },
+    {
+     "number": "261",
+     "title": "I Heard My Mother Praying for Me (Hank and Audrey Williams)",
+     "show": "2-B1"
+    },
+    {
+     "number": "262",
+     "title": "Move It on Over",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "3-A1"
+    },
+    {
+     "number": "263",
+     "title": "I'm Satisfied with Life (Audrey Williams solo)",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "3-A1"
+    },
+    {
+     "number": "264",
+     "title": "I Saw the Light",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "3-A1"
+    },
+    {
+     "number": "265",
+     "title": "Seaman's Blues",
+     "writers": [
+      "Talmadge Tubb",
+      "Ernest Tubb"
+     ],
+     "show": "3-A2"
+    },
+    {
+     "number": "266",
+     "title": "Blues in My Mind (Audrey Williams solo)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "3-A2"
+    },
+    {
+     "number": "267",
+     "title": "Something Got a Hold of Me (Hank and Audrey Williams)",
+     "writers": [
+      "Warren Caplinger"
+     ],
+     "show": "3-A2"
+    },
+    {
+     "number": "268",
+     "title": "Blue Eyes Crying in the Rain",
+     "writers": [
+      "Fred Rose"
+     ],
+     "show": "3-B1"
+    },
+    {
+     "number": "269",
+     "title": "Bonaparte's Retreat (Audrey Williams solo)",
+     "writers": [
+      "Pee Wee King",
+      "Redd Stewart"
+     ],
+     "show": "3-B1"
+    },
+    {
+     "number": "270",
+     "title": "I've Just Told Mama Goodbye",
+     "writers": [
+      "Curley Kinsey",
+      "Sunshine Slim Sweet"
+     ],
+     "show": "3-B1"
+    },
+    {
+     "number": "271",
+     "title": "On the Banks of the Old Pontchartrain",
+     "writers": [
+      "Hank Williams",
+      "Ramona Vincent"
+     ],
+     "show": "3-B2"
+    },
+    {
+     "number": "272",
+     "title": "Blue Love in My Heart (Audrey Williams solo)",
+     "writers": [
+      "Fred Rose"
+     ],
+     "show": "3-B2"
+    },
+    {
+     "number": "273",
+     "title": "Calling You",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "3-B2"
+    },
+    {
+     "number": "274",
+     "title": "My Sweet Love Ain't Around",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "4-A1"
+    },
+    {
+     "number": "275",
+     "title": "Model T Love (Audrey Williams solo)",
+     "writers": [
+      "Audrey Williams"
+     ],
+     "show": "4-A1"
+    },
+    {
+     "number": "276",
+     "title": "Where the Soul of Man Never Dies",
+     "writers": [
+      "William M. Golden"
+     ],
+     "show": "4-A1"
+    },
+    {
+     "number": "277",
+     "title": "Pins and Needles (In My Heart)",
+     "writers": [
+      "\"Floyd Jenkins,\" aka Fred Rose"
+     ],
+     "show": "4-A2"
+    },
+    {
+     "number": "278",
+     "title": "Four Flusher (Audrey Williams solo)",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "4-A2"
+    },
+    {
+     "number": "279",
+     "title": "I Heard My Mother Praying for Me",
+     "writers": [
+      "Audrey Williams"
+     ],
+     "show": "4-A2"
+    },
+    {
+     "number": "280",
+     "title": "Mind Your Own Business",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "4-B1"
+    },
+    {
+     "number": "281",
+     "title": "I Like That Kind (Audrey Williams solo)",
+     "writers": [
+      "Audrey Williams"
+     ],
+     "show": "4-B1"
+    },
+    {
+     "number": "282",
+     "title": "When God Dips His Love in My Heart",
+     "writers": [
+      "Cleavant Derricks"
+     ],
+     "show": "4-B1"
+    },
+    {
+     "number": "283",
+     "title": "May You Never Be Alone",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "4-B2"
+    },
+    {
+     "number": "284",
+     "title": "My Love for You (Audrey Williams solo)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "4-B2"
+    },
+    {
+     "number": "285",
+     "title": "Dear Brother (Hank and Audrey Williams)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "4-B2"
+    },
+    {
+     "number": "286",
+     "title": "They'll Never Take Her Love from Me",
+     "writers": [
+      "Leon Payne"
+     ],
+     "show": "5-A1"
+    },
+    {
+     "number": "287",
+     "title": "(Last Night) I Heard You Crying in Your Sleep (Audrey Williams solo)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "5-A1"
+    },
+    {
+     "number": "288",
+     "title": "Wait for the Light to Shine",
+     "writers": [
+      "Fred Rose"
+     ],
+     "show": "5-A1"
+    },
+    {
+     "number": "289",
+     "title": "Whistlin' Rufus (Band only)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "5-A1"
+    },
+    {
+     "number": "290",
+     "title": "Cool Water",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "show": "5-A2"
+    },
+    {
+     "number": "291",
+     "title": "Orange Blossom Special (Jerry Rivers solo)",
+     "writers": [
+      "Ervin Rouse"
+     ],
+     "show": "5-A2"
+    },
+    {
+     "number": "292",
+     "title": "Lonely Tombs",
+     "writers": [
+      "J. E. Mainer"
+     ],
+     "show": "5-A2"
+    },
+    {
+     "number": "293",
+     "title": "I Just Don't Like This Kind of Livin'",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "5-B1"
+    },
+    {
+     "number": "294",
+     "title": "You Don't Have to Be a Baby to Cry (Audrey Williams solo)",
+     "writers": [
+      "Bob Merrill",
+      "Terry Shand"
+     ],
+     "show": "5-B1"
+    },
+    {
+     "number": "295",
+     "title": "Jesus Remembered Me",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "5-B1"
+    },
+    {
+     "number": "296",
+     "title": "Cold, Cold Heart",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "5-B2"
+    },
+    {
+     "number": "297",
+     "title": "Honky Tonkin' (Audrey Williams solo)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "5-B2"
+    },
+    {
+     "number": "298",
+     "title": "Sally Goodin (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "5-B2",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Hank Williams and Louie Buck call square dance."
+      }
+     ]
+    },
+    {
+     "number": "299",
+     "title": "Dear John",
+     "writers": [
+      "Aubrey Gass",
+      "Tex Ritter"
+     ],
+     "show": "6-A1"
+    },
+    {
+     "number": "300",
+     "title": "I'm Satisfied with Life (Audrey Williams solo)",
+     "show": "6-A1"
+    },
+    {
+     "number": "301",
+     "title": "Something Got a Hold of Me (Hank and Audrey Williams)",
+     "writers": [
+      "Warren Caplinger"
+     ],
+     "show": "6-A1"
+    },
+    {
+     "number": "302",
+     "title": "At the First Fall of Snow",
+     "writers": [
+      "Lorene Rose"
+     ],
+     "show": "6-A2"
+    },
+    {
+     "number": "303",
+     "title": "I Like That Kind (Audrey Williams solo)",
+     "writers": [
+      "Audrey Williams"
+     ],
+     "show": "6-A2"
+    },
+    {
+     "number": "304",
+     "title": "When God Dips His Love in My Heart",
+     "writers": [
+      "Cleavant Derricks"
+     ],
+     "show": "6-A2"
+    },
+    {
+     "number": "305",
+     "title": "Wedding Bells",
+     "writers": [
+      "Claude Boone"
+     ],
+     "show": "6-B1"
+    },
+    {
+     "number": "306",
+     "title": "My Tightwad Daddy (Audrey Williams solo)",
+     "show": "6-B1"
+    },
+    {
+     "number": "307",
+     "title": "Where the Soul of Man Never Dies",
+     "writers": [
+      "William Golden"
+     ],
+     "show": "6-B1"
+    },
+    {
+     "number": "308",
+     "title": "Why Don't You Love Me?",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "6-B2"
+    },
+    {
+     "number": "309",
+     "title": "Blue Love (Audrey Williams solo)",
+     "writers": [
+      "Fred Rose"
+     ],
+     "show": "6-B2"
+    },
+    {
+     "number": "310",
+     "title": "Dear Brother (Hank and Audrey Williams)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "6-B2"
+    },
+    {
+     "number": "311",
+     "title": "Faded Love and Winter Roses",
+     "writers": [
+      "Fred Rose"
+     ],
+     "show": "7-A1"
+    },
+    {
+     "number": "312",
+     "title": "Fire on the Mountain (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "7-A1"
+    },
+    {
+     "number": "313",
+     "title": "I Heard My Savior Call",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "7-A1"
+    },
+    {
+     "number": "314",
+     "title": "Just When I Needed You",
+     "writers": [
+      "Johnnie Wright",
+      "Jack Anglin",
+      "Clyde Baum"
+     ],
+     "show": "7-A2"
+    },
+    {
+     "number": "315",
+     "title": "I Can't Tell My Heart That (Johnnie and Jack)",
+     "writers": [
+      "Johnnie Wright",
+      "Jack Anglin",
+      "Jim Anglin"
+     ],
+     "show": "7-A2"
+    },
+    {
+     "number": "316",
+     "title": "Farther Along",
+     "writers": [
+      "Rev. W. B. Stevens"
+     ],
+     "show": "7-A2"
+    },
+    {
+     "number": "317",
+     "title": "Move It on Over",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "7-B1"
+    },
+    {
+     "number": "318",
+     "title": "Darktown Strutters Ball (Sammy Pruett solo)",
+     "writers": [
+      "Shelton Brooks"
+     ],
+     "show": "7-B1"
+    },
+    {
+     "number": "319",
+     "title": "Thy Burdens Are Greater Than Mine",
+     "writers": [
+      "Redd Stewart",
+      "Pee Wee King"
+     ],
+     "show": "7-B1"
+    },
+    {
+     "number": "320",
+     "title": "There's Nothing as Sweet as My Baby",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "7-B2"
+    },
+    {
+     "number": "321",
+     "title": "Turkey in the Straw (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "7-B2"
+    },
+    {
+     "number": "322",
+     "title": "Wait for the Light to Shine",
+     "writers": [
+      "Fred Rose"
+     ],
+     "show": "7-B2"
+    },
+    {
+     "number": "323",
+     "title": "I Can't Help It",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "8-A1"
+    },
+    {
+     "number": "324",
+     "title": "Panhandle Rag (Drifting Cowboys)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "8-A1"
+    },
+    {
+     "number": "325",
+     "title": "Gathering Flowers for the Master's Bouquet",
+     "writers": [
+      "M. D. Baumgardner"
+     ],
+     "show": "8-A1"
+    },
+    {
+     "number": "326",
+     "title": "Bill Cheatam (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "8-A1"
+    },
+    {
+     "number": "327",
+     "title": "Where the Old Red River Flows",
+     "writers": [
+      "Jimmie Davis"
+     ],
+     "show": "8-A2"
+    },
+    {
+     "number": "328",
+     "title": "Blue Steel Blues (Don Helms solo)",
+     "writers": [
+      "Ted Daffan"
+     ],
+     "show": "8-A2"
+    },
+    {
+     "number": "329",
+     "title": "Thirty Pieces of Silver",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "8-A2"
+    },
+    {
+     "number": "330",
+     "title": "On Top of Old Smoky",
+     "writers": [
+      "Trad."
+     ],
+     "show": "8-B1"
+    },
+    {
+     "number": "331",
+     "title": "Columbus Stockade Blues (Sammy Pruett solo)",
+     "writers": [
+      "Jimmie Davis"
+     ],
+     "show": "8-B1"
+    },
+    {
+     "number": "332",
+     "title": "The Prodigal Son",
+     "writers": [
+      "\"Floyd Jenkins,\" aka Fred Rose"
+     ],
+     "show": "8-B1"
+    },
+    {
+     "number": "333",
+     "title": "May You Never Be Alone",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "8-B2"
+    },
+    {
+     "number": "334",
+     "title": "Arkansas Traveler (Drifting Cowboys)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "8-B2"
+    },
+    {
+     "number": "335",
+     "title": "How Far to Little Rock (portion)",
+     "show": "8-B2"
+    },
+    {
+     "number": "336",
+     "title": "I'll Have a New Body",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "8-B2"
+    },
+    {
+     "number": "337",
+     "title": "Next Sunday Darling Is My Birthday",
+     "writers": [
+      "Syd Nathan",
+      "Arthur Q. Smith"
+     ],
+     "show": "9-A1"
+    },
+    {
+     "number": "338",
+     "title": "Old Joe Clark (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "9-A1"
+    },
+    {
+     "number": "339",
+     "title": "Deck of Cards",
+     "writers": [
+      "T. Texas Tyler"
+     ],
+     "show": "9-A1"
+    },
+    {
+     "number": "340",
+     "title": "Tennessee Border",
+     "writers": [
+      "Jimmie Work"
+     ],
+     "show": "9-A2"
+    },
+    {
+     "number": "341",
+     "title": "Blue Bonnet Rag (Don Helms solo)",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "9-A2"
+    },
+    {
+     "number": "342",
+     "title": "Dear Brother",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "9-A2"
+    },
+    {
+     "number": "343",
+     "title": "Whistlin' Rufus (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "9-A2"
+    },
+    {
+     "number": "344",
+     "title": "Pictures from Life's Other Side",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "9-B1"
+    },
+    {
+     "number": "345",
+     "title": "Sally Goodin (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "9-B1"
+    },
+    {
+     "number": "346",
+     "title": "Sing, Sing, Sing",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "9-B1"
+    },
+    {
+     "number": "347",
+     "title": "Just Waitin'",
+     "writers": [
+      "Hank Williams",
+      "Bob Gazzaway"
+     ],
+     "show": "9-B2"
+    },
+    {
+     "number": "348",
+     "title": "Paradise Island (Don Helms solo)",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "9-B2"
+    },
+    {
+     "number": "349",
+     "title": "When the Fire Comes Down from Heaven",
+     "writers": [
+      "Milton Estes",
+      "Wally Fowler",
+      "Paul Kinsey",
+      "Tommy Harrell"
+     ],
+     "show": "9-B2"
+    },
+    {
+     "number": "350",
+     "title": "My Sweet Love Ain't Around",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "10-A1"
+    },
+    {
+     "number": "351",
+     "title": "I Can't Tell My Heart That (Jimmie Skinner solo)",
+     "writers": [
+      "Jim Anglin",
+      "Jack Anglin",
+      "Johnnie Wright"
+     ],
+     "show": "10-A1"
+    },
+    {
+     "number": "352",
+     "title": "Where the Soul of Man Never Dies",
+     "writers": [
+      "William Golden"
+     ],
+     "show": "10-A1"
+    },
+    {
+     "number": "353",
+     "title": "I Can't Help It",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "10-A2"
+    },
+    {
+     "number": "354",
+     "title": "Panhandle Rag (Don Helms solo)",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "10-A2"
+    },
+    {
+     "number": "355",
+     "title": "Drifting Too Far from the Shore",
+     "writers": [
+      "Charles E. Moody"
+     ],
+     "show": "10-A2"
+    },
+    {
+     "number": "356",
+     "title": "Just When I Needed You",
+     "writers": [
+      "Jack Anglin",
+      "Johnnie Wright",
+      "Clyde Baum"
+     ],
+     "show": "10-B1"
+    },
+    {
+     "number": "357",
+     "title": "Steel Guitar Stomp (Don Helms solo)",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "10-B1"
+    },
+    {
+     "number": "358",
+     "title": "I'll Fly Away",
+     "writers": [
+      "Albert E. Brumley"
+     ],
+     "show": "10-B1"
+    },
+    {
+     "number": "359",
+     "title": "Cold, Cold Heart",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "10-B2"
+    },
+    {
+     "number": "360",
+     "title": "Unknown Fiddle Tune (Jerry Rivers solo)",
+     "show": "10-B2"
+    },
+    {
+     "number": "361",
+     "title": "Old Country Church",
+     "writers": [
+      "John Whitfield Vaughn"
+     ],
+     "show": "10-B2"
+    },
+    {
+     "number": "362",
+     "title": "Moanin' the Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "11-A1"
+    },
+    {
+     "number": "363",
+     "title": "Blue Steel Blues (Don Helms solo)",
+     "writers": [
+      "Ted Daffan"
+     ],
+     "show": "11-A1"
+    },
+    {
+     "number": "364",
+     "title": "I Dreamed About Mama Last Night",
+     "writers": [
+      "Fred Rose"
+     ],
+     "show": "11-A1"
+    },
+    {
+     "number": "365",
+     "title": "I Hang My Head and Cry",
+     "writers": [
+      "Gene Autry",
+      "Fred Rose"
+     ],
+     "show": "11-A2"
+    },
+    {
+     "number": "366",
+     "title": "Tennessee Wagoner (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "11-A2"
+    },
+    {
+     "number": "367",
+     "title": "At the Cross",
+     "writers": [
+      "Ralph E. Hudson"
+     ],
+     "show": "11-A2"
+    },
+    {
+     "number": "368",
+     "title": "I Dreamed About Mama Last Night",
+     "writers": [
+      "Fred Rose"
+     ],
+     "show": "11-B1"
+    },
+    {
+     "number": "369",
+     "title": "Black Mountain Rag (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "11-B1"
+    },
+    {
+     "number": "370",
+     "title": "I Heard My Savior Call",
+     "writers": [
+      "Johnnie Bailes"
+     ],
+     "show": "11-B1"
+    },
+    {
+     "number": "371",
+     "title": "Low and Lonely",
+     "writers": [
+      "Fred Rose"
+     ],
+     "show": "11-B2"
+    },
+    {
+     "number": "372",
+     "title": "Foolish Questions (Big Bill Lister solo)",
+     "writers": [
+      "Arthur Smith"
+     ],
+     "show": "11-B2"
+    },
+    {
+     "number": "373",
+     "title": "Steal Away / The Funeral",
+     "writers": [
+      "Trad."
+     ],
+     "show": "11-B2"
+    },
+    {
+     "number": "374",
+     "title": "Where the Old Red River Flows",
+     "writers": [
+      "Jimmie Davis"
+     ],
+     "show": "12-A1"
+    },
+    {
+     "number": "375",
+     "title": "Orange Blossom Special (Jerry Rivers solo)",
+     "writers": [
+      "Ervin Rouse"
+     ],
+     "show": "12-A1"
+    },
+    {
+     "number": "376",
+     "title": "Where He Leads Me I Will Follow",
+     "writers": [
+      "E. W. Blandly",
+      "J. S. Norris"
+     ],
+     "show": "12-A1"
+    },
+    {
+     "number": "377",
+     "title": "If I Didn't Love You (with recitation by Louie Buck)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "12-A2"
+    },
+    {
+     "number": "378",
+     "title": "Panhandle Rag (Don Helms solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "12-A2"
+    },
+    {
+     "number": "379",
+     "title": "Wait for the Light to Shine",
+     "writers": [
+      "Fred Rose"
+     ],
+     "show": "12-A2"
+    },
+    {
+     "number": "380",
+     "title": "I Just Don't Like This Kind of Livin'",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "12-B1"
+    },
+    {
+     "number": "381",
+     "title": "Tennessee Wagoner (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "12-B1"
+    },
+    {
+     "number": "382",
+     "title": "The Pale Horse and His Rider",
+     "writers": [
+      "Johnnie Bailes",
+      "Ervin Staggs"
+     ],
+     "show": "12-B1"
+    },
+    {
+     "number": "383",
+     "title": "Hey, Good Lookin'",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "12-B2"
+    },
+    {
+     "number": "384",
+     "title": "Alabama Jubilee (Jerry Rivers solo)",
+     "writers": [
+      "Jack Yellen",
+      "George Cobb"
+     ],
+     "show": "12-B2"
+    },
+    {
+     "number": "385",
+     "title": "Searching for a Soldier's Grave",
+     "writers": [
+      "Roy Acuff"
+     ],
+     "show": "12-B2"
+    },
+    {
+     "number": "386",
+     "title": "I've Been Down That Road Before",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "13-A1"
+    },
+    {
+     "number": "387",
+     "title": "Little Annie (Don Helms / Jerry Rivers duet)",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "show": "13-A1"
+    },
+    {
+     "number": "388",
+     "title": "I've Got My One Way Ticket to the Sky",
+     "writers": [
+      "Johnnie and Walter Bailes"
+     ],
+     "show": "13-A1"
+    },
+    {
+     "number": "389",
+     "title": "California Zephyr",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "13-A2"
+    },
+    {
+     "number": "390",
+     "title": "Down Yonder (Jerry Rivers solo)",
+     "writers": [
+      "L. Wolfe Gilbert"
+     ],
+     "show": "13-A2"
+    },
+    {
+     "number": "391",
+     "title": "Softly and Tenderly",
+     "writers": [
+      "Will Thompson"
+     ],
+     "show": "13-A2"
+    },
+    {
+     "number": "392",
+     "title": "Lonesome Whistle",
+     "writers": [
+      "Hank Williams",
+      "Jimmie Davis"
+     ],
+     "show": "13-B1"
+    },
+    {
+     "number": "393",
+     "title": "Roadside Rag (Don Helms solo)",
+     "show": "13-B1"
+    },
+    {
+     "number": "394",
+     "title": "I'm Bound for the Promised Land",
+     "writers": [
+      "Dr. Samuel Stennett"
+     ],
+     "show": "13-B1"
+    },
+    {
+     "number": "395",
+     "title": "I Can't Tell My Heart That",
+     "writers": [
+      "Jim Anglin",
+      "Jack Anglin",
+      "Johnnie Wright"
+     ],
+     "show": "13-B2"
+    },
+    {
+     "number": "396",
+     "title": "Georgia Steel Guitar (Don Helms solo)",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "13-B2"
+    },
+    {
+     "number": "397",
+     "title": "Take My Hand, Precious Lord",
+     "writers": [
+      "Rev. Thomas A. Dorsey"
+     ],
+     "show": "13-B2"
+    },
+    {
+     "number": "398",
+     "title": "Just Waitin'",
+     "writers": [
+      "Hank Williams",
+      "Bob Gazzaway"
+     ],
+     "show": "14-A1"
+    },
+    {
+     "number": "399",
+     "title": "Eighth of January (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "14-A1"
+    },
+    {
+     "number": "400",
+     "title": "From Jerusalem to Jericho",
+     "writers": [
+      "Rev. W. M. Robison"
+     ],
+     "show": "14-A1"
+    },
+    {
+     "number": "401",
+     "title": "Cherokee Boogie",
+     "writers": [
+      "Moon Mullican",
+      "Chief William Redbird"
+     ],
+     "show": "14-A2"
+    },
+    {
+     "number": "402",
+     "title": "Columbus Stockade Blues (Don Helms solo)",
+     "writers": [
+      "Jimmie Davis"
+     ],
+     "show": "14-A2"
+    },
+    {
+     "number": "403",
+     "title": "Beautiful Home",
+     "writers": [
+      "H. W. Elliott",
+      "Emmett S. Dean"
+     ],
+     "show": "14-A2"
+    },
+    {
+     "number": "404",
+     "title": "Lonesome Whistle",
+     "writers": [
+      "Hank Williams",
+      "Jimmie Davis"
+     ],
+     "show": "14-B1"
+    },
+    {
+     "number": "405",
+     "title": "I Don't Love Nobody (Jerry Rivers solo)",
+     "writers": [
+      "Lew Sully"
+     ],
+     "show": "14-B1"
+    },
+    {
+     "number": "406",
+     "title": "Great Judgment Morning",
+     "writers": [
+      "Shadduck",
+      "Picke"
+     ],
+     "show": "14-B1"
+    },
+    {
+     "number": "407",
+     "title": "I'll Sail My Ship Alone",
+     "writers": [
+      "Henry Bernard",
+      "Morry Burns",
+      "Syd Nathan",
+      "Henry Thurston"
+     ],
+     "show": "14-B2"
+    },
+    {
+     "number": "408",
+     "title": "Little Annie (Don Helms / Jerry Rivers duet)",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "show": "14-B2"
+    },
+    {
+     "number": "409",
+     "title": "I'll Have a New Body",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "14-B2"
+    },
+    {
+     "number": "410",
+     "title": "Dear John",
+     "writers": [
+      "Aubrey Gass",
+      "Tex Ritter"
+     ],
+     "show": "15-A1"
+    },
+    {
+     "number": "411",
+     "title": "Roadside Rag (Don Helms solo)",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "15-A1"
+    },
+    {
+     "number": "412",
+     "title": "I'll Fly Away",
+     "writers": [
+      "Albert E. Brumley"
+     ],
+     "show": "15-A1"
+    },
+    {
+     "number": "413",
+     "title": "Bonaparte's Retreat (Jerry Rivers solo)",
+     "writers": [
+      "Pee Wee King",
+      "Redd Stewart"
+     ],
+     "show": "15-A1"
+    },
+    {
+     "number": "414",
+     "title": "Cold, Cold Heart",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "15-A2"
+    },
+    {
+     "number": "415",
+     "title": "Fire on the Mountain (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "15-A2"
+    },
+    {
+     "number": "416",
+     "title": "Farther Along",
+     "writers": [
+      "Rev. W. B. Stevens"
+     ],
+     "show": "15-A2"
+    },
+    {
+     "number": "417",
+     "title": "Why Don't You Love Me?",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "16-A1 (Demo for Aunt Jemima Pancakes)"
+    },
+    {
+     "number": "418",
+     "title": "San Antonio Rose (Owen Bradley Orchestra)",
+     "writers": [
+      "Bob Wills"
+     ],
+     "show": "16-A1 (Demo for Aunt Jemima Pancakes)"
+    },
+    {
+     "number": "419",
+     "title": "Honey, Be My Honey Bee (Beasley Sisters)",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "16-A1 (Demo for Aunt Jemima Pancakes)"
+    },
+    {
+     "number": "420",
+     "title": "Cold, Cold Heart",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "16-A1 (Demo for Aunt Jemima Pancakes)"
+    },
+    {
+     "number": "421",
+     "title": "Move It on Over",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "Show dated 2/12/51"
+    },
+    {
+     "number": "422",
+     "title": "Waltz of the Wind (Audrey Williams solo)",
+     "writers": [
+      "Fred Rose"
+     ],
+     "show": "Show dated 2/12/51"
+    },
+    {
+     "number": "423",
+     "title": "I'll Have a New Body",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "Show dated 2/12/51"
+    },
+    {
+     "number": "424",
+     "title": "Faded Love and Winter Roses",
+     "writers": [
+      "Fred Rose"
+     ],
+     "show": "Show dated 2/13/51"
+    },
+    {
+     "number": "425",
+     "title": "Four Flusher (Audrey Williams solo)",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "Show dated 2/13/51"
+    },
+    {
+     "number": "426",
+     "title": "I Saw the Light",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "Show dated 2/13/51"
+    },
+    {
+     "number": "427",
+     "title": "Why Should We Try Anymore?",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "Show dated 2/21/51"
+    },
+    {
+     "number": "428",
+     "title": "Low and Lonely (Audrey Williams solo)",
+     "show": "Show dated 2/21/51"
+    },
+    {
+     "number": "429",
+     "title": "Jesus Died for Me",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "Show dated 2/21/51"
+    },
+    {
+     "number": "430",
+     "title": "Long Gone Lonesome Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "Show dated 2/22/51"
+    },
+    {
+     "number": "431",
+     "title": "(Last Night) I Heard You Crying in Your Sleep (Audrey Williams solo)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "Show dated 2/22/51"
+    },
+    {
+     "number": "432",
+     "title": "Lonely Tombs",
+     "writers": [
+      "J. E. Mainer"
+     ],
+     "show": "Show dated 2/22/51"
+    },
+    {
+     "number": "433",
+     "title": "Turkey in the Straw (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "Show dated 2/22/51"
+    },
+    {
+     "number": "434",
+     "title": "Dear John",
+     "show": "Show dated 2/23/51"
+    },
+    {
+     "number": "435",
+     "title": "If You Want Some Lovin' (Audrey Williams solo)",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "Show dated 2/23/51"
+    },
+    {
+     "number": "436",
+     "title": "I Heard My Mother Praying for Me (Hank and Audrey Williams)",
+     "writers": [
+      "Audrey Williams"
+     ],
+     "show": "Show dated 2/23/51"
+    },
+    {
+     "number": "437",
+     "title": "Mind Your Own Business",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "Show numbered 146"
+    },
+    {
+     "number": "438",
+     "title": "Old Joe Clark (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "Show numbered 146"
+    },
+    {
+     "number": "439",
+     "title": "I Dreamed About Mama Last Night",
+     "writers": [
+      "Fred Rose"
+     ],
+     "show": "Show numbered 146"
+    },
+    {
+     "number": "440",
+     "title": "I'm So Lonesome I Could Cry",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "Show numbered 147"
+    },
+    {
+     "number": "441",
+     "title": "Corrine, Corrina (Don Helms solo)",
+     "writers": [
+      "J. W. Williams",
+      "Bo Chatman"
+     ],
+     "show": "Show numbered 147"
+    },
+    {
+     "number": "442",
+     "title": "I Heard My Savior Calling Me",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "Show numbered 147"
+    },
+    {
+     "number": "443",
+     "title": "My Sweet Love Ain't Around",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "Show numbered 150"
+    },
+    {
+     "number": "444",
+     "title": "Fire on the Mountain (Jerry Rivers)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "Show numbered 150"
+    },
+    {
+     "number": "445",
+     "title": "I Saw the Light",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "Show numbered 150"
+    },
+    {
+     "number": "446",
+     "title": "You Blotted My Happy Schooldays",
+     "writers": [
+      "Edith and Sherman Collins"
+     ],
+     "show": "Show numbered 151"
+    },
+    {
+     "number": "447",
+     "title": "Orange Blossom Special (Jerry Rivers solo)",
+     "writers": [
+      "Ervin Rouse"
+     ],
+     "show": "Show numbered 151"
+    },
+    {
+     "number": "448",
+     "title": "Dust on the Bible",
+     "writers": [
+      "Johnnie and Walter Bailes"
+     ],
+     "show": "Show numbered 151"
+    },
+    {
+     "number": "449",
+     "title": "Have I Told You Lately That I Love You",
+     "writers": [
+      "Scotty Wiseman"
+     ],
+     "show": "Show numbered 156"
+    },
+    {
+     "number": "450",
+     "title": "Sally Goodin (Jerry Rivers solo; Hank sings a little)",
+     "show": "Show numbered 156"
+    },
+    {
+     "number": "451",
+     "title": "When the Saints Go Marchin' In",
+     "writers": [
+      "Trad."
+     ],
+     "show": "Show numbered 156"
+    },
+    {
+     "number": "452",
+     "title": "Hey, Good Lookin'",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "Show numbered 157"
+    },
+    {
+     "number": "453",
+     "title": "Silver Bell (Drifting Cowboys)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "Show numbered 157"
+    },
+    {
+     "number": "454",
+     "title": "Sing, Sing, Sing",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "Show numbered 157"
+    },
+    {
+     "number": "455",
+     "title": "Turkey in the Straw (Jerry Rivers solo)",
+     "writers": [
+      "Trad."
+     ],
+     "show": "Show numbered 157"
+    },
+    {
+     "number": "456",
+     "title": "I Can't Help It",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "Show numbered 158"
+    },
+    {
+     "number": "457",
+     "title": "Stay All Night",
+     "writers": [
+      "Bob Wills"
+     ],
+     "show": "Show numbered 158"
+    },
+    {
+     "number": "458",
+     "title": "Lonely Tombs",
+     "writers": [
+      "J. E. Mainer"
+     ],
+     "show": "Show numbered 158"
+    },
+    {
+     "number": "459",
+     "title": "Nobody's Lonesome for Me",
+     "writers": [
+      "Hank Williams"
+     ],
+     "show": "Undated / unnumbered show"
+    },
+    {
+     "number": "460",
+     "title": "I'll Have a New Body",
+     "writers": [
+      "Unknown"
+     ],
+     "show": "Undated / unnumbered show"
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Every show opens and closes with a chorus of \"Lovesick Blues.\""
+    },
+    {
+     "from": "source",
+     "text": "No title was issued legitimately, although a few have appeared on bootleg compilations."
+    }
+   ],
+   "shows": [
+    {
+     "heading": "Show 1-A1",
+     "name": "Mother's Best 1-A1"
+    },
+    {
+     "heading": "1-A2",
+     "name": "Mother's Best 1-A2"
+    },
+    {
+     "heading": "1-B1",
+     "name": "Mother's Best 1-B1"
+    },
+    {
+     "heading": "1-B2",
+     "name": "Mother's Best 1-B2"
+    },
+    {
+     "heading": "2-1A",
+     "name": "Mother's Best 2-1A"
+    },
+    {
+     "heading": "2-A2",
+     "name": "Mother's Best 2-A2"
+    },
+    {
+     "heading": "2-B1",
+     "name": "Mother's Best 2-B1"
+    },
+    {
+     "heading": "3-A1",
+     "name": "Mother's Best 3-A1"
+    },
+    {
+     "heading": "3-A2",
+     "name": "Mother's Best 3-A2"
+    },
+    {
+     "heading": "3-B1",
+     "name": "Mother's Best 3-B1"
+    },
+    {
+     "heading": "3-B2",
+     "name": "Mother's Best 3-B2"
+    },
+    {
+     "heading": "4-A1",
+     "name": "Mother's Best 4-A1"
+    },
+    {
+     "heading": "4-A2",
+     "name": "Mother's Best 4-A2"
+    },
+    {
+     "heading": "4-B1",
+     "name": "Mother's Best 4-B1"
+    },
+    {
+     "heading": "4-B2",
+     "name": "Mother's Best 4-B2"
+    },
+    {
+     "heading": "5-A1",
+     "name": "Mother's Best 5-A1"
+    },
+    {
+     "heading": "5-A2",
+     "name": "Mother's Best 5-A2"
+    },
+    {
+     "heading": "5-B1",
+     "name": "Mother's Best 5-B1"
+    },
+    {
+     "heading": "5-B2",
+     "name": "Mother's Best 5-B2"
+    },
+    {
+     "heading": "6-A1",
+     "name": "Mother's Best 6-A1"
+    },
+    {
+     "heading": "6-A2",
+     "name": "Mother's Best 6-A2"
+    },
+    {
+     "heading": "6-B1",
+     "name": "Mother's Best 6-B1"
+    },
+    {
+     "heading": "6-B2",
+     "name": "Mother's Best 6-B2"
+    },
+    {
+     "heading": "7-A1",
+     "name": "Mother's Best 7-A1"
+    },
+    {
+     "heading": "7-A2",
+     "name": "Mother's Best 7-A2"
+    },
+    {
+     "heading": "7-B1",
+     "name": "Mother's Best 7-B1"
+    },
+    {
+     "heading": "7-B2",
+     "name": "Mother's Best 7-B2"
+    },
+    {
+     "heading": "8-A1",
+     "name": "Mother's Best 8-A1"
+    },
+    {
+     "heading": "8-A2",
+     "name": "Mother's Best 8-A2"
+    },
+    {
+     "heading": "8-B1",
+     "name": "Mother's Best 8-B1"
+    },
+    {
+     "heading": "8-B2",
+     "name": "Mother's Best 8-B2"
+    },
+    {
+     "heading": "9-A1",
+     "name": "Mother's Best 9-A1"
+    },
+    {
+     "heading": "9-A2",
+     "name": "Mother's Best 9-A2"
+    },
+    {
+     "heading": "9-B1",
+     "name": "Mother's Best 9-B1"
+    },
+    {
+     "heading": "9-B2",
+     "name": "Mother's Best 9-B2"
+    },
+    {
+     "heading": "10-A1",
+     "name": "Mother's Best 10-A1"
+    },
+    {
+     "heading": "10-A2",
+     "name": "Mother's Best 10-A2"
+    },
+    {
+     "heading": "10-B1",
+     "name": "Mother's Best 10-B1"
+    },
+    {
+     "heading": "10-B2",
+     "name": "Mother's Best 10-B2"
+    },
+    {
+     "heading": "11-A1",
+     "name": "Mother's Best 11-A1"
+    },
+    {
+     "heading": "11-A2",
+     "name": "Mother's Best 11-A2"
+    },
+    {
+     "heading": "11-B1",
+     "name": "Mother's Best 11-B1"
+    },
+    {
+     "heading": "11-B2",
+     "name": "Mother's Best 11-B2"
+    },
+    {
+     "heading": "12-A1",
+     "name": "Mother's Best 12-A1"
+    },
+    {
+     "heading": "12-A2",
+     "name": "Mother's Best 12-A2"
+    },
+    {
+     "heading": "12-B1",
+     "name": "Mother's Best 12-B1"
+    },
+    {
+     "heading": "12-B2",
+     "name": "Mother's Best 12-B2"
+    },
+    {
+     "heading": "13-A1",
+     "name": "Mother's Best 13-A1"
+    },
+    {
+     "heading": "13-A2",
+     "name": "Mother's Best 13-A2"
+    },
+    {
+     "heading": "13-B1",
+     "name": "Mother's Best 13-B1"
+    },
+    {
+     "heading": "13-B2",
+     "name": "Mother's Best 13-B2"
+    },
+    {
+     "heading": "14-A1",
+     "name": "Mother's Best 14-A1"
+    },
+    {
+     "heading": "14-A2",
+     "name": "Mother's Best 14-A2"
+    },
+    {
+     "heading": "14-B1",
+     "name": "Mother's Best 14-B1"
+    },
+    {
+     "heading": "14-B2",
+     "name": "Mother's Best 14-B2"
+    },
+    {
+     "heading": "15-A1",
+     "name": "Mother's Best 15-A1"
+    },
+    {
+     "heading": "15-A2",
+     "name": "Mother's Best 15-A2"
+    },
+    {
+     "heading": "16-A1 (Demo for Aunt Jemima Pancakes)",
+     "name": "Aunt Jemima demo 16-A1"
+    },
+    {
+     "heading": "Show dated 2/12/51",
+     "name": "Mother's Best, February 12, 1951"
+    },
+    {
+     "heading": "Show dated 2/13/51",
+     "name": "Mother's Best, February 13, 1951"
+    },
+    {
+     "heading": "Show dated 2/21/51",
+     "name": "Mother's Best, February 21, 1951"
+    },
+    {
+     "heading": "Show dated 2/22/51",
+     "name": "Mother's Best, February 22, 1951"
+    },
+    {
+     "heading": "Show dated 2/23/51",
+     "name": "Mother's Best, February 23, 1951"
+    },
+    {
+     "heading": "Show numbered 146",
+     "name": "Mother's Best 146"
+    },
+    {
+     "heading": "Show numbered 147",
+     "name": "Mother's Best 147"
+    },
+    {
+     "heading": "Show numbered 150",
+     "name": "Mother's Best 150"
+    },
+    {
+     "heading": "Show numbered 151",
+     "name": "Mother's Best 151"
+    },
+    {
+     "heading": "Show numbered 156",
+     "name": "Mother's Best 156"
+    },
+    {
+     "heading": "Show numbered 157",
+     "name": "Mother's Best 157"
+    },
+    {
+     "heading": "Show numbered 158",
+     "name": "Mother's Best 158"
+    },
+    {
+     "heading": "Undated / unnumbered show",
+     "name": "Mother's Best, undated show"
+    }
+   ]
+  },
+  {
+   "date": "Demos, probably recorded 1951",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "461",
+     "title": "Thy Burdens Are Greater Than Mine",
+     "writers": [
+      "Pee Wee King",
+      "Redd Stewart"
+     ],
+     "singles": [
+      "MGM 12185"
+     ]
+    },
+    {
+     "number": "462",
+     "title": "Ten Little Numbers",
+     "writers": [
+      "Roy Acuff"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "463",
+     "title": "Fool About You",
+     "writers": [
+      "Ralph C. Hutcheson"
+     ],
+     "albums": [
+      "MGM 2391.519 (UK)"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This song was copyrighted in Hank Williams' name in 1962, but was actually written by Ralph C. Hutcheson and first recorded by the Barker Brothers on Jaybird Records in 1951."
+      },
+      {
+       "from": "editor",
+       "text": "Printed here as \"MGM 2391.519 (UK)\" and at no. 109 as \"Polydor (UK) 2391.519\". The number is the same, so both are listed as one album."
+      }
+     ]
+    },
+    {
+     "number": "464",
+     "title": "California Zephyr",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 825554"
+     ]
+    },
+    {
+     "number": "465",
+     "title": "Angel of Death (1)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "466",
+     "title": "Angel of Death (2)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 831634"
+     ]
+    },
+    {
+     "number": "467",
+     "title": "Ready to Go Home",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 833752"
+     ]
+    },
+    {
+     "number": "468",
+     "title": "I Can't Escape from You",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 831634"
+     ]
+    },
+    {
+     "number": "469",
+     "title": "Weary Blues from Waitin'",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 825551"
+     ]
+    },
+    {
+     "number": "470",
+     "title": "When the Book of Life Is Read",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 825557"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Demo, possibly recorded October 25, 1951",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "471",
+     "title": "There's a Tear in My Beer",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 847194"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Hank Williams demo overdubbed with Hank Williams Jr. and group, 1988, and first issued on Warner Bros. / Curb 7–27584. Hank Williams' undubbed demo issued on Polydor 847194."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Demo, reportedly recorded October 25, 1951",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "472",
+     "title": "You Killed All the Love I Ever Had",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 847194"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 16, 1951",
+   "details": "1:30–5:00 p.m.",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Sammy Pruett",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Jack Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Ernie Newton or \"Cedric Rainwater,\" aka Howard Watts",
+     "role": "bass"
+    },
+    {
+     "name": "Owen Bradley or Fred Rose",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "473",
+     "title": "I Can't Help It (If I'm Still in Love with You)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10961"
+     ]
+    },
+    {
+     "number": "474",
+     "title": "Howlin' at the Moon",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 10961"
+     ]
+    },
+    {
+     "number": "475",
+     "title": "Hey, Good Lookin'",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11000"
+     ]
+    },
+    {
+     "number": "476",
+     "title": "My Heart Would Know",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11000"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 23, 1951",
+   "details": "7:00–10:30 p.m.",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Audrey Williams",
+     "role": "vocal duet and solo"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Sammy Pruett",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Jack Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Ernie Newton or \"Cedric Rainwater,\" aka Howard Watts",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "477",
+     "title": "Leave Us Women Alone*",
+     "writers": [
+      "Audrey Williams"
+     ],
+     "singles": [
+      "MGM 11083"
+     ]
+    },
+    {
+     "number": "478",
+     "title": "If You See My Baby*",
+     "writers": [
+      "Audrey Williams"
+     ],
+     "singles": [
+      "MGM 11083"
+     ]
+    },
+    {
+     "number": "479",
+     "title": "The Pale Horse and His Rider†",
+     "writers": [
+      "Ervin Staggs",
+      "Johnny Bailes"
+     ],
+     "singles": [
+      "MGM 12394"
+     ]
+    },
+    {
+     "number": "480",
+     "title": "A Home in Heaven*",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 12394"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "*Issued as \"Audrey Williams\""
+      },
+      {
+       "from": "source",
+       "text": "†Issued as \"Hank and Audrey\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 5, 1951",
+   "details": "AFRS 175",
+   "personnel": [
+    {
+     "name": "Unknown band"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "481",
+     "title": "Cold, Cold Heart",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "MGM MG-1-5019"
+     ]
+    },
+    {
+     "number": "482",
+     "title": "Dear John",
+     "writers": [
+      "Aubrey Gass",
+      "Tex Ritter"
+     ],
+     "albums": [
+      "MGM MG-1-5019"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Probably 1951",
+   "details": "Unknown radio show",
+   "personnel": [
+    {
+     "name": "Unknown band"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "483",
+     "title": "Dear John",
+     "writers": [
+      "Aubrey Gass",
+      "Tex Ritter"
+     ],
+     "albums": [
+      "Forever Music 0409"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 1, 1951",
+   "details": "7:00–10:00 p.m.",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Sammy Pruett",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Jack Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Ernie Newton or \"Cedric Rainwater,\" aka Howard Watts",
+     "role": "bass"
+    },
+    {
+     "name": "unknown, possibly Owen Bradley",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "484",
+     "title": "Ramblin' Man*",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11120"
+     ]
+    },
+    {
+     "number": "485",
+     "title": "Pictures from Life's Other Side*",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11120"
+     ]
+    },
+    {
+     "number": "486",
+     "title": "I've Been Down That Road Before*",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11017"
+     ]
+    },
+    {
+     "number": "487",
+     "title": "I Dreamed About Mama Last Night",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "MGM 11017"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The title has no asterisk in the book, although the other side of MGM 11017 has one. Praguefrank lists it on the EP \"Hank Williams As Luke The Drifter\" (MGM X203)."
+      },
+      {
+       "from": "source",
+       "text": "*Issued under the pseudonym \"Luke the Drifter — with Instrumental Accompaniment.\" \"Ramblin' Man\" reissued under Hank Williams' name, MGM 11479 and subsequent issues."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 25, 1951",
+   "details": "7:15–10:35 p.m.",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Sammy Pruett",
+     "role": "lead guitar"
+    },
+    {
+     "name": "probably Jack Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "\"Cedric Rainwater,\" aka Howard Watts",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "488",
+     "title": "I'd Still Want You",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11100"
+     ]
+    },
+    {
+     "number": "489",
+     "title": "Lonesome Whistle",
+     "writers": [
+      "Hank Williams",
+      "Jimmie Davis"
+     ],
+     "singles": [
+      "MGM 11054"
+     ]
+    },
+    {
+     "number": "490",
+     "title": "Crazy Heart",
+     "writers": [
+      "Fred Rose",
+      "Maurice Murray"
+     ],
+     "singles": [
+      "MGM 11054"
+     ]
+    },
+    {
+     "number": "491",
+     "title": "Crazy Heart (alternate take)",
+     "singles": [
+      "MGM X-1014 (EP)"
+     ]
+    },
+    {
+     "number": "492",
+     "title": "Baby, We're Really in Love",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 10, 1951",
+   "details": "7:00–10:30 p.m.",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Sammy Pruett",
+     "role": "lead guitar"
+    },
+    {
+     "name": "probably Jack Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "\"Cedric Rainwater,\" aka Howard Watts",
+     "role": "bass"
+    },
+    {
+     "name": "Fred Rose or Owen Bradley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "493",
+     "title": "I'm Sorry for You, My Friend",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    },
+    {
+     "number": "494",
+     "title": "Half as Much",
+     "writers": [
+      "Curley Williams"
+     ],
+     "singles": [
+      "MGM 11202"
+     ]
+    },
+    {
+     "number": "495",
+     "title": "I'd Still Want You",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 823695"
+     ]
+    },
+    {
+     "number": "496",
+     "title": "Baby, We're Really in Love",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11100"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "from": "source",
+     "text": "Personnel printed as \"Personnel as on July 25, 1951, except add Fred Rose or Owen Bradley (piano).\""
+    }
+   ]
+  },
+  {
+   "date": "Possibly September 1951",
+   "place": "Unknown location, probably WSM studios",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "497",
+     "title": "Radio Spot for \"How to Write Folk and Western Music . . .\"",
+     "albums": [
+      "Mercury 314532601"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 22, 1951",
+   "details": "AFRS 197",
+   "personnel": [
+    {
+     "name": "Unknown band"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "498",
+     "title": "Hey, Good Lookin'",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "MG-1-5019"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Printed as \"MG-1–5019\" without the label name; it is MGM MG-1-5019 elsewhere in the book."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Probably 1951",
+   "details": "Unknown show",
+   "personnel": [
+    {
+     "name": "Unknown band"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "499",
+     "title": "I Can't Escape from You",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Forever Music 0409"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 11, 1951",
+   "details": "10:00 a.m.–12 noon",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "possibly Sammy Pruett",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "probably Jack Shook",
+     "role": "acoustic guitar"
+    },
+    {
+     "name": "Ernie Newton or \"Cedric Rainwater,\" aka Howard Watts",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "500",
+     "title": "I'm Sorry for You, My Friend",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11160"
+     ]
+    },
+    {
+     "number": "501",
+     "title": "Honky Tonk Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11160"
+     ]
+    },
+    {
+     "number": "502",
+     "title": "Let's Turn Back the Years",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11202"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Late December 1951",
+   "place": "Unknown location",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "503",
+     "title": "The Apology (1)",
+     "albums": [
+      "Polydor 833752"
+     ]
+    },
+    {
+     "number": "504",
+     "title": "The Apology (2)",
+     "albums": [
+      "Mercury 314536077"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Demos probably recorded 1952",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "505",
+     "title": "If You'll Be a Baby to Me",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 825557"
+     ]
+    },
+    {
+     "number": "506",
+     "title": "Your Cheatin' Heart",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 06"
+     ]
+    },
+    {
+     "number": "507",
+     "title": "I Could Never Be Ashamed of You",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "508",
+     "title": "Kaw-Liga (and two false starts)",
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "509",
+     "title": "Are You Walkin' and a Talkin' for the Lord? (1)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "510",
+     "title": "Are You Walkin' and a Talkin' for the Lord? (2)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 833749"
+     ]
+    },
+    {
+     "number": "511",
+     "title": "Jambalaya",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CMF 06"
+     ]
+    },
+    {
+     "number": "512",
+     "title": "A Teardrop on a Rose",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 833749"
+     ]
+    },
+    {
+     "number": "513",
+     "title": "You Better Keep It on Your Mind",
+     "writers": [
+      "Hank Williams",
+      "Vic McAlpin"
+     ],
+     "albums": [
+      "CMF 06"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Second vocalist is probably Hank Snow."
+      }
+     ]
+    },
+    {
+     "number": "514",
+     "title": "Low Down Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 831633"
+     ]
+    },
+    {
+     "number": "515",
+     "title": "I Ain't Got Nothin' but Time",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 825548"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 22, 1952",
+   "details": "AFRS 221",
+   "personnel": [
+    {
+     "name": "Unknown band"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "516",
+     "title": "Let the Spirit Descend",
+     "writers": [
+      "J. M. Purdom"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "517",
+     "title": "Honky Tonk Blues",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 1, 1952",
+   "details": "Radio show",
+   "personnel": [
+    {
+     "name": "Unknown band"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "518",
+     "title": "Are You Walkin' and a Talkin' for the Lord?",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 4, 1952",
+   "details": "Radio show",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "519",
+     "title": "Drifting Too Far from the Shore",
+     "writers": [
+      "Charles Moody"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 5, 1952",
+   "details": "AFRS 223",
+   "personnel": [
+    {
+     "name": "Unknown band"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "520",
+     "title": "Baby, We're Really in Love",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Polydor 827531"
+     ]
+    },
+    {
+     "number": "521",
+     "title": "The Old Country Church*",
+     "writers": [
+      "John Whitfield Vaughn"
+     ],
+     "albums": [
+      "Polydor 825548"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "*With Little Jimmy Dickens"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 23, 1952",
+   "details": "Kate Smith Evening Hour",
+   "personnel": [
+    {
+     "name": "Unknown band"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "522",
+     "title": "Cold, Cold Heart",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "523",
+     "title": "I Can't Help It*",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "*With Anita Carter (duet vocal)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 1952",
+   "details": "Radio show(s)",
+   "personnel": [
+    {
+     "name": "Unknown band(s)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "524",
+     "title": "Wild Side of Life",
+     "writers": [
+      "Arlie Carter",
+      "William Warren"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    },
+    {
+     "number": "525",
+     "title": "I Cried Again",
+     "writers": [
+      "Autry Inman"
+     ],
+     "albums": [
+      "Mercury 314536077"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 13, 1952",
+   "details": "10:00 a.m.–1:00 p.m.",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Chet Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "probably Jack Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Chuck Wright",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "526",
+     "title": "Window Shopping",
+     "writers": [
+      "Marcel Joseph"
+     ],
+     "singles": [
+      "MGM 11283"
+     ]
+    },
+    {
+     "number": "527",
+     "title": "Jambalaya (On the Bayou)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11283"
+     ]
+    },
+    {
+     "number": "528",
+     "title": "Settin' the Woods on Fire",
+     "writers": [
+      "Fred Rose",
+      "Ed Nelson"
+     ],
+     "singles": [
+      "MGM 11318"
+     ]
+    },
+    {
+     "number": "529",
+     "title": "I'll Never Get Out of This World Alive",
+     "writers": [
+      "Hank Williams",
+      "Fred Rose"
+     ],
+     "singles": [
+      "MGM 11366"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 11, 1952",
+   "details": "1:45–3:45 p.m.",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "probably Chet Atkins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Harold Bradley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "probably Ernie Newton",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "530",
+     "title": "You Win Again",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11318"
+     ]
+    },
+    {
+     "number": "531",
+     "title": "I Won't Be Home No More",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11533"
+     ]
+    },
+    {
+     "number": "532",
+     "title": "Be Careful of Stones That You Throw*",
+     "writers": [
+      "Bonnie Dodd"
+     ],
+     "singles": [
+      "MGM 11309"
+     ]
+    },
+    {
+     "number": "533",
+     "title": "Please Make Up Your Mind*",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11309"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "*Issued under pseudonym \"Luke the Drifter — with Instrumental Accompaniment\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 23, 1952",
+   "details": "1:30–3:40 p.m.",
+   "place": "Castle Studio, Nashville",
+   "personnel": [
+    {
+     "name": "Tommy Jackson",
+     "role": "fiddle"
+    },
+    {
+     "name": "Don Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Chet Atkins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Jack Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Floyd \"Lightnin'\" Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "534",
+     "title": "I Could Never Be Ashamed of You",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11366"
+     ]
+    },
+    {
+     "number": "535",
+     "title": "Your Cheatin' Heart",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "MGM 11416"
+     ]
+    },
+    {
+     "number": "536",
+     "title": "Kaw-Liga*",
+     "writers": [
+      "Hank Williams",
+      "Fred Rose"
+     ],
+     "singles": [
+      "MGM 11416"
+     ]
+    },
+    {
+     "number": "537",
+     "title": "Take These Chains from My Heart",
+     "writers": [
+      "Hy Heath",
+      "Fred Rose"
+     ],
+     "singles": [
+      "MGM 11479"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 3, 1952",
+   "details": "Demo session",
+   "place": "KWKH",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "538",
+     "title": "The Log Train",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "Time-Life TLCW-01"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Undated radio performance",
+   "personnel": [
+    {
+     "name": "Audrey Williams",
+     "role": "duet vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "539",
+     "title": "Something Got a Hold of Me",
+     "writers": [
+      "Warren Caplinger"
+     ],
+     "albums": [
+      "Polydor 831633"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "MGM E-3803": "The Lonesome Sound of Hank Williams (LP)",
+  "MGM E-3850": "Wait for the Light to Shine (LP)",
+  "MGM MG-1-5019": "Hank Williams, Sr. Live at the Grand Ole Opry (LP)",
+  "CMF 06": "Just Me and My Guitar (LP)",
+  "CMF 07": "The First Recordings (LP)",
+  "Forever Music 0409": "Jambalaya (CD)",
+  "Polydor (UK) 2391.519": "The Collectors Hank Williams, Volume 4 (LP)",
+  "ACM 3": "Early Country Live, Volume 1 (LP)",
+  "Bear Family BFX 15346": "Audrey Williams: Ramblin' Gal (LP)",
+  "Time-Life TLCW-01": "Country & Western Classics (LP set)",
+  "Polydor 823695": "Rare Takes & Radio Cuts (LP)",
+  "Polydor 825548": "Volume I: I Ain't Got Nothin' but Time (LP and CD)",
+  "Polydor 825551": "Volume II: Lovesick Blues (LP and CD)",
+  "Polydor 825554": "Volume III: Lost Highway (LP and CD)",
+  "Polydor 825557": "Volume IV: I'm So Lonesome I Could Cry (LP and CD)",
+  "Polydor 827531": "On the Air (LP)",
+  "Polydor 831633": "Volume V: Long Gone Lonesome Blues (LP and CD)",
+  "Polydor 831634": "Volume VI: Hey, Good Lookin' (LP and CD)",
+  "Polydor 833749": "Volume VII: Let's Turn Back the Years (LP and CD)",
+  "Polydor 833752": "Volume VIII: I Won't Be Home No More (LP and CD)",
+  "Polydor 847194": "The Original Singles Collection . . . Plus (CD set)",
+  "Mercury 314536077": "The Complete Hank Williams (CD set)",
+  "Mercury 314517862": "Health & Happiness Shows (CD set)",
+  "Mercury 314532601": "The Legend of Hank Williams (CD set)"
+ }
+}

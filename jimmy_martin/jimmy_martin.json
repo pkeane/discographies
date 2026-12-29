@@ -1,0 +1,4277 @@
+{
+ "title": "Jimmy Martin",
+ "page": "https://pkeane.github.io/discographies/jimmy_martin/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Jimmy Martin And The Sunny Mountain Boys",
+   "number": "BCD 15705",
+   "period": "1954–1974",
+   "compilers": [
+    "Edward L. Stubbs",
+    "Richard Weize"
+   ]
+  }
+ ],
+ "labels": {
+  "De": "Decca",
+  "ED": "Decca EP",
+  "MCA": "MCA",
+  "20/47-": "RCA Victor single, on 78 and 45 rpm",
+  "DL": "Decca LP",
+  "CB": "Coral LP",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "November 16, 1954",
+   "details": "14:00-17:30",
+   "place": "RCA Victor Studio, Methodist Television Radio & Film Commission, 1525 McGavock Street, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar/whistle+/leader"
+    },
+    {
+     "name": "Bob Osborne",
+     "role": "tenor vocal*/high baritone vocal**/mandolin"
+    },
+    {
+     "name": "Roland 'Sonny' Osborne",
+     "role": "baritone vocal#/tenor vocal##/banjo"
+    },
+    {
+     "name": "Howard S. 'Cedric Rainwater' Watts",
+     "role": "bass"
+    },
+    {
+     "name": "Merle F. 'Red' Taylor",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "E4VB 6007"
+     ],
+     "title": "Save It! Save It!*/+",
+     "writers": [
+      "Rufus Shoffner"
+     ],
+     "singles": [
+      "20/47-5928"
+     ],
+     "cds": [
+      "BCD 15705-1/1"
+     ]
+    },
+    {
+     "number": "2",
+     "masters": [
+      "E4VB 6008"
+     ],
+     "title": "Chalk Up Another One*/#",
+     "writers": [
+      "H. Winston",
+      "Wilmer Neal"
+     ],
+     "singles": [
+      "20/47-6027"
+     ],
+     "cds": [
+      "BCD 15705-1/2"
+     ]
+    },
+    {
+     "number": "3",
+     "masters": [
+      "E4VB 6009"
+     ],
+     "title": "I Pulled A Boo Boo*",
+     "writers": [
+      "Gene Davis",
+      "Chuck Mills"
+     ],
+     "singles": [
+      "20/47-6027"
+     ],
+     "cds": [
+      "BCD 15705-1/3"
+     ]
+    },
+    {
+     "number": "4",
+     "masters": [
+      "E4VB 6010"
+     ],
+     "title": "They Didn't Know The Difference (But I Did)",
+     "writers": [
+      "J. Ross",
+      "Sackey Allen"
+     ],
+     "singles": [
+      "20/47-6111"
+     ],
+     "cds": [
+      "BCD 15705-1/4"
+     ]
+    },
+    {
+     "number": "5",
+     "masters": [
+      "E4VB 6011"
+     ],
+     "title": "20/20 Vision**/##",
+     "writers": [
+      "Joe Allison",
+      "Milton Estes"
+     ],
+     "singles": [
+      "20/47-5958"
+     ],
+     "cds": [
+      "BCD 15705-1/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives two numbers for nos. 1 and 5: 20/47-5928 and 20/47-5958. Each would then have only one title. Praguefrank’s list of singles has the two titles together on 47-5958, so 5928 for no. 1 is probably a misprint; its session list has 5928 too."
+      }
+     ]
+    },
+    {
+     "number": "6",
+     "masters": [
+      "E4VB 6012"
+     ],
+     "title": "That's How I Can Count On You*",
+     "writers": [
+      "Shorty Long",
+      "Bob Newman"
+     ],
+     "singles": [
+      "20/47-6111"
+     ],
+     "cds": [
+      "BCD 15705-1/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "May 9, 1956",
+   "details": "13:00-16:00",
+   "place": "Bradley Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar/leader"
+    },
+    {
+     "name": "James Samuel 'Porky' Hutchins",
+     "role": "baritone vocal#/banjo"
+    },
+    {
+     "name": "Earl Moses Taylor",
+     "role": "tenor vocal*/mandolin"
+    },
+    {
+     "name": "Howard S. 'Cedric Rainwater' Watts",
+     "role": "bass"
+    },
+    {
+     "name": "Henry Newton 'Tommy' Vaden",
+     "role": "fiddle"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "7",
+     "masters": [
+      "NA 9 375",
+      "89 994"
+     ],
+     "title": "Before The Sun Goes Down",
+     "writers": [
+      "Vernon Claude",
+      "Jerry Organ"
+     ],
+     "albums": [
+      "DL 4016"
+     ],
+     "cds": [
+      "BCD 15705-1/7"
+     ]
+    },
+    {
+     "number": "8",
+     "masters": [
+      "NA 9 376",
+      "89 995"
+     ],
+     "title": "Skip, Hop And Wobble",
+     "writers": [
+      "Jimmy Martin",
+      "Raymond Johnson"
+     ],
+     "singles": [
+      "De 9-30493"
+     ],
+     "albums": [
+      "DL 4285"
+     ],
+     "cds": [
+      "BCD 15705-1/8"
+     ]
+    },
+    {
+     "number": "9",
+     "masters": [
+      "NA 9 377",
+      "89 996"
+     ],
+     "title": "You'll Be A Lost Ball*/#",
+     "writers": [
+      "Johnny Gobel",
+      "Jimmy Martin"
+     ],
+     "singles": [
+      "De 9-30118"
+     ],
+     "albums": [
+      "DL 4996"
+     ],
+     "cds": [
+      "BCD 15705-1/9"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "NA 9 378",
+      "89 997"
+     ],
+     "title": "Hit Parade Of Love*/#",
+     "writers": [
+      "Jimmy Martin",
+      "Wade Birchfield"
+     ],
+     "singles": [
+      "De 9-30118"
+     ],
+     "albums": [
+      "DL 4285"
+     ],
+     "cds": [
+      "BCD 15705-1/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "December 1, 1956",
+   "details": "11:25-14:25",
+   "place": "Bradley Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "James Dee 'J.D.' Crowe",
+     "role": "baritone vocal/banjo"
+    },
+    {
+     "name": "Earl Moses Taylor",
+     "role": "tenor vocal/mandolin"
+    },
+    {
+     "name": "Howard S. 'Cedric Rainwater' Watts",
+     "role": "bass"
+    },
+    {
+     "name": "Gordon Terry",
+     "role": "bass vocal*/fiddle"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "11",
+     "masters": [
+      "NA 9 604",
+      "101 283"
+     ],
+     "title": "Grand Ole Opry Song",
+     "writers": [
+      "Hylo Brown"
+     ],
+     "albums": [
+      "DL 4016"
+     ],
+     "cds": [
+      "BCD 15705-1/11"
+     ]
+    },
+    {
+     "number": "12",
+     "masters": [
+      "NA 9 605",
+      "101 284"
+     ],
+     "title": "I'm The Boss (Of This Here House)*",
+     "writers": [
+      "Jim Hall",
+      "Hamp Carter",
+      "Kenny Marlow"
+     ],
+     "singles": [
+      "De 9-30281"
+     ],
+     "albums": [
+      "DL 4996"
+     ],
+     "cds": [
+      "BCD 15705-1/12"
+     ]
+    },
+    {
+     "number": "13",
+     "masters": [
+      "NA 9 606",
+      "101 285"
+     ],
+     "title": "Dog Bite Your Hide",
+     "writers": [
+      "Smokey Ward"
+     ],
+     "singles": [
+      "De 9-30281"
+     ],
+     "albums": [
+      "DL 4996"
+     ],
+     "cds": [
+      "BCD 15705-1/13"
+     ]
+    },
+    {
+     "number": "14",
+     "masters": [
+      "NA 9 607",
+      "101 286"
+     ],
+     "title": "I'll Drink No More Wine",
+     "writers": [
+      "Johnny Gobel",
+      "Jimmy Martin"
+     ],
+     "singles": [
+      "De 9-30493"
+     ],
+     "albums": [
+      "DL 4996"
+     ],
+     "cds": [
+      "BCD 15705-1/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "February 19, 1958",
+   "details": "19:15-23:15",
+   "place": "Bradley Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "James Dee 'J.D.' Crowe",
+     "role": "baritone vocal/banjo"
+    },
+    {
+     "name": "Paul McCoy Humphrey 'Williams'",
+     "role": "tenor vocal/mandolin"
+    },
+    {
+     "name": "Floyd Taylor 'Lightnin'' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Gordon Terry",
+     "role": "bass vocal*/fiddle"
+    },
+    {
+     "name": "prob. Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "15",
+     "masters": [
+      "NA 10 133",
+      "104 475"
+     ],
+     "title": "Ocean Of Diamonds",
+     "writers": [
+      "Cliff Carnahan",
+      "Bill Otis"
+     ],
+     "singles": [
+      "De 9-30613",
+      "ED 2649"
+     ],
+     "albums": [
+      "DL 4536"
+     ],
+     "cds": [
+      "BCD 15705-1/15"
+     ]
+    },
+    {
+     "number": "16",
+     "masters": [
+      "NA 10 134",
+      "104 476"
+     ],
+     "title": "Sophronie",
+     "writers": [
+      "Alton Delmore",
+      "D.C. Mullins"
+     ],
+     "singles": [
+      "De 9-30613",
+      "ED 2649"
+     ],
+     "albums": [
+      "CB 20010"
+     ],
+     "cds": [
+      "BCD 15705-1/16"
+     ]
+    },
+    {
+     "number": "17",
+     "masters": [
+      "NA 10 135",
+      "104 477"
+     ],
+     "title": "I'll Never Take No For An Answer",
+     "writers": [
+      "Jimmy Martin",
+      "Billy Gill"
+     ],
+     "singles": [
+      "De 9-30703",
+      "ED 2649"
+     ],
+     "albums": [
+      "DL 4536"
+     ],
+     "cds": [
+      "BCD 15705-1/17"
+     ]
+    },
+    {
+     "number": "18",
+     "masters": [
+      "NA 10 136",
+      "104 478"
+     ],
+     "title": "Rock Hearts",
+     "writers": [
+      "Bill Otis"
+     ],
+     "singles": [
+      "De 9-30703",
+      "ED 2649"
+     ],
+     "albums": [
+      "CB 20010"
+     ],
+     "cds": [
+      "BCD 15705-1/18"
+     ]
+    },
+    {
+     "number": "19",
+     "masters": [
+      "NA 10 137",
+      "104 479"
+     ],
+     "title": "I Like To Hear 'Em Preach It*",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "singles": [
+      "De 9-30812"
+     ],
+     "albums": [
+      "DL 4016"
+     ],
+     "cds": [
+      "BCD 15705-1/19"
+     ]
+    },
+    {
+     "number": "20",
+     "masters": [
+      "NA 10 138",
+      "104 480"
+     ],
+     "title": "Voice Of My Savior*",
+     "writers": [
+      "Jimmy Martin",
+      "Raymond Long"
+     ],
+     "singles": [
+      "De 9-30812"
+     ],
+     "albums": [
+      "DL 4360"
+     ],
+     "cds": [
+      "BCD 15705-1/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "November 20, 1958",
+   "details": "10:00-14:00",
+   "place": "Bradley Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "James Dee 'J.D.' Crowe",
+     "role": "baritone vocal#/banjo"
+    },
+    {
+     "name": "Paul McCoy Humphrey 'Williams'",
+     "role": "tenor vocal*/mandolin"
+    },
+    {
+     "name": "Floyd Taylor 'Lightnin'' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Robert Russell 'Chubby' Wise",
+     "role": "fiddle"
+    },
+    {
+     "name": "prob. Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "21",
+     "masters": [
+      "NA 10 494",
+      "106 211"
+     ],
+     "title": "Night*/#",
+     "writers": [
+      "Jimmy Martin"
+     ],
+     "singles": [
+      "De 9-30877"
+     ],
+     "albums": [
+      "DL7 4016"
+     ],
+     "cds": [
+      "BCD 15705-1/21"
+     ]
+    },
+    {
+     "number": "22",
+     "masters": [
+      "NA 10 495",
+      "106 212"
+     ],
+     "title": "It's Not Like Home",
+     "writers": [
+      "Jimmy Martin"
+     ],
+     "singles": [
+      "De 9-30877"
+     ],
+     "albums": [
+      "DL7 4016"
+     ],
+     "cds": [
+      "BCD 15705-1/22"
+     ]
+    },
+    {
+     "number": "23",
+     "masters": [
+      "NA 10 496",
+      "106 213"
+     ],
+     "title": "She's Left Me Again*/#",
+     "writers": [
+      "Jimmy Martin"
+     ],
+     "singles": [
+      "De 9-30965"
+     ],
+     "albums": [
+      "DL7 4996",
+      "CB 4996"
+     ],
+     "cds": [
+      "BCD 15705-1/23"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“CB 4996” is as printed. It repeats the number of the Decca LP DL7 4996, and no other entry has it. Praguefrank’s session entry has CB 20010 here, but its track list for that LP does not include this title."
+      }
+     ]
+    },
+    {
+     "number": "24",
+     "masters": [
+      "NA 10 497",
+      "106 214"
+     ],
+     "title": "Hold Whatcha Got*",
+     "writers": [
+      "Jimmy Martin"
+     ],
+     "singles": [
+      "De 9-30965"
+     ],
+     "albums": [
+      "DL7 4016"
+     ],
+     "cds": [
+      "BCD 15705-1/24"
+     ]
+    },
+    {
+     "number": "25",
+     "masters": [
+      "NA 10 498",
+      "106 215"
+     ],
+     "title": "Bear Tracks",
+     "writers": [
+      "Jimmy Martin",
+      "J.D. Crowe"
+     ],
+     "singles": [
+      "De 9-31157"
+     ],
+     "albums": [
+      "DL7 4016"
+     ],
+     "cds": [
+      "BCD 15705-1/25"
+     ]
+    },
+    {
+     "number": "26",
+     "masters": [
+      "NA 10 499",
+      "106 216"
+     ],
+     "title": "Cripple Creek*/#",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "DL7 4016"
+     ],
+     "cds": [
+      "BCD 15705-1/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "January 13, 1960",
+   "details": "21:30-12:00",
+   "place": "Bradley Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "'Country' Johnny Mathis",
+     "role": "bass vocal##"
+    },
+    {
+     "name": "Paul McCoy Humphrey 'Williams'",
+     "role": "tenor vocal*/mandolin"
+    },
+    {
+     "name": "James Dee 'J.D.' Crowe",
+     "role": "baritone vocal#/banjo"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Benny Martin",
+     "role": "fiddle"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "27",
+     "masters": [
+      "NA 10 939",
+      "108 632"
+     ],
+     "title": "In Foggy Old London*/#/##",
+     "writers": [
+      "Al Robinson"
+     ],
+     "singles": [
+      "De 9-31073"
+     ],
+     "albums": [
+      "DL7 4536"
+     ],
+     "cds": [
+      "BCD 15705-1/27"
+     ]
+    },
+    {
+     "number": "28",
+     "masters": [
+      "NA 10 940",
+      "108 633"
+     ],
+     "title": "The Jokes On You",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "singles": [
+      "De 9-31073"
+     ],
+     "albums": [
+      "DL7 4285"
+     ],
+     "cds": [
+      "BCD 15705-1/28"
+     ]
+    },
+    {
+     "number": "29",
+     "masters": [
+      "NA 10 941",
+      "108 634"
+     ],
+     "title": "Wooden Shoes*/#/##",
+     "writers": [
+      "B. Smith"
+     ],
+     "albums": [
+      "DL7 5116"
+     ],
+     "cds": [
+      "BCD 15705-1/29"
+     ]
+    },
+    {
+     "number": "30",
+     "masters": [
+      "NA 10 942",
+      "108 635"
+     ],
+     "title": "Home Run Man*/#",
+     "writers": [
+      "Jimmy Martin",
+      "Buck White"
+     ],
+     "singles": [
+      "De 9-32031"
+     ],
+     "albums": [
+      "DL7 4996",
+      "CB 20010"
+     ],
+     "cds": [
+      "BCD 15705-1/30"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The session time is printed 21:30 - 12:00; the end is midnight (24:00 in Praguefrank)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "January 14, 1960",
+   "details": "00:30-4:00",
+   "place": "Bradley Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "'Country' Johnny Mathis",
+     "role": "bass vocal##"
+    },
+    {
+     "name": "Paul McCoy Humphrey 'Williams'",
+     "role": "tenor vocal*/mandolin"
+    },
+    {
+     "name": "James Dee 'J.D.' Crowe",
+     "role": "baritone vocal#/banjo"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Benny Martin",
+     "role": "fiddle"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "31",
+     "masters": [
+      "NA 10 943",
+      "108 636"
+     ],
+     "title": "Who'll Sing For Me*/#/##",
+     "writers": [
+      "Thomas J. Farris"
+     ],
+     "singles": [
+      "De 9-31987"
+     ],
+     "albums": [
+      "DL7 4016"
+     ],
+     "cds": [
+      "BCD 15705-1/31"
+     ]
+    },
+    {
+     "number": "32",
+     "masters": [
+      "NA 10 944",
+      "108 637"
+     ],
+     "title": "God Is Always The Same*",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "singles": [
+      "De 9-31376"
+     ],
+     "albums": [
+      "DL7 5226"
+     ],
+     "cds": [
+      "BCD 15705-2/1"
+     ]
+    },
+    {
+     "number": "33",
+     "masters": [
+      "NA 10 945",
+      "108 638"
+     ],
+     "title": "All The Good Times Are Past And Gone*/#",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "DL7 4016"
+     ],
+     "cds": [
+      "BCD 15705-2/2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints DL7 4016 in the 45/78 column. It is an LP number, so it is shown under LP here."
+      }
+     ]
+    },
+    {
+     "number": "34",
+     "masters": [
+      "NA 10 946",
+      "108 639"
+     ],
+     "title": "You Don't Know My Mind",
+     "writers": [
+      "Jimmie Skinner"
+     ],
+     "singles": [
+      "De 9-31157",
+      "MCA 40076"
+     ],
+     "albums": [
+      "DL7 4016"
+     ],
+     "cds": [
+      "BCD 15705-2/3"
+     ]
+    },
+    {
+     "number": "35",
+     "masters": [
+      "NA 10 947",
+      "108 640"
+     ],
+     "title": "Homesick*/#",
+     "writers": [
+      "Billy Cole"
+     ],
+     "albums": [
+      "DL7 4016"
+     ],
+     "cds": [
+      "BCD 15705-2/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "August 17, 1960",
+   "details": "19:30-22:30",
+   "place": "Bradley Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "Paul McCoy Humphrey 'Williams'",
+     "role": "tenor vocal*/mandolin"
+    },
+    {
+     "name": "James Dee 'J.D.' Crowe",
+     "role": "baritone vocal#/banjo"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Herbert 'Herb' Hooven",
+     "role": "bass vocal**/fiddle"
+    },
+    {
+     "name": "William Paul 'Willie' Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    },
+    {
+     "name": "Culley Holt, Douglas G. 'Doug' Kirkham, Mildred 'Millie' Kirkham, Marijohn Wilkin",
+     "role": "vocal chorus##"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "36",
+     "masters": [
+      "NA 11 229",
+      "109 506"
+     ],
+     "title": "Old Fashioned Christmas##",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "singles": [
+      "De 9-31176"
+     ],
+     "albums": [
+      "DL7 4343"
+     ],
+     "cds": [
+      "BCD 15705-2/5"
+     ]
+    },
+    {
+     "number": "37",
+     "masters": [
+      "NA 11 230",
+      "109 507"
+     ],
+     "title": "Hi-De Diddle##",
+     "writers": [
+      "Sam Humphrey",
+      "Jimmy Martin"
+     ],
+     "singles": [
+      "De 9-31234",
+      "ED 2752"
+     ],
+     "albums": [
+      "DL7 4769"
+     ],
+     "cds": [
+      "BCD 15705-2/6"
+     ]
+    },
+    {
+     "number": "38",
+     "masters": [
+      "NA 11 231",
+      "109 508"
+     ],
+     "title": "Don't Cry To Me*/#",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "singles": [
+      "De 9-31414",
+      "ED 2773"
+     ],
+     "albums": [
+      "DL7 4996",
+      "DL7 5343"
+     ],
+     "cds": [
+      "BCD 15705-2/7"
+     ]
+    },
+    {
+     "number": "39",
+     "masters": [
+      "NA 11 232",
+      "109 509"
+     ],
+     "title": "My Walking Shoes*/**/#",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "singles": [
+      "De 9-31234"
+     ],
+     "albums": [
+      "DL7 4536"
+     ],
+     "cds": [
+      "BCD 15705-2/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "August 17, 1960",
+   "details": "22:30-1:30",
+   "place": "Bradley Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/lead vocal on chorus##/guitar"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar/electric guitar+"
+    },
+    {
+     "name": "Paul McCoy Humphrey 'Williams'",
+     "role": "tenor vocal*/lead vocal**/lead vocal on verse##/mandolin"
+    },
+    {
+     "name": "James Dee 'J.D.' Crowe",
+     "role": "baritone vocal#/banjo"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Herbert 'Herb' Hooven",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Paul 'Willie' Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "40",
+     "masters": [
+      "NA 11 233",
+      "109 510"
+     ],
+     "title": "Hold To God's Unchanging Hand*",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "De 9-31176"
+     ],
+     "albums": [
+      "DL7 5226"
+     ],
+     "cds": [
+      "BCD 15705-2/9"
+     ]
+    },
+    {
+     "number": "41",
+     "masters": [
+      "NA 11 234",
+      "109 511"
+     ],
+     "title": "Undo What's Been Done*/#",
+     "writers": [
+      "Jimmy Martin",
+      "Sam Humphrey"
+     ],
+     "albums": [
+      "DL7 5116",
+      "CB 20010"
+     ],
+     "cds": [
+      "BCD 15705-2/10"
+     ]
+    },
+    {
+     "number": "42",
+     "masters": [
+      "NA 11 235",
+      "109 512"
+     ],
+     "title": "Deep River**/+",
+     "writers": [
+      "Paul Williams",
+      "Sam Humphrey"
+     ],
+     "singles": [
+      "De 9-31186"
+     ],
+     "cds": [
+      "BCD 15705-2/11"
+     ]
+    },
+    {
+     "number": "43",
+     "masters": [
+      "NA 11 236",
+      "109 513"
+     ],
+     "title": "What Was I Supposed To Do**/##/*/+",
+     "writers": [
+      "Paul Williams",
+      "Sam Humphrey"
+     ],
+     "singles": [
+      "De 9-31186"
+     ],
+     "cds": [
+      "BCD 15705-2/12"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This is a split-session between Jimmy Martin & Paul Williams. Numbers 42 & 43 were issued as by Paul Williams."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "July 11, 1961",
+   "details": "14:00-17:00",
+   "place": "Bradley Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "Paul McCoy Humphrey 'Williams'",
+     "role": "lead vocal on verse+/tenor vocal*/mandolin"
+    },
+    {
+     "name": "Paul Craft",
+     "role": "banjo"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    },
+    {
+     "name": "Kirk Hansard",
+     "role": "bass vocal#"
+    },
+    {
+     "name": "Lois Johnson",
+     "role": "high baritone vocal##"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "44",
+     "masters": [
+      "NA 11 610",
+      "110 832"
+     ],
+     "title": "I Can, I Will, I Do Believe*/#/##",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "singles": [
+      "De 9-31311",
+      "ED 2752"
+     ],
+     "albums": [
+      "DL7 4285"
+     ],
+     "cds": [
+      "BCD 15705-2/13"
+     ]
+    },
+    {
+     "number": "45",
+     "masters": [
+      "NA 11 611",
+      "110 833"
+     ],
+     "title": "There Was A Love*/#/##",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "singles": [
+      "De 9-31311"
+     ],
+     "albums": [
+      "DL7 4285"
+     ],
+     "cds": [
+      "BCD 15705-2/14"
+     ]
+    },
+    {
+     "number": "46",
+     "masters": [
+      "NA 11 612",
+      "110 834"
+     ],
+     "title": "Poor Little Bull Frog*/#/##",
+     "writers": [
+      "Paul Williams",
+      "Jimmy Martin"
+     ],
+     "singles": [
+      "De 9-31414"
+     ],
+     "cds": [
+      "BCD 15705-2/15"
+     ]
+    },
+    {
+     "number": "47",
+     "masters": [
+      "NA 11 613",
+      "110 835"
+     ],
+     "title": "Steppin' Stones+/*/##",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "albums": [
+      "DL7 4285"
+     ],
+     "cds": [
+      "BCD 15705-2/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "October 30, 1961",
+   "details": "14:00-17:30",
+   "place": "Bradley Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "Paul McCoy Humphrey 'Williams'",
+     "role": "lead vocal on verse##/tenor vocal*/mandolin"
+    },
+    {
+     "name": "Paul Craft",
+     "role": "baritone vocal#/banjo"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "William Paul 'Willie' Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "48",
+     "masters": [
+      "NA 11 791",
+      "111 320"
+     ],
+     "title": "There Ain't Nobody Gonna Miss Me When I'm Gone*/##",
+     "writers": [
+      "Harry C. McAuliffe"
+     ],
+     "albums": [
+      "DL7 4285"
+     ],
+     "cds": [
+      "BCD 15705-2/17"
+     ]
+    },
+    {
+     "number": "49",
+     "masters": [
+      "NA 11 792",
+      "111 321"
+     ],
+     "title": "Little Angels In Heaven*/#",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "albums": [
+      "DL7 5226"
+     ],
+     "cds": [
+      "BCD 15705-2/18"
+     ]
+    },
+    {
+     "number": "50",
+     "masters": [
+      "NA 11 793",
+      "111 322"
+     ],
+     "title": "Pretending I Don't Care*/#",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "singles": [
+      "ED 2752"
+     ],
+     "albums": [
+      "DL7 4285"
+     ],
+     "cds": [
+      "BCD 15705-2/19"
+     ]
+    },
+    {
+     "number": "51",
+     "masters": [
+      "NA 11 794",
+      "111 323"
+     ],
+     "title": "Leavin' Town",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "singles": [
+      "De 9-31629"
+     ],
+     "albums": [
+      "DL7 4285"
+     ],
+     "cds": [
+      "BCD 15705-2/20"
+     ]
+    },
+    {
+     "number": "52",
+     "masters": [
+      "NA 11 795",
+      "111 324"
+     ],
+     "title": "Don't Give Your Heart To A Rambler",
+     "writers": [
+      "Jimmie Skinner"
+     ],
+     "albums": [
+      "DL7 4285"
+     ],
+     "cds": [
+      "BCD 15705-2/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "October 30, 1961",
+   "details": "19:00-22:30",
+   "place": "Bradley Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "Paul McCoy Humphrey 'Williams'",
+     "role": "tenor vocal*/mandolin"
+    },
+    {
+     "name": "Paul Craft",
+     "role": "baritone vocal#/banjo"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "William Paul 'Willie' Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "53",
+     "masters": [
+      "NA 11 796",
+      "111 325"
+     ],
+     "title": "God Guide Our Leader's Hand*",
+     "writers": [
+      "Jimmy Martin",
+      "Tex Climer",
+      "Paul Williams"
+     ],
+     "singles": [
+      "De 9-31376"
+     ],
+     "albums": [
+      "DL7 4360"
+     ],
+     "cds": [
+      "BCD 15705-2/22"
+     ]
+    },
+    {
+     "number": "54",
+     "masters": [
+      "NA 11 797",
+      "111 326"
+     ],
+     "title": "Train 45",
+     "writers": [
+      "G.B. Grayson"
+     ],
+     "albums": [
+      "DL7 4285"
+     ],
+     "cds": [
+      "BCD 15705-2/23"
+     ]
+    },
+    {
+     "number": "55",
+     "masters": [
+      "NA 11 798",
+      "111 327"
+     ],
+     "title": "Mr. Engineer*",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "albums": [
+      "DL7 4769",
+      "MCA 435"
+     ],
+     "cds": [
+      "BCD 15705-2/24"
+     ]
+    },
+    {
+     "number": "56",
+     "masters": [
+      "NA 11 799",
+      "111 328"
+     ],
+     "title": "This World Is Not My Home*",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "albums": [
+      "DL7 4360"
+     ],
+     "cds": [
+      "BCD 15705-2/25"
+     ]
+    },
+    {
+     "number": "57",
+     "masters": [
+      "NA 11 800",
+      "111 329"
+     ],
+     "title": "Drink Up And Go Home*/#",
+     "writers": [
+      "Freddie Hart"
+     ],
+     "albums": [
+      "DL7 4285"
+     ],
+     "cds": [
+      "BCD 15705-2/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "August 29, 1962",
+   "details": "14:00-17:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "Paul McCoy Humphrey 'Williams'",
+     "role": "tenor vocal/mandolin"
+    },
+    {
+     "name": "William Hundley 'Bill' Emerson",
+     "role": "banjo"
+    },
+    {
+     "name": "Joseph S. 'Joe' Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    },
+    {
+     "name": "Kirk Hansard",
+     "role": "bass vocal"
+    },
+    {
+     "name": "Lois Johnson",
+     "role": "high baritone vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "58",
+     "masters": [
+      "NA 12 167",
+      "112 553"
+     ],
+     "title": "Lord I'm Coming Home",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "DL7 4360"
+     ],
+     "cds": [
+      "BCD 15705-2/27"
+     ]
+    },
+    {
+     "number": "59",
+     "masters": [
+      "NA 12 168",
+      "112 554"
+     ],
+     "title": "Goodbye",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "singles": [
+      "De 9-31987"
+     ],
+     "albums": [
+      "DL7 4360"
+     ],
+     "cds": [
+      "BCD 15705-2/28"
+     ]
+    },
+    {
+     "number": "60",
+     "masters": [
+      "NA 12 169",
+      "112 555"
+     ],
+     "title": "Pray The Clouds Away",
+     "writers": [
+      "Jimmy Martin"
+     ],
+     "singles": [
+      "De 9-32092"
+     ],
+     "albums": [
+      "DL7 4360"
+     ],
+     "cds": [
+      "BCD 15705-2/29"
+     ]
+    },
+    {
+     "number": "61",
+     "masters": [
+      "NA 12 170",
+      "112 556"
+     ],
+     "title": "Give Me The Roses Now",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "singles": [
+      "De 9-32092"
+     ],
+     "albums": [
+      "DL7 4360"
+     ],
+     "cds": [
+      "BCD 15705-2/30"
+     ]
+    },
+    {
+     "number": "62",
+     "masters": [
+      "NA 12 171",
+      "112 557"
+     ],
+     "title": "Prayer Bell Of Heaven",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "singles": [
+      "De 9-31442"
+     ],
+     "albums": [
+      "DL7 4360"
+     ],
+     "cds": [
+      "BCD 15705-3/1"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "August 30, 1962",
+   "details": "14:00-17:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/low tenor vocal**/guitar"
+    },
+    {
+     "name": "Paul McCoy Humphrey 'Williams'",
+     "role": "tenor vocal*/lead vocal**/high lead vocal on verse+/mandolin"
+    },
+    {
+     "name": "William Hundley 'Bill' Emerson",
+     "role": "baritone vocal##/banjo"
+    },
+    {
+     "name": "Joseph S. 'Joe' Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Kirk Hansard",
+     "role": "bass vocal#/drums++"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    },
+    {
+     "name": "Lois Johnson",
+     "role": "high baritone vocal#"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "63",
+     "masters": [
+      "NA 12 172",
+      "112 558"
+     ],
+     "title": "Give Me Your Hand*/++",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "albums": [
+      "DL7 4360"
+     ],
+     "cds": [
+      "BCD 15705-3/2"
+     ]
+    },
+    {
+     "number": "64",
+     "masters": [
+      "NA 12 173",
+      "112 559"
+     ],
+     "title": "Stormy Waters**/++",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "albums": [
+      "DL7 5226"
+     ],
+     "cds": [
+      "BCD 15705-3/3"
+     ]
+    },
+    {
+     "number": "65",
+     "masters": [
+      "NA 12 174",
+      "112 560"
+     ],
+     "title": "What Would You Give In Exchange*/++",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "albums": [
+      "DL7 4360"
+     ],
+     "cds": [
+      "BCD 15705-3/4"
+     ]
+    },
+    {
+     "number": "66",
+     "masters": [
+      "NA 12 175",
+      "112 561"
+     ],
+     "title": "Shut-In's Prayer#/*",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "singles": [
+      "De 9-31442"
+     ],
+     "albums": [
+      "DL7 4360"
+     ],
+     "cds": [
+      "BCD 15705-3/5"
+     ]
+    },
+    {
+     "number": "67",
+     "masters": [
+      "NA 12 176",
+      "112 562"
+     ],
+     "title": "A Beautiful Life*/#/##",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "albums": [
+      "DL7 5226"
+     ],
+     "cds": [
+      "BCD 15705-3/6"
+     ]
+    },
+    {
+     "number": "68",
+     "masters": [
+      "NA 12 177",
+      "112 563"
+     ],
+     "title": "Little White Church*/+/#",
+     "writers": [
+      "Eugene Wellman"
+     ],
+     "albums": [
+      "DL7 4360"
+     ],
+     "cds": [
+      "BCD 15705-3/7"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives no single for nos. 63 and 68. Praguefrank’s list of singles has them on Decca 32517, “Give Me Your Hand / Little White Church”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "August 31, 1962",
+   "details": "14:00-17:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "Paul McCoy Humphrey 'Williams'",
+     "role": "tenor vocal/mandolin"
+    },
+    {
+     "name": "William Hundley 'Bill' Emerson",
+     "role": "unison and baritone opening line vocal*/banjo"
+    },
+    {
+     "name": "Joseph S. 'Joe' Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Douglas G. 'Doug' Kirkham",
+     "role": "drums"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    },
+    {
+     "name": "Kirk Hansard",
+     "role": "bass vocal#"
+    },
+    {
+     "name": "Lois Johnson",
+     "role": "high baritone vocal#"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "69",
+     "masters": [
+      "NA 12 180",
+      "112 585"
+     ],
+     "title": "The Old Man's Drunk Again#",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams"
+     ],
+     "singles": [
+      "De 9-31461",
+      "ED 34251",
+      "ED 2773"
+     ],
+     "albums": [
+      "DL7 4536"
+     ],
+     "cds": [
+      "BCD 15705-3/8"
+     ]
+    },
+    {
+     "number": "70",
+     "masters": [
+      "NA 12 181",
+      "112 586"
+     ],
+     "title": "Moonshine Hollow#",
+     "writers": [
+      "Jimmy Martin",
+      "Paul Williams",
+      "Norman Vaughn"
+     ],
+     "singles": [
+      "De 9-32461"
+     ],
+     "albums": [
+      "DL7 5116",
+      "CB 20010"
+     ],
+     "cds": [
+      "BCD 15705-3/9"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives De 9-32461 for three titles: nos. 70, 97 and 108. Praguefrank’s list of singles has “Moonshine Hollow / Red Rooster” (nos. 70 and 108) for this number; no. 97 is on MCA 40237."
+      }
+     ]
+    },
+    {
+     "number": "71",
+     "masters": [
+      "NA 12 182",
+      "112 587"
+     ],
+     "title": "Hey Lonesome*",
+     "writers": [
+      "Jimmy Martin",
+      "Sam Humphrey"
+     ],
+     "singles": [
+      "De 9-31461",
+      "ED 2752"
+     ],
+     "albums": [
+      "DL7 4536"
+     ],
+     "cds": [
+      "BCD 15705-3/10"
+     ]
+    },
+    {
+     "number": "72",
+     "masters": [
+      "NA 12 183",
+      "112 588"
+     ],
+     "title": "Tennessee#",
+     "writers": [
+      "Jimmy Martin",
+      "Doyle Neikirk"
+     ],
+     "singles": [
+      "De 9-32300"
+     ],
+     "albums": [
+      "DL7 4996",
+      "DL7 5343"
+     ],
+     "cds": [
+      "BCD 15705-3/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "September 17, 1963",
+   "details": "14:00-17:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "William Warner 'Bill' Torbert, Jr",
+     "role": "mandolin"
+    },
+    {
+     "name": "James Dee 'J.D.' Crowe",
+     "role": "tenor vocal*/banjo"
+    },
+    {
+     "name": "Joseph S. 'Joe' Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Douglas G. 'Doug' Kirkham",
+     "role": "drums"
+    },
+    {
+     "name": "Clarence E. 'Tater' Tate",
+     "role": "bass vocal*/fiddle"
+    },
+    {
+     "name": "Helen 'Penny Jay' Morgan",
+     "role": "high baritone vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "73",
+     "masters": [
+      "NA 12 660",
+      "114 032"
+     ],
+     "title": "Widow Maker*",
+     "writers": [
+      "Penny Jay",
+      "Buddy Wilson"
+     ],
+     "singles": [
+      "De 9-31558",
+      "ED 34251",
+      "ED 2773"
+     ],
+     "albums": [
+      "DL7 4536"
+     ],
+     "cds": [
+      "BCD 15705-3/12"
+     ]
+    },
+    {
+     "number": "74",
+     "masters": [
+      "NA 12 661",
+      "114 033"
+     ],
+     "title": "I'm Thinking Tonight Of My Blue Eyes",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "albums": [
+      "DL7 4536"
+     ],
+     "cds": [
+      "BCD 15705-3/13"
+     ]
+    },
+    {
+     "number": "75",
+     "masters": [
+      "NA 12 662",
+      "114 034"
+     ],
+     "title": "Red River Valley",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "De 9-31558",
+      "ED 2773"
+     ],
+     "albums": [
+      "DL7 4891"
+     ],
+     "cds": [
+      "BCD 15705-3/14"
+     ]
+    },
+    {
+     "number": "76",
+     "masters": [
+      "NA 12 663",
+      "114 035"
+     ],
+     "title": "John Henry",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "DL7 4643"
+     ],
+     "cds": [
+      "BCD 15705-3/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "February 12, 1964",
+   "details": "14:00-17:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "Meredith E. 'Mike' Miller",
+     "role": "baritone vocal*/tenor vocal#/banjo"
+    },
+    {
+     "name": "Vernon Derrick",
+     "role": "tenor vocal*/high baritone vocal#/mandolin"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "77",
+     "masters": [
+      "NA 12 836",
+      "114 530"
+     ],
+     "title": "Truck Driving Man*",
+     "writers": [
+      "Terry Fell"
+     ],
+     "singles": [
+      "ED 34251"
+     ],
+     "albums": [
+      "DL7 4536"
+     ],
+     "cds": [
+      "BCD 15705-3/16"
+     ]
+    },
+    {
+     "number": "78",
+     "masters": [
+      "NA 12 837",
+      "114 531"
+     ],
+     "title": "There's More Pretty Girls Than One#",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "ED 34251"
+     ],
+     "albums": [
+      "DL7 4536"
+     ],
+     "cds": [
+      "BCD 15705-3/17"
+     ]
+    },
+    {
+     "number": "79",
+     "masters": [
+      "NA 12 838",
+      "114 532"
+     ],
+     "title": "Six Days On The Road",
+     "writers": [
+      "Earl Green",
+      "Bob Montgomery"
+     ],
+     "singles": [
+      "ED 34251"
+     ],
+     "albums": [
+      "DL7 4536"
+     ],
+     "cds": [
+      "BCD 15705-3/18"
+     ]
+    },
+    {
+     "number": "80",
+     "masters": [
+      "NA 12 839",
+      "114 533"
+     ],
+     "title": "Truck Driver's Queen",
+     "writers": [
+      "Charlie Moore",
+      "Bill Napier"
+     ],
+     "singles": [
+      "De 9-33021",
+      "ED 34251"
+     ],
+     "albums": [
+      "DL7 4536"
+     ],
+     "cds": [
+      "BCD 15705-3/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "April 22, 1964",
+   "details": "18:00-21:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Meredith E. 'Mike' Miller",
+     "role": "baritone vocal*/tenor vocal#/banjo"
+    },
+    {
+     "name": "Vernon Derrick",
+     "role": "tenor vocal*/high baritone vocal#/mandolin"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    },
+    {
+     "name": "Helen 'Penny Jay' Morgan",
+     "role": "harmony vocal##"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "81",
+     "masters": [
+      "NA 12 912",
+      "114 820"
+     ],
+     "title": "I'd Rather Have America#/##",
+     "writers": [
+      "Penny Jay"
+     ],
+     "singles": [
+      "De 9-31629"
+     ],
+     "albums": [
+      "DL7 4643"
+     ],
+     "cds": [
+      "BCD 15705-3/20"
+     ]
+    },
+    {
+     "number": "82",
+     "masters": [
+      "NA 12 913",
+      "114 821"
+     ],
+     "title": "Little Robin#",
+     "writers": [
+      "Hank Cochran"
+     ],
+     "albums": [
+      "MCA 435"
+     ],
+     "cds": [
+      "BCD 15705-3/21"
+     ]
+    },
+    {
+     "number": "83",
+     "masters": [
+      "NA 12 914",
+      "114 822"
+     ],
+     "title": "There's Better Times A'Coming*",
+     "writers": [
+      "Cal Veale"
+     ],
+     "singles": [
+      "MCA 40449"
+     ],
+     "albums": [
+      "DL7 4643"
+     ],
+     "cds": [
+      "BCD 15705-3/22"
+     ]
+    },
+    {
+     "number": "84",
+     "masters": [
+      "NA 12 915",
+      "114 823"
+     ],
+     "title": "20-20 Vision#",
+     "writers": [
+      "Milton Estes",
+      "Joe Allison"
+     ],
+     "singles": [
+      "De 9-31748"
+     ],
+     "albums": [
+      "DL7 4643"
+     ],
+     "cds": [
+      "BCD 15705-3/23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "August 13, 1964",
+   "details": "14:00-17:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar/contractor"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Meredith E. 'Mike' Miller",
+     "role": "baritone vocal*/tenor vocal#/banjo"
+    },
+    {
+     "name": "Vernon Derrick",
+     "role": "tenor vocal*/high baritone vocal#/mandolin"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "85",
+     "masters": [
+      "NA 13 041",
+      "115 164"
+     ],
+     "title": "Guitar Picking President#",
+     "writers": [
+      "Thomas Hall"
+     ],
+     "singles": [
+      "De 9-31680"
+     ],
+     "albums": [
+      "DL7 4643"
+     ],
+     "cds": [
+      "BCD 15705-3/24"
+     ]
+    },
+    {
+     "number": "86",
+     "masters": [
+      "NA 13 042",
+      "115 165"
+     ],
+     "title": "It Takes One To Know One*",
+     "writers": [
+      "Harlan Howard",
+      "Freddie Hart"
+     ],
+     "singles": [
+      "De 9-31680"
+     ],
+     "albums": [
+      "DL7 4643"
+     ],
+     "cds": [
+      "BCD 15705-3/25"
+     ]
+    },
+    {
+     "number": "87",
+     "masters": [
+      "NA 13 043",
+      "115 166"
+     ],
+     "title": "Sunny Side Of The Mountain",
+     "writers": [
+      "Harry McAuliffe",
+      "Bobby Gregory"
+     ],
+     "singles": [
+      "De 9-31748",
+      "MCA 40076"
+     ],
+     "albums": [
+      "DL7 4643"
+     ],
+     "cds": [
+      "BCD 15705-3/26"
+     ]
+    },
+    {
+     "number": "88",
+     "masters": [
+      "NA 13 044",
+      "115 167"
+     ],
+     "title": "Snow White Grave",
+     "writers": [
+      "M.F. Turner",
+      "Roy Duke"
+     ],
+     "albums": [
+      "DL7 4643"
+     ],
+     "cds": [
+      "BCD 15705-3/27"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "March 9, 1965",
+   "details": "14:00-17:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "Meredith E. 'Mike' Miller",
+     "role": "baritone vocal*/banjo"
+    },
+    {
+     "name": "Vernon Derrick",
+     "role": "tenor vocal*/mandolin"
+    },
+    {
+     "name": "Floyd Taylor 'Lightnin'' Chance",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Benny Martin",
+     "role": "fiddle#"
+    },
+    {
+     "name": "William Paul 'Willie' Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "89",
+     "masters": [
+      "NA 13 341",
+      "115 783"
+     ],
+     "title": "Poor Ellen Smith#",
+     "writers": [
+      "Jimmy Martin",
+      "Harold Donny"
+     ],
+     "albums": [
+      "DL7 4643"
+     ],
+     "cds": [
+      "BCD 15705-3/28"
+     ]
+    },
+    {
+     "number": "90",
+     "masters": [
+      "NA 13 342",
+      "115 784"
+     ],
+     "title": "Shenandoah Waltz#",
+     "writers": [
+      "Clyde Moody",
+      "Chubby Wise"
+     ],
+     "albums": [
+      "DL7 4643"
+     ],
+     "cds": [
+      "BCD 15705-3/29"
+     ]
+    },
+    {
+     "number": "91",
+     "masters": [
+      "NA 13 343",
+      "115 785"
+     ],
+     "title": "I'm Coming Back But I Don't Know When*",
+     "writers": [
+      "Charlie Monroe"
+     ],
+     "albums": [
+      "DL7 4643"
+     ],
+     "cds": [
+      "BCD 15705-4/1"
+     ]
+    },
+    {
+     "number": "92",
+     "masters": [
+      "NA 13 344",
+      "115 786"
+     ],
+     "title": "In The Pines*",
+     "writers": [
+      "Jimmie Davis",
+      "Clayton McMichen",
+      "Slim Bryant"
+     ],
+     "albums": [
+      "DL7 4643"
+     ],
+     "cds": [
+      "BCD 15705-4/2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "July 8, 1965",
+   "details": "18:00-21:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar/contractor"
+    },
+    {
+     "name": "William Hundley 'Bill' Emerson",
+     "role": "banjo"
+    },
+    {
+     "name": "Earl Moses Taylor",
+     "role": "mandolin/harmonica*"
+    },
+    {
+     "name": "Vernon Derrick",
+     "role": "fiddle"
+    },
+    {
+     "name": "Floyd Taylor 'Lightnin'' Chance",
+     "role": "bass/leader"
+    },
+    {
+     "name": "William Paul Ackerman",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "93",
+     "masters": [
+      "NA 13 663",
+      "116 336"
+     ],
+     "title": "The Last Song",
+     "writers": [
+      "L.E. White",
+      "Jimmy Martin"
+     ],
+     "singles": [
+      "De 9-31846"
+     ],
+     "albums": [
+      "DL7 4769",
+      "MCA 435"
+     ],
+     "cds": [
+      "BCD 15705-4/3"
+     ]
+    },
+    {
+     "number": "94",
+     "masters": [
+      "NA 13 664",
+      "116 337"
+     ],
+     "title": "Sweet Dixie",
+     "writers": [
+      "Bill Emerson",
+      "Jimmy Martin"
+     ],
+     "singles": [
+      "De 9-31846"
+     ],
+     "albums": [
+      "DL7 4769"
+     ],
+     "cds": [
+      "BCD 15705-4/4"
+     ]
+    },
+    {
+     "number": "95",
+     "masters": [
+      "NA 13 665",
+      "116 338"
+     ],
+     "title": "Wild Indian",
+     "writers": [
+      "Jimmy Martin",
+      "Harold Donny"
+     ],
+     "singles": [
+      "De 9-32201"
+     ],
+     "albums": [
+      "DL7 4891"
+     ],
+     "cds": [
+      "BCD 15705-4/5"
+     ]
+    },
+    {
+     "number": "96",
+     "masters": [
+      "NA 13 666",
+      "116 339"
+     ],
+     "title": "Run Boy Run",
+     "writers": [
+      "Jimmy Martin",
+      "Harold Donny"
+     ],
+     "singles": [
+      "De 9-31921"
+     ],
+     "albums": [
+      "DL7 4769"
+     ],
+     "cds": [
+      "BCD 15705-4/6"
+     ]
+    },
+    {
+     "number": "97",
+     "masters": [
+      "NA 13 667",
+      "116 340"
+     ],
+     "title": "Theme Time",
+     "writers": [
+      "Jimmy Martin",
+      "Bill Emerson",
+      "Paul Williams"
+     ],
+     "singles": [
+      "De 9-32461",
+      "MCA 40237"
+     ],
+     "albums": [
+      "DL7 4891"
+     ],
+     "cds": [
+      "BCD 15705-4/7"
+     ]
+    },
+    {
+     "number": "98",
+     "masters": [
+      "NA 13 668",
+      "116 341"
+     ],
+     "title": "Orange Blossom Special*",
+     "writers": [
+      "Ervin Rouse"
+     ],
+     "albums": [
+      "DL7 4891"
+     ],
+     "cds": [
+      "BCD 15705-4/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "December 22, 1965",
+   "details": "14:00-15:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "William Hundley 'Bill' Emerson",
+     "role": "baritone vocal*/banjo"
+    },
+    {
+     "name": "William Warner 'Bill' Torbert, Jr",
+     "role": "coughing vocal*/mandolin"
+    },
+    {
+     "name": "Floyd Taylor 'Lightnin'' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Vernon Derrick",
+     "role": "tenor vocal*/fiddle/mandolin*"
+    },
+    {
+     "name": "William Paul 'Willie' Ackerman",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "99",
+     "masters": [
+      "NA 13 848",
+      "116 868"
+     ],
+     "title": "I Can't Quit Cigarettes*",
+     "writers": [
+      "Jerry Crutchfield",
+      "Billy Kitchen"
+     ],
+     "singles": [
+      "De 9-31921"
+     ],
+     "albums": [
+      "DL7 4769"
+     ],
+     "cds": [
+      "BCD 15705-4/9"
+     ]
+    },
+    {
+     "number": "100",
+     "masters": [
+      "NA 13 849",
+      "116 869"
+     ],
+     "title": "Lost Highway",
+     "writers": [
+      "Leon Payne"
+     ],
+     "albums": [
+      "DL7 4769"
+     ],
+     "cds": [
+      "BCD 15705-4/10"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "NA 13 850",
+      "116 870"
+     ],
+     "title": "The Good Things Out Weigh The Bad",
+     "writers": [
+      "Jake Lambert",
+      "Burkett Graves"
+     ],
+     "albums": [
+      "DL7 4769"
+     ],
+     "cds": [
+      "BCD 15705-4/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "January 10, 1966",
+   "details": "10:00-13:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar/contractor"
+    },
+    {
+     "name": "William Hundley 'Bill' Emerson",
+     "role": "tenor vocal*/banjo"
+    },
+    {
+     "name": "William Warner 'Bill' Torbert, Jr",
+     "role": "mandolin/rhythm mandolin#"
+    },
+    {
+     "name": "Vernon Derrick",
+     "role": "high baritone vocal*/fiddle/mandolin break#"
+    },
+    {
+     "name": "Floyd Taylor 'Lightnin'' Chance",
+     "role": "bass/leader"
+    },
+    {
+     "name": "William Paul 'Willie' Ackerman",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "102",
+     "masters": [
+      "NA 13 866",
+      "116 906"
+     ],
+     "title": "The Summer's Come And Gone",
+     "writers": [
+      "Bill Monroe"
+     ],
+     "albums": [
+      "DL7 4769"
+     ],
+     "cds": [
+      "BCD 15705-4/12"
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "NA 13 867",
+      "116 907"
+     ],
+     "title": "Fraulein",
+     "writers": [
+      "Lawton Williams"
+     ],
+     "albums": [
+      "DL7 4769"
+     ],
+     "cds": [
+      "BCD 15705-4/13"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "NA 13 868",
+      "116 908"
+     ],
+     "title": "You're Gonna Change (Or I'm Gonna Leave)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "De 9-32031"
+     ],
+     "albums": [
+      "DL7 4769"
+     ],
+     "cds": [
+      "BCD 15705-4/14"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "NA 13 869",
+      "116 909"
+     ],
+     "title": "Tennessee Waltz",
+     "writers": [
+      "Pee Wee King",
+      "Redd Stewart"
+     ],
+     "albums": [
+      "DL7 4769"
+     ],
+     "cds": [
+      "BCD 15705-4/15"
+     ]
+    },
+    {
+     "number": "106",
+     "masters": [
+      "NA 13 870",
+      "116 910"
+     ],
+     "title": "Little Maggie, She's So Sweet#",
+     "writers": [
+      "Jimmy Martin",
+      "Harold Donny",
+      "Bill Emerson"
+     ],
+     "albums": [
+      "DL7 4891"
+     ],
+     "cds": [
+      "BCD 15705-4/16"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The personnel of this session has vocal credits marked *, but none of its titles (nos. 102–106) is printed with *."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "November 22, 1966",
+   "details": "14:00-17:00",
+   "place": "Bradley's Barn, Mount Juliet, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "James Dee 'J.D.' Crowe",
+     "role": "banjo"
+    },
+    {
+     "name": "Vernon Derrick",
+     "role": "mandolin"
+    },
+    {
+     "name": "Robert 'Bill' Yates",
+     "role": "bass"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Leonard B. 'Len' 'Snuffy' Miller",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "107",
+     "masters": [
+      "NA 14 361",
+      "118 211"
+     ],
+     "title": "Big Country",
+     "writers": [
+      "Vernon Derrick",
+      "Jimmy Martin"
+     ],
+     "singles": [
+      "De 9-32132"
+     ],
+     "albums": [
+      "DL7 4891"
+     ],
+     "cds": [
+      "BCD 15705-4/17"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "NA 14 362",
+      "118 212"
+     ],
+     "title": "Red Rooster",
+     "writers": [
+      "Jimmy Martin",
+      "Harold Donny"
+     ],
+     "singles": [
+      "De 9-32461"
+     ],
+     "albums": [
+      "DL7 4891"
+     ],
+     "cds": [
+      "BCD 15705-4/18"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "NA 14 363",
+      "118 213"
+     ],
+     "title": "Crow On The Banjo",
+     "writers": [
+      "J.D. Crowe",
+      "Jimmy Martin"
+     ],
+     "albums": [
+      "DL7 4891"
+     ],
+     "cds": [
+      "BCD 15705-4/19"
+     ]
+    },
+    {
+     "number": "110",
+     "masters": [
+      "NA 14 364",
+      "118 214"
+     ],
+     "title": "You Are My Sunshine",
+     "writers": [
+      "Jimmie Davis",
+      "Charles Mitchell"
+     ],
+     "albums": [
+      "DL7 4891"
+     ],
+     "cds": [
+      "BCD 15705-4/20"
+     ]
+    },
+    {
+     "number": "111",
+     "masters": [
+      "NA 14 365",
+      "118 215"
+     ],
+     "title": "Going Up Dry Branch",
+     "writers": [
+      "Jimmy Martin",
+      "Buddy Spicher"
+     ],
+     "albums": [
+      "DL7 4891"
+     ],
+     "cds": [
+      "BCD 15705-4/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "February 7, 1967",
+   "details": "14:00-17:00",
+   "place": "Bradley's Barn, Mount Juliet, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar/contractor"
+    },
+    {
+     "name": "Leon Rhodes",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Victor Howard 'Vic' Jordan",
+     "role": "baritone vocal/banjo"
+    },
+    {
+     "name": "Vernon Derrick",
+     "role": "tenor vocal/mandolin"
+    },
+    {
+     "name": "Robert 'Bill' Yates",
+     "role": "bass vocal/bass"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Leonard B. 'Len' 'Snuffy' Miller",
+     "role": "drums/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "112",
+     "masters": [
+      "NA 14 490",
+      "118 610"
+     ],
+     "title": "Living Like A Fool",
+     "writers": [
+      "Jerry Crutchfield",
+      "Buckley Maxwell"
+     ],
+     "singles": [
+      "De 9-32132"
+     ],
+     "albums": [
+      "DL7 4996",
+      "CB 20010"
+     ],
+     "cds": [
+      "BCD 15705-4/22"
+     ]
+    },
+    {
+     "number": "113",
+     "masters": [
+      "NA 14 491",
+      "118 611"
+     ],
+     "title": "Union County",
+     "writers": [
+      "Jimmy Martin",
+      "Harold Donny"
+     ],
+     "albums": [
+      "DL7 4891"
+     ],
+     "cds": [
+      "BCD 15705-4/23"
+     ]
+    },
+    {
+     "number": "114",
+     "masters": [
+      "NA 14 492",
+      "118 612"
+     ],
+     "title": "Uptown Blues",
+     "writers": [
+      "Jimmy Martin",
+      "Buddy Spicher"
+     ],
+     "albums": [
+      "DL7 4891"
+     ],
+     "cds": [
+      "BCD 15705-4/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "August 9, 1967",
+   "details": "14:00-17:00",
+   "place": "Bradley's Barn, Mount Juliet, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar/contractor"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Rual Holt Yarbrough",
+     "role": "baritone vocal/banjo"
+    },
+    {
+     "name": "Paul McCoy Humphrey 'Williams'",
+     "role": "tenor vocal/mandolin"
+    },
+    {
+     "name": "Robert 'Bill' Yates",
+     "role": "bass vocal/bass"
+    },
+    {
+     "name": "Vassar G. Clements",
+     "role": "fiddle"
+    },
+    {
+     "name": "Leonard B. 'Len' 'Snuffy' Miller",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "115",
+     "masters": [
+      "NA 14 765",
+      "119 319"
+     ],
+     "title": "Goin' Ape (Over You)",
+     "writers": [
+      "Abe Mulkey",
+      "Bruce Delaney"
+     ],
+     "singles": [
+      "De 9-32201"
+     ],
+     "albums": [
+      "DL7 4996",
+      "CB 20010"
+     ],
+     "cds": [
+      "BCD 15705-4/25"
+     ]
+    },
+    {
+     "number": "116",
+     "masters": [
+      "NA 14 766",
+      "119 320"
+     ],
+     "title": "Steal Away Somewhere And Die",
+     "writers": [
+      "Earle Younger",
+      "Jimmy Martin"
+     ],
+     "singles": [
+      "De 9-32300"
+     ],
+     "albums": [
+      "DL7 4996",
+      "CB 20010"
+     ],
+     "cds": [
+      "BCD 15705-4/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "July 25, 1968",
+   "details": "14:00-17:00",
+   "place": "Bradley's Barn, Mount Juliet, Tennessee",
+   "producer": "Harry Silverstein",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Chris R. Warner",
+     "role": "banjo"
+    },
+    {
+     "name": "Paul McCoy Humphrey 'Williams'",
+     "role": "tenor vocal/mandolin"
+    },
+    {
+     "name": "Robert 'Bill' Yates",
+     "role": "bass"
+    },
+    {
+     "name": "Vernon Derrick",
+     "role": "high baritone vocal*/baritone vocal#/fiddle"
+    },
+    {
+     "name": "Leonard B. 'Len' 'Snuffy' Miller",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "117",
+     "masters": [
+      "NA 15 218",
+      "120 647"
+     ],
+     "title": "Freeborn Man",
+     "writers": [
+      "Keith Allison",
+      "Mark Lindsay"
+     ],
+     "singles": [
+      "De 9-32378"
+     ],
+     "albums": [
+      "DL7 5116",
+      "DL7 5343"
+     ],
+     "cds": [
+      "BCD 15705-4/27"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "NA 15 219",
+      "120 648"
+     ],
+     "title": "Losing You*",
+     "writers": [
+      "Jimmy Martin",
+      "Edria Humphrey"
+     ],
+     "singles": [
+      "De 9-32378"
+     ],
+     "albums": [
+      "DL7 5116",
+      "DL7 5343"
+     ],
+     "cds": [
+      "BCD 15705-4/28"
+     ]
+    },
+    {
+     "number": "119",
+     "masters": [
+      "NA 15 220",
+      "120 649"
+     ],
+     "title": "Just An Old Standby",
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 15705-5/1"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "NA 15 221",
+      "120 650"
+     ],
+     "title": "Slowly#",
+     "writers": [
+      "Webb Pierce",
+      "Tommy Hill"
+     ],
+     "albums": [
+      "DL7 5116"
+     ],
+     "cds": [
+      "BCD 15705-5/2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "May 2, 1969",
+   "details": "14:00-17:00",
+   "place": "Bradley's Barn, Mount Juliet, Tennessee",
+   "producer": "Harry Silverstein",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar/leader"
+    },
+    {
+     "name": "Chris R. Warner",
+     "role": "baritone vocal*/banjo"
+    },
+    {
+     "name": "Vernon Derrick",
+     "role": "tenor vocal*/mandolin"
+    },
+    {
+     "name": "Robert 'Bill' Yates",
+     "role": "bass vocal*/bass"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Paul 'Willie' Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Gloria Belle Flickinger",
+     "role": "high baritone vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "121",
+     "masters": [
+      "NA 15 601",
+      "121 615"
+     ],
+     "title": "Lonesome Prison Blues",
+     "writers": [
+      "Jimmy Martin",
+      "H. Donny"
+     ],
+     "singles": [
+      "De 9-32934"
+     ],
+     "albums": [
+      "DL7 5116",
+      "DL7 5343"
+     ],
+     "cds": [
+      "BCD 15705-5/3"
+     ]
+    },
+    {
+     "number": "122",
+     "masters": [
+      "NA 15 602",
+      "121 616"
+     ],
+     "title": "Shackles And Chains",
+     "writers": [
+      "Jimmie Davis"
+     ],
+     "singles": [
+      "De 9-32553"
+     ],
+     "albums": [
+      "DL7 5116"
+     ],
+     "cds": [
+      "BCD 15705-5/4"
+     ]
+    },
+    {
+     "number": "123",
+     "masters": [
+      "NA 15 603",
+      "121 617"
+     ],
+     "title": "Doin' My Time",
+     "writers": [
+      "Jimmie Skinner"
+     ],
+     "albums": [
+      "DL7 5116"
+     ],
+     "cds": [
+      "BCD 15705-5/5"
+     ]
+    },
+    {
+     "number": "124",
+     "masters": [
+      "NA 15 604",
+      "121 618"
+     ],
+     "title": "Milwaukee Here I Come*",
+     "writers": [
+      "Lee Fikes"
+     ],
+     "singles": [
+      "De 9-32553"
+     ],
+     "albums": [
+      "DL7 5116",
+      "DL7 5343"
+     ],
+     "cds": [
+      "BCD 15705-5/6"
+     ]
+    },
+    {
+     "number": "125",
+     "masters": [
+      "NA 15 605",
+      "121 619"
+     ],
+     "title": "Arab Bounce",
+     "writers": [
+      "Vernon Derrick",
+      "Jimmy Martin"
+     ],
+     "singles": [
+      "De 9-32674"
+     ],
+     "albums": [
+      "DL7 5116",
+      "CB 20010"
+     ],
+     "cds": [
+      "BCD 15705-5/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "March 3, 1970",
+   "details": "14:00-17:00",
+   "place": "Bradley's Barn, Mount Juliet, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar/leader"
+    },
+    {
+     "name": "Joseph L. 'Joe' Edwards",
+     "role": "dobro guitar"
+    },
+    {
+     "name": "Alan Munde",
+     "role": "banjo"
+    },
+    {
+     "name": "Doyle Lawson",
+     "role": "tenor vocal/mandolin"
+    },
+    {
+     "name": "Vernon Derrick",
+     "role": "baritone vocal/fiddle"
+    },
+    {
+     "name": "Joseph S. 'Joe' Zinkan",
+     "role": "electric bass"
+    },
+    {
+     "name": "Ernest Glen Davis",
+     "role": "drums"
+    },
+    {
+     "name": "Gloria Belle Flickinger",
+     "role": "high baritone vocal"
+    },
+    {
+     "name": "Unknown",
+     "role": "bass vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "126",
+     "masters": [
+      "NA 15 919",
+      "122 526"
+     ],
+     "title": "Homesick",
+     "writers": [
+      "Hank Williams",
+      "Hank Williams, Jr."
+     ],
+     "singles": [
+      "De 9-33021"
+     ],
+     "albums": [
+      "MCA 435"
+     ],
+     "cds": [
+      "BCD 15705-5/8"
+     ]
+    },
+    {
+     "number": "127",
+     "masters": [
+      "NA 15 920",
+      "122 527"
+     ],
+     "title": "(I've Got My) Future On Ice",
+     "writers": [
+      "Jerry Crutchfield",
+      "Edria Humphrey"
+     ],
+     "singles": [
+      "De 9-32674"
+     ],
+     "albums": [
+      "DL7 5343"
+     ],
+     "cds": [
+      "BCD 15705-5/9"
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "NA 15 921",
+      "122 528"
+     ],
+     "title": "Midnight Rambler*",
+     "writers": [
+      "Jimmy Martin"
+     ],
+     "albums": [
+      "DL7 5343"
+     ],
+     "cds": [
+      "BCD 15705-5/10"
+     ]
+    },
+    {
+     "number": "129",
+     "masters": [
+      "NA 15 922",
+      "122 529"
+     ],
+     "title": "Between Fire And Water",
+     "writers": [
+      "Eddie Seiler",
+      "Sol Marcus",
+      "Ralph Care"
+     ],
+     "albums": [
+      "MCA 435"
+     ],
+     "cds": [
+      "BCD 15705-5/11"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives no single for nos. 128 and 129. Praguefrank has Decca 32750 for both."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "May 5, 1970",
+   "details": "18:00-21:30",
+   "place": "Bradley's Barn, Mount Juliet, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar/leader"
+    },
+    {
+     "name": "Alan Munde",
+     "role": "banjo"
+    },
+    {
+     "name": "Doyle Lawson",
+     "role": "tenor vocal/mandolin"
+    },
+    {
+     "name": "Vernon Derrick",
+     "role": "baritone vocal/fiddle"
+    },
+    {
+     "name": "Joseph S. 'Joe' Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Gloria Belle Flickinger",
+     "role": "high baritone vocal"
+    },
+    {
+     "name": "Brent Burkett",
+     "role": "bass vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "130",
+     "masters": [
+      "NA 16 080",
+      "122 837"
+     ],
+     "title": "Singing All Day And Dinner On The Ground",
+     "writers": [
+      "Jimmy Martin",
+      "Bill Yates"
+     ],
+     "albums": [
+      "DL7 5226"
+     ],
+     "cds": [
+      "BCD 15705-5/12"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives no single for nos. 130 and 134. Praguefrank has Decca 32731, “Singing All Day And Dinner On The Ground / Help Thy Brother”."
+      }
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "NA 16 081",
+      "122 838"
+     ],
+     "title": "Lift Your Eyes To Jesus",
+     "writers": [
+      "Jimmy Martin",
+      "Vernon Derrick",
+      "Glen Click"
+     ],
+     "albums": [
+      "DL7 5226"
+     ],
+     "cds": [
+      "BCD 15705-5/13"
+     ]
+    },
+    {
+     "number": "132",
+     "masters": [
+      "NA 16 082",
+      "122 839"
+     ],
+     "title": "Shake Hands With Mother Again",
+     "writers": [
+      "W.A. Berry"
+     ],
+     "albums": [
+      "DL7 5226"
+     ],
+     "cds": [
+      "BCD 15705-5/14"
+     ]
+    },
+    {
+     "number": "133",
+     "masters": [
+      "NA 16 083",
+      "122 840"
+     ],
+     "title": "When The Savior Reached Down For Me",
+     "writers": [
+      "G.E. Wright"
+     ],
+     "albums": [
+      "DL7 5226"
+     ],
+     "cds": [
+      "BCD 15705-5/15"
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "NA 16 084",
+      "122 841"
+     ],
+     "title": "Help Thy Brother",
+     "writers": [
+      "Jimmy Martin",
+      "Vernon Derrick",
+      "Glen Click"
+     ],
+     "albums": [
+      "DL7 5226"
+     ],
+     "cds": [
+      "BCD 15705-5/16"
+     ]
+    },
+    {
+     "number": "135",
+     "masters": [
+      "NA 16 085",
+      "122 842"
+     ],
+     "title": "My Lord Keeps A Record",
+     "writers": [
+      "Carl Story",
+      "William York"
+     ],
+     "albums": [
+      "DL7 5226"
+     ],
+     "cds": [
+      "BCD 15705-5/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "March 3, 1971",
+   "details": "18:00-21:00",
+   "place": "Bradley's Barn, Mount Juliet, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/lead guitar*/rhythm guitar/leader"
+    },
+    {
+     "name": "James D. 'Jimmy' Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Alan Munde",
+     "role": "banjo"
+    },
+    {
+     "name": "Doyle Lawson",
+     "role": "tenor vocal*/mandolin"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "electric bass"
+    },
+    {
+     "name": "William Paul 'Willie' Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Kenneth Clayton 'Kenny' Baker",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jerry D. Smith",
+     "role": "piano"
+    },
+    {
+     "name": "Gloria Belle Flickinger",
+     "role": "high baritone vocal*"
+    },
+    {
+     "name": "Jimmy 'Timmy' Martin, Jr",
+     "role": "bass vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "136",
+     "masters": [
+      "NA 16 369",
+      "123 442"
+     ],
+     "title": "I'd Like To Be Sixteen Again",
+     "writers": [
+      "Don Suiter",
+      "Chaw Mank",
+      "Benny Williams"
+     ],
+     "singles": [
+      "De 9-32934"
+     ],
+     "albums": [
+      "DL7 5343"
+     ],
+     "cds": [
+      "BCD 15705-5/18"
+     ]
+    },
+    {
+     "number": "137",
+     "masters": [
+      "NA 16 370",
+      "123 443"
+     ],
+     "title": "I Cried Again",
+     "writers": [
+      "Autry Inman"
+     ],
+     "albums": [
+      "DL7 5343"
+     ],
+     "cds": [
+      "BCD 15705-5/19"
+     ]
+    },
+    {
+     "number": "138",
+     "masters": [
+      "NA 16 371",
+      "123 444"
+     ],
+     "title": "Chattanooga Dog*",
+     "writers": [
+      "Tom T. Hall"
+     ],
+     "albums": [
+      "DL7 5343"
+     ],
+     "cds": [
+      "BCD 15705-5/20"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives no single for nos. 137 and 138. Praguefrank has Decca 32820 for both."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "March 16, 1973",
+   "details": "14:00-17:00",
+   "place": "Bradley's Barn, Mount Juliet, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/guitar/leader"
+    },
+    {
+     "name": "Joseph L. 'Joe' Edwards",
+     "role": "dobro guitar"
+    },
+    {
+     "name": "Kenneth Dale 'Kenny' Ingram",
+     "role": "baritone vocal/banjo"
+    },
+    {
+     "name": "Ronnie Prevette",
+     "role": "tenor vocal/mandolin"
+    },
+    {
+     "name": "Ray W. Martin",
+     "role": "bass vocal*/electric bass"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Karl T. Himmel",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "139",
+     "masters": [
+      "NA 17 092",
+      "MC 1462"
+     ],
+     "title": "Mary Ann",
+     "writers": [
+      "Johnny Stills",
+      "Lonnie Treat"
+     ],
+     "singles": [
+      "MCA 40147"
+     ],
+     "albums": [
+      "MCA 435"
+     ],
+     "cds": [
+      "BCD 15705-5/21"
+     ]
+    },
+    {
+     "number": "140",
+     "masters": [
+      "NA 17 093",
+      "MC 1463"
+     ],
+     "title": "I Buried My Future*",
+     "writers": [
+      "Jimmy Martin",
+      "Benny Williams",
+      "Mable Cordle"
+     ],
+     "singles": [
+      "MCA 40449"
+     ],
+     "cds": [
+      "BCD 15705-5/22"
+     ]
+    },
+    {
+     "number": "141",
+     "masters": [
+      "NA 17 094",
+      "MC 1464"
+     ],
+     "title": "Just Plain Yellow",
+     "writers": [
+      "Jimmy Martin",
+      "Benny Williams",
+      "James Kemp"
+     ],
+     "singles": [
+      "MCA 40147"
+     ],
+     "albums": [
+      "MCA 435"
+     ],
+     "cds": [
+      "BCD 15705-5/23"
+     ]
+    },
+    {
+     "number": "142",
+     "masters": [
+      "NA 17 095",
+      "MC 1465"
+     ],
+     "title": "Fly Me To Frisco",
+     "writers": [
+      "Kermit Goell",
+      "Larry McCoy"
+     ],
+     "singles": [
+      "MCA 40237"
+     ],
+     "albums": [
+      "MCA 435"
+     ],
+     "cds": [
+      "BCD 15705-5/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The RCA Victor / Decca Discography, 1954–1974",
+   "date": "April 10, 1974",
+   "details": "14:00-17:00",
+   "place": "Bradley's Barn, Mount Juliet, Tennessee",
+   "producer": "Owen Bradley",
+   "personnel": [
+    {
+     "name": "Jimmy Martin",
+     "role": "lead vocal/low tenor vocal*/guitar/leader"
+    },
+    {
+     "name": "James D. 'Jimmy' Capps",
+     "role": "dobro guitar"
+    },
+    {
+     "name": "Thomas H. 'Tommy' Hunter",
+     "role": "baritone vocal#/banjo"
+    },
+    {
+     "name": "Freddie Harris",
+     "role": "high baritone vocal#/mandolin"
+    },
+    {
+     "name": "Ray W. Martin",
+     "role": "electric bass"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ernest Glen Davis",
+     "role": "drums"
+    },
+    {
+     "name": "Lisa Sarah Martin",
+     "role": "lead vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "143",
+     "masters": [
+      "NA 17 403",
+      "MC 2926"
+     ],
+     "title": "Grave Upon The Green Hillside#",
+     "writers": [
+      "Wiley & Zeke Morris"
+     ],
+     "albums": [
+      "MCA 435"
+     ],
+     "cds": [
+      "BCD 15705-5/25"
+     ]
+    },
+    {
+     "number": "144",
+     "masters": [
+      "NA 17 404",
+      "MC 2967"
+     ],
+     "title": "Lost To A Stranger",
+     "writers": [
+      "Hylo Brown"
+     ],
+     "singles": [
+      "MCA 40338"
+     ],
+     "albums": [
+      "MCA 435"
+     ],
+     "cds": [
+      "BCD 15705-5/26"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "MC 2967 and, for no. 146, MC 2968 are as printed. They are out of order with MC 2926 and MC 2928. Praguefrank has MC 2927 and MC 2929."
+      }
+     ]
+    },
+    {
+     "number": "145",
+     "masters": [
+      "NA 17 405",
+      "MC 2928"
+     ],
+     "title": "Beautiful Brown Eyes*",
+     "writers": [
+      "A. Smith",
+      "A. Delmore",
+      "A. Caphart"
+     ],
+     "singles": [
+      "MCA unissued"
+     ],
+     "cds": [
+      "BCD 15705-5/27"
+     ]
+    },
+    {
+     "number": "146",
+     "masters": [
+      "NA 17 406",
+      "MC 2968"
+     ],
+     "title": "You Are My Sunshine*",
+     "writers": [
+      "Jimmie Davis",
+      "Charles Mitchell"
+     ],
+     "singles": [
+      "MCA 40338"
+     ],
+     "albums": [
+      "MCA 435"
+     ],
+     "cds": [
+      "BCD 15705-5/28"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "DL7 4016": "Good 'n Country",
+  "DL7 4285": "Country Music Time",
+  "DL7 4343": "A Country Christmas (various artists)",
+  "DL7 4360": "This World Is Not My Home",
+  "DL7 4536": "Widow Maker",
+  "DL7 4643": "Sunny Side Of The Mountain",
+  "DL7 4769": "Mr. Good 'n Country Music",
+  "DL7 4891": "Big And Country Instrumentals",
+  "DL7 4996": "Tennessee",
+  "DL7 5116": "Freeborn Man",
+  "DL7 5226": "Singing All Day And Dinner On The Ground",
+  "DL7 5343": "I'd Like To Be Sixteen Again",
+  "CB 20010": "Moonshine Hollow",
+  "MCA 435": "Fly Me To Frisco",
+  "BCD 15705": "Jimmy Martin And The Sunny Mountain Boys"
+ },
+ "parts": [
+  {
+   "heading": "The RCA Victor / Decca Discography, 1954–1974",
+   "short": "1954"
+  }
+ ]
+}

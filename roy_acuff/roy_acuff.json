@@ -1,0 +1,1711 @@
+{
+ "title": "Roy Acuff",
+ "page": "https://pkeane.github.io/discographies/roy_acuff/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "The King Of Country Music",
+   "number": "BCD 15652",
+   "period": "1953–1958",
+   "compilers": [
+    "Richard Weize"
+   ]
+  }
+ ],
+ "labels": {
+  "Cap": "Capitol",
+  "EAP": "Capitol EP",
+  "De": "Decca",
+  "X": "MGM EP",
+  "T": "Capitol LP",
+  "E": "MGM LP",
+  "M": "Metro LP",
+  "BFX": "Bear Family LP",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "part": "Capitol, 1953–1955",
+   "date": "February 2, 1953",
+   "details": "Session #2916",
+   "place": "poss. Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Roy Acuff",
+     "role": "vocal"
+    },
+    {
+     "name": "Lonnie 'Pap' Wilson",
+     "role": "guitar"
+    },
+    {
+     "name": "Jess Esterhasy",
+     "role": "guitar"
+    },
+    {
+     "name": "Beecher 'Bashful Brother Oswald' Kirby",
+     "role": "dobro/harmony vocals"
+    },
+    {
+     "name": "poss. Joseph H. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Howard 'Howdy' Forrester",
+     "role": "fiddle"
+    },
+    {
+     "name": "James L. 'Jimmy' Riddle",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "01",
+     "masters": [
+      "11087"
+     ],
+     "title": "Tied Down",
+     "writers": [
+      "Chuck Rogers"
+     ],
+     "singles": [
+      "Cap 2385"
+     ],
+     "albums": [
+      "T 2276"
+     ],
+     "cds": [
+      "BCD 15652-1/1"
+     ]
+    },
+    {
+     "number": "02",
+     "masters": [
+      "11088"
+     ],
+     "title": "What Will I Do",
+     "writers": [
+      "J. D. Miller",
+      "Jimmy Newman"
+     ],
+     "singles": [
+      "Cap 2385"
+     ],
+     "albums": [
+      "T 2276"
+     ],
+     "cds": [
+      "BCD 15652-1/2"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Break in master numbers."
+      }
+     ]
+    },
+    {
+     "number": "03",
+     "masters": [
+      "11091"
+     ],
+     "title": "Is It Love Or Is It Lies",
+     "writers": [
+      "J. D. Miller"
+     ],
+     "singles": [
+      "Cap 2460"
+     ],
+     "albums": [
+      "T 2103"
+     ],
+     "cds": [
+      "BCD 15652-1/3"
+     ]
+    },
+    {
+     "number": "04",
+     "masters": [
+      "11092"
+     ],
+     "title": "Lonesome Joe",
+     "writers": [
+      "Roy Acuff"
+     ],
+     "singles": [
+      "Cap 2460"
+     ],
+     "albums": [
+      "T 2276"
+     ],
+     "cds": [
+      "BCD 15652-1/4"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The above date was taken from the tapecards, the Ken Nelson cards give January 29, 1953 as recording date."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Capitol, 1953–1955",
+   "date": "June 25, 1953",
+   "details": "Session #3077",
+   "place": "poss. Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Roy Acuff",
+     "role": "vocal/kazoo"
+    },
+    {
+     "name": "Lonnie 'Pap' Wilson",
+     "role": "guitar"
+    },
+    {
+     "name": "Jess Esterhasy",
+     "role": "guitar"
+    },
+    {
+     "name": "Beecher 'Bashful Brother Oswald' Kirby",
+     "role": "dobro/harmony vocals"
+    },
+    {
+     "name": "poss. Joseph H. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Howard 'Howdy' Forrester",
+     "role": "fiddle"
+    },
+    {
+     "name": "James L. 'Jimmy' Riddle",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "tambourine"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "05",
+     "masters": [
+      "11361"
+     ],
+     "title": "Sweep Around Your Own Back Door",
+     "writers": [
+      "Johnnie Masters"
+     ],
+     "singles": [
+      "Cap 2642"
+     ],
+     "albums": [
+      "T 2103"
+     ],
+     "cds": [
+      "BCD 15652-1/5"
+     ]
+    },
+    {
+     "number": "06",
+     "masters": [
+      "11362"
+     ],
+     "title": "Don't Say Goodbye",
+     "writers": [
+      "J. D. Miller",
+      "Jimmy Newman",
+      "L. Miller"
+     ],
+     "singles": [
+      "Cap 2548"
+     ],
+     "albums": [
+      "T 2276"
+     ],
+     "cds": [
+      "BCD 15652-1/6"
+     ]
+    },
+    {
+     "number": "07",
+     "masters": [
+      "11363"
+     ],
+     "title": "Swamp Lily",
+     "writers": [
+      "Louise Webb"
+     ],
+     "singles": [
+      "Cap 2642"
+     ],
+     "albums": [
+      "T 2103"
+     ],
+     "cds": [
+      "BCD 15652-1/7"
+     ]
+    },
+    {
+     "number": "08",
+     "masters": [
+      "11364"
+     ],
+     "title": "Sixteen Chickens And A Tambourine",
+     "writers": [
+      "Johnnie Masters"
+     ],
+     "singles": [
+      "Cap 2548"
+     ],
+     "albums": [
+      "T 2276"
+     ],
+     "cds": [
+      "BCD 15652-1/8"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The above date was taken from the tapecards, the Ken Nelson cards give for 11361/11363 June 29, 1953 as recording date."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Capitol, 1953–1955",
+   "date": "December 2, 1953",
+   "details": "Session #3233",
+   "place": "Castle Studio, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Roy Acuff",
+     "role": "vocal"
+    },
+    {
+     "name": "Lonnie 'Pap' Wilson",
+     "role": "guitar"
+    },
+    {
+     "name": "Jess Esterhasy",
+     "role": "guitar"
+    },
+    {
+     "name": "Beecher 'Bashful Brother Oswald' Kirby",
+     "role": "banjo/dobro/harmony vocals"
+    },
+    {
+     "name": "poss. Joseph H. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Howard 'Howdy' Forrester",
+     "role": "fiddle"
+    },
+    {
+     "name": "James L. 'Jimmy' Riddle",
+     "role": "harmonica/piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "09",
+     "masters": [
+      "12102"
+     ],
+     "title": "Rushing Around",
+     "writers": [
+      "Newton Thomas"
+     ],
+     "singles": [
+      "Cap 2738"
+     ],
+     "albums": [
+      "T 2103"
+     ],
+     "cds": [
+      "BCD 15652-1/9"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "12103"
+     ],
+     "title": "Whoa Mule",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Cap 2738"
+     ],
+     "albums": [
+      "T 2276"
+     ],
+     "cds": [
+      "BCD 15652-1/10"
+     ]
+    },
+    {
+     "number": "11",
+     "masters": [
+      "12104"
+     ],
+     "title": "Sunshine Special",
+     "writers": [
+      "Ray Welch"
+     ],
+     "singles": [
+      "Cap 2820"
+     ],
+     "albums": [
+      "T 2103"
+     ],
+     "cds": [
+      "BCD 15652-1/11"
+     ]
+    },
+    {
+     "number": "12",
+     "masters": [
+      "12105"
+     ],
+     "title": "I Closed My Heart's Door",
+     "writers": [
+      "Ralph Jones",
+      "Stoney Cooper"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15652-1/12"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Unissued on Capitol. The version on Cap 2820 is no. 17."
+      },
+      {
+       "from": "source",
+       "text": "The above date was taken from the tapecards, the Ken Nelson cards give November 27, 1953 as recording date."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Capitol, 1953–1955",
+   "date": "January 21, 1954",
+   "details": "Session #3304",
+   "place": "poss. Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Roy Acuff",
+     "role": "vocal"
+    },
+    {
+     "name": "Lonnie 'Pap' Wilson",
+     "role": "guitar"
+    },
+    {
+     "name": "Jess Esterhasy",
+     "role": "guitar"
+    },
+    {
+     "name": "Beecher 'Bashful Brother Oswald' Kirby",
+     "role": "dobro/harmony vocals"
+    },
+    {
+     "name": "poss. Joseph H. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Howard 'Howdy' Forrester",
+     "role": "fiddle"
+    },
+    {
+     "name": "James L. 'Jimmy' Riddle",
+     "role": "harmonica"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "13",
+     "masters": [
+      "12271"
+     ],
+     "title": "I'm Planting A Rose",
+     "writers": [
+      "Willie L. Jones"
+     ],
+     "singles": [
+      "Cap 2901"
+     ],
+     "albums": [
+      "T 2103"
+     ],
+     "cds": [
+      "BCD 15652-1/13"
+     ]
+    },
+    {
+     "number": "14",
+     "masters": [
+      "12272"
+     ],
+     "title": "River Of Crystal",
+     "writers": [
+      "Ethel C. Anderson"
+     ],
+     "albums": [
+      "T 2276"
+     ],
+     "cds": [
+      "BCD 15652-1/14"
+     ]
+    },
+    {
+     "number": "15",
+     "masters": [
+      "12273"
+     ],
+     "title": "Please Daddy Forgive",
+     "writers": [
+      "Shorty Long",
+      "Paul Mengal",
+      "Duke Jule"
+     ],
+     "albums": [
+      "T 2103"
+     ],
+     "cds": [
+      "BCD 15652-1/15"
+     ]
+    },
+    {
+     "number": "16",
+     "masters": [
+      "12274"
+     ],
+     "title": "Streamline Heartbreaker",
+     "writers": [
+      "Ira & Charles Louvin"
+     ],
+     "singles": [
+      "Cap 2901"
+     ],
+     "albums": [
+      "T 2276"
+     ],
+     "cds": [
+      "BCD 15652-1/16"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Break in master numbers."
+      }
+     ]
+    },
+    {
+     "number": "17",
+     "masters": [
+      "12510"
+     ],
+     "title": "I Closed My Heart's Door",
+     "writers": [
+      "Ralph Jones",
+      "Stoney Cooper"
+     ],
+     "singles": [
+      "Cap 2820"
+     ],
+     "albums": [
+      "T 2103"
+     ],
+     "cds": [
+      "BCD 15652-1/17"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The above date was taken from the tapecards, the Ken Nelson cards give January 15, 1954 as recording date. On 12510, the tapecard lists as recording date December 53 (Session #3233B)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Capitol, 1953–1955",
+   "date": "October 28, 1954",
+   "details": "Session #3564",
+   "place": "poss. Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Roy Acuff",
+     "role": "vocal"
+    },
+    {
+     "name": "Lonnie 'Pap' Wilson",
+     "role": "guitar"
+    },
+    {
+     "name": "Jess Esterhasy",
+     "role": "guitar"
+    },
+    {
+     "name": "Beecher 'Bashful Brother Oswald' Kirby",
+     "role": "dobro/harmony vocals"
+    },
+    {
+     "name": "poss. Joseph H. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Howard 'Howdy' Forrester",
+     "role": "fiddle"
+    },
+    {
+     "name": "James L. 'Jimmy' Riddle",
+     "role": "harmonica"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "18",
+     "masters": [
+      "13122"
+     ],
+     "title": "Six More Days",
+     "writers": [
+      "Henry Bennetsen"
+     ],
+     "albums": [
+      "T 2276"
+     ],
+     "cds": [
+      "BCD 15652-1/18"
+     ]
+    },
+    {
+     "number": "19",
+     "masters": [
+      "13123"
+     ],
+     "title": "The Thief Upon Thee Tree",
+     "writers": [
+      "Ethel C. Anderson"
+     ],
+     "singles": [
+      "Cap 3064"
+     ],
+     "albums": [
+      "T 2103"
+     ],
+     "cds": [
+      "BCD 15652-1/19"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“Thee” is as printed. Both Sides Now and Praguefrank have The Thief Upon The Tree."
+      }
+     ]
+    },
+    {
+     "number": "20",
+     "masters": [
+      "13124"
+     ],
+     "title": "Don't Judge Your Neighbor",
+     "writers": [
+      "Dot Swan"
+     ],
+     "singles": [
+      "Cap 3064"
+     ],
+     "albums": [
+      "T 2103"
+     ],
+     "cds": [
+      "BCD 15652-1/20"
+     ]
+    },
+    {
+     "number": "21",
+     "masters": [
+      "13125"
+     ],
+     "title": "The Night Spots (Of The Town)",
+     "writers": [
+      "C. R. Acuff"
+     ],
+     "singles": [
+      "Cap 3115"
+     ],
+     "albums": [
+      "T 2276"
+     ],
+     "cds": [
+      "BCD 15652-1/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Capitol, 1953–1955",
+   "date": "November 11, 1954",
+   "details": "Session #3565",
+   "place": "poss. Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Roy Acuff",
+     "role": "vocal"
+    },
+    {
+     "name": "Lonnie 'Pap' Wilson",
+     "role": "guitar"
+    },
+    {
+     "name": "Jess Esterhasy",
+     "role": "guitar"
+    },
+    {
+     "name": "Beecher 'Bashful Brother Oswald' Kirby",
+     "role": "dobro/harmony vocals"
+    },
+    {
+     "name": "poss. Joseph H. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Howard 'Howdy' Forrester",
+     "role": "fiddle"
+    },
+    {
+     "name": "James L. 'Jimmy' Riddle",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "whistle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "22",
+     "masters": [
+      "13126"
+     ],
+     "title": "The Great Speckled Bird",
+     "writers": [
+      "arr. Rev. Guy Smith"
+     ],
+     "singles": [
+      "EAP 1-617"
+     ],
+     "albums": [
+      "T 617",
+      "T 1870"
+     ],
+     "cds": [
+      "BCD 15652-1/22"
+     ]
+    },
+    {
+     "number": "23",
+     "masters": [
+      "13127"
+     ],
+     "title": "Lonely Mound Of Clay",
+     "writers": [
+      "Roy Acuff"
+     ],
+     "singles": [
+      "EAP 2-617"
+     ],
+     "albums": [
+      "T 617",
+      "T 1870"
+     ],
+     "cds": [
+      "BCD 15652-1/23"
+     ]
+    },
+    {
+     "number": "24",
+     "masters": [
+      "13128"
+     ],
+     "title": "Pins And Needles (In My Heart)",
+     "writers": [
+      "Floyd Jenkins"
+     ],
+     "singles": [
+      "EAP 2-617"
+     ],
+     "albums": [
+      "T 617",
+      "T 1870"
+     ],
+     "cds": [
+      "BCD 15652-1/24"
+     ]
+    },
+    {
+     "number": "25",
+     "masters": [
+      "13129"
+     ],
+     "title": "Wabash Cannon Ball",
+     "writers": [
+      "A. P. Carter"
+     ],
+     "singles": [
+      "EAP 1-617"
+     ],
+     "albums": [
+      "T 617",
+      "T 1870"
+     ],
+     "cds": [
+      "BCD 15652-1/25"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Capitol, 1953–1955",
+   "date": "November 15, 1954",
+   "details": "Session #3566",
+   "place": "poss. Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Roy Acuff",
+     "role": "vocal"
+    },
+    {
+     "name": "Lonnie 'Pap' Wilson",
+     "role": "guitar"
+    },
+    {
+     "name": "Jess Esterhasy",
+     "role": "guitar"
+    },
+    {
+     "name": "Beecher 'Bashful Brother Oswald' Kirby",
+     "role": "dobro/harmony vocals"
+    },
+    {
+     "name": "poss. Joseph H. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Howard 'Howdy' Forrester",
+     "role": "fiddle"
+    },
+    {
+     "name": "James L. 'Jimmy' Riddle",
+     "role": "harmonica"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "26",
+     "masters": [
+      "13130"
+     ],
+     "title": "The Great Judgement Morning",
+     "writers": [
+      "R. E. Winsett"
+     ],
+     "singles": [
+      "EAP 2-617"
+     ],
+     "albums": [
+      "T 617",
+      "T 1870"
+     ],
+     "cds": [
+      "BCD 15652-1/26"
+     ]
+    },
+    {
+     "number": "27",
+     "masters": [
+      "13131"
+     ],
+     "title": "The Wreck On The Highway",
+     "writers": [
+      "Dorsey Dixon"
+     ],
+     "singles": [
+      "EAP 3-617"
+     ],
+     "albums": [
+      "T 617",
+      "T 1870"
+     ],
+     "cds": [
+      "BCD 15652-1/27"
+     ]
+    },
+    {
+     "number": "28",
+     "masters": [
+      "13132"
+     ],
+     "title": "The Precious Jewel",
+     "writers": [
+      "Roy Acuff"
+     ],
+     "singles": [
+      "EAP 2-617"
+     ],
+     "albums": [
+      "T 617",
+      "T 1870"
+     ],
+     "cds": [
+      "BCD 15652-1/28"
+     ]
+    },
+    {
+     "number": "29",
+     "masters": [
+      "13133"
+     ],
+     "title": "Night Train To Memphis",
+     "writers": [
+      "Beasley Smith",
+      "Marvin Hughes",
+      "Owen Bradley"
+     ],
+     "singles": [
+      "EAP 3-617"
+     ],
+     "albums": [
+      "T 617",
+      "T 1870"
+     ],
+     "cds": [
+      "BCD 15652-1/29"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Capitol, 1953–1955",
+   "date": "April 8, 1955",
+   "details": "Session #3738",
+   "place": "poss. Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Roy Acuff",
+     "role": "vocal"
+    },
+    {
+     "name": "Lonnie 'Pap' Wilson",
+     "role": "guitar"
+    },
+    {
+     "name": "Jess Esterhasy",
+     "role": "guitar"
+    },
+    {
+     "name": "Beecher 'Bashful Brother Oswald' Kirby",
+     "role": "dobro/harmony vocals"
+    },
+    {
+     "name": "poss. Joseph H. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Howard 'Howdy' Forrester",
+     "role": "fiddle"
+    },
+    {
+     "name": "James L. 'Jimmy' Riddle",
+     "role": "harmonica"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "30",
+     "masters": [
+      "13691"
+     ],
+     "title": "That's What Makes The Jukebox Play",
+     "writers": [
+      "Jimmy Work"
+     ],
+     "singles": [
+      "Cap 3115"
+     ],
+     "albums": [
+      "T 2276"
+     ],
+     "cds": [
+      "BCD 15652-2/1"
+     ]
+    },
+    {
+     "number": "31",
+     "masters": [
+      "13692"
+     ],
+     "title": "Little Moses",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Cap 3209"
+     ],
+     "albums": [
+      "T 2103"
+     ],
+     "cds": [
+      "BCD 15652-2/2"
+     ]
+    },
+    {
+     "number": "32",
+     "masters": [
+      "13693"
+     ],
+     "title": "What Do You Think About Me",
+     "writers": [
+      "Ray Welch"
+     ],
+     "albums": [
+      "T 2276"
+     ],
+     "cds": [
+      "BCD 15652-2/3"
+     ]
+    },
+    {
+     "number": "33",
+     "masters": [
+      "13694"
+     ],
+     "title": "Oh Those Tombs",
+     "writers": [
+      "William M. Golden"
+     ],
+     "singles": [
+      "Cap 3209"
+     ],
+     "albums": [
+      "T 2103"
+     ],
+     "cds": [
+      "BCD 15652-2/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Capitol, 1953–1955",
+   "date": "June 28, 1955",
+   "details": "Session #3848",
+   "place": "poss. Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Roy Acuff",
+     "role": "vocal"
+    },
+    {
+     "name": "Lonnie 'Pap' Wilson",
+     "role": "guitar"
+    },
+    {
+     "name": "Jess Esterhasy",
+     "role": "guitar"
+    },
+    {
+     "name": "Beecher 'Bashful Brother Oswald' Kirby",
+     "role": "dobro/harmony vocals"
+    },
+    {
+     "name": "poss. Joseph H. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Howard 'Howdy' Forrester",
+     "role": "fiddle"
+    },
+    {
+     "name": "James L. 'Jimmy' Riddle",
+     "role": "harmonica"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "34",
+     "masters": [
+      "14050"
+     ],
+     "title": "Come Back Little Pal",
+     "writers": [
+      "Roy Hall"
+     ],
+     "singles": [
+      "EAP 3-617"
+     ],
+     "albums": [
+      "T 617",
+      "T 1870"
+     ],
+     "cds": [
+      "BCD 15652-2/5"
+     ]
+    },
+    {
+     "number": "35",
+     "masters": [
+      "14051"
+     ],
+     "title": "Fire Ball Mail",
+     "writers": [
+      "Floyd Jenkins"
+     ],
+     "singles": [
+      "EAP 1-617"
+     ],
+     "albums": [
+      "T 617",
+      "T 1870"
+     ],
+     "cds": [
+      "BCD 15652-2/6"
+     ]
+    },
+    {
+     "number": "36",
+     "masters": [
+      "14052"
+     ],
+     "title": "I'm Building A Home (In The Sky)",
+     "writers": [
+      "Roy Acuff"
+     ],
+     "singles": [
+      "EAP 1-617"
+     ],
+     "albums": [
+      "T 617",
+      "T 1870"
+     ],
+     "cds": [
+      "BCD 15652-2/7"
+     ]
+    },
+    {
+     "number": "37",
+     "masters": [
+      "14053"
+     ],
+     "title": "The Great Titanic",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP 3-617"
+     ],
+     "albums": [
+      "T 617",
+      "T 1870"
+     ],
+     "cds": [
+      "BCD 15652-2/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Decca, 1955–1956",
+   "date": "October 27, 1955",
+   "place": "Bradley Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Roy Acuff",
+     "role": "vocal/duet vocal*"
+    },
+    {
+     "name": "Kitty Wells",
+     "role": "duet vocal*"
+    },
+    {
+     "name": "poss. Ray Q. Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Louis Innis",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold B. 'Shot' Jackson",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Benny Martin",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "38",
+     "masters": [
+      "NA 9202",
+      "88 834"
+     ],
+     "title": "Goodbye Mr. Brown*",
+     "writers": [
+      "Jim Anglin"
+     ],
+     "singles": [
+      "De 29935"
+     ],
+     "albums": [
+      "BFX 15239"
+     ],
+     "cds": [
+      "BCD 15652-2/9"
+     ]
+    },
+    {
+     "number": "39",
+     "masters": [
+      "NA 9203",
+      "88 835"
+     ],
+     "title": "Mother Hold Me Tight*",
+     "writers": [
+      "Johnnie Wright",
+      "Jack Anglin",
+      "Jim Anglin"
+     ],
+     "singles": [
+      "De 29935"
+     ],
+     "albums": [
+      "BFX 15239"
+     ],
+     "cds": [
+      "BCD 15652-2/10"
+     ]
+    },
+    {
+     "number": "40",
+     "masters": [
+      "NA 9204",
+      "88 836"
+     ],
+     "title": "Crazy Worried Mind",
+     "writers": [
+      "Johnnie Wright",
+      "Clyde Baum",
+      "Jack Anglin"
+     ],
+     "singles": [
+      "De 29748"
+     ],
+     "cds": [
+      "BCD 15652-2/11"
+     ]
+    },
+    {
+     "number": "41",
+     "masters": [
+      "NA 9205",
+      "88 837"
+     ],
+     "title": "Along The China Coast",
+     "writers": [
+      "Carl Swanson"
+     ],
+     "singles": [
+      "De 29748"
+     ],
+     "cds": [
+      "BCD 15652-2/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Decca, 1955–1956",
+   "date": "October 19, 1956",
+   "place": "Bradley Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Roy Acuff",
+     "role": "vocal"
+    },
+    {
+     "name": "Lonnie 'Pap' Wilson",
+     "role": "guitar"
+    },
+    {
+     "name": "Jess Esterhasy",
+     "role": "guitar"
+    },
+    {
+     "name": "Beecher 'Bashful Brother Oswald' Kirby",
+     "role": "dobro/harmony vocals"
+    },
+    {
+     "name": "Joseph H. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Howard 'Howdy' Forrester",
+     "role": "fiddle"
+    },
+    {
+     "name": "James L. 'Jimmy' Riddle",
+     "role": "harmonica/piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "42",
+     "masters": [
+      "NA 9529",
+      "100 818"
+     ],
+     "title": "It's Hard To Love",
+     "writers": [
+      "Roy Acuff"
+     ],
+     "singles": [
+      "De 30141"
+     ],
+     "cds": [
+      "BCD 15652-2/13"
+     ]
+    },
+    {
+     "number": "43",
+     "masters": [
+      "NA 9530",
+      "100 819"
+     ],
+     "title": "Plant Some Flowers By My Grave",
+     "writers": [
+      "Rupert McClendon",
+      "Jimmie Davis"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 15652-2/14"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The CD track list has Plant Some Flowers By My Graveside."
+      }
+     ]
+    },
+    {
+     "number": "44",
+     "masters": [
+      "NA 9531",
+      "100 820"
+     ],
+     "title": "I Wanta Be Loved",
+     "writers": [
+      "Walter & Johnnie Bailes"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 15652-2/15"
+     ]
+    },
+    {
+     "number": "45",
+     "masters": [
+      "NA 9532",
+      "100 821"
+     ],
+     "title": "I Like Mountain Music",
+     "writers": [
+      "James Cavanaugh",
+      "Frank Weldon"
+     ],
+     "singles": [
+      "De 30141"
+     ],
+     "cds": [
+      "BCD 15652-2/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "MGM, 1958",
+   "date": "Early 1958",
+   "place": "Nashville, Tennessee",
+   "producer": "Jim Vienneau",
+   "personnel": [
+    {
+     "name": "Roy Acuff",
+     "role": "vocal"
+    },
+    {
+     "name": "June Webb",
+     "role": "harmony vocal"
+    },
+    {
+     "name": "Lonnie 'Pap' Wilson",
+     "role": "guitar"
+    },
+    {
+     "name": "Jess Esterhasy",
+     "role": "guitar"
+    },
+    {
+     "name": "Beecher 'Bashful Brother Oswald' Kirby",
+     "role": "dobro/harmony vocals"
+    },
+    {
+     "name": "Harold B. 'Shot' Jackson",
+     "role": "electric steel guitar"
+    },
+    {
+     "name": "poss. Oral V. 'Curley' Rhodes",
+     "role": "bass"
+    },
+    {
+     "name": "Howard 'Howdy' Forrester",
+     "role": "fiddle"
+    },
+    {
+     "name": "unknown",
+     "role": "percussion"
+    },
+    {
+     "name": "James L. 'Jimmy' Riddle",
+     "role": "harmonica/piano/organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "46",
+     "masters": [
+      "58-XY-754"
+     ],
+     "title": "Jesus Died For Me",
+     "writers": [
+      "Williams"
+     ],
+     "singles": [
+      "X 1610"
+     ],
+     "albums": [
+      "E 3707",
+      "E 4044",
+      "M 508"
+     ],
+     "cds": [
+      "BCD 15652-2/17"
+     ]
+    },
+    {
+     "number": "47",
+     "masters": [
+      "58-XY-755"
+     ],
+     "title": "Thank God",
+     "writers": [
+      "Rose"
+     ],
+     "singles": [
+      "X 1609"
+     ],
+     "albums": [
+      "E 3707",
+      "E 4044",
+      "M 508"
+     ],
+     "cds": [
+      "BCD 15652-2/18"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank gives the Metro LP of nos. 46–48, 50–56 as M 506. Both Sides Now has M/MS-508, as the book, with these ten titles."
+      }
+     ]
+    },
+    {
+     "number": "48",
+     "masters": [
+      "58-XY-756"
+     ],
+     "title": "Were You There When They Crucified My Lord",
+     "writers": [
+      "Acuff"
+     ],
+     "singles": [
+      "X 1609"
+     ],
+     "albums": [
+      "E 3707",
+      "E 4044",
+      "M 508"
+     ],
+     "cds": [
+      "BCD 15652-2/19"
+     ]
+    },
+    {
+     "number": "49",
+     "masters": [
+      "58-XY-757"
+     ],
+     "title": "How Beautiful Heaven Must Be",
+     "writers": [
+      "Bland",
+      "Bridgewater"
+     ],
+     "singles": [
+      "X 1609"
+     ],
+     "albums": [
+      "E 3707",
+      "E 4044"
+     ],
+     "cds": [
+      "BCD 15652-2/20"
+     ]
+    },
+    {
+     "number": "50",
+     "masters": [
+      "58-XY-758"
+     ],
+     "title": "The Unclouded Day",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "X 1609"
+     ],
+     "albums": [
+      "E 3707",
+      "E 4044",
+      "M 508"
+     ],
+     "cds": [
+      "BCD 15652-2/21"
+     ]
+    },
+    {
+     "number": "51",
+     "masters": [
+      "58-XY-759"
+     ],
+     "title": "Hold To God's Unchanging Hand",
+     "writers": [
+      "Eiland",
+      "Wilson"
+     ],
+     "singles": [
+      "X 1610"
+     ],
+     "albums": [
+      "E 3707",
+      "E 4044",
+      "M 508"
+     ],
+     "cds": [
+      "BCD 15652-2/22"
+     ]
+    },
+    {
+     "number": "52",
+     "masters": [
+      "58-XY-760"
+     ],
+     "title": "Lord Build Me A Cabin",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "X 1611"
+     ],
+     "albums": [
+      "E 3707",
+      "E 4044",
+      "M 508"
+     ],
+     "cds": [
+      "BCD 15652-2/23"
+     ]
+    },
+    {
+     "number": "53",
+     "masters": [
+      "58-XY-761"
+     ],
+     "title": "Where The Soul Never Dies",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "X 1611"
+     ],
+     "albums": [
+      "E 3707",
+      "E 4044",
+      "M 508"
+     ],
+     "cds": [
+      "BCD 15652-2/24"
+     ]
+    },
+    {
+     "number": "54",
+     "masters": [
+      "58-XY-762"
+     ],
+     "title": "Shake My Mother's Hand For Me",
+     "writers": [
+      "Dorsey"
+     ],
+     "singles": [
+      "X 1610"
+     ],
+     "albums": [
+      "E 3707",
+      "E 4044",
+      "M 508"
+     ],
+     "cds": [
+      "BCD 15652-2/25"
+     ]
+    },
+    {
+     "number": "55",
+     "masters": [
+      "58-XY-763"
+     ],
+     "title": "Take My Hand, Precious Lord",
+     "writers": [
+      "Thomas A. Dorsey"
+     ],
+     "singles": [
+      "X 1610"
+     ],
+     "albums": [
+      "E 3707",
+      "E 4044",
+      "M 508"
+     ],
+     "cds": [
+      "BCD 15652-2/26"
+     ]
+    },
+    {
+     "number": "56",
+     "masters": [
+      "58-XY-764"
+     ],
+     "title": "This World Is Not My Home",
+     "writers": [
+      "Brumley"
+     ],
+     "singles": [
+      "X 1611"
+     ],
+     "albums": [
+      "E 3707",
+      "E 4044",
+      "M 508"
+     ],
+     "cds": [
+      "BCD 15652-2/27"
+     ]
+    },
+    {
+     "number": "57",
+     "masters": [
+      "58-XY-765"
+     ],
+     "title": "Where Could I Go (But To My Lord)",
+     "writers": [
+      "Coats"
+     ],
+     "singles": [
+      "X 1611"
+     ],
+     "albums": [
+      "E 3707",
+      "E 4044"
+     ],
+     "cds": [
+      "BCD 15652-2/28"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank dates this session about July 1958."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "BCD 15652": "The King Of Country Music",
+  "T 617": "Songs of the Smoky Mountains",
+  "T 1870": "The Best Of Roy Acuff",
+  "T 2103": "The Great Roy Acuff",
+  "T 2276": "The Voice Of Country Music",
+  "BFX 15239": "The Golden Years 1949–1957 (Kitty Wells)",
+  "E 3707": "Hymn Time",
+  "E 4044": "Hymn Time (reissue of E 3707)",
+  "M 508": "Roy Acuff and the Smoky Mountain Boys"
+ },
+ "parts": [
+  {
+   "heading": "Capitol, 1953–1955",
+   "short": "1953"
+  },
+  {
+   "heading": "Decca, 1955–1956",
+   "short": "1955"
+  },
+  {
+   "heading": "MGM, 1958",
+   "short": "1958"
+  }
+ ]
+}

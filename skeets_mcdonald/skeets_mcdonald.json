@@ -1,0 +1,3945 @@
+{
+ "title": "Skeets McDonald",
+ "page": "https://pkeane.github.io/discographies/skeets_mcdonald/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Don’t Let The Stars Get In Your Eyes",
+   "number": "BCD 15937",
+   "period": "1950–1967",
+   "compilers": [
+    "Richard Weize",
+    "Dave Sax",
+    "Phil Tricker",
+    "Big Al Turner",
+    "Larry Zwisohn"
+   ]
+  }
+ ],
+ "labels": {
+  "F": "Capitol single",
+  "EAP": "Capitol EP",
+  "Co": "Columbia",
+  "T": "Capitol LP",
+  "CS": "Columbia LP",
+  "BFX": "Bear Family LP",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "date": "Circa mid 1950",
+   "place": "Detroit, Michigan",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Johnnie White",
+     "role": "steel guitar/harmony vocal"
+    },
+    {
+     "name": "Benny Walker",
+     "role": "harmony vocal"
+    },
+    {
+     "name": "Unidentified",
+     "role": "accordion"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "title": "When The Roses Bloom Around Our Cabin Door",
+     "writers": [
+      "Lesta Louis"
+     ],
+     "singles": [
+      "Fortune 142"
+     ],
+     "cds": [
+      "BCD 15937-1/6"
+     ]
+    },
+    {
+     "number": "002",
+     "title": "The Southland Boogie",
+     "writers": [
+      "Johnnie White"
+     ],
+     "singles": [
+      "Fortune 142"
+     ],
+     "cds": [
+      "BCD 15937-1/7"
+     ]
+    },
+    {
+     "number": "003",
+     "title": "Mean And Evil Blues",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Fortune 145"
+     ],
+     "cds": [
+      "BCD 15937-1/8"
+     ]
+    },
+    {
+     "number": "004",
+     "title": "The Tattooed Lady",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Fortune 145"
+     ],
+     "cds": [
+      "BCD 15937-1/9"
+     ]
+    },
+    {
+     "number": "005",
+     "title": "Birthday Cake Boogie",
+     "writers": [
+      "Lewis Starr"
+     ],
+     "singles": [
+      "Fortune 165"
+     ],
+     "albums": [
+      "Fortune LP 3001"
+     ],
+     "cds": [
+      "BCD 15937-1/11"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Above from one or two sessions. Flipside of 165 is not by Johnny White or Skeets McDonald."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Late 1950",
+   "place": "Detroit, Michigan",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Johnnie White",
+     "role": "steel guitar/harmony vocal"
+    },
+    {
+     "name": "Benny Walker",
+     "role": "harmony vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "006",
+     "title": "You Can't Come Back - Polka",
+     "writers": [
+      "Lou Parker"
+     ],
+     "singles": [
+      "Citation 101"
+     ],
+     "cds": [
+      "BCD 15937-1/1"
+     ]
+    },
+    {
+     "number": "007",
+     "title": "I Can't Take No More (So I Must Say Goodbye)",
+     "writers": [
+      "Lou Parker"
+     ],
+     "singles": [
+      "Citation 102"
+     ],
+     "cds": [
+      "BCD 15937-1/2"
+     ]
+    },
+    {
+     "number": "008",
+     "title": "My Home In Tennessee",
+     "writers": [
+      "Lou Parker"
+     ],
+     "singles": [
+      "Citation 101",
+      "Citation 102"
+     ],
+     "cds": [
+      "BCD 15937-1/3"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Early 1951",
+   "place": "Detroit, Michigan",
+   "personnel": [
+    {
+     "name": "Johnnie White",
+     "role": "steel guitar/harmony vocal"
+    },
+    {
+     "name": "poss. Enos 'Skeets' McDonald",
+     "role": "harmony/vocal/guitar"
+    },
+    {
+     "name": "Benny Walker",
+     "role": "harmony vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "009",
+     "title": "Make My Dreams Come True",
+     "writers": [
+      "Lou Parker"
+     ],
+     "singles": [
+      "Citation 144"
+     ],
+     "cds": [
+      "BCD 15937-1/4"
+     ]
+    },
+    {
+     "number": "010",
+     "title": "The Things You Used To Say",
+     "writers": [
+      "Lou Parker"
+     ],
+     "singles": [
+      "Citation 144"
+     ],
+     "cds": [
+      "BCD 15937-1/5"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Skeets McDonald is possibly not present on the above two sides."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Late 1950 or early 1951",
+   "place": "Detroit, Michigan",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "011",
+     "title": "The Tattooed Lady",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Fortune 145 (2nd pressing)",
+      "Fortune EP 1330",
+      "Cozy 300"
+     ],
+     "albums": [
+      "Fortune LP 3001"
+     ],
+     "cds": [
+      "BCD 15937-1/10"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "All above are originally issued as by Johnnie White & The Rhythm Riders, except Fortune 142 as by Johnnie White And His Melody Knights, and Fortune 145 (re-recorded side) as by Skeet's McDonald, and Fortune 165 as Skeet's McDonald With Benny Walker And Johnnie White And His Rhythm Riders."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Early 1951",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "012",
+     "masters": [
+      "DLG 50528"
+     ],
+     "title": "Sentimental Fool",
+     "writers": [
+      "Krum",
+      "Parman"
+     ],
+     "singles": [
+      "London 16057"
+     ],
+     "cds": [
+      "BCD 15937-1/12"
+     ]
+    },
+    {
+     "number": "013",
+     "masters": [
+      "DLG 50529"
+     ],
+     "title": "Baby When You're Around",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "London 16057"
+     ],
+     "cds": [
+      "BCD 15937-1/13"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Early 1951",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "014",
+     "masters": [
+      "YW 7216"
+     ],
+     "title": "Goodbye Blues",
+     "writers": [
+      "McDonald",
+      "Milton"
+     ],
+     "singles": [
+      "Mercury 6327"
+     ],
+     "cds": [
+      "BCD 15937-1/16"
+     ]
+    },
+    {
+     "number": "015",
+     "masters": [
+      "YW 7217"
+     ],
+     "title": "Only One Love In Each Heart",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Mercury 6327"
+     ],
+     "cds": [
+      "BCD 15937-1/17"
+     ]
+    },
+    {
+     "number": "016",
+     "masters": [
+      "DLG 50532"
+     ],
+     "title": "Please Daddy Don't Go To War",
+     "writers": [
+      "Short",
+      "Murdock"
+     ],
+     "singles": [
+      "London 16046"
+     ],
+     "cds": [
+      "BCD 15937-1/14"
+     ]
+    },
+    {
+     "number": "017",
+     "masters": [
+      "DLG 50533"
+     ],
+     "title": "So I Cried Myself To Sleep",
+     "writers": [
+      "Milton",
+      "Peck"
+     ],
+     "singles": [
+      "London 16046"
+     ],
+     "cds": [
+      "BCD 15937-1/15"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Mercury 6327 was issued as by Skeets Saunders, and the London Records as by 'Skeets' Donald."
+      },
+      {
+       "from": "source",
+       "text": "It appears that both the second London record, as well as the Mercury record appear to be on one tape reel. This suggests that these 4 songs were recorded at one session, and have been shopped to two different companies. That also probably explains the pseudonym on the Mercury release. Also all 6 songs (London/Mercury) may have been recorded at one session."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 5, 1951",
+   "details": "Session 2122, 14:30-17:30",
+   "place": "Capitol Records Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford H. 'Cliffie Stone' Snyder",
+     "role": "bass"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "018",
+     "masters": [
+      "7385-3"
+     ],
+     "title": "Scoot, Git And Be Gone",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 1518"
+     ],
+     "cds": [
+      "BCD 15937-1/18"
+     ]
+    },
+    {
+     "number": "019",
+     "masters": [
+      "7386-5"
+     ],
+     "title": "Bless Your Little Ol' Heart (You're Mine)",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 1570",
+      "EAP1-451"
+     ],
+     "albums": [
+      "BFX 15195"
+     ],
+     "cds": [
+      "BCD 15937-1/19"
+     ]
+    },
+    {
+     "number": "020",
+     "masters": [
+      "7400-3"
+     ],
+     "title": "Today I'm Movin' Out",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 1570"
+     ],
+     "albums": [
+      "BFX 15195"
+     ],
+     "cds": [
+      "BCD 15937-1/20"
+     ]
+    },
+    {
+     "number": "021",
+     "masters": [
+      "7401-6"
+     ],
+     "title": "Blues Is Bad News",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 1518"
+     ],
+     "cds": [
+      "BCD 15937-1/21"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 24, 1951",
+   "details": "Session 2173, 14:30-18:00",
+   "place": "Capitol Records Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford H. 'Cliffie Stone' Snyder",
+     "role": "bass"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "022",
+     "masters": [
+      "7544-7"
+     ],
+     "title": "Fuss And Fight",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 1890"
+     ],
+     "cds": [
+      "BCD 15937-1/22"
+     ]
+    },
+    {
+     "number": "023",
+     "masters": [
+      "7545-7"
+     ],
+     "title": "Baby Brown Eyes",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 1890"
+     ],
+     "cds": [
+      "BCD 15937-1/23"
+     ]
+    },
+    {
+     "number": "024",
+     "masters": [
+      "7563-10"
+     ],
+     "title": "I'm Hurtin'",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 1771",
+      "EAP1-451"
+     ],
+     "cds": [
+      "BCD 15937-1/24"
+     ]
+    },
+    {
+     "number": "025",
+     "masters": [
+      "7585-5"
+     ],
+     "title": "Ridin' With The Blues",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 1771"
+     ],
+     "cds": [
+      "BCD 15937-1/25"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 14, 1952",
+   "details": "Session 2487, 14:00-17:00",
+   "place": "Capitol Records Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford H. 'Cliffie Stone' Snyder",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "026",
+     "masters": [
+      "9583-8"
+     ],
+     "title": "Big Family Trouble",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 2216"
+     ],
+     "albums": [
+      "BFX 15195"
+     ],
+     "cds": [
+      "BCD 15937-1/26"
+     ]
+    },
+    {
+     "number": "027",
+     "masters": [
+      "9584-5"
+     ],
+     "title": "Tell Me Why",
+     "writers": [
+      "Al Alberts",
+      "Marty Gold"
+     ],
+     "singles": [
+      "F 1967"
+     ],
+     "cds": [
+      "BCD 15937-1/27"
+     ]
+    },
+    {
+     "number": "028",
+     "masters": [
+      "9585-4"
+     ],
+     "title": "Be My Life's Companion",
+     "writers": [
+      "Bob Hilliard",
+      "Milton DeLugg"
+     ],
+     "singles": [
+      "F 1967"
+     ],
+     "albums": [
+      "BFX 15195",
+      "Sears LP 116"
+     ],
+     "cds": [
+      "BCD 15937-1/28"
+     ]
+    },
+    {
+     "number": "029",
+     "masters": [
+      "9586-9"
+     ],
+     "title": "The Love That Hurt Me So",
+     "writers": [
+      "Skeets McDonald",
+      "Earl Jones"
+     ],
+     "singles": [
+      "F 1993"
+     ],
+     "albums": [
+      "BFX 15195"
+     ],
+     "cds": [
+      "BCD 15937-1/29"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 6, 1952",
+   "details": "Session 2521, 14:30-19:00",
+   "place": "Capitol Records Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford H. 'Cliffie Stone' Snyder",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    },
+    {
+     "name": "Walter P. 'Pete' Candoli",
+     "role": "trumpet"
+    },
+    {
+     "name": "Vito N. 'Micky' Mangano",
+     "role": "trumpet"
+    },
+    {
+     "name": "George A. Seaburg",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "030",
+     "masters": [
+      "9733"
+     ],
+     "title": "Heartbreaking One",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "albums": [
+      "BFX 15195"
+     ],
+     "cds": [
+      "BCD 15937-2/1"
+     ]
+    },
+    {
+     "number": "031",
+     "masters": [
+      "9734"
+     ],
+     "title": "Wheel Of Fortune",
+     "writers": [
+      "Bennie Benjamin",
+      "George Weiss"
+     ],
+     "singles": [
+      "F 1993"
+     ],
+     "cds": [
+      "BCD 15937-2/2"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 7, 1952",
+   "details": "Session 2565, 14:15-17:15",
+   "place": "Capitol Records Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford H. 'Cliffie Stone' Snyder",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "032",
+     "masters": [
+      "9861-3"
+     ],
+     "title": "Please Come Back",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 2073"
+     ],
+     "cds": [
+      "BCD 15937-2/3"
+     ]
+    },
+    {
+     "number": "033",
+     "masters": [
+      "9862-2"
+     ],
+     "title": "You Made Me Cry",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "cds": [
+      "BCD 15937-2/4"
+     ]
+    },
+    {
+     "number": "034",
+     "masters": [
+      "9863-11"
+     ],
+     "title": "Curtain Of Tears",
+     "writers": [
+      "Cecil R. Harris",
+      "Arlie A. Carter"
+     ],
+     "singles": [
+      "F 2073"
+     ],
+     "cds": [
+      "BCD 15937-2/5"
+     ]
+    },
+    {
+     "number": "035",
+     "masters": [
+      "9864-5"
+     ],
+     "title": "I'm Sorry To Say I'm Sorry",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 2326"
+     ],
+     "cds": [
+      "BCD 15937-2/6"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 11, 1952",
+   "details": "Session 2752, 14:30-17:30",
+   "place": "Capitol Records Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Herman 'Herman The Hermit' Snyder",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Glenn Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "036",
+     "masters": [
+      "10486"
+     ],
+     "title": "Don't Let The Stars Get In Your Eyes",
+     "writers": [
+      "Slim Willet"
+     ],
+     "singles": [
+      "F 2216",
+      "EAP1-451"
+     ],
+     "albums": [
+      "BFX 15195",
+      "Sears LP 116"
+     ],
+     "cds": [
+      "BCD 15937-2/7"
+     ]
+    },
+    {
+     "number": "037",
+     "masters": [
+      "10487"
+     ],
+     "title": "A Losing Hand",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 3117"
+     ],
+     "cds": [
+      "BCD 15937-2/8"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 11, 1952",
+   "details": "Session 2804, 14:00-17:30",
+   "place": "Capitol Records Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Herman 'Herman The Hermit' Snyder",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Glenn Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "038",
+     "masters": [
+      "10792-7"
+     ],
+     "title": "I've Got To Win Your Love Again",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 2434"
+     ],
+     "cds": [
+      "BCD 15937-2/9"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "MusicBrainz and Praguefrank both list this title on BFX 15195. The book gives no LP for it, and gives BFX 15191 for no. 040, I Can't Last Long."
+      }
+     ]
+    },
+    {
+     "number": "039",
+     "masters": [
+      "10793"
+     ],
+     "title": "Let Me Know",
+     "writers": [
+      "Slim Willet"
+     ],
+     "singles": [
+      "F 2326",
+      "EAP1-451"
+     ],
+     "albums": [
+      "BFX 15191",
+      "Sears LP 116"
+     ],
+     "cds": [
+      "BCD 15937-2/10"
+     ]
+    },
+    {
+     "number": "040",
+     "masters": [
+      "10794"
+     ],
+     "title": "I Can't Last Long",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 2434"
+     ],
+     "albums": [
+      "BFX 15191"
+     ],
+     "cds": [
+      "BCD 15937-2/11"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "BFX 15191 is probably a misprint. The track lists of that LP at MusicBrainz and Praguefrank have 16 titles and do not include this one."
+      }
+     ]
+    },
+    {
+     "number": "041",
+     "masters": [
+      "10795-5"
+     ],
+     "title": "Baby, I'm Lost Without You",
+     "writers": [
+      "Paul Sapp"
+     ],
+     "singles": [
+      "F 3312"
+     ],
+     "cds": [
+      "BCD 15937-2/12"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 26, 1953",
+   "details": "Session 3026, 20:00-23:00",
+   "place": "Capitol Records Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Dave Dexter",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal"
+    },
+    {
+     "name": "Helen O'Connell",
+     "role": "vocal"
+    },
+    {
+     "name": "Dave Cavanaugh",
+     "role": "leader"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Meyer Rubin",
+     "role": "bass"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Donald Robertson",
+     "role": "piano"
+    },
+    {
+     "name": "Charles O. Butler",
+     "role": "saxophone"
+    },
+    {
+     "name": "Jules Jacobs",
+     "role": "saxophone"
+    },
+    {
+     "name": "James R. 'Dick' Phillips",
+     "role": "unknown"
+    },
+    {
+     "name": "John Schmidt",
+     "role": "unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "042",
+     "masters": [
+      "11409-10"
+     ],
+     "title": "Hi Diddle Dee (My Way)",
+     "writers": [
+      "Skeets McDonald",
+      "Roy Hall",
+      "Ted Edlin"
+     ],
+     "singles": [
+      "F 2573"
+     ],
+     "cds": [
+      "BCD 15937-2/13"
+     ]
+    },
+    {
+     "number": "043",
+     "masters": [
+      "11445"
+     ],
+     "title": "Worried Mind",
+     "writers": [
+      "Jimmie Davis",
+      "Ted Daffan"
+     ],
+     "singles": [
+      "F 2573"
+     ],
+     "albums": [
+      "Sears LP 116"
+     ],
+     "cds": [
+      "BCD 15937-2/14"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 9, 1953",
+   "details": "Session 3064, 14:15-17:45",
+   "place": "Capitol Records Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Douglas Briley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Joyce Wayne 'Red' Murrell",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Otis William 'Joe' Maphis",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "044",
+     "masters": [
+      "11583-3"
+     ],
+     "title": "Walking On Teardrops",
+     "writers": [
+      "Paul Sapp"
+     ],
+     "singles": [
+      "F 2696"
+     ],
+     "cds": [
+      "BCD 15937-2/15"
+     ]
+    },
+    {
+     "number": "045",
+     "masters": [
+      "11584-11"
+     ],
+     "title": "It's Your Life",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "F 2523"
+     ],
+     "cds": [
+      "BCD 15937-2/16"
+     ]
+    },
+    {
+     "number": "046",
+     "masters": [
+      "11593-7"
+     ],
+     "title": "Baby, I'm Countin'",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 2523"
+     ],
+     "cds": [
+      "BCD 15937-2/17"
+     ]
+    },
+    {
+     "number": "047",
+     "masters": [
+      "11594-5"
+     ],
+     "title": "Look Who's Cryin' Now",
+     "writers": [
+      "Ace Dinning"
+     ],
+     "singles": [
+      "F 2696"
+     ],
+     "albums": [
+      "BFX 15191"
+     ],
+     "cds": [
+      "BCD 15937-2/18"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 10, 1953",
+   "details": "Session 3153, 14:30-18:00",
+   "place": "Capitol Records Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joyce Wayne 'Red' Murrell",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Glenn Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "048",
+     "masters": [
+      "11770-8"
+     ],
+     "title": "I Need Your Love",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 2607"
+     ],
+     "albums": [
+      "BFX 15195"
+     ],
+     "cds": [
+      "BCD 15937-2/19"
+     ]
+    },
+    {
+     "number": "049",
+     "masters": [
+      "11771-6"
+     ],
+     "title": "Looking At The Moon And Wishing On A Star",
+     "writers": [
+      "Rudy Grayzell"
+     ],
+     "singles": [
+      "F 2607"
+     ],
+     "albums": [
+      "BFX 15195"
+     ],
+     "cds": [
+      "BCD 15937-2/20"
+     ]
+    },
+    {
+     "number": "050",
+     "masters": [
+      "11772-2"
+     ],
+     "title": "We're Lovin' And Livin'",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "cds": [
+      "BCD 15937-2/21"
+     ]
+    },
+    {
+     "number": "051",
+     "masters": [
+      "11773-5"
+     ],
+     "title": "Oh How It Hurts",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "cds": [
+      "BCD 15937-2/22"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 6, 1954",
+   "details": "Session 3283, 14:00-17:00",
+   "place": "Capitol Records Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Allan J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Glenn Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "052",
+     "masters": [
+      "12170-8"
+     ],
+     "title": "Remember You're Mine",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 2774"
+     ],
+     "cds": [
+      "BCD 15937-2/23"
+     ]
+    },
+    {
+     "number": "053",
+     "masters": [
+      "12195"
+     ],
+     "title": "Your Love Is Like A Faucet",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 2885"
+     ],
+     "cds": [
+      "BCD 15937-2/24"
+     ]
+    },
+    {
+     "number": "054",
+     "masters": [
+      "12219-5"
+     ],
+     "title": "You Talk About Me, I'll Talk About You",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "cds": [
+      "BCD 15937-2/25"
+     ]
+    },
+    {
+     "number": "055",
+     "masters": [
+      "12232-8"
+     ],
+     "title": "I Love You, I Love You, I Love You",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "albums": [
+      "BFX 15191"
+     ],
+     "cds": [
+      "BCD 15937-2/26"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 25, 1954",
+   "details": "Session 3333",
+   "place": "Capitol Records Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "guitar"
+    },
+    {
+     "name": "Lewis Augustus Talley",
+     "role": "guitar"
+    },
+    {
+     "name": "Joyce Wayne 'Red' Murrell",
+     "role": "bass"
+    },
+    {
+     "name": "Otis William 'Joe' Maphis",
+     "role": "fiddle"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    },
+    {
+     "name": "female chorus*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "056",
+     "masters": [
+      "12338-14"
+     ],
+     "title": "I Love You, Mama Mia*",
+     "writers": [
+      "Boyd Wilber Leisy",
+      "Smith Spadachine"
+     ],
+     "singles": [
+      "F 2774"
+     ],
+     "albums": [
+      "BFX 15191"
+     ],
+     "cds": [
+      "BCD 15937-2/27"
+     ]
+    },
+    {
+     "number": "057",
+     "masters": [
+      "12339-8"
+     ],
+     "title": "Smoke Comes Out My Chimney Just The Same",
+     "writers": [
+      "Vic McAlpin"
+     ],
+     "singles": [
+      "F 2976"
+     ],
+     "albums": [
+      "BFX 15191",
+      "Sears LP 116"
+     ],
+     "cds": [
+      "BCD 15937-2/28"
+     ]
+    },
+    {
+     "number": "058",
+     "masters": [
+      "12357-4"
+     ],
+     "title": "Each Time A New Love Dies",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 2976"
+     ],
+     "cds": [
+      "BCD 15937-2/29"
+     ]
+    },
+    {
+     "number": "059",
+     "masters": [
+      "12358-9"
+     ],
+     "title": "But I Do",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 2885"
+     ],
+     "albums": [
+      "BFX 15195"
+     ],
+     "cds": [
+      "BCD 15937-2/30"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 11, 1955",
+   "details": "Session 3672, 23:00-02:00",
+   "place": "Capitol Records Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Lewis Augustis Talley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    },
+    {
+     "name": "William P. Floyd",
+     "role": "unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "060",
+     "masters": [
+      "13388-9"
+     ],
+     "title": "Number One In Your Heart",
+     "writers": [
+      "Ernie Benedict",
+      "George Weiss"
+     ],
+     "singles": [
+      "F 3038"
+     ],
+     "albums": [
+      "Sears LP 116"
+     ],
+     "cds": [
+      "BCD 15937-3/1"
+     ]
+    },
+    {
+     "number": "061",
+     "masters": [
+      "13397"
+     ],
+     "title": "You're Too Late",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 3117"
+     ],
+     "cds": [
+      "BCD 15937-3/2"
+     ]
+    },
+    {
+     "number": "062",
+     "masters": [
+      "13398-12"
+     ],
+     "title": "I Can't Stand It Any Longer",
+     "writers": [
+      "Dick Reynolds",
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 3038"
+     ],
+     "albums": [
+      "BFX 15191"
+     ],
+     "cds": [
+      "BCD 15937-3/3"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 20, 1955",
+   "details": "Session 3760, 10:45-13:45",
+   "place": "Capitol Records Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Lewis Augustis Talley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "Al Kern",
+     "role": "drums"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "063",
+     "masters": [
+      "13773"
+     ],
+     "title": "I Got A New Field To Plow",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 3312"
+     ],
+     "cds": [
+      "BCD 15937-3/4"
+     ]
+    },
+    {
+     "number": "064",
+     "masters": [
+      "13774"
+     ],
+     "title": "Your Sweet Love Is Gone",
+     "writers": [
+      "Red Long",
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 3741"
+     ],
+     "cds": [
+      "BCD 15937-3/5"
+     ]
+    },
+    {
+     "number": "065",
+     "masters": [
+      "13775"
+     ],
+     "title": "Strollin'",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "F 3215"
+     ],
+     "cds": [
+      "BCD 15937-3/6"
+     ]
+    },
+    {
+     "number": "066",
+     "masters": [
+      "13776"
+     ],
+     "title": "You Turned Me Down",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 3215"
+     ],
+     "cds": [
+      "BCD 15937-3/7"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 8, 1956",
+   "details": "Session 4195, 10:30-14:30",
+   "place": "Capitol Records Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Otis William 'Joe' Maphis",
+     "role": "guitar"
+    },
+    {
+     "name": "Lewis Augustis Talley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clarence F. 'Bud' Dooley",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "067",
+     "masters": [
+      "15017-11"
+     ],
+     "title": "It'll Take Me A Long, Long Time",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 3378"
+     ],
+     "cds": [
+      "BCD 15937-3/8"
+     ]
+    },
+    {
+     "number": "068",
+     "masters": [
+      "15018-5"
+     ],
+     "title": "Don't Push Me Too Far",
+     "writers": [
+      "Eddie Miller"
+     ],
+     "singles": [
+      "F 3600"
+     ],
+     "albums": [
+      "Sears LP 116"
+     ],
+     "cds": [
+      "BCD 15937-3/9"
+     ]
+    },
+    {
+     "number": "069",
+     "masters": [
+      "15019-10"
+     ],
+     "title": "Fallen Angel (Are You Sorry?)",
+     "writers": [
+      "Tom Glazer",
+      "Helen Martell"
+     ],
+     "singles": [
+      "F 3378"
+     ],
+     "albums": [
+      "Sears LP 116"
+     ],
+     "cds": [
+      "BCD 15937-3/10"
+     ]
+    },
+    {
+     "number": "070",
+     "masters": [
+      "15020-10"
+     ],
+     "title": "Somebody",
+     "writers": [
+      "Skeets McDonald",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "F 3525"
+     ],
+     "cds": [
+      "BCD 15937-3/11"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 9, 1956",
+   "details": "Session 4365, 10:30-14:00",
+   "place": "Capitol Records Studio, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Edward 'Eddie' Ray Cochran",
+     "role": "guitar"
+    },
+    {
+     "name": "Otis William 'Joe' Maphis",
+     "role": "guitar"
+    },
+    {
+     "name": "Wynn Stewart",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clarence F. 'Bud' Dooley",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "071",
+     "masters": [
+      "15463"
+     ],
+     "title": "You Oughta See Grandma Rock",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "F 3461"
+     ],
+     "albums": [
+      "BFX 15191"
+     ],
+     "cds": [
+      "BCD 15937-3/12"
+     ]
+    },
+    {
+     "number": "072",
+     "masters": [
+      "15464"
+     ],
+     "title": "Heart-Breakin' Mama",
+     "writers": [
+      "Skeets McDonald",
+      "Wynn Stewart",
+      "Harlan Howard"
+     ],
+     "singles": [
+      "F 3461"
+     ],
+     "albums": [
+      "BFX 15191"
+     ],
+     "cds": [
+      "BCD 15937-3/13"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 9, 1956",
+   "details": "Session 4493, 10:30-13:30",
+   "place": "Capitol Records Studio, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal"
+    },
+    {
+     "name": "Otis William 'Joe' Maphis",
+     "role": "guitar"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "guitar"
+    },
+    {
+     "name": "Alvin E. 'Buck' Owens",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clarence F. 'Bud' Dooley",
+     "role": "bass"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "073",
+     "masters": [
+      "15764"
+     ],
+     "title": "You Gotta Be My Baby",
+     "writers": [
+      "George Jones"
+     ],
+     "singles": [
+      "F 3525"
+     ],
+     "albums": [
+      "BFX 15191",
+      "Sears LP 116"
+     ],
+     "cds": [
+      "BCD 15937-3/14"
+     ]
+    },
+    {
+     "number": "074",
+     "masters": [
+      "15765"
+     ],
+     "title": "You Better Not Go",
+     "writers": [
+      "Skeets McDonald",
+      "Harlan Howard"
+     ],
+     "singles": [
+      "F 3600"
+     ],
+     "albums": [
+      "BFX 15191"
+     ],
+     "cds": [
+      "BCD 15937-3/15"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 12, 1957",
+   "details": "Session 4807, 10:30-14:00",
+   "place": "Capitol Records Studio, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Otis William 'Joe' Maphis",
+     "role": "guitar"
+    },
+    {
+     "name": "Alvin E. 'Buck' Owens",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clarence F. 'Bud' Dooley",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "075",
+     "masters": [
+      "16585"
+     ],
+     "title": "I Am Music",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "F 3679"
+     ],
+     "albums": [
+      "BFX 15191",
+      "Sears LP 116"
+     ],
+     "cds": [
+      "BCD 15937-3/16"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "BFX 15191 is probably a misprint for BFX 15195. The track lists at MusicBrainz and Praguefrank have this title on BFX 15195 and not on BFX 15191."
+      }
+     ]
+    },
+    {
+     "number": "076",
+     "masters": [
+      "16586"
+     ],
+     "title": "Welcome Home",
+     "writers": [
+      "Dusty Rose",
+      "Betty Rose"
+     ],
+     "singles": [
+      "F 3741"
+     ],
+     "cds": [
+      "BCD 15937-3/17"
+     ]
+    },
+    {
+     "number": "077",
+     "masters": [
+      "16587"
+     ],
+     "title": "I Can't Hold A Memory In My Arms",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "albums": [
+      "BFX 15195"
+     ],
+     "cds": [
+      "BCD 15937-3/18"
+     ]
+    },
+    {
+     "number": "078",
+     "masters": [
+      "16588"
+     ],
+     "title": "Keep Her Off Your Mind",
+     "writers": [
+      "Ralph Mooney",
+      "Arthur Jackson"
+     ],
+     "singles": [
+      "F 3679"
+     ],
+     "albums": [
+      "BFX 15191"
+     ],
+     "cds": [
+      "BCD 15937-3/19"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 23, 1957",
+   "details": "Session 6154",
+   "place": "Capitol Records Studio, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "079",
+     "masters": [
+      "17367-17"
+     ],
+     "title": "Fingertips",
+     "writers": [
+      "O'Brein Fisher",
+      "Ray Whitt"
+     ],
+     "singles": [
+      "F 3778"
+     ],
+     "albums": [
+      "BFX 15191"
+     ],
+     "cds": [
+      "BCD 15937-3/20"
+     ]
+    },
+    {
+     "number": "080",
+     "masters": [
+      "17368-9"
+     ],
+     "title": "I'm Hurtin'",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 3833"
+     ],
+     "cds": [
+      "BCD 15937-3/21"
+     ]
+    },
+    {
+     "number": "081",
+     "masters": [
+      "17369-6"
+     ],
+     "title": "Bless Your Little Ol' Heart (You're Mine)",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 3778"
+     ],
+     "cds": [
+      "BCD 15937-3/22"
+     ]
+    },
+    {
+     "number": "082",
+     "masters": [
+      "17370-4"
+     ],
+     "title": "Love Wind",
+     "writers": [
+      "Dub Dickerson",
+      "John Littlejohn"
+     ],
+     "singles": [
+      "F 3833"
+     ],
+     "cds": [
+      "BCD 15937-3/23"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 18, 1958",
+   "details": "Session 6667, 18:00-22:30",
+   "place": "Capitol Records Studio, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Otis William 'Joe' Maphis",
+     "role": "guitar"
+    },
+    {
+     "name": "Alvin E. 'Buck' Owens",
+     "role": "guitar"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "accordion/piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "083",
+     "masters": [
+      "18605"
+     ],
+     "title": "Fort Worth Jail",
+     "writers": [
+      "Dick Reinhart"
+     ],
+     "singles": [
+      "EAP1-1040"
+     ],
+     "albums": [
+      "T 1040"
+     ],
+     "cds": [
+      "BCD 15937-4/1"
+     ]
+    },
+    {
+     "number": "084",
+     "masters": [
+      "18606"
+     ],
+     "title": "Hawaiian Sea Breeze",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "albums": [
+      "T 1040"
+     ],
+     "cds": [
+      "BCD 15937-4/2"
+     ]
+    },
+    {
+     "number": "085",
+     "masters": [
+      "18607"
+     ],
+     "title": "Blues In My Mind",
+     "writers": [
+      "Fred Rose"
+     ],
+     "albums": [
+      "T 1040"
+     ],
+     "cds": [
+      "BCD 15937-4/3"
+     ]
+    },
+    {
+     "number": "086",
+     "masters": [
+      "18608"
+     ],
+     "title": "Yard And A Half Of Blues",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "albums": [
+      "T 1040"
+     ],
+     "cds": [
+      "BCD 15937-4/4"
+     ]
+    },
+    {
+     "number": "087",
+     "masters": [
+      "18618"
+     ],
+     "title": "Goin' Steady With The Blues",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "EAP1-1040"
+     ],
+     "albums": [
+      "T 1040"
+     ],
+     "cds": [
+      "BCD 15937-4/5"
+     ]
+    },
+    {
+     "number": "088",
+     "masters": [
+      "18619-8"
+     ],
+     "title": "I'll Sail My Ship Alone",
+     "writers": [
+      "Mann",
+      "Burns",
+      "Thurston",
+      "Bernard"
+     ],
+     "singles": [
+      "EAP1-1040"
+     ],
+     "albums": [
+      "T 1040"
+     ],
+     "cds": [
+      "BCD 15937-4/6"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 19, 1958",
+   "details": "Session 6672, 18:00-21:30",
+   "place": "Capitol Records Studio, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Otis William 'Joe' Maphis",
+     "role": "guitar"
+    },
+    {
+     "name": "Alvin E. 'Buck' Owens",
+     "role": "guitar"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "089",
+     "masters": [
+      "18613-6"
+     ],
+     "title": "Gone And Left Me Blues",
+     "writers": [
+      "Johnny Bond",
+      "Jimmy Wakely"
+     ],
+     "albums": [
+      "T 1040"
+     ],
+     "cds": [
+      "BCD 15937-4/7"
+     ]
+    },
+    {
+     "number": "090",
+     "masters": [
+      "18614"
+     ],
+     "title": "Lost Highway",
+     "writers": [
+      "Leon Payne"
+     ],
+     "albums": [
+      "T 1040"
+     ],
+     "cds": [
+      "BCD 15937-4/8"
+     ]
+    },
+    {
+     "number": "091",
+     "masters": [
+      "18615"
+     ],
+     "title": "My Room Is Crowded",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "albums": [
+      "T 1040"
+     ],
+     "cds": [
+      "BCD 15937-4/9"
+     ]
+    },
+    {
+     "number": "092",
+     "masters": [
+      "18616"
+     ],
+     "title": "You're There",
+     "writers": [
+      "Fred Rose"
+     ],
+     "albums": [
+      "T 1040"
+     ],
+     "cds": [
+      "BCD 15937-4/10"
+     ]
+    },
+    {
+     "number": "093",
+     "masters": [
+      "18628"
+     ],
+     "title": "Tomorrow Never Comes",
+     "writers": [
+      "Ernest Tubb",
+      "Johnny Bond"
+     ],
+     "singles": [
+      "EAP1-1040"
+     ],
+     "albums": [
+      "T 1040"
+     ],
+     "cds": [
+      "BCD 15937-4/11"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank gives master 18617 for this title and 18620 for no. 094, where the book has 18628 and 18629. With Praguefrank's numbers the masters of nos. 087 to 094 run from 18613 to 18620 without a gap."
+      }
+     ]
+    },
+    {
+     "number": "094",
+     "masters": [
+      "18629"
+     ],
+     "title": "I'm Sorry Now",
+     "writers": [
+      "Cliff Johnson"
+     ],
+     "albums": [
+      "T 1040"
+     ],
+     "cds": [
+      "BCD 15937-4/12"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 10, 1958",
+   "details": "Session 7025, 19:00-22:00",
+   "place": "Capitol Records Studio, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Robert F. 'Bob' Bain",
+     "role": "guitar"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "guitar"
+    },
+    {
+     "name": "William 'Buddy' Kendrick",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "Dudley A. Brooks",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "095",
+     "masters": [
+      "19600"
+     ],
+     "title": "I'll Make Believe",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "albums": [
+      "BFX 15195"
+     ],
+     "cds": [
+      "BCD 15937-3/24"
+     ]
+    },
+    {
+     "number": "096",
+     "masters": [
+      "19601"
+     ],
+     "title": "The Echo Of Your Footsteps",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "albums": [
+      "BFX 15191"
+     ],
+     "cds": [
+      "BCD 15937-3/25"
+     ]
+    },
+    {
+     "number": "097",
+     "masters": [
+      "19602"
+     ],
+     "title": "The All American Boy",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "albums": [
+      "BFX 15195"
+     ],
+     "cds": [
+      "BCD 15937-3/26"
+     ]
+    },
+    {
+     "number": "098",
+     "masters": [
+      "19603"
+     ],
+     "title": "Let's Spend Some Time With Me",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "albums": [
+      "BFX 15191"
+     ],
+     "cds": [
+      "BCD 15937-3/27"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 8, 1958",
+   "details": "Session 7307, 18:00-21:30",
+   "place": "Capitol Records Studio, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Otis William 'Joe' Maphis",
+     "role": "guitar"
+    },
+    {
+     "name": "Roy E. Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "099",
+     "masters": [
+      "30293"
+     ],
+     "title": "What A Lonesome Life It's Been",
+     "writers": [
+      "Cliff Crofford"
+     ],
+     "singles": [
+      "F 4147"
+     ],
+     "albums": [
+      "BFX 15195"
+     ],
+     "cds": [
+      "BCD 15937-4/13"
+     ]
+    },
+    {
+     "number": "100",
+     "masters": [
+      "30294"
+     ],
+     "title": "Baby Wait",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "F 4147"
+     ],
+     "albums": [
+      "BFX 15191"
+     ],
+     "cds": [
+      "BCD 15937-4/14"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "30295"
+     ],
+     "title": "What Am I Doing Here",
+     "writers": [
+      "Cliff Crofford"
+     ],
+     "singles": [
+      "F 4095"
+     ],
+     "albums": [
+      "BFX 15191"
+     ],
+     "cds": [
+      "BCD 15937-4/15"
+     ]
+    },
+    {
+     "number": "102",
+     "masters": [
+      "30296"
+     ],
+     "title": "What I Know About Her",
+     "writers": [
+      "Jimmy Walton",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "F 4095"
+     ],
+     "cds": [
+      "BCD 15937-4/16"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 19, 1959",
+   "details": "19:15-23:15",
+   "place": "Bradley Film & Recording, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar (19:15-22:15)"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr.",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson",
+     "role": "fiddle (19:15-22:15)"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Ray Price",
+     "role": "tenor vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "103",
+     "masters": [
+      "OB 2008-9",
+      "CO 63826"
+     ],
+     "title": "Gotta Get You From That Crowd*",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Co 4-41667"
+     ],
+     "cds": [
+      "BCD 15937-4/17"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "OB 2009-4",
+      "CO 63827"
+     ],
+     "title": "Where You Go (I'll Follow)*",
+     "writers": [
+      "Hank Cochran"
+     ],
+     "singles": [
+      "Co 4-41556"
+     ],
+     "cds": [
+      "BCD 15937-4/18"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "OB 2010-15",
+      "CO 63828"
+     ],
+     "title": "Cheek To Cheek With The Blues",
+     "writers": [
+      "Roy Drusky",
+      "Vic McAlpin"
+     ],
+     "singles": [
+      "Co 4-41556"
+     ],
+     "cds": [
+      "BCD 15937-4/19"
+     ]
+    },
+    {
+     "number": "106",
+     "masters": [
+      "OB 2011-15",
+      "CO 63829"
+     ],
+     "title": "Everglades",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Co 4-41667"
+     ],
+     "albums": [
+      "CS 8970"
+     ],
+     "cds": [
+      "BCD 15937-4/20"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 15, 1960",
+   "details": "10:00-13:00",
+   "place": "Bradley Film & Recording, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald E. Lytle",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr.",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson",
+     "role": "fiddle"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Johnny Paycheck",
+     "role": "harmony vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "107",
+     "masters": [
+      "OB 2250-10",
+      "CO 65218"
+     ],
+     "title": "Make Room For The Blues",
+     "writers": [
+      "Lee Ross",
+      "Paul Harper"
+     ],
+     "singles": [
+      "Co 4-41773"
+     ],
+     "cds": [
+      "BCD 15937-4/21"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "OB 2251-5",
+      "CO 65219"
+     ],
+     "title": "This Old Heart",
+     "writers": [
+      "Eddie Miller",
+      "Bob Morris"
+     ],
+     "singles": [
+      "Co 4-41773"
+     ],
+     "cds": [
+      "BCD 15937-4/22"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "OB 2252-2",
+      "CO 65220"
+     ],
+     "title": "He'll Let You Live A Little",
+     "writers": [
+      "Skeets McDonald",
+      "Eddie Miller"
+     ],
+     "singles": [
+      "Co 4-42001"
+     ],
+     "albums": [
+      "CS 8970"
+     ],
+     "cds": [
+      "BCD 15937-4/23"
+     ]
+    },
+    {
+     "number": "110",
+     "masters": [
+      "OB 2253-4",
+      "CO 65221"
+     ],
+     "title": "You're Not Wicked, You're Just Weak",
+     "writers": [
+      "Eddie Miller",
+      "Bob Morris"
+     ],
+     "singles": [
+      "Co 4-42001"
+     ],
+     "cds": [
+      "BCD 15937-4/24"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 19, 1961",
+   "details": "19:00-23:00",
+   "place": "Bradley Film & Recording, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Frank Jones",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "John W. Greubel",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson",
+     "role": "fiddle"
+    },
+    {
+     "name": "Hargus M. 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Johnny Paycheck",
+     "role": "harmony vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "111",
+     "masters": [
+      "OB 2643-10",
+      "CO 68357"
+     ],
+     "title": "Same Old Town",
+     "writers": [
+      "Skeets McDonald",
+      "Eddie Miller"
+     ],
+     "singles": [
+      "Co 4-42252"
+     ],
+     "albums": [
+      "CS 8970"
+     ],
+     "cds": [
+      "BCD 15937-4/25"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "OB 2644-10",
+      "CO 68358"
+     ],
+     "title": "What A Fool I Was",
+     "writers": [
+      "Eddie Miller"
+     ],
+     "singles": [
+      "Co 4-42421"
+     ],
+     "albums": [
+      "CS 8970"
+     ],
+     "cds": [
+      "BCD 15937-4/26"
+     ]
+    },
+    {
+     "number": "113",
+     "masters": [
+      "OB 2645-11",
+      "CO 68359"
+     ],
+     "title": "I Write You Letters",
+     "writers": [
+      "Harlan Howard",
+      "Willie Nelson"
+     ],
+     "singles": [
+      "Co 4-42252"
+     ],
+     "cds": [
+      "BCD 15937-4/27"
+     ]
+    },
+    {
+     "number": "114",
+     "masters": [
+      "OB 2646-5",
+      "CO 68360"
+     ],
+     "title": "You Warned Me",
+     "writers": [
+      "Wayne Walker",
+      "Irene Stanton"
+     ],
+     "singles": [
+      "Co 4-42421"
+     ],
+     "albums": [
+      "CS 8970"
+     ],
+     "cds": [
+      "BCD 15937-4/28"
+     ]
+    },
+    {
+     "number": "115",
+     "masters": [
+      "OB 2647-9",
+      "CO 68361"
+     ],
+     "title": "In The Corner Of My Mind",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "cds": [
+      "BCD 15937-4/29"
+     ]
+    },
+    {
+     "number": "116",
+     "masters": [
+      "OB 2648-9",
+      "CO 68362"
+     ],
+     "title": "Fast Company",
+     "writers": [
+      "Eddie Miller",
+      "Skeets McDonald"
+     ],
+     "albums": [
+      "CS 8970"
+     ],
+     "cds": [
+      "BCD 15937-4/30"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 16, 1962",
+   "details": "19:00-22:30",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr.",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "117",
+     "masters": [
+      "CB 368-4",
+      "CO 77060"
+     ],
+     "title": "This Old Broken Heart",
+     "writers": [
+      "Eddie Miller",
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Co 4-42807"
+     ],
+     "albums": [
+      "CS 8970"
+     ],
+     "cds": [
+      "BCD 15937-5/1"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "CB 369-4",
+      "CO 77061"
+     ],
+     "title": "Call Me Mr. Brown",
+     "writers": [
+      "Barbara Miller"
+     ],
+     "singles": [
+      "Co 4-42807"
+     ],
+     "albums": [
+      "CS 8970"
+     ],
+     "cds": [
+      "BCD 15937-5/2"
+     ]
+    },
+    {
+     "number": "119",
+     "masters": [
+      "CB 370-4",
+      "CO 77062"
+     ],
+     "title": "I've Gotta Show You",
+     "writers": [
+      "Skeets McDonald",
+      "Eddie Miller"
+     ],
+     "singles": [
+      "Co 4-42655"
+     ],
+     "albums": [
+      "CS 8970"
+     ],
+     "cds": [
+      "BCD 15937-5/3"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "CB 371-5",
+      "CO 77063"
+     ],
+     "title": "Dear John (I've Sent Your Saddle Home)",
+     "writers": [
+      "Tex Ritter",
+      "A. Gass"
+     ],
+     "singles": [
+      "Co 4-42655"
+     ],
+     "albums": [
+      "CS 8970"
+     ],
+     "cds": [
+      "BCD 15937-5/4"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 17, 1963",
+   "details": "19:00-22:30",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr.",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "121",
+     "masters": [
+      "NCO 80026-2"
+     ],
+     "title": "Chin Up-Chest Out",
+     "writers": [
+      "Joe Allison",
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Co 4-42960"
+     ],
+     "albums": [
+      "CS 8970"
+     ],
+     "cds": [
+      "BCD 15937-5/5"
+     ]
+    },
+    {
+     "number": "122",
+     "masters": [
+      "NCO 80027-2"
+     ],
+     "title": "I'd Hate To Be Him",
+     "writers": [
+      "Joe Allison",
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Co 4-42960"
+     ],
+     "albums": [
+      "CS 8970"
+     ],
+     "cds": [
+      "BCD 15937-5/6"
+     ]
+    },
+    {
+     "number": "123",
+     "masters": [
+      "NCO 80028-8"
+     ],
+     "title": "Think Of Me",
+     "writers": [
+      "Abe Mulkey",
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Co 4-43065"
+     ],
+     "cds": [
+      "BCD 15937-5/7"
+     ]
+    },
+    {
+     "number": "124",
+     "masters": [
+      "NCO 80029-4"
+     ],
+     "title": "Too Many Times (Away From You)",
+     "writers": [
+      "Skeets McDonald",
+      "Eddie Miller"
+     ],
+     "singles": [
+      "Co 4-43065"
+     ],
+     "cds": [
+      "BCD 15937-5/8"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 24, 1964",
+   "details": "18:00-21:30",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr.",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "125",
+     "masters": [
+      "NCO 80737-5"
+     ],
+     "title": "Mrs. Right's Divorcing Mr. Wrong",
+     "writers": [
+      "Barbara Miller"
+     ],
+     "singles": [
+      "Co 4-43275"
+     ],
+     "cds": [
+      "BCD 15937-5/9"
+     ]
+    },
+    {
+     "number": "126",
+     "masters": [
+      "NCO 80738-3"
+     ],
+     "title": "Down In Mexico",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Co 4-43152"
+     ],
+     "cds": [
+      "BCD 15937-5/10"
+     ]
+    },
+    {
+     "number": "127",
+     "masters": [
+      "NCO 80739-2"
+     ],
+     "title": "Teardrop Inn",
+     "writers": [
+      "Skeets McDonald",
+      "Eddie Miller"
+     ],
+     "singles": [
+      "Co 4-43152"
+     ],
+     "cds": [
+      "BCD 15937-5/11"
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "NCO 80740-3"
+     ],
+     "title": "Me And My Heart And My Shoes",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Co 4-43275"
+     ],
+     "cds": [
+      "BCD 15937-5/12"
+     ]
+    },
+    {
+     "number": "129",
+     "masters": [
+      "NCO 80741-2"
+     ],
+     "title": "Tell Me A Lie",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "cds": [
+      "BCD 15937-5/13"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 17, 1965",
+   "details": "18:00-22:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr.",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitney Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "Karl R. Garvin",
+     "role": "trumpet (18:00-21:00)"
+    },
+    {
+     "name": "William K. 'Bill' McElhiney",
+     "role": "trumpet (18:00-21:00)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "130",
+     "masters": [
+      "NCO 82921-3"
+     ],
+     "title": "Big Chief Buffalo Nickel (Desert Blues)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Co 4-43425"
+     ],
+     "cds": [
+      "BCD 15937-5/14"
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "NCO 82922-4"
+     ],
+     "title": "A Member Of The Blues",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Co 4-43573"
+     ],
+     "cds": [
+      "BCD 15937-5/15"
+     ]
+    },
+    {
+     "number": "132",
+     "masters": [
+      "NCO 82923-4"
+     ],
+     "title": "Molly Brown",
+     "writers": [
+      "Eddie Miller",
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Co 4-43573"
+     ],
+     "cds": [
+      "BCD 15937-5/16"
+     ]
+    },
+    {
+     "number": "133",
+     "masters": [
+      "NCO 82924-2"
+     ],
+     "title": "There Sits An Angel",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Co 4-43791"
+     ],
+     "cds": [
+      "BCD 15937-5/17"
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "NCO 82925-5"
+     ],
+     "title": "Day Sleeper",
+     "writers": [
+      "Eddie Miller",
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Co 4-43425"
+     ],
+     "cds": [
+      "BCD 15937-5/18"
+     ]
+    },
+    {
+     "number": "135",
+     "masters": [
+      "NCO 82926-2"
+     ],
+     "title": "She's Never Gone That Route Before",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Co 4-43791"
+     ],
+     "cds": [
+      "BCD 15937-5/19"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 4, 1966",
+   "details": "18:00-21:30",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Pete F. Drake",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr.",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr.",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitney Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "Karl R. Garvin",
+     "role": "trumpet (18:00-21:00)"
+    },
+    {
+     "name": "William K. 'Bill' McElhiney",
+     "role": "trumpet (18:00-21:00)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "136",
+     "masters": [
+      "NCO 80465-4"
+     ],
+     "title": "Mabel",
+     "writers": [
+      "Skeets McDonald",
+      "Eddie Miller"
+     ],
+     "singles": [
+      "Co 4-43946"
+     ],
+     "cds": [
+      "BCD 15937-5/20"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The master numbers of this session (NCO 80465 to 80468) are lower than those of the 1964 and 1965 sessions. Praguefrank has the same numbers and date."
+      }
+     ]
+    },
+    {
+     "number": "137",
+     "masters": [
+      "NCO 80466-9"
+     ],
+     "title": "Too Much Of Me (Walked Away With You)",
+     "writers": [
+      "Skeets McDonald",
+      "Eddie Miller"
+     ],
+     "singles": [
+      "Co 4-43946"
+     ],
+     "cds": [
+      "BCD 15937-5/21"
+     ]
+    },
+    {
+     "number": "138",
+     "masters": [
+      "NCO 80467-3"
+     ],
+     "title": "The Police Files",
+     "writers": [
+      "Skeets McDonald",
+      "Scotty Turner"
+     ],
+     "cds": [
+      "BCD 15937-5/22"
+     ]
+    },
+    {
+     "number": "139",
+     "masters": [
+      "NCO 80468-2"
+     ],
+     "title": "Your Uncertain Mind",
+     "writers": [
+      "Skeets McDonald"
+     ],
+     "cds": [
+      "BCD 15937-5/23"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 10, 1967",
+   "place": "Hollywood Sound Recorders, 6367 Selma Avenue, Hollywood 28, California",
+   "producer": "Cliffie Stone",
+   "personnel": [
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Unknown",
+     "role": "electric lead guitar"
+    },
+    {
+     "name": "Unknown",
+     "role": "acoustic guitar"
+    },
+    {
+     "name": "Unknown",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Unknown",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "tambourine"
+    },
+    {
+     "name": "Unknown",
+     "role": "trumpet"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "141",
+     "masters": [
+      "087-3"
+     ],
+     "title": "It's Genuine",
+     "writers": [
+      "Skeets McDonald",
+      "Fred Lagg"
+     ],
+     "singles": [
+      "Uni 55041"
+     ],
+     "cds": [
+      "BCD 15937-5/24"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints no. 141 before no. 140. The master numbers and CD positions run in the printed order."
+      }
+     ]
+    },
+    {
+     "number": "140",
+     "masters": [
+      "088-6"
+     ],
+     "title": "Old Indians Never Die",
+     "writers": [
+      "Leon & Jimmie Short",
+      "Guy & Vic Willis"
+     ],
+     "singles": [
+      "Uni 55041"
+     ],
+     "cds": [
+      "BCD 15937-5/25"
+     ]
+    },
+    {
+     "number": "142",
+     "masters": [
+      "none-2"
+     ],
+     "title": "You Can't Keep A Good Man Down",
+     "cds": [
+      "BCD 15937-5/26"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints empty brackets where the writer's name should be, here and at no. 143."
+      }
+     ]
+    },
+    {
+     "number": "143",
+     "masters": [
+      "none-5"
+     ],
+     "title": "Talk Of The Town (Hush Hush)",
+     "cds": [
+      "BCD 15937-5/27"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "Fortune LP 3001": "The Original Skeets McDonald's Tattooed Lady Plus Eleven Other Sizzlers",
+  "T 1040": "Goin' Steady With The Blues",
+  "CS 8970": "Call Me Skeets!",
+  "Sears LP 116": "Skeets",
+  "BFX 15191": "Rockin' Rockin'",
+  "BFX 15195": "Don't Let The Stars Get In Your Eyes",
+  "BCD 15937": "Don't Let The Stars Get In Your Eyes"
+ }
+}

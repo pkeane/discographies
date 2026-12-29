@@ -1,0 +1,5924 @@
+{
+ "title": "Rose Maddox",
+ "page": "https://pkeane.github.io/discographies/rose_maddox/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Maddox Brothers And Rose: The Most Colorful Hillbilly Band In America",
+   "number": "BCD 15850",
+   "period": "1952–1958",
+   "compilers": [
+    "Richard Weize",
+    "Kevin Coffey"
+   ]
+  },
+  {
+   "title": "Rose Maddox: The One Rose – The Capitol Years",
+   "number": "BCD 15743",
+   "period": "1959–1965",
+   "compilers": [
+    "Richard Weize",
+    "Patrick Milligan"
+   ]
+  }
+ ],
+ "labels": {
+  "Co": "Columbia",
+  "B": "Columbia EP",
+  "four digits": "Capitol single",
+  "SXA": "Capitol EP",
+  "CL": "Columbia LP",
+  "FC": "Columbia LP",
+  "HL": "Harmony LP",
+  "ST": "Capitol LP",
+  "JS": "Pickwick LP",
+  "BFX": "Bear Family LP",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "January 29, 1952",
+   "details": "Maddox Bros & Rose, 14:00-17:00",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal"
+    },
+    {
+     "name": "John Calvin 'Cal' Maddox",
+     "role": "rhythm guitar/harmonica"
+    },
+    {
+     "name": "Fred R. Maddox",
+     "role": "bass/lead vocal/leader"
+    },
+    {
+     "name": "Henry F. Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Kenneth C. 'Don' Maddox",
+     "role": "fiddle"
+    },
+    {
+     "name": "Maddox Bros.",
+     "role": "group vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "01",
+     "masters": [
+      "RHCO 10099-4"
+     ],
+     "title": "I'll Make Sweet Love To You",
+     "writers": [
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 20955-4"
+     ],
+     "albums": [
+      "BFX 15083"
+     ],
+     "cds": [
+      "BCD 15850-1/1"
+     ]
+    },
+    {
+     "number": "02",
+     "masters": [
+      "RHCO 10104-1"
+     ],
+     "title": "Cocquita Of Laredo",
+     "writers": [
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 21016-4"
+     ],
+     "albums": [
+      "FC 39997",
+      "BFX 15083"
+     ],
+     "cds": [
+      "BCD 15850-1/3"
+     ]
+    },
+    {
+     "number": "03",
+     "masters": [
+      "RHCO 10105-2"
+     ],
+     "title": "Wedding Blues",
+     "writers": [
+      "Bill Mack"
+     ],
+     "singles": [
+      "Co 20955-4"
+     ],
+     "cds": [
+      "BCD 15850-1/4"
+     ]
+    },
+    {
+     "number": "04",
+     "masters": [
+      "RHCO 10106-5"
+     ],
+     "title": "Take These Shackles From My Heart",
+     "writers": [
+      "Pee Wee King",
+      "Redd Stewart"
+     ],
+     "singles": [
+      "Co 21016-4"
+     ],
+     "cds": [
+      "BCD 15850-1/2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "October 26, 1952",
+   "details": "Maddox Bros. & Rose, 18:00-21:00",
+   "place": "Jim Beck Studio, 1101 Ross Avenue, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "John Calvin 'Cal' Maddox",
+     "role": "rhythm guitar/harmonica"
+    },
+    {
+     "name": "Fred R. Maddox",
+     "role": "bass"
+    },
+    {
+     "name": "Henry F. Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Kenneth C. 'Don' Maddox",
+     "role": "fiddle"
+    },
+    {
+     "name": "Maddox Bros.",
+     "role": "group vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "05",
+     "masters": [
+      "JB 114",
+      "CO 48525"
+     ],
+     "title": "Empty Mansions",
+     "writers": [
+      "Daryl Hutchins"
+     ],
+     "singles": [
+      "Co 21099-4"
+     ],
+     "albums": [
+      "BFX 15076"
+     ],
+     "cds": [
+      "BCD 15850-1/5"
+     ]
+    },
+    {
+     "number": "06",
+     "masters": [
+      "JB 115",
+      "CO 48526"
+     ],
+     "title": "Little Willie Waltz",
+     "writers": [
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 21062-4"
+     ],
+     "albums": [
+      "BFX 15083"
+     ],
+     "cds": [
+      "BCD 15850-1/6"
+     ]
+    },
+    {
+     "number": "07",
+     "masters": [
+      "JB 116",
+      "CO 48527"
+     ],
+     "title": "Green Grow The Lilacs",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Co 21099-4"
+     ],
+     "albums": [
+      "FC 39997"
+     ],
+     "cds": [
+      "BCD 15850-1/8"
+     ]
+    },
+    {
+     "number": "08",
+     "masters": [
+      "JB 117",
+      "CO 48528"
+     ],
+     "title": "The Hiccough Song",
+     "writers": [
+      "Mattie O'Neil"
+     ],
+     "singles": [
+      "Co 21062-4"
+     ],
+     "albums": [
+      "FC 39997"
+     ],
+     "cds": [
+      "BCD 15850-1/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "December 13, 1952",
+   "details": "Maddox Bros. & Rose, 24:00-03:00",
+   "place": "Jim Beck Studio, 1101 Ross Avenue, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "John Calvin 'Cal' Maddox",
+     "role": "rhythm guitar/harmonica"
+    },
+    {
+     "name": "Fred R. Maddox",
+     "role": "bass/lead vocal"
+    },
+    {
+     "name": "Henry F. Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Kenneth C. 'Don' Maddox",
+     "role": "fiddle"
+    },
+    {
+     "name": "Maddox Bros.",
+     "role": "group vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "09",
+     "masters": [
+      "JB 122",
+      "CO 48646"
+     ],
+     "title": "No Help Wanted",
+     "writers": [
+      "Bill Carlisle"
+     ],
+     "singles": [
+      "Co 21065-4"
+     ],
+     "albums": [
+      "BFX 15076"
+     ],
+     "cds": [
+      "BCD 15850-1/9"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "JB 123",
+      "CO 48647"
+     ],
+     "title": "Hearts And Flowers",
+     "writers": [
+      "Henry Maddox"
+     ],
+     "singles": [
+      "Co 21065-4"
+     ],
+     "cds": [
+      "BCD 15850-1/10"
+     ]
+    },
+    {
+     "number": "11",
+     "masters": [
+      "JB 124",
+      "CO 48648"
+     ],
+     "title": "Will There Be Any Stars In My Crown",
+     "writers": [
+      "Sweeney",
+      "Hewitt; PD"
+     ],
+     "singles": [
+      "Co 21426-4"
+     ],
+     "albums": [
+      "FC 39997"
+     ],
+     "cds": [
+      "BCD 15850-1/11"
+     ]
+    },
+    {
+     "number": "12",
+     "masters": [
+      "JB 125",
+      "CO 48649"
+     ],
+     "title": "Just Over The Stars",
+     "writers": [
+      "Henry Maddox"
+     ],
+     "singles": [
+      "Co 21426-4"
+     ],
+     "cds": [
+      "BCD 15850-1/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "May 19, 1953",
+   "details": "Rose Maddox, 13:00-16:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Velma E. Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "John Neil 'Johnny' Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "13",
+     "masters": [
+      "NASH 1673",
+      "CO 49426"
+     ],
+     "title": "The Nightingale Song",
+     "writers": [
+      "Pearl Foutch",
+      "Grace Gaiser"
+     ],
+     "singles": [
+      "Co 21127-4"
+     ],
+     "albums": [
+      "HL 7312"
+     ],
+     "cds": [
+      "BCD 15850-1/15"
+     ]
+    },
+    {
+     "number": "14",
+     "masters": [
+      "NASH 1674",
+      "CO 49427"
+     ],
+     "title": "These Wasted Years",
+     "writers": [
+      "Carolyn Bradshaw"
+     ],
+     "singles": [
+      "Co 21155-4"
+     ],
+     "cds": [
+      "BCD 15850-1/14"
+     ]
+    },
+    {
+     "number": "15",
+     "masters": [
+      "NASH 1675",
+      "CO 49428"
+     ],
+     "title": "I'm A Little Red Caboose (On The Choo Choo Train Of Love)",
+     "writers": [
+      "Carolyn Bradshaw",
+      "Wilson Evans"
+     ],
+     "singles": [
+      "Co 21155-4"
+     ],
+     "albums": [
+      "BFX 15083"
+     ],
+     "cds": [
+      "BCD 15850-1/13"
+     ]
+    },
+    {
+     "number": "16",
+     "masters": [
+      "NASH 1676",
+      "CO 49425"
+     ],
+     "title": "I'd Rather Die Young (Than Grow Old Without You)",
+     "writers": [
+      "Beasley Smith",
+      "Billy Vaughn",
+      "Randy Wood"
+     ],
+     "singles": [
+      "Co 21127-4"
+     ],
+     "albums": [
+      "HL 7312"
+     ],
+     "cds": [
+      "BCD 15850-1/16"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "New York master numbers are out of sequence."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "June 3, 1953",
+   "details": "Maddox Bros. & Rose, 20:00-23:00",
+   "place": "Jim Beck Studio, 1101 Ross Avenue, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "John Calvin 'Cal' Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "guitar"
+    },
+    {
+     "name": "Fred R. Maddox",
+     "role": "lead vocal/guitar/leader"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "George McCoy",
+     "role": "steel guitar"
+    },
+    {
+     "name": "George Robert 'Bob' Keller",
+     "role": "bass"
+    },
+    {
+     "name": "Henry F. Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Kenneth C. 'Don' Maddox",
+     "role": "fiddle"
+    },
+    {
+     "name": "Harold Carmack",
+     "role": "piano"
+    },
+    {
+     "name": "Maddox Bros.",
+     "role": "group vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "17",
+     "masters": [
+      "JB 43",
+      "CO 49493"
+     ],
+     "title": "I Won't Stand In Your Way",
+     "writers": [
+      "Johnny Bond"
+     ],
+     "singles": [
+      "Co 21181-4"
+     ],
+     "cds": [
+      "BCD 15850-1/19"
+     ]
+    },
+    {
+     "number": "18",
+     "masters": [
+      "JB 44",
+      "CO 49494"
+     ],
+     "title": "On Mexico's Beautiful Shores",
+     "writers": [
+      "Johnny Lange",
+      "Lew Porter",
+      "Hy Heath"
+     ],
+     "singles": [
+      "Co 21146-4"
+     ],
+     "albums": [
+      "BFX 15083"
+     ],
+     "cds": [
+      "BCD 15850-1/18"
+     ]
+    },
+    {
+     "number": "19",
+     "masters": [
+      "JB 45",
+      "CO 49495"
+     ],
+     "title": "Kiss Me Quick And Go",
+     "writers": [
+      "Bud Landress"
+     ],
+     "singles": [
+      "Co 21181-4"
+     ],
+     "albums": [
+      "BFX 15083"
+     ],
+     "cds": [
+      "BCD 15850-1/17"
+     ]
+    },
+    {
+     "number": "20",
+     "masters": [
+      "JB 46",
+      "CO 49496"
+     ],
+     "title": "A Wooin' We Will Go",
+     "writers": [
+      "Eddie Pola",
+      "George Wyle"
+     ],
+     "singles": [
+      "Co 21146-4"
+     ],
+     "cds": [
+      "BCD 15850-1/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "September 1, 1953",
+   "details": "Rose Maddox, 13:30-16:30",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Robert 'Bob' Foster",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano/organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "21",
+     "masters": [
+      "NASH 1725",
+      "CO 49903"
+     ],
+     "title": "Just One More Time",
+     "writers": [
+      "Gene Roberts",
+      "Valerie Brooks"
+     ],
+     "singles": [
+      "Co 21171-4"
+     ],
+     "cds": [
+      "BCD 15850-1/23"
+     ]
+    },
+    {
+     "number": "22",
+     "masters": [
+      "NASH 1726",
+      "CO 49904"
+     ],
+     "title": "Kiss Me Like Crazy",
+     "writers": [
+      "Mabel Mofford",
+      "Charles Klemer"
+     ],
+     "singles": [
+      "Co 21171-4"
+     ],
+     "cds": [
+      "BCD 15850-1/22"
+     ]
+    },
+    {
+     "number": "23",
+     "masters": [
+      "NASH 1727",
+      "CO 49905"
+     ],
+     "title": "The Life That You've Led",
+     "writers": [
+      "Vic McAlpin",
+      "Jack Toombs"
+     ],
+     "singles": [
+      "Co 21297-4"
+     ],
+     "cds": [
+      "BCD 15850-1/21"
+     ]
+    },
+    {
+     "number": "24",
+     "masters": [
+      "NASH 1728",
+      "CO 49906"
+     ],
+     "title": "Second Choice",
+     "writers": [
+      "Jack Webb"
+     ],
+     "singles": [
+      "Co 21394-4"
+     ],
+     "cds": [
+      "BCD 15850-1/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "December 9, 1953",
+   "details": "Maddox Bros & Rose, 09:00-12:00",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "Johnny Bond",
+     "role": "guitar"
+    },
+    {
+     "name": "Fred R. Maddox",
+     "role": "lead vocal/guitar/leader"
+    },
+    {
+     "name": "John Calvin 'Cal' Maddox",
+     "role": "guitar/harmonica"
+    },
+    {
+     "name": "Otis W. 'Joe' Maphis",
+     "role": "guitar/banjo"
+    },
+    {
+     "name": "Wesley Tuttle",
+     "role": "bass"
+    },
+    {
+     "name": "Henry F. Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Kenneth C. 'Don' Maddox",
+     "role": "fiddle"
+    },
+    {
+     "name": "Maddox Bros.",
+     "role": "group vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "25",
+     "masters": [
+      "RHCO 10659-6"
+     ],
+     "title": "A Kiss From Your Lips",
+     "writers": [
+      "Henry Maddox",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 21270-4"
+     ],
+     "cds": [
+      "BCD 15850-2/2"
+     ]
+    },
+    {
+     "number": "26",
+     "masters": [
+      "RHCO 10663-7"
+     ],
+     "title": "Beautiful Bouquet",
+     "writers": [
+      "Dusty Rose",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 21217-4"
+     ],
+     "albums": [
+      "BFX 15083"
+     ],
+     "cds": [
+      "BCD 15850-2/1"
+     ]
+    },
+    {
+     "number": "27",
+     "masters": [
+      "RHCO 10664-6"
+     ],
+     "title": "The Time Is Spring",
+     "writers": [
+      "Alta Troxel",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 21217-4"
+     ],
+     "cds": [
+      "BCD 15850-2/4"
+     ]
+    },
+    {
+     "number": "28",
+     "masters": [
+      "RHCO 10665-1"
+     ],
+     "title": "My Child Has A Billy Goat",
+     "writers": [
+      "Alta Troxel",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 21270-4"
+     ],
+     "cds": [
+      "BCD 15850-2/3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "December 10, 1953",
+   "details": "Rose Maddox, 09:00-12:00",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/guitar/leader"
+    },
+    {
+     "name": "Johnny Bond",
+     "role": "guitar"
+    },
+    {
+     "name": "Otis W. 'Joe' Maphis",
+     "role": "guitar/fiddle"
+    },
+    {
+     "name": "Noel Boggs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Wesley Tuttle",
+     "role": "bass"
+    },
+    {
+     "name": "Margie Ann Warren",
+     "role": "fiddle"
+    },
+    {
+     "name": "Al Elias Friede",
+     "role": "cello"
+    },
+    {
+     "name": "John Fred 'Freddy' Haynes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "29",
+     "masters": [
+      "RHCO 10666-9"
+     ],
+     "title": "The Birthday Card Song",
+     "writers": [
+      "Lee Kauderer"
+     ],
+     "singles": [
+      "Co 21215-4"
+     ],
+     "cds": [
+      "BCD 15850-2/8"
+     ]
+    },
+    {
+     "number": "30",
+     "masters": [
+      "RHCO 10667-5"
+     ],
+     "title": "Breathless Love",
+     "writers": [
+      "Alta Troxel",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 21215-4"
+     ],
+     "cds": [
+      "BCD 15850-2/5"
+     ]
+    },
+    {
+     "number": "31",
+     "masters": [
+      "RHCO 10668-3"
+     ],
+     "title": "There's No Right Way To Do Me Wrong",
+     "writers": [
+      "Ted Meyn"
+     ],
+     "singles": [
+      "Co 21333-4"
+     ],
+     "albums": [
+      "HL 7312"
+     ],
+     "cds": [
+      "BCD 15850-2/7"
+     ]
+    },
+    {
+     "number": "32",
+     "masters": [
+      "RHCO 10669-2"
+     ],
+     "title": "Hasty Baby",
+     "writers": [
+      "Alta Troxel",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 21453-4"
+     ],
+     "albums": [
+      "HL 7312"
+     ],
+     "cds": [
+      "BCD 15850-2/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "March 22, 1954",
+   "details": "Maddox Bros. & Rose, 10:00-13:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Fred R. Maddox",
+     "role": "lead vocal/guitar/leader"
+    },
+    {
+     "name": "John Calvin 'Cal' Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Henry F. Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Kenneth C. 'Don' Maddox",
+     "role": "fiddle"
+    },
+    {
+     "name": "Maddox Bros.",
+     "role": "group vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "33",
+     "masters": [
+      "NASH 1798",
+      "CO 51169"
+     ],
+     "title": "Forever Yours",
+     "writers": [
+      "Dusty Rose",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 21306-4"
+     ],
+     "cds": [
+      "BCD 15850-2/10"
+     ]
+    },
+    {
+     "number": "34",
+     "masters": [
+      "NASH 1799",
+      "CO 51170"
+     ],
+     "title": "You Won't Believe This",
+     "writers": [
+      "Dusty Rose",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 21306-4"
+     ],
+     "albums": [
+      "BFX 15076"
+     ],
+     "cds": [
+      "BCD 15850-2/9"
+     ]
+    },
+    {
+     "number": "35",
+     "masters": [
+      "NASH 1800",
+      "CO 51171"
+     ],
+     "title": "I Could Never Stop Loving You",
+     "writers": [
+      "Dusty Rose",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 21345-4"
+     ],
+     "cds": [
+      "BCD 15850-2/11"
+     ]
+    },
+    {
+     "number": "36",
+     "masters": [
+      "NASH 1801",
+      "CO 51172"
+     ],
+     "title": "Fountain Of Youth",
+     "writers": [
+      "Dusty Rose",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 21345-4"
+     ],
+     "cds": [
+      "BCD 15850-2/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "March 22, 1954",
+   "details": "Rose Maddox, 14:00-17:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/guitar/leader"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Robert 'Bob' Foster",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Hal Smith",
+     "role": "fiddle"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "37",
+     "masters": [
+      "NASH 1802",
+      "CO 51173"
+     ],
+     "title": "Marry Me Again",
+     "writers": [
+      "Dusty Rose",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 21253-4"
+     ],
+     "albums": [
+      "BFX 15083"
+     ],
+     "cds": [
+      "BCD 15850-2/13"
+     ]
+    },
+    {
+     "number": "38",
+     "masters": [
+      "NASH 1803",
+      "CO 51174"
+     ],
+     "title": "Poor Little Heartbroken Rose",
+     "writers": [
+      "Jack Rollins",
+      "Don Robertson"
+     ],
+     "singles": [
+      "Co 21253-4"
+     ],
+     "cds": [
+      "BCD 15850-2/14"
+     ]
+    },
+    {
+     "number": "39",
+     "masters": [
+      "NASH 1804",
+      "CO 51175"
+     ],
+     "title": "Waltz Of The Pines",
+     "writers": [
+      "Dusty Rose",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 21297-4"
+     ],
+     "albums": [
+      "HL 7312"
+     ],
+     "cds": [
+      "BCD 15850-2/16"
+     ]
+    },
+    {
+     "number": "40",
+     "masters": [
+      "NASH 1805",
+      "CO 51176"
+     ],
+     "title": "I Wonder If I Can Lose The Blues This Way",
+     "writers": [
+      "J.D. Miller"
+     ],
+     "singles": [
+      "Co 21333-4"
+     ],
+     "albums": [
+      "BFX 15083"
+     ],
+     "cds": [
+      "BCD 15850-2/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "February 7, 1955",
+   "details": "Maddox Bros. & Rose, 10:30-13:30",
+   "place": "Jim Beck Studio, 1914 Forest Avenue, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "John Calvin 'Cal' Maddox",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Henry F. Maddox",
+     "role": "electric guitar/mandolin"
+    },
+    {
+     "name": "Fred R. Maddox",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Kenneth C. 'Don' Maddox",
+     "role": "fiddle"
+    },
+    {
+     "name": "Maddox Bros.",
+     "role": "group vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "41",
+     "masters": [
+      "JB 272-3",
+      "CO 53133"
+     ],
+     "title": "A Rusty Old Halo",
+     "writers": [
+      "Bob Merrill"
+     ],
+     "singles": [
+      "Co 21375-4"
+     ],
+     "albums": [
+      "FC 39997"
+     ],
+     "cds": [
+      "BCD 15850-2/19"
+     ]
+    },
+    {
+     "number": "42",
+     "masters": [
+      "JB 273-3",
+      "CO 53134"
+     ],
+     "title": "I Gotta Go Get My Baby",
+     "writers": [
+      "Marvin Rainwater",
+      "Kay Adelman"
+     ],
+     "singles": [
+      "Co 21375-4"
+     ],
+     "albums": [
+      "BFX 15076"
+     ],
+     "cds": [
+      "BCD 15850-2/18"
+     ]
+    },
+    {
+     "number": "43",
+     "masters": [
+      "JB 274-3",
+      "CO 53135"
+     ],
+     "title": "No More Time",
+     "writers": [
+      "Rose Maddox",
+      "Dusty Rose"
+     ],
+     "singles": [
+      "Co 21405-4"
+     ],
+     "albums": [
+      "BFX 15076"
+     ],
+     "cds": [
+      "BCD 15850-2/20"
+     ]
+    },
+    {
+     "number": "44",
+     "masters": [
+      "JB 275-3",
+      "CO 53136"
+     ],
+     "title": "I've Got Four Big Brothers (To Look After Me)",
+     "writers": [
+      "Rose Maddox",
+      "Dusty Rose"
+     ],
+     "singles": [
+      "Co 21405-4"
+     ],
+     "albums": [
+      "FC 39997",
+      "BFX 15076"
+     ],
+     "cds": [
+      "BCD 15850-2/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "February 24, 1955",
+   "details": "Rosie & Retta*/Rose Maddox, 14:00-17:00",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Retta Maddox",
+     "role": "vocal*"
+    },
+    {
+     "name": "Edward O. Cletro",
+     "role": "guitar/banjo/contractor"
+    },
+    {
+     "name": "Roy E. Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland S. 'Ernie' Ball",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry F. Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "William D. Flynn",
+     "role": "bass"
+    },
+    {
+     "name": "Milton C. 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Joseph A. DeRose",
+     "role": "fiddle"
+    },
+    {
+     "name": "John H. Stout",
+     "role": "fiddle"
+    },
+    {
+     "name": "Edwin R. Carver, Jr",
+     "role": "accordion/piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "45",
+     "masters": [
+      "RHCO 33354-2"
+     ],
+     "title": "The Hoot-Owl Melody*",
+     "writers": [
+      "L. Tholen",
+      "C. Carpenter"
+     ],
+     "singles": [
+      "Co 21385-4"
+     ],
+     "albums": [
+      "HL 7312"
+     ],
+     "cds": [
+      "BCD 15850-2/22"
+     ]
+    },
+    {
+     "number": "46",
+     "masters": [
+      "RHCO 33355-4"
+     ],
+     "title": "Was There A Teardrop*",
+     "writers": [
+      "Johnny Ragsdale"
+     ],
+     "singles": [
+      "Co 21447-4"
+     ],
+     "cds": [
+      "BCD 15850-2/23"
+     ]
+    },
+    {
+     "number": "47",
+     "masters": [
+      "RHCO 33356-1"
+     ],
+     "title": "I'm Gonna Be Loved Tonight*",
+     "writers": [
+      "Sheb Wooley"
+     ],
+     "singles": [
+      "Co 21385-4"
+     ],
+     "cds": [
+      "BCD 15850-2/24"
+     ]
+    },
+    {
+     "number": "48",
+     "masters": [
+      "RHCO 33357-7"
+     ],
+     "title": "Wild Wild Young Men",
+     "writers": [
+      "Nugetre = Ahmet Ertegun"
+     ],
+     "singles": [
+      "Co 21394-4"
+     ],
+     "albums": [
+      "HL 7312"
+     ],
+     "cds": [
+      "BCD 15850-2/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "June 6, 1955",
+   "details": "Rose Maddox with Eddie Cletro's Orchestra, 11:00-14:30",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Edward O. Cletro",
+     "role": "guitar/banjo/contractor"
+    },
+    {
+     "name": "Roland S. 'Ernie' Ball",
+     "role": "steel guitar"
+    },
+    {
+     "name": "William D. Flynn",
+     "role": "bass"
+    },
+    {
+     "name": "Walter L. Goodwin",
+     "role": "drums"
+    },
+    {
+     "name": "Joseph A. DeRose",
+     "role": "fiddle"
+    },
+    {
+     "name": "Edwin R. Carver, Jr",
+     "role": "accordion/piano"
+    },
+    {
+     "name": "John H. Stout",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "49",
+     "masters": [
+      "RHCO 33460-12"
+     ],
+     "title": "Hummingbird",
+     "writers": [
+      "Don Robertson"
+     ],
+     "singles": [
+      "Co 21419-4"
+     ],
+     "albums": [
+      "HL 7312"
+     ],
+     "cds": [
+      "BCD 15850-3/3"
+     ]
+    },
+    {
+     "number": "50",
+     "masters": [
+      "RHCO 33461-8"
+     ],
+     "title": "Wild Wind",
+     "writers": [
+      "Henry Maddox",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 21447-4"
+     ],
+     "cds": [
+      "BCD 15850-3/2"
+     ]
+    },
+    {
+     "number": "51",
+     "masters": [
+      "RHCO 33462-3"
+     ],
+     "title": "When The Sun Goes Down",
+     "writers": [
+      "Bill Mack"
+     ],
+     "singles": [
+      "Co 21453-4"
+     ],
+     "cds": [
+      "BCD 15850-3/4"
+     ]
+    },
+    {
+     "number": "52",
+     "masters": [
+      "RHCO 33463-3"
+     ],
+     "title": "Words Are So Easy To Say",
+     "writers": [
+      "Lee Hayes",
+      "Sonny Harber"
+     ],
+     "singles": [
+      "Co 21419-4"
+     ],
+     "cds": [
+      "BCD 15850-3/1"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "October 1, 1955",
+   "details": "Maddox Bros. & Rose, 09:30-12:30",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "John Calvin 'Cal' Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "Fred R. Maddox",
+     "role": "lead vocal/bass/leader"
+    },
+    {
+     "name": "Henry F. Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Kenneth C. 'Don' Maddox",
+     "role": "fiddle"
+    },
+    {
+     "name": "Maddox Bros.",
+     "role": "group vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "53",
+     "masters": [
+      "RHCO 33526-3"
+     ],
+     "title": "I'll Find Her",
+     "writers": [
+      "Billy Barton",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 4-21546"
+     ],
+     "albums": [
+      "BFX 15076"
+     ],
+     "cds": [
+      "BCD 15850-3/5"
+     ]
+    },
+    {
+     "number": "54",
+     "masters": [
+      "RHCO 33550-3"
+     ],
+     "title": "It's A Dark, Dark Place",
+     "writers": [
+      "Terry Fell",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 21513-4"
+     ],
+     "cds": [
+      "BCD 15850-3/6"
+     ]
+    },
+    {
+     "number": "55",
+     "masters": [
+      "RHCO 33551-1"
+     ],
+     "title": "Away This Side Of Heaven",
+     "writers": [
+      "Terry Fell",
+      "Cal Maddox"
+     ],
+     "singles": [
+      "Co 21513-4"
+     ],
+     "cds": [
+      "BCD 15850-3/7"
+     ]
+    },
+    {
+     "number": "56",
+     "masters": [
+      "RHCO 33552-4"
+     ],
+     "title": "Wish You Would",
+     "writers": [
+      "Hank Crow",
+      "Ken Swalley"
+     ],
+     "singles": [
+      "Co 4-21546"
+     ],
+     "albums": [
+      "BFX 15083"
+     ],
+     "cds": [
+      "BCD 15850-3/8"
+     ]
+    },
+    {
+     "number": "57",
+     "masters": [
+      "RHCO 33556-2"
+     ],
+     "title": "Let This Be The Last Time",
+     "writers": [
+      "Billy Barton",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 4-21466"
+     ],
+     "albums": [
+      "BFX 15083"
+     ],
+     "cds": [
+      "BCD 15850-3/9"
+     ]
+    },
+    {
+     "number": "58",
+     "masters": [
+      "RHCO 33560-6"
+     ],
+     "title": "Old Black Choo-Choo",
+     "writers": [
+      "Terry Fell",
+      "Henry Maddox"
+     ],
+     "singles": [
+      "Co 4-21466"
+     ],
+     "albums": [
+      "FC 39997",
+      "BFX 15076"
+     ],
+     "cds": [
+      "BCD 15850-3/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "December 21, 1955",
+   "details": "Rose Maddox, 14:00-17:00",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/leader"
+    },
+    {
+     "name": "Edward O. Cletro",
+     "role": "guitar/contractor"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "guitar"
+    },
+    {
+     "name": "William D. Flynn",
+     "role": "bass"
+    },
+    {
+     "name": "Milton C. 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby Bruce",
+     "role": "fiddle"
+    },
+    {
+     "name": "Joseph A. DeRose",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "59",
+     "masters": [
+      "RHCO 33649-6"
+     ],
+     "title": "Tall Man",
+     "writers": [
+      "Ken Darby"
+     ],
+     "singles": [
+      "Co 4-21490"
+     ],
+     "albums": [
+      "HL 7312",
+      "FC 39997",
+      "BFX 15083"
+     ],
+     "cds": [
+      "BCD 15850-3/11"
+     ]
+    },
+    {
+     "number": "60",
+     "masters": [
+      "RHCO 33650-11"
+     ],
+     "title": "Hey Little Dreamboat",
+     "writers": [
+      "Homer Escamilla"
+     ],
+     "singles": [
+      "Co 4-21490"
+     ],
+     "cds": [
+      "BCD 15850-3/12"
+     ]
+    },
+    {
+     "number": "61",
+     "masters": [
+      "RHCO 33651-3"
+     ],
+     "title": "Burrito Joe",
+     "writers": [
+      "Homer Escamilla",
+      "Sheb Wooley"
+     ],
+     "singles": [
+      "Co 4-21533"
+     ],
+     "albums": [
+      "BFX 15083"
+     ],
+     "cds": [
+      "BCD 15850-3/13"
+     ]
+    },
+    {
+     "number": "62",
+     "masters": [
+      "RHCO 33652-3"
+     ],
+     "title": "False Hearted",
+     "writers": [
+      "Tex Atchison"
+     ],
+     "singles": [
+      "Co 4-21533"
+     ],
+     "cds": [
+      "BCD 15850-3/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "August 16, 1956",
+   "details": "Maddox Bros. & Rose, 10:00-13:00",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/bass"
+    },
+    {
+     "name": "John Calvin 'Cal' Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "Fred R. Maddox",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Henry F. Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "Kenneth C. 'Don' Maddox",
+     "role": "lead vocal*/fiddle"
+    },
+    {
+     "name": "Maddox Bros.",
+     "role": "group vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "63",
+     "masters": [
+      "RHCO 33920-1"
+     ],
+     "title": "Ugly And Slouchy",
+     "writers": [
+      "J. Wayne",
+      "Chuck Wayne",
+      "Herman C. Brusiel"
+     ],
+     "singles": [
+      "Co 4-40836"
+     ],
+     "albums": [
+      "FC 39997",
+      "BFX 15076"
+     ],
+     "cds": [
+      "BCD 15850-3/16"
+     ]
+    },
+    {
+     "number": "64",
+     "masters": [
+      "RHCO 33921-2"
+     ],
+     "title": "By The Sweat Of My Brow",
+     "writers": [
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "Co 4-40836"
+     ],
+     "cds": [
+      "BCD 15850-3/15"
+     ]
+    },
+    {
+     "number": "65",
+     "masters": [
+      "RHCO 33922-3"
+     ],
+     "title": "Paul Bunyan Love*",
+     "writers": [
+      "Les Kangas"
+     ],
+     "singles": [
+      "Co 4-21559"
+     ],
+     "albums": [
+      "BFX 15076"
+     ],
+     "cds": [
+      "BCD 15850-3/17"
+     ]
+    },
+    {
+     "number": "66",
+     "masters": [
+      "RHCO 33923-3"
+     ],
+     "title": "The Death Of Rock And Roll*",
+     "writers": [
+      "Ray Charles"
+     ],
+     "singles": [
+      "Co 4-21559"
+     ],
+     "albums": [
+      "FC 39997",
+      "BFX 15076"
+     ],
+     "cds": [
+      "BCD 15850-3/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "November 21, 1956",
+   "details": "Rose Maddox, 19:00-22:30",
+   "place": "Bradley Film & Recording, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/guitar/leader"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "John Calvin 'Cal' Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "Otis W. 'Joe' Maphis",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald H. 'Don' Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Floyd T. Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson",
+     "role": "fiddle"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "67",
+     "masters": [
+      "OB 1236",
+      "CO 56996"
+     ],
+     "title": "Did You Ever Come Home",
+     "writers": [
+      "Whitey Knight"
+     ],
+     "albums": [
+      "BFX 15083"
+     ],
+     "cds": [
+      "BCD 15850-3/21"
+     ]
+    },
+    {
+     "number": "68",
+     "masters": [
+      "OB 1237",
+      "CO 56997"
+     ],
+     "title": "Looky There Over There",
+     "writers": [
+      "Homer Escamilla",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 4-40814"
+     ],
+     "albums": [
+      "BFX 15076"
+     ],
+     "cds": [
+      "BCD 15850-3/22"
+     ]
+    },
+    {
+     "number": "69",
+     "masters": [
+      "OB 1238",
+      "CO 56998"
+     ],
+     "title": "Let Those Brown Eyes Smile At Me",
+     "writers": [
+      "Rusty Nail"
+     ],
+     "singles": [
+      "Co 4-41047"
+     ],
+     "albums": [
+      "HL 7312"
+     ],
+     "cds": [
+      "BCD 15850-3/23"
+     ]
+    },
+    {
+     "number": "70",
+     "masters": [
+      "OB 1239",
+      "CO 56999"
+     ],
+     "title": "I'll Go Steppin' Too",
+     "writers": [
+      "Tom James",
+      "Jerry Organ"
+     ],
+     "singles": [
+      "Co 4-41047"
+     ],
+     "albums": [
+      "BFX 15083"
+     ],
+     "cds": [
+      "BCD 15850-3/20"
+     ]
+    },
+    {
+     "number": "71",
+     "masters": [
+      "OB 1240",
+      "CO 57000"
+     ],
+     "title": "Your Sweet, Mean Heart",
+     "writers": [
+      "Tom Forse",
+      "Terry Fell",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 4-40814"
+     ],
+     "cds": [
+      "BCD 15850-3/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "February 20, 1957",
+   "details": "Rose Maddox, 18:00-21:00",
+   "place": "Capitol Studio, Capitol Tower, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/guitar/contractor"
+    },
+    {
+     "name": "John Calvin 'Cal' Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Milton C. 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Merrill E. Moore",
+     "role": "piano"
+    },
+    {
+     "name": "Unidentified",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "72",
+     "masters": [
+      "RHCO 40135-6"
+     ],
+     "title": "Take A Gamble On Me",
+     "writers": [
+      "Homer Escamilla",
+      "Bill White",
+      "Don Woodland"
+     ],
+     "singles": [
+      "Co 4-40873"
+     ],
+     "cds": [
+      "BCD 15850-4/1"
+     ]
+    },
+    {
+     "number": "73",
+     "masters": [
+      "RHCO 40136-2"
+     ],
+     "title": "1-2-3-4 Anyplace Road (Somewhere U.S.A.)",
+     "writers": [
+      "Norman Gimble",
+      "Jack Wolf Fine"
+     ],
+     "singles": [
+      "Co 4-40873"
+     ],
+     "albums": [
+      "BFX 15083"
+     ],
+     "cds": [
+      "BCD 15850-4/4"
+     ]
+    },
+    {
+     "number": "74",
+     "masters": [
+      "RHCO 40137-2"
+     ],
+     "title": "Tomorrow Land",
+     "writers": [
+      "Terry Fell",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 4-40948"
+     ],
+     "cds": [
+      "BCD 15850-4/2"
+     ]
+    },
+    {
+     "number": "75",
+     "masters": [
+      "RHCO 40138-7"
+     ],
+     "title": "Old Man Blues",
+     "writers": [
+      "Homer Escamilla",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "Co 4-40948"
+     ],
+     "cds": [
+      "BCD 15850-4/3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "March 12, 1957",
+   "details": "Maddox Bros. & Rose, 10:00-13:00",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "John Calvin 'Cal' Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry F. Maddox",
+     "role": "guitar/mandolin"
+    },
+    {
+     "name": "William E. 'Billy' Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Fred R. Maddox",
+     "role": "lead vocal/bass/leader"
+    },
+    {
+     "name": "Milton C. 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Kenneth C. 'Don' Maddox",
+     "role": "fiddle"
+    },
+    {
+     "name": "Maddox Bros.",
+     "role": "group vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "76",
+     "masters": [
+      "RHCO 40143-9"
+     ],
+     "title": "Love Is Strange",
+     "writers": [
+      "Ethel Smith",
+      "Mickey Baker"
+     ],
+     "singles": [
+      "Co 4-40895"
+     ],
+     "albums": [
+      "FC 39997",
+      "BFX 15076"
+     ],
+     "cds": [
+      "BCD 15850-4/5"
+     ]
+    },
+    {
+     "number": "77",
+     "masters": [
+      "RHCO 40144-5"
+     ],
+     "title": "My Life With You",
+     "writers": [
+      "Stuart Hamblen"
+     ],
+     "singles": [
+      "Co 4-40895"
+     ],
+     "cds": [
+      "BCD 15850-4/7"
+     ]
+    },
+    {
+     "number": "78",
+     "masters": [
+      "RHCO 40145-6"
+     ],
+     "title": "A Short Life And Its Troubles",
+     "writers": [
+      "arr. Rose & Fred Maddox"
+     ],
+     "albums": [
+      "BFX 15076"
+     ],
+     "cds": [
+      "BCD 15850-4/6"
+     ]
+    },
+    {
+     "number": "79",
+     "masters": [
+      "RHCO 40146-8"
+     ],
+     "title": "Dig A Hole",
+     "writers": [
+      "arr. Fred Maddox"
+     ],
+     "albums": [
+      "FC 39997"
+     ],
+     "cds": [
+      "BCD 15850-4/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "August 30, 1957",
+   "details": "Maddox Bros. & Rose/Rose Maddox*, 09:00-12:00",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/guitar"
+    },
+    {
+     "name": "John Calvin 'Cal' Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "William E. 'Billy' Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry F. Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Fred R. Maddox",
+     "role": "lead vocal/bass/leader"
+    },
+    {
+     "name": "Milton C. 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Kenneth C. 'Don' Maddox",
+     "role": "fiddle"
+    },
+    {
+     "name": "Maddox Bros.",
+     "role": "group vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "80",
+     "masters": [
+      "RHCO 40354-5"
+     ],
+     "title": "Let Me Love You",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co 4-41020"
+     ],
+     "albums": [
+      "BFX 15076"
+     ],
+     "cds": [
+      "BCD 15850-4/9"
+     ]
+    },
+    {
+     "number": "81",
+     "masters": [
+      "RHCO 40355-10"
+     ],
+     "title": "Stop Whistlin' Wolf",
+     "writers": [
+      "Kay Twomey",
+      "Fred Wise",
+      "Edward Thomas"
+     ],
+     "singles": [
+      "Co 4-41020"
+     ],
+     "albums": [
+      "BFX 15076"
+     ],
+     "cds": [
+      "BCD 15850-4/11"
+     ]
+    },
+    {
+     "number": "82",
+     "masters": [
+      "RHCO 40356-6"
+     ],
+     "title": "The Donkey Song*",
+     "writers": [
+      "Terry Fell"
+     ],
+     "cds": [
+      "BCD 15850-4/10"
+     ]
+    },
+    {
+     "number": "83",
+     "masters": [
+      "RHCO 40357-3"
+     ],
+     "title": "The Way With God Is So Beautiful",
+     "writers": [
+      "Rebe Gosdin"
+     ],
+     "cds": [
+      "BCD 15850-4/12"
+     ]
+    },
+    {
+     "number": "84",
+     "masters": [
+      "RHCO 40358-6"
+     ],
+     "title": "Tell Him Everything (Keep On Talking)",
+     "writers": [
+      "Terry Fell"
+     ],
+     "cds": [
+      "BCD 15850-4/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "February 25, 1958",
+   "details": "Rose Maddox, 20:00-23:30",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/guitar/leader"
+    },
+    {
+     "name": "John Calvin 'Cal' Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "Otis W. 'Joe' Maphis",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry F. Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Paul Sells",
+     "role": "piano/organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "85",
+     "masters": [
+      "RHCO 40695-9"
+     ],
+     "title": "Precious Memories",
+     "writers": [
+      "J.B.F. Wright"
+     ],
+     "singles": [
+      "B 11591"
+     ],
+     "albums": [
+      "CL 1159"
+     ],
+     "cds": [
+      "BCD 15850-4/14"
+     ]
+    },
+    {
+     "number": "86",
+     "masters": [
+      "RHCO 40696-15"
+     ],
+     "title": "I Saw The Light",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "B 11591"
+     ],
+     "albums": [
+      "CL 1159"
+     ],
+     "cds": [
+      "BCD 15850-4/15"
+     ]
+    },
+    {
+     "number": "87",
+     "masters": [
+      "RHCO 40697-1"
+     ],
+     "title": "Someone To Care",
+     "writers": [
+      "Jimmie Davis"
+     ],
+     "albums": [
+      "CL 1159"
+     ],
+     "cds": [
+      "BCD 15850-4/16"
+     ]
+    },
+    {
+     "number": "88",
+     "masters": [
+      "RHCO 40698-3"
+     ],
+     "title": "Dear Lord Take My Hand",
+     "writers": [
+      "Henry Maddox"
+     ],
+     "albums": [
+      "CL 1159"
+     ],
+     "cds": [
+      "BCD 15850-4/17"
+     ]
+    },
+    {
+     "number": "89",
+     "masters": [
+      "RHCO 40699-2"
+     ],
+     "title": "He Leadeth Me",
+     "writers": [
+      "Henry Maddox",
+      "Rose Maddox"
+     ],
+     "albums": [
+      "CL 1159"
+     ],
+     "cds": [
+      "BCD 15850-4/18"
+     ]
+    },
+    {
+     "number": "90",
+     "masters": [
+      "RHCO 40700-7"
+     ],
+     "title": "Keep On Talking (Tell Him Everything)",
+     "writers": [
+      "Terry Fell"
+     ],
+     "albums": [
+      "CL 1159"
+     ],
+     "cds": [
+      "BCD 15850-4/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "date": "February 26, 1958",
+   "details": "Rose Maddox, 20:00-23:00",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "lead vocal/guitar/leader"
+    },
+    {
+     "name": "John Calvin 'Cal' Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "Otis W. 'Joe' Maphis",
+     "role": "guitar/fiddle"
+    },
+    {
+     "name": "Henry F. Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Paul Sells",
+     "role": "piano/organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "91",
+     "masters": [
+      "RHCO 40701-2"
+     ],
+     "title": "How Can You Refuse Him Now",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CL 1159"
+     ],
+     "cds": [
+      "BCD 15850-4/20"
+     ]
+    },
+    {
+     "number": "92",
+     "masters": [
+      "RHCO 40702-4"
+     ],
+     "title": "Take My Hand, Precious Lord",
+     "writers": [
+      "Thomas A. Dorsey"
+     ],
+     "singles": [
+      "B 11591"
+     ],
+     "albums": [
+      "CL 1159"
+     ],
+     "cds": [
+      "BCD 15850-4/22"
+     ]
+    },
+    {
+     "number": "93",
+     "masters": [
+      "RHCO 40703-4"
+     ],
+     "title": "No One Knows (What Faith Can Do)",
+     "writers": [
+      "Rose Maddox",
+      "Henry Maddox"
+     ],
+     "albums": [
+      "CL 1159"
+     ],
+     "cds": [
+      "BCD 15850-4/21"
+     ]
+    },
+    {
+     "number": "94",
+     "masters": [
+      "RHCO 40704-4"
+     ],
+     "title": "Swing Low, Sweet Chariot",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "CL 1159"
+     ],
+     "cds": [
+      "BCD 15850-4/23"
+     ]
+    },
+    {
+     "number": "95",
+     "masters": [
+      "RHCO 40705-3"
+     ],
+     "title": "Just Over The Stars",
+     "writers": [
+      "Henry Maddox"
+     ],
+     "albums": [
+      "CL 1159"
+     ],
+     "cds": [
+      "BCD 15850-4/24"
+     ]
+    },
+    {
+     "number": "96",
+     "masters": [
+      "RHCO 40706-4"
+     ],
+     "title": "Bringing In The Sheaves",
+     "writers": [
+      "Knowles Shaw",
+      "George A. Minor"
+     ],
+     "singles": [
+      "B 11591"
+     ],
+     "albums": [
+      "CL 1159",
+      "FC 39997"
+     ],
+     "cds": [
+      "BCD 15850-4/25"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "February 25, 1959",
+   "details": "Session 7608, 14:00-17:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar/leader/vocal"
+    },
+    {
+     "name": "John Lee Newman",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry Ford Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Charles H. 'Chuck' Shults",
+     "role": "bass"
+    },
+    {
+     "name": "Joe Billy Hodges",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "masters": [
+      "31225-8"
+     ],
+     "title": "What Makes Me Hang Around",
+     "writers": [
+      "Peggy Shultz"
+     ],
+     "singles": [
+      "4177"
+     ],
+     "cds": [
+      "BCD 15743-1/1"
+     ]
+    },
+    {
+     "number": "002",
+     "masters": [
+      "31226-10"
+     ],
+     "title": "Bill Cline",
+     "writers": [
+      "Rose Maddox"
+     ],
+     "singles": [
+      "4432"
+     ],
+     "cds": [
+      "BCD 15743-1/2"
+     ]
+    },
+    {
+     "number": "003",
+     "masters": [
+      "31227-7"
+     ],
+     "title": "Gambler's Love",
+     "writers": [
+      "Jack Shults",
+      "Billy Hodges"
+     ],
+     "singles": [
+      "4177"
+     ],
+     "albums": [
+      "JS 6163"
+     ],
+     "cds": [
+      "BCD 15743-1/3"
+     ]
+    },
+    {
+     "number": "004",
+     "masters": [
+      "31228-6"
+     ],
+     "title": "Lies And Alibis",
+     "writers": [
+      "Chuck Wayne",
+      "Rose Maddox"
+     ],
+     "cds": [
+      "BCD 15743-1/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "June 8, 1959",
+   "details": "Session 7794, 16:00-19:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "John Lee Newman",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack T. Shults (Black Jack Wayne)",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry Ford Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Henry Alvin Shropshire",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "005",
+     "masters": [
+      "31845-17"
+     ],
+     "title": "Custer's Last Stand",
+     "writers": [
+      "Jack Wayne",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "4241"
+     ],
+     "cds": [
+      "BCD 15743-1/5"
+     ]
+    },
+    {
+     "number": "006",
+     "masters": [
+      "31846-3"
+     ],
+     "title": "I Lost Today",
+     "writers": [
+      "Jack Wayne"
+     ],
+     "singles": [
+      "4296"
+     ],
+     "cds": [
+      "BCD 15743-1/6"
+     ]
+    },
+    {
+     "number": "007",
+     "masters": [
+      "31847"
+     ],
+     "title": "Live And Let Live",
+     "writers": [
+      "Wiley Walker",
+      "Gene Sullivan"
+     ],
+     "albums": [
+      "ST 1312"
+     ],
+     "cds": [
+      "BCD 15743-1/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "June 9, 1959",
+   "details": "Session 7796, 17:30-21:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "John Lee Newman",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry Ford Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Henry Alvin Shropshire",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "008",
+     "masters": [
+      "31854-19"
+     ],
+     "title": "My Little Baby",
+     "writers": [
+      "Henry Maddox",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "4241"
+     ],
+     "cds": [
+      "BCD 15743-1/8"
+     ]
+    },
+    {
+     "number": "009",
+     "masters": [
+      "31855-5"
+     ],
+     "title": "Philadelphia Lawyer",
+     "writers": [
+      "Woody Guthrie"
+     ],
+     "cds": [
+      "BCD 15743-1/25"
+     ]
+    },
+    {
+     "number": "009A",
+     "masters": [
+      "31855"
+     ],
+     "title": "Philadelphia Lawyer",
+     "writers": [
+      "Woody Guthrie"
+     ],
+     "albums": [
+      "ST 1312"
+     ],
+     "cds": [
+      "BCD 15743-1/9"
+     ]
+    },
+    {
+     "number": "010",
+     "masters": [
+      "31856"
+     ],
+     "title": "Tramp On The Street",
+     "writers": [
+      "Hazel Cole",
+      "Grady Cole"
+     ],
+     "albums": [
+      "ST 1312"
+     ],
+     "cds": [
+      "BCD 15743-1/10"
+     ]
+    },
+    {
+     "number": "011",
+     "masters": [
+      "31857"
+     ],
+     "title": "Gathering Flower's For The Masters Bouquet",
+     "writers": [
+      "Marvin Baumgartner"
+     ],
+     "albums": [
+      "ST 1312"
+     ],
+     "cds": [
+      "BCD 15743-1/11"
+     ]
+    },
+    {
+     "number": "012",
+     "masters": [
+      "31862-8"
+     ],
+     "title": "I'm Happy Every Day I Live",
+     "writers": [
+      "Alta Troxel",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "4296"
+     ],
+     "cds": [
+      "BCD 15743-1/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "June 10, 1959",
+   "details": "Session 7798, 16:00-19:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar/vocal"
+    },
+    {
+     "name": "John Lee Newman",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack T. Shults (Black Jack Wayne)",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry Ford Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Henry Alvin Shropshire",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "013",
+     "masters": [
+      "31863"
+     ],
+     "title": "Sally, Let Your Bangs Hang Down",
+     "writers": [
+      "Billy Cox",
+      "Clarke Van Ness"
+     ],
+     "albums": [
+      "ST 1312"
+     ],
+     "cds": [
+      "BCD 15743-1/13"
+     ]
+    },
+    {
+     "number": "014",
+     "masters": [
+      "31864"
+     ],
+     "title": "Whoa Sailor",
+     "writers": [
+      "Hank Thompson"
+     ],
+     "albums": [
+      "ST 1312"
+     ],
+     "cds": [
+      "BCD 15743-1/14"
+     ]
+    },
+    {
+     "number": "015",
+     "masters": [
+      "31865"
+     ],
+     "title": "On The Banks Of The Old Ponchartrain",
+     "writers": [
+      "Hank Williams",
+      "Ramona Vincent"
+     ],
+     "albums": [
+      "ST 1312"
+     ],
+     "cds": [
+      "BCD 15743-1/15"
+     ]
+    },
+    {
+     "number": "016",
+     "masters": [
+      "31866"
+     ],
+     "title": "Honky Tonkin'",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "ST 1312"
+     ],
+     "cds": [
+      "BCD 15743-1/16"
+     ]
+    },
+    {
+     "number": "017",
+     "masters": [
+      "31871"
+     ],
+     "title": "At The First Fall Of Snow",
+     "writers": [
+      "Lorene Ross"
+     ],
+     "albums": [
+      "ST 1312"
+     ],
+     "cds": [
+      "BCD 15743-1/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "June 11, 1959",
+   "details": "Session 7801, 16:00-19:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "John Lee Newman",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack T. Shults (Black Jack Wayne)",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry Ford Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Henry Alvin Shropshire",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "018",
+     "masters": [
+      "31876"
+     ],
+     "title": "Why Don't You Haul Off And Love Me",
+     "writers": [
+      "Wayne Raney",
+      "Lonnie Glosson"
+     ],
+     "albums": [
+      "ST 1312"
+     ],
+     "cds": [
+      "BCD 15743-1/18"
+     ]
+    },
+    {
+     "number": "019",
+     "masters": [
+      "31877"
+     ],
+     "title": "Chocolate Ice Cream Cone",
+     "writers": [
+      "Famous Lashua"
+     ],
+     "albums": [
+      "ST 1312"
+     ],
+     "cds": [
+      "BCD 15743-1/19"
+     ]
+    },
+    {
+     "number": "020",
+     "masters": [
+      "31878"
+     ],
+     "title": "Move It On Over",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "ST 1312"
+     ],
+     "cds": [
+      "BCD 15743-1/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "January 25, 1960",
+   "details": "Session 9226, 13:00-16:00 & 16:30-18:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "John Lee Newman",
+     "role": "guitar"
+    },
+    {
+     "name": "Norman Daniel Hamlet",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry Ford Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Henry Alvin Shropshire",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "021",
+     "masters": [
+      "33111-10"
+     ],
+     "title": "Shining Silver Gleaming Gold",
+     "writers": [
+      "Rose Maddox",
+      "Jack Wayne",
+      "Billy Hodges"
+     ],
+     "singles": [
+      "4432"
+     ],
+     "cds": [
+      "BCD 15743-1/21"
+     ]
+    },
+    {
+     "number": "022",
+     "masters": [
+      "33112-16"
+     ],
+     "title": "Down, Down, Down",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "4347"
+     ],
+     "cds": [
+      "BCD 15743-1/22"
+     ]
+    },
+    {
+     "number": "023",
+     "masters": [
+      "33113-12"
+     ],
+     "title": "Please Help Me, I'm Falling",
+     "writers": [
+      "Don Robertson",
+      "Hal Blair"
+     ],
+     "singles": [
+      "4347"
+     ],
+     "albums": [
+      "ST 1654"
+     ],
+     "cds": [
+      "BCD 15743-1/23"
+     ]
+    },
+    {
+     "number": "024",
+     "masters": [
+      "33114-6"
+     ],
+     "title": "Johnny's Last Kiss",
+     "writers": [
+      "Vern Stovall",
+      "Bobby George"
+     ],
+     "singles": [
+      "SXA 1993"
+     ],
+     "albums": [
+      "ST 1993"
+     ],
+     "cds": [
+      "BCD 15743-1/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "January 26, 1960",
+   "details": "Session 9228, 09:00-12:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "John Lee Newman",
+     "role": "guitar"
+    },
+    {
+     "name": "Norman Daniel Hamlet",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry Ford Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Henry Alvin Shropshire",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "025",
+     "masters": [
+      "33119-5"
+     ],
+     "title": "Wait A Little Longer Please, Jesus",
+     "writers": [
+      "Hazel Houser",
+      "Chester Smith"
+     ],
+     "albums": [
+      "ST 1437"
+     ],
+     "cds": [
+      "BCD 15743-1/26"
+     ]
+    },
+    {
+     "number": "026",
+     "masters": [
+      "33120-11"
+     ],
+     "title": "An Empty Mansion",
+     "writers": [
+      "C.A. Luttrell",
+      "Mrs. J.B. Karnes"
+     ],
+     "albums": [
+      "ST 1437"
+     ],
+     "cds": [
+      "BCD 15743-1/27"
+     ]
+    },
+    {
+     "number": "027",
+     "masters": [
+      "33121-9"
+     ],
+     "title": "The Great Speckled Bird",
+     "writers": [
+      "Rev. Guy Smith/Public Domain"
+     ],
+     "albums": [
+      "ST 1437"
+     ],
+     "cds": [
+      "BCD 15743-1/28"
+     ]
+    },
+    {
+     "number": "028",
+     "masters": [
+      "33122-16"
+     ],
+     "title": "This World Is Not My Home",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "ST 1437"
+     ],
+     "cds": [
+      "BCD 15743-1/29"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "January 27, 1960",
+   "details": "Session 9232, 09:00-12:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "John Lee Newman",
+     "role": "guitar"
+    },
+    {
+     "name": "Norman Daniel Hamlet",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry Ford Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Henry Alvin Shropshire",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "029",
+     "masters": [
+      "33137-9"
+     ],
+     "title": "That Glory Bound Train",
+     "writers": [
+      "Roy Acuff",
+      "Odell McLeod"
+     ],
+     "albums": [
+      "ST 1437"
+     ],
+     "cds": [
+      "BCD 15743-2/1"
+     ]
+    },
+    {
+     "number": "030",
+     "masters": [
+      "33138-10"
+     ],
+     "title": "Drifting Too Far From The Shore",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "ST 1437"
+     ],
+     "cds": [
+      "BCD 15743-2/2"
+     ]
+    },
+    {
+     "number": "031",
+     "masters": [
+      "33139-12"
+     ],
+     "title": "When I Take My Vacation In Heaven",
+     "writers": [
+      "Herbert Buffum"
+     ],
+     "albums": [
+      "ST 1437"
+     ],
+     "cds": [
+      "BCD 15743-2/3"
+     ]
+    },
+    {
+     "number": "032",
+     "masters": [
+      "33140-5"
+     ],
+     "title": "How Beautiful Heaven Must Be",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "ST 1437"
+     ],
+     "cds": [
+      "BCD 15743-2/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "January 28, 1960",
+   "details": "Session 9236, 09:00-12:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "John Lee Newman",
+     "role": "guitar"
+    },
+    {
+     "name": "Norman Daniel Hamlet",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry Ford Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Henry Alvin Shropshire",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "033",
+     "masters": [
+      "33148-10"
+     ],
+     "title": "I'll Reap My Harvest In Heaven",
+     "writers": [
+      "Floyd Jenkins"
+     ],
+     "albums": [
+      "ST 1437"
+     ],
+     "cds": [
+      "BCD 15743-2/5"
+     ]
+    },
+    {
+     "number": "034",
+     "masters": [
+      "33149-26"
+     ],
+     "title": "Smoke, Fire And Brimstone",
+     "writers": [
+      "Henry Maddox",
+      "Rose Maddox"
+     ],
+     "albums": [
+      "ST 1437"
+     ],
+     "cds": [
+      "BCD 15743-2/6"
+     ]
+    },
+    {
+     "number": "035",
+     "masters": [
+      "33150-1"
+     ],
+     "title": "Will The Circle Be Unbroken",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "ST 1437"
+     ],
+     "cds": [
+      "BCD 15743-2/7"
+     ]
+    },
+    {
+     "number": "036",
+     "masters": [
+      "33151-7"
+     ],
+     "title": "Kneel At The Cross",
+     "writers": [
+      "Charles E. Moody/Public Domain"
+     ],
+     "albums": [
+      "ST 1437"
+     ],
+     "cds": [
+      "BCD 15743-2/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "September 6, 1960",
+   "details": "Session 9648, 13:00-16:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Lionel 'Les' Taylor",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry Ford Maddox",
+     "role": "mandolin"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "Herbert G. Hensley",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "037",
+     "masters": [
+      "34421-11"
+     ],
+     "title": "There's A Better Times A Comin'",
+     "writers": [
+      "Chester Smith"
+     ],
+     "albums": [
+      "ST 1548"
+     ],
+     "cds": [
+      "BCD 15743-2/9"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The title is as printed. Both Sides Now has “There’s Better Time a Comin’” for the LP, and Praguefrank “There’s Better Times A Comin’”."
+      }
+     ]
+    },
+    {
+     "number": "038",
+     "masters": [
+      "34422-7"
+     ],
+     "title": "I Want To Live Again",
+     "writers": [
+      "Fuzzy Owen"
+     ],
+     "singles": [
+      "4487"
+     ],
+     "albums": [
+      "JS 6163"
+     ],
+     "cds": [
+      "BCD 15743-2/10"
+     ]
+    },
+    {
+     "number": "039",
+     "masters": [
+      "34423-11c"
+     ],
+     "title": "Kissing My Pillow",
+     "writers": [
+      "Fuzzy Owen",
+      "Wally Lewis"
+     ],
+     "singles": [
+      "4487"
+     ],
+     "albums": [
+      "ST 1718"
+     ],
+     "cds": [
+      "BCD 15743-2/11"
+     ]
+    },
+    {
+     "number": "040",
+     "masters": [
+      "34424-5"
+     ],
+     "title": "Dime A Dozen",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "cds": [
+      "BCD 15743-2/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "January 16, 1961",
+   "details": "Session 9885, 13:30-16:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Buck Owens",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Donald Eugene Ulrich",
+     "role": "guitar/fiddle"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "041",
+     "masters": [
+      "35214-6"
+     ],
+     "title": "Loose Talk",
+     "writers": [
+      "Freddie Hart",
+      "Ann Lucas"
+     ],
+     "singles": [
+      "4550"
+     ],
+     "albums": [
+      "ST 1718"
+     ],
+     "cds": [
+      "BCD 15743-2/13"
+     ]
+    },
+    {
+     "number": "042",
+     "masters": [
+      "35215-7"
+     ],
+     "title": "Mental Cruelty",
+     "writers": [
+      "Buck Owens",
+      "L. Davis",
+      "D. Davis"
+     ],
+     "singles": [
+      "4550"
+     ],
+     "albums": [
+      "ST 1654"
+     ],
+     "cds": [
+      "BCD 15743-2/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "January 17, 1961",
+   "details": "Session 9887, 13:30-16:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Norman Daniel Hamlet",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "'Gentleman' Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "043",
+     "masters": [
+      "35232-11"
+     ],
+     "title": "Conscience I'm Guilty",
+     "writers": [
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "4598"
+     ],
+     "albums": [
+      "ST 1548"
+     ],
+     "cds": [
+      "BCD 15743-2/15"
+     ]
+    },
+    {
+     "number": "044",
+     "masters": [
+      "35233-11"
+     ],
+     "title": "Read My Letter Once Again",
+     "writers": [
+      "Ed Bacon"
+     ],
+     "albums": [
+      "ST 1548"
+     ],
+     "cds": [
+      "BCD 15743-2/16"
+     ]
+    },
+    {
+     "number": "045",
+     "masters": [
+      "35234-8"
+     ],
+     "title": "Tall Men",
+     "writers": [
+      "Ken Darby"
+     ],
+     "albums": [
+      "ST 1548"
+     ],
+     "cds": [
+      "BCD 15743-2/17"
+     ]
+    },
+    {
+     "number": "046",
+     "masters": [
+      "35235-16"
+     ],
+     "title": "Early In The Morning",
+     "writers": [
+      "Darin",
+      "Harris"
+     ],
+     "albums": [
+      "ST 1548"
+     ],
+     "cds": [
+      "BCD 15743-2/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "January 18, 1961",
+   "details": "Session 9890, 13:30-16:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Norman Daniel Hamlet",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "'Gentleman' Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "047",
+     "masters": [
+      "35244-8"
+     ],
+     "title": "There Ain't No Love",
+     "writers": [
+      "Jackie Sparks"
+     ],
+     "cds": [
+      "BCD 15743-2/19"
+     ]
+    },
+    {
+     "number": "048",
+     "masters": [
+      "35245-7"
+     ],
+     "title": "What Am I Living For",
+     "writers": [
+      "Fred Jay",
+      "Art Harris"
+     ],
+     "albums": [
+      "ST 1548"
+     ],
+     "cds": [
+      "BCD 15743-2/20"
+     ]
+    },
+    {
+     "number": "049",
+     "masters": [
+      "35246-3"
+     ],
+     "title": "Stop The World (And Let Me Off)",
+     "writers": [
+      "Carl Belew",
+      "W.S. Stevenson"
+     ],
+     "singles": [
+      "SXA 1993"
+     ],
+     "albums": [
+      "ST 1993"
+     ],
+     "cds": [
+      "BCD 15743-2/21"
+     ]
+    },
+    {
+     "number": "050",
+     "masters": [
+      "35247-3"
+     ],
+     "title": "Jim Dandy",
+     "writers": [
+      "Lincoln Chase"
+     ],
+     "albums": [
+      "ST 1548"
+     ],
+     "cds": [
+      "BCD 15743-2/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "January 19, 1961",
+   "details": "Session 9892, 13:30-16:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Norman Daniel Hamlet",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "'Gentleman' Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "051",
+     "masters": [
+      "35248-14"
+     ],
+     "title": "North To Alaska",
+     "writers": [
+      "Tillman Franks",
+      "Johnny Horton"
+     ],
+     "albums": [
+      "ST 1548"
+     ],
+     "cds": [
+      "BCD 15743-2/23"
+     ]
+    },
+    {
+     "number": "052",
+     "masters": [
+      "35249-6"
+     ],
+     "title": "Lonely Street",
+     "writers": [
+      "Kenny Sowder",
+      "Carl Belew",
+      "W.S. Stevenson"
+     ],
+     "singles": [
+      "4598"
+     ],
+     "albums": [
+      "JS 6163",
+      "ST 1548"
+     ],
+     "cds": [
+      "BCD 15743-2/24"
+     ]
+    },
+    {
+     "number": "053",
+     "masters": [
+      "35250-6"
+     ],
+     "title": "Gotta Travel On",
+     "writers": [
+      "Paul Clayton"
+     ],
+     "albums": [
+      "ST 1548"
+     ],
+     "cds": [
+      "BCD 15743-2/25"
+     ]
+    },
+    {
+     "number": "054",
+     "masters": [
+      "35251-8"
+     ],
+     "title": "Just One More Time",
+     "writers": [
+      "G. Roberts",
+      "V. Brooks"
+     ],
+     "albums": [
+      "ST 1548"
+     ],
+     "cds": [
+      "BCD 15743-2/26"
+     ]
+    },
+    {
+     "number": "055",
+     "masters": [
+      "35257-2"
+     ],
+     "title": "Don't Tell Me Your Troubles",
+     "writers": [
+      "Don Gibson"
+     ],
+     "albums": [
+      "ST 1548"
+     ],
+     "cds": [
+      "BCD 15743-2/27"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "July 10, 1961",
+   "details": "Session 10182, 13:00-16:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Otis W. 'Joe' Maphis",
+     "role": "guitar/fiddle"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "'Gentleman' Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "056",
+     "masters": [
+      "35244-15"
+     ],
+     "title": "There Ain't No Love",
+     "writers": [
+      "Jackie Sparks"
+     ],
+     "singles": [
+      "4651"
+     ],
+     "cds": [
+      "BCD 15743-2/28"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The master number is that of no. 047, recorded on January 18, 1961, with a different take number. Praguefrank has the same numbers."
+      }
+     ]
+    },
+    {
+     "number": "057",
+     "masters": [
+      "36146-12"
+     ],
+     "title": "Your Kind Of Lovin' Won't Do",
+     "writers": [
+      "George Jones",
+      "George Riddle"
+     ],
+     "singles": [
+      "4651"
+     ],
+     "cds": [
+      "BCD 15743-2/29"
+     ]
+    },
+    {
+     "number": "058",
+     "masters": [
+      "36147-8"
+     ],
+     "title": "Take Me Back Again",
+     "writers": [
+      "Buck Owens"
+     ],
+     "singles": [
+      "4771"
+     ],
+     "cds": [
+      "BCD 15743-3/1"
+     ]
+    },
+    {
+     "number": "059",
+     "masters": [
+      "36148-6"
+     ],
+     "title": "Fool Me Again",
+     "writers": [
+      "Dusty Rhodes",
+      "Rollie Weber"
+     ],
+     "singles": [
+      "4709"
+     ],
+     "cds": [
+      "BCD 15743-3/2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "July 11, 1961",
+   "details": "Session 10183, 09:00-12:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Otis W. 'Joe' Maphis",
+     "role": "guitar/fiddle"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "'Gentleman' Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "060",
+     "masters": [
+      "36142-13"
+     ],
+     "title": "Long Journey Home",
+     "writers": [
+      "Reeves",
+      "Evans"
+     ],
+     "albums": [
+      "ST 1993"
+     ],
+     "cds": [
+      "BCD 15743-3/3"
+     ]
+    },
+    {
+     "number": "061",
+     "masters": [
+      "36143-14"
+     ],
+     "title": "From A Beggar To A Queen",
+     "writers": [
+      "Don Wayne"
+     ],
+     "albums": [
+      "ST 1993"
+     ],
+     "cds": [
+      "BCD 15743-3/4"
+     ]
+    },
+    {
+     "number": "062",
+     "masters": [
+      "36144-16"
+     ],
+     "title": "Let's Pretend We're Strangers",
+     "writers": [
+      "Bobby Pace",
+      "Charlie Williams"
+     ],
+     "singles": [
+      "4771"
+     ],
+     "cds": [
+      "BCD 15743-3/5"
+     ]
+    },
+    {
+     "number": "063",
+     "masters": [
+      "36145-6"
+     ],
+     "title": "If You See My Baby",
+     "writers": [
+      "Eddie Miller",
+      "Bob Morris"
+     ],
+     "albums": [
+      "ST 1993"
+     ],
+     "cds": [
+      "BCD 15743-3/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "July 11, 1961",
+   "details": "Session 10184, 13:30-16:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Otis W. 'Joe' Maphis",
+     "role": "guitar/fiddle"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "'Gentleman' Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "064",
+     "masters": [
+      "36152-11"
+     ],
+     "title": "Let Those Brown Eyes Smile At Me",
+     "writers": [
+      "Rusty Neil"
+     ],
+     "singles": [
+      "SXA 1993"
+     ],
+     "albums": [
+      "ST 1993"
+     ],
+     "cds": [
+      "BCD 15743-3/7"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The writer is printed “Rusty Neil” here and “Rusty Nail” in the Columbia book (no. 69)."
+      }
+     ]
+    },
+    {
+     "number": "065",
+     "masters": [
+      "36153-14"
+     ],
+     "title": "When The Sun Goes Down",
+     "writers": [
+      "Bill Mack",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "5110"
+     ],
+     "albums": [
+      "ST 1993"
+     ],
+     "cds": [
+      "BCD 15743-3/8"
+     ]
+    },
+    {
+     "number": "066",
+     "masters": [
+      "36154-11"
+     ],
+     "title": "Alone With You",
+     "writers": [
+      "Roy Drusky",
+      "Vanadore",
+      "Young"
+     ],
+     "singles": [
+      "5110",
+      "SXA 1993"
+     ],
+     "albums": [
+      "ST 1993",
+      "JS 6163"
+     ],
+     "cds": [
+      "BCD 15743-3/9"
+     ]
+    },
+    {
+     "number": "067",
+     "masters": [
+      "36155-15"
+     ],
+     "title": "My Life Has Been A Pleasure",
+     "writers": [
+      "Bob Wills"
+     ],
+     "singles": [
+      "SXA 1993"
+     ],
+     "albums": [
+      "ST 1993"
+     ],
+     "cds": [
+      "BCD 15743-3/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "July 12, 1961",
+   "details": "Session 10185, 09:00-12:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Otis W. 'Joe' Maphis",
+     "role": "guitar/fiddle"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "'Gentleman' Jim Pierce",
+     "role": "piano/organ*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "068",
+     "masters": [
+      "36156-13"
+     ],
+     "title": "Curly Joe",
+     "writers": [
+      "Cal Maddox",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "SXA 1993"
+     ],
+     "albums": [
+      "ST 1993"
+     ],
+     "cds": [
+      "BCD 15743-3/11"
+     ]
+    },
+    {
+     "number": "069",
+     "masters": [
+      "36157-9"
+     ],
+     "title": "Here We Go Again",
+     "writers": [
+      "Bobby Bare",
+      "Charlie Williams"
+     ],
+     "singles": [
+      "4709"
+     ],
+     "cds": [
+      "BCD 15743-3/12"
+     ]
+    },
+    {
+     "number": "070",
+     "masters": [
+      "36158-12"
+     ],
+     "title": "Long Black Limousine*",
+     "writers": [
+      "Vern Stovall",
+      "Bobby George"
+     ],
+     "albums": [
+      "ST 1993"
+     ],
+     "cds": [
+      "BCD 15743-3/13"
+     ]
+    },
+    {
+     "number": "071",
+     "masters": [
+      "36159-6"
+     ],
+     "title": "White Lightnin'",
+     "writers": [
+      "J.P. Richardson"
+     ],
+     "albums": [
+      "ST 1993"
+     ],
+     "cds": [
+      "BCD 15743-3/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "March 19, 1962",
+   "details": "Session 10550",
+   "place": "Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "Arthur Lee 'Red' Smiley",
+     "role": "guitar"
+    },
+    {
+     "name": "Wayne Gailey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Don Reno",
+     "role": "banjo"
+    },
+    {
+     "name": "Bill Monroe",
+     "role": "mandolin"
+    },
+    {
+     "name": "John Palmer",
+     "role": "bass"
+    },
+    {
+     "name": "Mack Magaha",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "072",
+     "masters": [
+      "37318-18"
+     ],
+     "title": "Uncle Pen",
+     "writers": [
+      "Bill Monroe"
+     ],
+     "albums": [
+      "ST 1799"
+     ],
+     "cds": [
+      "BCD 15743-3/15"
+     ]
+    },
+    {
+     "number": "073",
+     "masters": [
+      "37319-5"
+     ],
+     "title": "Footprints In The Snow",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "ST 1799"
+     ],
+     "cds": [
+      "BCD 15743-3/16"
+     ]
+    },
+    {
+     "number": "074",
+     "masters": [
+      "37320-15"
+     ],
+     "title": "Blue Moon Of Kentucky",
+     "writers": [
+      "Bill Monroe"
+     ],
+     "albums": [
+      "ST 1799"
+     ],
+     "cds": [
+      "BCD 15743-3/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "March 19, 1962",
+   "details": "Session 10551",
+   "place": "Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "Arthur Lee 'Red' Smiley",
+     "role": "guitar"
+    },
+    {
+     "name": "Wayne Gailey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Don Reno",
+     "role": "banjo"
+    },
+    {
+     "name": "Bill Monroe",
+     "role": "mandolin"
+    },
+    {
+     "name": "John Palmer",
+     "role": "bass"
+    },
+    {
+     "name": "Mack Magaha",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "075",
+     "masters": [
+      "37317-17"
+     ],
+     "title": "My Rose Of Old Kentucky",
+     "writers": [
+      "Bill Monroe"
+     ],
+     "albums": [
+      "ST 1799"
+     ],
+     "cds": [
+      "BCD 15743-3/18"
+     ]
+    },
+    {
+     "number": "076",
+     "masters": [
+      "37321-17"
+     ],
+     "title": "Molly And Tenbrooks",
+     "writers": [
+      "Bill Monroe"
+     ],
+     "albums": [
+      "ST 1799"
+     ],
+     "cds": [
+      "BCD 15743-3/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "March 20, 1962",
+   "details": "Session 10552",
+   "place": "Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "Arthur Lee 'Red' Smiley",
+     "role": "guitar"
+    },
+    {
+     "name": "Wayne Gailey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Don Reno",
+     "role": "banjo"
+    },
+    {
+     "name": "Donna Stoneman",
+     "role": "mandolin"
+    },
+    {
+     "name": "John Palmer",
+     "role": "bass"
+    },
+    {
+     "name": "Mack Magaha",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "077",
+     "masters": [
+      "37322-11"
+     ],
+     "title": "Rollin' In My Sweet Baby's Arms",
+     "writers": [
+      "Charles Monroe"
+     ],
+     "albums": [
+      "ST 1799"
+     ],
+     "cds": [
+      "BCD 15743-3/20"
+     ]
+    },
+    {
+     "number": "078",
+     "masters": [
+      "37323-5"
+     ],
+     "title": "Cottonfields",
+     "writers": [
+      "Huddie Ledbetter"
+     ],
+     "albums": [
+      "ST 1799"
+     ],
+     "cds": [
+      "BCD 15743-3/21"
+     ]
+    },
+    {
+     "number": "079",
+     "masters": [
+      "37324-11"
+     ],
+     "title": "Each Season Changes You",
+     "writers": [
+      "Ruth Talley",
+      "Albert Goree"
+     ],
+     "albums": [
+      "ST 1799"
+     ],
+     "cds": [
+      "BCD 15743-3/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "March 20, 1962",
+   "details": "Session 10553",
+   "place": "Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "Arthur Lee 'Red' Smiley",
+     "role": "guitar"
+    },
+    {
+     "name": "Wayne Gailey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Don Reno",
+     "role": "banjo"
+    },
+    {
+     "name": "Donna Stoneman",
+     "role": "mandolin"
+    },
+    {
+     "name": "John Palmer",
+     "role": "bass"
+    },
+    {
+     "name": "Mack Magaha",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "080",
+     "masters": [
+      "37325-7"
+     ],
+     "title": "The Old Crossroad Is Waitin'",
+     "writers": [
+      "Bill Monroe"
+     ],
+     "albums": [
+      "ST 1799"
+     ],
+     "cds": [
+      "BCD 15743-3/23"
+     ]
+    },
+    {
+     "number": "081",
+     "masters": [
+      "37326-6"
+     ],
+     "title": "I'll Meet You In Church Sunday Morning",
+     "writers": [
+      "Bill Monroe"
+     ],
+     "albums": [
+      "ST 1799"
+     ],
+     "cds": [
+      "BCD 15743-3/24"
+     ]
+    },
+    {
+     "number": "082",
+     "masters": [
+      "37327-2"
+     ],
+     "title": "Down, Down, Down",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "albums": [
+      "ST 1799"
+     ],
+     "cds": [
+      "BCD 15743-3/25"
+     ]
+    },
+    {
+     "number": "083",
+     "masters": [
+      "37328-5"
+     ],
+     "title": "Ole Slew Foot",
+     "writers": [
+      "Howard Hausey",
+      "Eddie Manney"
+     ],
+     "albums": [
+      "ST 1799"
+     ],
+     "cds": [
+      "BCD 15743-3/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "August 6, 1962",
+   "details": "Session 10737, 13:00-17:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Otis W. 'Joe' Maphis",
+     "role": "guitar/fiddle/poss. autoharp"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "'Gentleman' Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "084",
+     "masters": [
+      "38057-21"
+     ],
+     "title": "Lonely Teardrops",
+     "writers": [
+      "Lee Ross"
+     ],
+     "singles": [
+      "4905"
+     ],
+     "cds": [
+      "BCD 15743-3/27"
+     ]
+    },
+    {
+     "number": "085",
+     "masters": [
+      "38058-11"
+     ],
+     "title": "Sing A Little Song Of Heartache",
+     "writers": [
+      "Del Reeves"
+     ],
+     "singles": [
+      "4845"
+     ],
+     "albums": [
+      "ST 1912",
+      "JS 6163"
+     ],
+     "cds": [
+      "BCD 15743-3/28"
+     ]
+    },
+    {
+     "number": "086",
+     "masters": [
+      "38059-11"
+     ],
+     "title": "Tie A Ribbon In The Apple Tree",
+     "writers": [
+      "Lawton Williams"
+     ],
+     "singles": [
+      "4845"
+     ],
+     "cds": [
+      "BCD 15743-3/29"
+     ]
+    },
+    {
+     "number": "087",
+     "masters": [
+      "38060-5"
+     ],
+     "title": "George Carter",
+     "writers": [
+      "Lula Rose Maddox"
+     ],
+     "singles": [
+      "4905"
+     ],
+     "albums": [
+      "JS 6163"
+     ],
+     "cds": [
+      "BCD 15743-3/30"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "March 18, 1963",
+   "details": "Session 11087, 13:30-17:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Otis W. 'Joe' Maphis",
+     "role": "guitar/fiddle"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lawrence B. Wooten",
+     "role": "bass"
+    },
+    {
+     "name": "Gwynn M. 'Junior' Nichols",
+     "role": "drums"
+    },
+    {
+     "name": "'Gentleman' Jim Pierce",
+     "role": "piano"
+    },
+    {
+     "name": "Henry K. Vernon",
+     "role": "unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "088",
+     "masters": [
+      "39344-11"
+     ],
+     "title": "Let Me Kiss You For Old Times",
+     "writers": [
+      "Vern Stovall",
+      "Bobby George",
+      "Phil Baugh"
+     ],
+     "singles": [
+      "5038"
+     ],
+     "cds": [
+      "BCD 15743-4/1"
+     ]
+    },
+    {
+     "number": "089",
+     "masters": [
+      "39345-11"
+     ],
+     "title": "I Don't Hear You",
+     "writers": [
+      "Buck Owens"
+     ],
+     "singles": [
+      "4975"
+     ],
+     "cds": [
+      "BCD 15743-4/2"
+     ]
+    },
+    {
+     "number": "090",
+     "masters": [
+      "39346-11"
+     ],
+     "title": "Down To The River",
+     "writers": [
+      "Buck Owens"
+     ],
+     "singles": [
+      "4975"
+     ],
+     "albums": [
+      "JS 6163"
+     ],
+     "cds": [
+      "BCD 15743-4/3"
+     ]
+    },
+    {
+     "number": "091",
+     "masters": [
+      "39347-11"
+     ],
+     "title": "Somebody Told Somebody",
+     "writers": [
+      "Eddie Miller"
+     ],
+     "singles": [
+      "5038"
+     ],
+     "albums": [
+      "JS 6163"
+     ],
+     "cds": [
+      "BCD 15743-4/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "March 19, 1963",
+   "details": "Session 11097",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "Buck Owens",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "Don Rich",
+     "role": "guitar"
+    },
+    {
+     "name": "Jay McDonald",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Kenny Pierce",
+     "role": "bass"
+    },
+    {
+     "name": "Ken Presley",
+     "role": "drums"
+    },
+    {
+     "name": "'Gentleman' Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "092",
+     "masters": [
+      "39382-7"
+     ],
+     "title": "Sweethearts In Heaven",
+     "writers": [
+      "Buck Owens"
+     ],
+     "singles": [
+      "4992"
+     ],
+     "cds": [
+      "BCD 15743-4/5"
+     ]
+    },
+    {
+     "number": "093",
+     "masters": [
+      "39383-14"
+     ],
+     "title": "We're The Talk Of The Town",
+     "writers": [
+      "Buck Owens",
+      "Rollie Weber"
+     ],
+     "singles": [
+      "4992"
+     ],
+     "cds": [
+      "BCD 15743-4/6"
+     ]
+    },
+    {
+     "number": "094",
+     "masters": [
+      "39384-5"
+     ],
+     "title": "Back Street Affair",
+     "writers": [
+      "Billy Wallace"
+     ],
+     "cds": [
+      "BCD 15743-4/7"
+     ]
+    },
+    {
+     "number": "095",
+     "masters": [
+      "39385-8"
+     ],
+     "title": "No Fool Like An Old Fool",
+     "writers": [
+      "Buck Owens"
+     ],
+     "cds": [
+      "BCD 15743-4/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "September 12, 1963",
+   "details": "Session 11425",
+   "place": "Bakersfield Civic Auditorium, Bakersfield, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Herb Henson's Trading Post Band",
+     "role": "group"
+    },
+    {
+     "name": "poss. Roy Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Johnny Cuviello",
+     "role": "drums"
+    },
+    {
+     "name": "poss. J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    },
+    {
+     "name": "poss. Herb Henson",
+     "role": "piano"
+    },
+    {
+     "name": "poss. Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "096",
+     "masters": [
+      "50748"
+     ],
+     "title": "Down To The River",
+     "writers": [
+      "Buck Owens"
+     ],
+     "albums": [
+      "ST 2009"
+     ],
+     "cds": [
+      "BCD 15743-4/24"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints “with poss. Herb Henson’s Trading Post Band (Roy Nichols: guitar; …”. Here “poss.” is put before each member’s name. Praguefrank has “Herb Henson or Bill Woods” on piano."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "September 30, 1963",
+   "details": "Session 11486, 13:00-16:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Glen Campbell",
+     "role": "guitar/backup vocal"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert D. Morris",
+     "role": "bass"
+    },
+    {
+     "name": "Gwynn M. 'Junior' Nichols",
+     "role": "drums"
+    },
+    {
+     "name": "'Gentleman' Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "097",
+     "masters": [
+      "50615-15"
+     ],
+     "title": "I Won't Come In While He's There",
+     "writers": [
+      "Gene Davis"
+     ],
+     "cds": [
+      "BCD 15743-4/9"
+     ]
+    },
+    {
+     "number": "098",
+     "masters": [
+      "50616-4"
+     ],
+     "title": "Silver Threads And Golden Needles",
+     "writers": [
+      "Jack Rhodes",
+      "Dick Reynolds"
+     ],
+     "cds": [
+      "BCD 15743-4/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "January 7, 1964",
+   "details": "Session 11634, 09:00-12:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Glen Campbell",
+     "role": "guitar/backup vocal"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lawrence B. Wooten",
+     "role": "bass"
+    },
+    {
+     "name": "Gwynn M. 'Junior' Nichols",
+     "role": "drums"
+    },
+    {
+     "name": "'Gentleman' Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "099",
+     "masters": [
+      "51095-22"
+     ],
+     "title": "Bluebird Let Me Tag Along",
+     "writers": [
+      "Skeets McDonald",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "5186"
+     ],
+     "cds": [
+      "BCD 15743-4/11"
+     ]
+    },
+    {
+     "number": "100",
+     "masters": [
+      "51096-8"
+     ],
+     "title": "That's A Mighty Long Way To Fall",
+     "writers": [
+      "Skeets McDonald",
+      "Rose Maddox"
+     ],
+     "cds": [
+      "BCD 15743-4/12"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "51097-7"
+     ],
+     "title": "Stand Up Fool",
+     "writers": [
+      "J.M. Colvard"
+     ],
+     "singles": [
+      "5186"
+     ],
+     "albums": [
+      "JS 6163"
+     ],
+     "cds": [
+      "BCD 15743-4/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "July 13, 1964",
+   "details": "Session 11977, 10:15-13:15",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Glen Campbell",
+     "role": "guitar/backup vocal"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lawrence B. Wooten",
+     "role": "bass"
+    },
+    {
+     "name": "Gwynn M. 'Junior' Nichols",
+     "role": "drums"
+    },
+    {
+     "name": "'Gentleman' Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "102",
+     "masters": [
+      "52426-10"
+     ],
+     "title": "Silver Threads And Golden Needles",
+     "writers": [
+      "Dick Reynolds",
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "5263"
+     ],
+     "cds": [
+      "BCD 15743-4/14"
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "52427-10"
+     ],
+     "title": "The Great Pretender",
+     "writers": [
+      "Buck Ram"
+     ],
+     "cds": [
+      "BCD 15743-4/15"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "52428-8"
+     ],
+     "title": "Tia Lisa Lynn",
+     "writers": [
+      "Kenny Vernon",
+      "Rose Maddox"
+     ],
+     "singles": [
+      "5263"
+     ],
+     "cds": [
+      "BCD 15743-4/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "July 13, 1964",
+   "details": "Session 11978, 14:00-17:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Glen Campbell",
+     "role": "guitar/backup vocal"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lawrence B. Wooten",
+     "role": "bass"
+    },
+    {
+     "name": "Gwynn M. 'Junior' Nichols",
+     "role": "drums"
+    },
+    {
+     "name": "'Gentleman' Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "105",
+     "masters": [
+      "52429-4/8"
+     ],
+     "title": "Lonely One",
+     "writers": [
+      "Jim Pierce"
+     ],
+     "cds": [
+      "BCD 15743-4/17"
+     ]
+    },
+    {
+     "number": "106",
+     "masters": [
+      "52430-7"
+     ],
+     "title": "The Big Balls In Cowtown",
+     "writers": [
+      "Rose Maddox"
+     ],
+     "cds": [
+      "BCD 15743-4/18"
+     ]
+    },
+    {
+     "number": "107",
+     "masters": [
+      "52431-5"
+     ],
+     "title": "Wabash Cannon Ball",
+     "writers": [
+      "traditional"
+     ],
+     "cds": [
+      "BCD 15743-4/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "date": "March 11, 1965",
+   "details": "Session 12286, 13:00-17:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Rose Maddox",
+     "role": "vocal"
+    },
+    {
+     "name": "John Calvin Maddox",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Phillip Baugh",
+     "role": "guitar"
+    },
+    {
+     "name": "Roy Howard Lanham",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lawrence B. Wooten",
+     "role": "bass"
+    },
+    {
+     "name": "Gwynn M. 'Junior' Nichols",
+     "role": "drums"
+    },
+    {
+     "name": "'Gentleman' Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "108",
+     "masters": [
+      "53471-12"
+     ],
+     "title": "I'll Always Be Loving You",
+     "writers": [
+      "Vern Stovall",
+      "Bobby George"
+     ],
+     "singles": [
+      "5439"
+     ],
+     "cds": [
+      "BCD 15743-4/20"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "53472-8"
+     ],
+     "title": "Mad At The World",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "5439"
+     ],
+     "cds": [
+      "BCD 15743-4/21"
+     ]
+    },
+    {
+     "number": "110",
+     "masters": [
+      "53473-7"
+     ],
+     "title": "Big, Big Day Tomorrow",
+     "writers": [
+      "Charley Zigler",
+      "Scott Turner",
+      "Charlie Williams"
+     ],
+     "cds": [
+      "BCD 15743-4/22"
+     ]
+    },
+    {
+     "number": "111",
+     "masters": [
+      "53474-7"
+     ],
+     "title": "Cottonwood Road",
+     "writers": [
+      "Black Jack Wayne",
+      "The Gays"
+     ],
+     "cds": [
+      "BCD 15743-4/23"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "HL 7312": "Rose Maddox's Best",
+  "CL 1159": "Precious Memories",
+  "FC 39997": "Columbia Historic Edition",
+  "BFX 15076": "Rockin' Rollin' Maddox Brothers and Rose",
+  "BFX 15083": "Family Folks",
+  "ST 1312": "The One Rose",
+  "ST 1437": "Glorybound Train",
+  "ST 1548": "A Big Bouquet Of Roses",
+  "ST 1654": "Best Of The Best (various artists)",
+  "ST 1718": "The Great Ones (various artists)",
+  "ST 1799": "Rose Maddox Sings Bluegrass",
+  "ST 1912": "Country Hits By Country Stars (various artists)",
+  "ST 1993": "Alone With You",
+  "ST 2009": "Country Music Hootenanny (various artists)",
+  "JS 6163": "Sing A Little Song Of Heartache",
+  "BCD 15850": "The Most Colorful Hillbilly Band In America",
+  "BCD 15743": "The One Rose: The Capitol Years"
+ },
+ "parts": [
+  {
+   "heading": "Maddox Brothers and Rose: The Columbia Discography, 1952–1958",
+   "short": "Columbia, 1952"
+  },
+  {
+   "heading": "Rose Maddox: The Capitol Discography, 1959–1965",
+   "short": "Capitol, 1959"
+  }
+ ]
+}

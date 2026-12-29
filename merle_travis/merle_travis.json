@@ -1,0 +1,4491 @@
+{
+ "title": "Merle Travis",
+ "page": "https://pkeane.github.io/discographies/merle_travis/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Guitar Rags And A Too Fast Past",
+   "number": "BCD 15637",
+   "period": "1943–1955",
+   "compilers": [
+    "Patrick Milligan",
+    "Richard Weize",
+    "Laurence J. Zwisohn"
+   ],
+   "other_credits": [
+    "with: Rich Kienzle; Dave Sax; Charles K. Wolfe"
+   ]
+  }
+ ],
+ "labels": {
+  "Ca": "Capitol",
+  "EAP": "Capitol EP or album set",
+  "ADF": "Capitol EP or album set",
+  "EDF": "Capitol EP or album set",
+  "EBF": "Capitol EP or album set",
+  "AD": "Capitol EP or album set",
+  "AC": "Capitol EP or album set",
+  "CC": "Capitol EP or album set",
+  "T": "Capitol LP",
+  "G": "Capitol Transcription disc",
+  "KLP": "King LP",
+  "AL": "Audio Lab LP",
+  "JM": "Hilltop LP",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "date": "September 1943",
+   "place": "Dayton, Ohio",
+   "producer": "Sydney Nathan",
+   "personnel": [
+    {
+     "name": "The Sheppard Brothers*",
+     "role": "Merle Travis: vocal/lead guitar"
+    },
+    {
+     "name": "Marshall Louis 'Grandpa' Jones",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Bob McCarthy (Merle Travis)",
+     "role": "vocal/guitar**"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "masters": [
+      "368-B"
+     ],
+     "title": "You'll Be Lonesome, Too*",
+     "writers": [
+      "Sydney Nathan"
+     ],
+     "singles": [
+      "King 500"
+     ],
+     "cds": [
+      "BCD 15637-1/1"
+     ]
+    },
+    {
+     "number": "002",
+     "masters": [
+      "369-B"
+     ],
+     "title": "The Steppin' Out Kind*",
+     "writers": [
+      "Sydney Nathan"
+     ],
+     "singles": [
+      "King 500"
+     ],
+     "cds": [
+      "BCD 15637-1/2"
+     ]
+    },
+    {
+     "number": "003",
+     "masters": [
+      "370-A"
+     ],
+     "title": "When Mussolini Laid His Pistol Down**",
+     "writers": [
+      "Roy Starkey",
+      "Sydney Nathan"
+     ],
+     "singles": [
+      "King 501"
+     ],
+     "cds": [
+      "BCD 15637-1/3"
+     ]
+    },
+    {
+     "number": "004",
+     "masters": [
+      "370-B"
+     ],
+     "title": "Two Time Annie**",
+     "writers": [
+      "Sydney Nathan"
+     ],
+     "singles": [
+      "King 501"
+     ],
+     "cds": [
+      "BCD 15637-1/4"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Master numbers are given on King 500 shown on wax. Master numbers listed on the label are 368-A and 368-B."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 1944",
+   "place": "Cincinnati, Ohio",
+   "producer": "Sydney Nathan",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/lead guitar"
+    },
+    {
+     "name": "Marshall Louis 'Grandpa' Jones",
+     "role": "vocal*/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "005",
+     "masters": [
+      "K 1784"
+     ],
+     "title": "What Will I Do",
+     "albums": [
+      "KLP 847",
+      "KLP 1006"
+     ],
+     "cds": [
+      "BCD 15637-1/5"
+     ]
+    },
+    {
+     "number": "006",
+     "masters": [
+      "K 1786"
+     ],
+     "title": "So Long, Farewell, Goodbye*",
+     "singles": [
+      "King unissued"
+     ],
+     "cds": [
+      "BCD 15637-1/6"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Master number K 1785 is used for Grandpa Jones; K 1784 is edited on KLP 1006."
+      },
+      {
+       "from": "editor",
+       "text": "The book names no studio in Cincinnati, and no source was found that does. E. T. Herzog’s studio is unlikely, as histories of it say it opened in 1945. Praguefrank’s list for Grandpa Jones dates K 1785 and K 1787 to summer 1944; the book has January 1944 for K 1784 and K 1786. See Notes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 6, 1944",
+   "details": "session #66",
+   "place": "Hollywood, California",
+   "personnel": [
+    {
+     "name": "Wesley L. Tuttle",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "vocal/lead guitar"
+    },
+    {
+     "name": "Charles Emery Linville",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "007",
+     "masters": [
+      "405-4A"
+     ],
+     "title": "God Put A Rainbow In The Clouds*",
+     "writers": [
+      "Rev. Andrew Jenkins"
+     ],
+     "singles": [
+      "Ca 57-40233"
+     ],
+     "cds": [
+      "BCD 15637-1/7"
+     ]
+    },
+    {
+     "number": "000",
+     "masters": [
+      "406"
+     ],
+     "title": "I Dreamed That My Daddy Come Home*",
+     "writers": [
+      "Wesley Tuttle",
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca 194"
+     ],
+     "cds": [
+      "BCD 15637"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints BCD 15637 for this title, but it is not on the track lists of that set. The number 000 also marks titles that are not on the CDs."
+      }
+     ]
+    },
+    {
+     "number": "008",
+     "masters": [
+      "407"
+     ],
+     "title": "It May Be Too Late",
+     "writers": [
+      "Wesley Tuttle",
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca 57-40233"
+     ],
+     "cds": [
+      "BCD 15637-1/8"
+     ]
+    },
+    {
+     "number": "009",
+     "masters": [
+      "408"
+     ],
+     "title": "Be On Your Way",
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-1/9"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "*These records were issued as by Wesley Tuttle with The Coon Hunters, vocal by Wesley Tuttle and Merle Travis."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 11, 1944",
+   "details": "session #69",
+   "place": "Hollywood, California",
+   "personnel": [
+    {
+     "name": "Wesley L. Tuttle",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "vocal/lead guitar"
+    },
+    {
+     "name": "Roy Bargy",
+     "role": "poss. bass"
+    },
+    {
+     "name": "Charles Emery Linville",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "000",
+     "masters": [
+      "417"
+     ],
+     "title": "Please Be Like Your Daddy",
+     "writers": [
+      "Stuart Hamblen"
+     ],
+     "singles": [
+      "Ca 40037"
+     ],
+     "cds": [
+      "BCD 15637"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints BCD 15637 for this title, but it is not on the track lists of that set. The number 000 also marks titles that are not on the CDs."
+      }
+     ]
+    },
+    {
+     "number": "010",
+     "masters": [
+      "418"
+     ],
+     "title": "Rainin' On The Mountain*",
+     "writers": [
+      "Alton Delmore"
+     ],
+     "singles": [
+      "Ca 194"
+     ],
+     "cds": [
+      "BCD 15637-1/10"
+     ]
+    },
+    {
+     "number": "000",
+     "masters": [
+      "419"
+     ],
+     "title": "I Know It's Wrong",
+     "writers": [
+      "Merle Travis",
+      "Wesley Tuttle"
+     ],
+     "singles": [
+      "Ca 40037"
+     ],
+     "cds": [
+      "BCD 15637"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints BCD 15637 for this title, but it is not on the track lists of that set. The number 000 also marks titles that are not on the CDs."
+      }
+     ]
+    },
+    {
+     "number": "011",
+     "masters": [
+      "420"
+     ],
+     "title": "Give Me Your Hand",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-1/11"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "*This record was issued as by Wesley Tuttle and The Coon Hunters."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 23, 1945",
+   "details": "session #128",
+   "place": "Hollywood, California",
+   "personnel": [
+    {
+     "name": "Wesley L. Tuttle",
+     "role": "vocal"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "vocal/lead guitar"
+    },
+    {
+     "name": "Don K. Whiston",
+     "role": "guitar"
+    },
+    {
+     "name": "Frankie J. Marvin",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Cliffie Stone (Clifford G. Snyder)",
+     "role": "bass"
+    },
+    {
+     "name": "Charles Emery Linville",
+     "role": "fiddle"
+    },
+    {
+     "name": "Margie Ann DeVere",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "012",
+     "masters": [
+      "579"
+     ],
+     "title": "Out On The Open Range",
+     "writers": [
+      "Johnny Bond"
+     ],
+     "singles": [
+      "AC 77 (Ca 48021)"
+     ],
+     "cds": [
+      "BCD 15637-1/12"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This song was issued on a three-disc 78rpm album titled 'Sing, Cowboy, Sing' as by Shug Fisher and The Ranchmen Trio."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 3, 1945",
+   "details": "session #131",
+   "place": "Hollywood, California",
+   "personnel": [
+    {
+     "name": "Shug Fisher & The Ranchmen Trio",
+     "role": "vocal"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "lead guitar"
+    },
+    {
+     "name": "more details unknown, personnel are probably similar or identical to February 23, 1945"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "013",
+     "masters": [
+      "589"
+     ],
+     "title": "Ridin' Down To Santa Fe",
+     "writers": [
+      "Johnny Bond"
+     ],
+     "singles": [
+      "AD 55 (Ca 48006)",
+      "ADF 4000 (34-40145)",
+      "EDF 4000"
+     ],
+     "cds": [
+      "BCD 15637-1/13"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This song was issued on a four-disc 78rpm album titled 'Cowboy Hit Parade' as by Shug Fisher and The Ranchmen Trio."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Summer 1945",
+   "place": "C.P. McGregor Studio, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "with Red Murrell's Band"
+    },
+    {
+     "name": "poss. Joyce Wayne 'Red' Murrell",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Alan H. Barker",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "014",
+     "masters": [
+      "AT 138"
+     ],
+     "title": "That's All",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Atlas 113"
+     ],
+     "cds": [
+      "BCD 15637-1/15"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "This title is track 15 on disc 1, confirmed from the CD set. MusicBrainz agrees; Bear Family's product page has it as track 20, which also moves nos. 016 to 019 by one there."
+      },
+      {
+       "from": "source",
+       "text": "The record was issued in August 1945."
+      },
+      {
+       "from": "source",
+       "text": "Reverse side by Red Murrell."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 3, 1945",
+   "details": "21:00-00:00",
+   "place": "International, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tem Martin with Cliffie Stonehead Band",
+     "role": "Merle Travis: vocal/rhythm guitar"
+    },
+    {
+     "name": "Joyce Wayne 'Red' Murrell",
+     "role": "guitar/vocal chorus"
+    },
+    {
+     "name": "Cliffie Stone (Clifford G. Snyder)",
+     "role": "bass/vocal chorus"
+    },
+    {
+     "name": "Shelby D. 'Tex' Atchison",
+     "role": "fiddle/vocal chorus"
+    },
+    {
+     "name": "Patt Patterson",
+     "role": "piano/vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "015",
+     "masters": [
+      "BT 17-2"
+     ],
+     "title": "Hominy Grits",
+     "writers": [
+      "Smiley Burnette"
+     ],
+     "singles": [
+      "Bel-Tone 262",
+      "Gold Seal 1701"
+     ],
+     "cds": [
+      "BCD 15637-1/14"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The Bel-Tone record was issued as by Tem Martin with Cliffie Stonehead Band; the Gold Seal record was issued as by Tex Travers with the Cliffie Stone Orchestra; both flip sides are not by Merle Travis."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 11, 1945",
+   "details": "20:00-23:00",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Cliffie Stone",
+   "personnel": [
+    {
+     "name": "Quilla Hugh 'Porky' Freeman",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "vocal/rhythm guitar"
+    },
+    {
+     "name": "Tommy Sargent",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Alan H. Barker",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "016",
+     "masters": [
+      "ARA 1084"
+     ],
+     "title": "Boogie Woogie Boy",
+     "writers": [
+      "Porky Freeman"
+     ],
+     "singles": [
+      "ARA 133"
+     ],
+     "cds": [
+      "BCD 15637-1/16"
+     ]
+    },
+    {
+     "number": "016A",
+     "masters": [
+      "ARA 1084"
+     ],
+     "title": "Boogie Woogie Boy (alt)",
+     "writers": [
+      "Porky Freeman"
+     ],
+     "singles": [
+      "Four Star ET 40"
+     ],
+     "cds": [
+      "BCD 15637-1/17"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 20, 1945",
+   "details": "19:00-22:00",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Cliffie Stone",
+   "personnel": [
+    {
+     "name": "Tin Ear Tanner & his Back Room Boys",
+     "role": "Merle Travis: vocal*/guitar"
+    },
+    {
+     "name": "Frankie J. Marvin",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Cliffie Stone (Clifford G. Snyder)",
+     "role": "bass/vocal*/leader"
+    },
+    {
+     "name": "Shelby D. 'Tex' Atchison",
+     "role": "vocal#/fiddle"
+    },
+    {
+     "name": "Arthur 'Art' Wenzel",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "000",
+     "masters": [
+      "BT 80"
+     ],
+     "title": "Brown's Ferry Blues#",
+     "writers": [
+      "Alton & Rabon Delmore"
+     ],
+     "singles": [
+      "Bel-Tone 276"
+     ],
+     "cds": [
+      "BCD 15637"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints BCD 15637 for this title, but it is not on the track lists of that set. The number 000 also marks titles that are not on the CDs."
+      }
+     ]
+    },
+    {
+     "number": "000",
+     "masters": [
+      "BT 81"
+     ],
+     "title": "Cincinnati Lou#",
+     "writers": [
+      "Merle Travis",
+      "Shug Fisher"
+     ],
+     "singles": [
+      "Bel-Tone 275"
+     ],
+     "cds": [
+      "BCD 15637"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints BCD 15637 for this title, but it is not on the track lists of that set. The number 000 also marks titles that are not on the CDs."
+      }
+     ]
+    },
+    {
+     "number": "017",
+     "masters": [
+      "BT 82"
+     ],
+     "title": "I Used To Work In Chicago*",
+     "singles": [
+      "Bel-Tone 275"
+     ],
+     "cds": [
+      "BCD 15637-1/18"
+     ]
+    },
+    {
+     "number": "000",
+     "masters": [
+      "BT 83"
+     ],
+     "title": "Kilroy Was Here*",
+     "writers": [
+      "Page"
+     ],
+     "singles": [
+      "Bel-Tone 276"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "late 1945 or early 1946",
+   "place": "Universal Broadcasting Co., Hollywood 28, California",
+   "personnel": [
+    {
+     "name": "Herbrt Clayton 'Hank' Penny",
+     "role": "speech/poss. rhythm guitar"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Noel Edwin Boggs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "John Alan 'Dick' Reinhardt",
+     "role": "bass"
+    },
+    {
+     "name": "Harold Glen Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Frank Messina",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "018",
+     "masters": [
+      "K 1939"
+     ],
+     "title": "Merle's Buck Dance",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "King 581"
+     ],
+     "cds": [
+      "BCD 15637-1/19"
+     ]
+    },
+    {
+     "number": "019",
+     "masters": [
+      "K 1942"
+     ],
+     "title": "Steel Guitar Stomp",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "King 528",
+      "King EP 291"
+     ],
+     "albums": [
+      "AL 1546"
+     ],
+     "cds": [
+      "BCD 15637-1/20"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Other masters are by Hank Penny."
+      },
+      {
+       "from": "source",
+       "text": "K 1939 issued on an King 6-track EP with this track credited to Merle Travis."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 6, 1946",
+   "details": "3 hours",
+   "place": "Universal Recorders, 6757 Hollywood Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "George C. 'Shug' Fisher",
+     "role": "poss. guitar"
+    },
+    {
+     "name": "Eugene Rodgers",
+     "role": "bass"
+    },
+    {
+     "name": "Shelby D. 'Tex' Atchison",
+     "role": "fiddle"
+    },
+    {
+     "name": "unknown",
+     "role": "piano"
+    },
+    {
+     "name": "Darol A. Rice",
+     "role": "clarinet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "020",
+     "masters": [
+      "APP 12A"
+     ],
+     "title": "I Used To Work In Chicago",
+     "singles": [
+      "Globe 110"
+     ],
+     "cds": [
+      "BCD 15637-1/21"
+     ]
+    },
+    {
+     "number": "021",
+     "masters": [
+      "APP 12B"
+     ],
+     "title": "I'm All Thru Trusting You",
+     "writers": [
+      "Merle Travis",
+      "Shug Fisher"
+     ],
+     "singles": [
+      "Globe 110"
+     ],
+     "cds": [
+      "BCD 15637-1/22"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 18, 1946",
+   "details": "session #276",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/acoustic guitar"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Earl James 'Joaquin' Murphey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Cliffie Stone (Clifford G. Snyder)",
+     "role": "bass"
+    },
+    {
+     "name": "Larry 'Pedro' DePaul",
+     "role": "accordion"
+    },
+    {
+     "name": "Jack McTaggart",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "022",
+     "masters": [
+      "1031"
+     ],
+     "title": "Weary Lonesome Me",
+     "writers": [
+      "Merle Travis",
+      "Tex Atchison"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-1/23"
+     ]
+    },
+    {
+     "number": "023",
+     "masters": [
+      "1032"
+     ],
+     "title": "No Vacancy",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca 258",
+      "Ca 15265"
+     ],
+     "cds": [
+      "BCD 15637-1/24"
+     ]
+    },
+    {
+     "number": "024",
+     "masters": [
+      "1033"
+     ],
+     "title": "Cincinnati Lou",
+     "writers": [
+      "Merle Travis",
+      "Shug Fisher"
+     ],
+     "singles": [
+      "Ca 258",
+      "Ca 15264"
+     ],
+     "cds": [
+      "BCD 15637-1/25"
+     ]
+    },
+    {
+     "number": "025",
+     "masters": [
+      "1034"
+     ],
+     "title": "Two Is A Couple (And Three Is A Crowd)",
+     "writers": [
+      "Merle Travis",
+      "Buck Nation"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-1/26"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 9, 1946",
+   "details": "session #318",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/electric guitar"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Agapito 'Pete' Martinez",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Cliffie Stone (Clifford G. Snyder)",
+     "role": "bass"
+    },
+    {
+     "name": "Shelby D. 'Tex' Atchison",
+     "role": "fiddle"
+    },
+    {
+     "name": "Larry 'Pedro' DePaul",
+     "role": "accordion"
+    },
+    {
+     "name": "poss. Vic Davis or William 'Billy' Liebert",
+     "role": "piano"
+    },
+    {
+     "name": "Jack McTaggart",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "026",
+     "masters": [
+      "1188-3"
+     ],
+     "title": "What A Shame",
+     "writers": [
+      "Tex Atchison",
+      "Buck Nation",
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca 15317"
+     ],
+     "cds": [
+      "BCD 15637-1/27"
+     ]
+    },
+    {
+     "number": "027",
+     "masters": [
+      "1189-1"
+     ],
+     "title": "Missouri",
+     "writers": [
+      "Hank Penny",
+      "Slim Duncan"
+     ],
+     "singles": [
+      "Ca 290",
+      "Ca 15265"
+     ],
+     "albums": [
+      "JM 6040"
+     ],
+     "cds": [
+      "BCD 15637-2/1"
+     ]
+    },
+    {
+     "number": "028",
+     "masters": [
+      "1190"
+     ],
+     "title": "Divorce Me C.O.D.",
+     "writers": [
+      "Merle Travis",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "Ca 290",
+      "Ca 15263"
+     ],
+     "cds": [
+      "BCD 15637-2/2"
+     ]
+    },
+    {
+     "number": "029",
+     "masters": [
+      "1191-1"
+     ],
+     "title": "A Fool At The Steering Wheel",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca 40115"
+     ],
+     "albums": [
+      "JM 6040"
+     ],
+     "cds": [
+      "BCD 15637-2/3"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 8, 1946",
+   "details": "13:00-, session #348",
+   "place": "Radio Recorders, Studio B, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Lee Gillette & Cliffie Stone",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Cliffie Stone (Clifford G. Snyder)",
+     "role": "leader/bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "030",
+     "masters": [
+      "1332"
+     ],
+     "title": "Nine Pound Hammer",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "AD 50 (48000)",
+      "Ca F 2176",
+      "Ca 15124"
+     ],
+     "albums": [
+      "T 891",
+      "T 2662"
+     ],
+     "cds": [
+      "BCD 15637-2/4"
+     ]
+    },
+    {
+     "number": "031",
+     "masters": [
+      "1333-1"
+     ],
+     "title": "Sixteen Tons",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "AD 50 (48001)"
+     ],
+     "albums": [
+      "T 891",
+      "T 2662"
+     ],
+     "cds": [
+      "BCD 15637-2/6"
+     ]
+    },
+    {
+     "number": "032",
+     "masters": [
+      "1334"
+     ],
+     "title": "Dark As A Dungeon",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "AD 50 (48001)"
+     ],
+     "albums": [
+      "T 891",
+      "T 2662"
+     ],
+     "cds": [
+      "BCD 15637-2/7"
+     ]
+    },
+    {
+     "number": "033",
+     "masters": [
+      "1335-1"
+     ],
+     "title": "Over By Number Nine",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "AD 50 (48002)"
+     ],
+     "albums": [
+      "T 891"
+     ],
+     "cds": [
+      "BCD 15637-2/8"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 13, 1946",
+   "details": "session #378",
+   "place": "poss. Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Lee Gillette & Cliffie Stone",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Cliffie Stone (Clifford G. Snyder)",
+     "role": "leader/bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "034",
+     "masters": [
+      "1346"
+     ],
+     "title": "That's All",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "AD 50 (48002)",
+      "Ca 57-40171"
+     ],
+     "albums": [
+      "T 891"
+     ],
+     "cds": [
+      "BCD 15637-2/9"
+     ]
+    },
+    {
+     "number": "035",
+     "masters": [
+      "1347-1"
+     ],
+     "title": "John Henry",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "AD 50 (48000)"
+     ],
+     "albums": [
+      "T 891"
+     ],
+     "cds": [
+      "BCD 15637-2/10"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book does not list T 2662 for this title. Both Sides Now has John Henry on that LP."
+      }
+     ]
+    },
+    {
+     "number": "036",
+     "masters": [
+      "1348-2"
+     ],
+     "title": "Muskrat",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-2/11"
+     ]
+    },
+    {
+     "number": "037",
+     "masters": [
+      "1349-1"
+     ],
+     "title": "I Am A Pilgrim",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "AD 50 (48003)",
+      "Ca 15124",
+      "Ca F 2176"
+     ],
+     "albums": [
+      "T 891",
+      "T 2662"
+     ],
+     "cds": [
+      "BCD 15637-2/12"
+     ]
+    },
+    {
+     "number": "038",
+     "masters": [
+      "1354-1A"
+     ],
+     "title": "This World Is Not My Home",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-2/13"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 4, 1946",
+   "details": "session #415",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Johnny Mercer",
+     "role": "vocal*"
+    },
+    {
+     "name": "Jerry Colonna",
+     "role": "vocal**"
+    },
+    {
+     "name": "Wesley L. Tuttle",
+     "role": "vocal"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Rivers Lewis",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Agapito 'Pete' Martinez",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas A. 'Tommy' Romersa",
+     "role": "drums"
+    },
+    {
+     "name": "Charles K. Linville",
+     "role": "fiddle"
+    },
+    {
+     "name": "Edwin L. 'Buddy' Cole",
+     "role": "piano/leader"
+    },
+    {
+     "name": "Darol A. Rice",
+     "role": "clarinet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "039",
+     "masters": [
+      "1432"
+     ],
+     "title": "The Covered Wagon Rolled Right Along*",
+     "writers": [
+      "Britt Wood",
+      "Hy Heath"
+     ],
+     "singles": [
+      "Ca 400"
+     ],
+     "cds": [
+      "BCD 15637-2/14"
+     ]
+    },
+    {
+     "number": "040",
+     "masters": [
+      "1433"
+     ],
+     "title": "Oh Why, Oh Why Did I Ever Leave Wyoming**",
+     "writers": [
+      "Morey Amsterdam"
+     ],
+     "singles": [
+      "Ca 330"
+     ],
+     "cds": [
+      "BCD 15637-2/15"
+     ]
+    },
+    {
+     "number": "041",
+     "masters": [
+      "1434-2"
+     ],
+     "title": "A Little Too Fer",
+     "writers": [
+      "Charles Hayes"
+     ],
+     "singles": [
+      "Ca 400"
+     ],
+     "cds": [
+      "BCD 15637-2/16"
+     ]
+    },
+    {
+     "number": "042",
+     "masters": [
+      "1435"
+     ],
+     "title": "When Rosie Riccoola Do The Hoola Ma Boola**",
+     "writers": [
+      "Arthur Lange",
+      "Andrew Sterling"
+     ],
+     "singles": [
+      "Ca 330"
+     ],
+     "cds": [
+      "BCD 15637-2/17"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Capitol 330 issued as by: Jerry Colonna with Wesley Tuttle & his Texas Stars (with Merle Travis)."
+      },
+      {
+       "from": "source",
+       "text": "Capitol 400 issued as: Johnny Mercer with Merle Travis and his Coon Hunters. (vocal Mercer, Travis, Tuttle)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 15, 1946",
+   "details": "session #421",
+   "place": "poss. Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/electric guitar"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Phil F. Marx, Jr",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Cliffie Stone (Clifford G. Snyder)",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Shelby D. 'Tex' Atchison",
+     "role": "fiddle"
+    },
+    {
+     "name": "Arthur 'Art' Wenzel",
+     "role": "accordion"
+    },
+    {
+     "name": "William 'Billy' Liebert",
+     "role": "piano"
+    },
+    {
+     "name": "Jack McTaggart",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "043",
+     "masters": [
+      "1460-2 (alt)"
+     ],
+     "title": "Steel Guitar Rag",
+     "writers": [
+      "Leon McAuliffe",
+      "Merle Travis",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-2/18"
+     ]
+    },
+    {
+     "number": "043A",
+     "masters": [
+      "1460-3"
+     ],
+     "title": "Steel Guitar Rag",
+     "writers": [
+      "Leon McAuliffe",
+      "Merle Travis",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-2/22"
+     ]
+    },
+    {
+     "number": "044",
+     "masters": [
+      "1461-1 (alt)"
+     ],
+     "title": "Honey Bunch",
+     "writers": [
+      "Merle Travis",
+      "Buck Nation"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-2/19"
+     ]
+    },
+    {
+     "number": "044A",
+     "masters": [
+      "1461-2"
+     ],
+     "title": "Honey Bunch",
+     "writers": [
+      "Merle Travis",
+      "Buck Nation"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-2/23"
+     ]
+    },
+    {
+     "number": "045",
+     "masters": [
+      "1462-2"
+     ],
+     "title": "Sweet Temptation",
+     "writers": [
+      "Merle Travis",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "Ca 349"
+     ],
+     "albums": [
+      "T 2662"
+     ],
+     "cds": [
+      "BCD 15637-2/20"
+     ]
+    },
+    {
+     "number": "046",
+     "masters": [
+      "1463-1"
+     ],
+     "title": "Don't Hand Me That Old Line",
+     "writers": [
+      "Shug Fisher"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-2/21"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 19, 1946",
+   "details": "session #429",
+   "place": "poss. Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/electric guitar"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Agapito 'Pete' Martinez",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Cliffie Stone (Clifford G. Snyder)",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Shelby D. 'Tex' Atchison",
+     "role": "fiddle"
+    },
+    {
+     "name": "Paul L. Sells",
+     "role": "accordion"
+    },
+    {
+     "name": "Ossie J. Godson",
+     "role": "piano"
+    },
+    {
+     "name": "Jack McTaggart",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "047",
+     "masters": [
+      "1482"
+     ],
+     "title": "So Round! So Firm! So Fully Packed!",
+     "writers": [
+      "Merle Travis",
+      "Cliffie Stone",
+      "Eddie Kirk"
+     ],
+     "singles": [
+      "Ca 349",
+      "Ca 15264",
+      "CC 112 (10181)"
+     ],
+     "cds": [
+      "BCD 15637-2/24"
+     ]
+    },
+    {
+     "number": "048",
+     "masters": [
+      "1489-3"
+     ],
+     "title": "Alimony Bound",
+     "writers": [
+      "Merle Travis",
+      "Tex Ann"
+     ],
+     "singles": [
+      "Ca 40115"
+     ],
+     "albums": [
+      "JM 6040"
+     ],
+     "cds": [
+      "BCD 15637-2/25"
+     ]
+    },
+    {
+     "number": "049",
+     "masters": [
+      "1490-1"
+     ],
+     "title": "Follow Thru",
+     "writers": [
+      "Jimmy Wakely",
+      "Tex Ann"
+     ],
+     "singles": [
+      "Ca 40050"
+     ],
+     "albums": [
+      "T 2662"
+     ],
+     "cds": [
+      "BCD 15637-2/26"
+     ]
+    },
+    {
+     "number": "050",
+     "masters": [
+      "1491"
+     ],
+     "title": "Three Times Seven",
+     "writers": [
+      "Merle Travis",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "Ca 384"
+     ],
+     "albums": [
+      "T 2662"
+     ],
+     "cds": [
+      "BCD 15637-2/27"
+     ]
+    },
+    {
+     "number": "051",
+     "masters": [
+      "1495-1A"
+     ],
+     "title": "I'm Sick And Tired Of You, Little Darling",
+     "writers": [
+      "Merle Travis",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "Ca 40006"
+     ],
+     "albums": [
+      "T 2662",
+      "JM 6040"
+     ],
+     "cds": [
+      "BCD 15637-2/28"
+     ]
+    },
+    {
+     "number": "052",
+     "masters": [
+      "1496-2"
+     ],
+     "title": "Sunshine's Back In Town",
+     "writers": [
+      "Merle Travis",
+      "Leon Rusk"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-3/1"
+     ]
+    },
+    {
+     "number": "053",
+     "masters": [
+      "1497-1"
+     ],
+     "title": "The Devil To Pay",
+     "writers": [
+      "Merle Travis",
+      "Leon Rusk"
+     ],
+     "singles": [
+      "Ca 40072"
+     ],
+     "albums": [
+      "JM 6040"
+     ],
+     "cds": [
+      "BCD 15637-3/2"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 23, 1947",
+   "details": "20:30-23:30, session #519",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Noel Edwin Boggs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Cliffie Stone (Clifford G. Snyder)",
+     "role": "bass"
+    },
+    {
+     "name": "Shelby D. 'Tex' Atchison",
+     "role": "fiddle"
+    },
+    {
+     "name": "Paul L. Sells",
+     "role": "accordion"
+    },
+    {
+     "name": "Joseph Strand",
+     "role": "piano"
+    },
+    {
+     "name": "Jack McTaggart",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "054",
+     "masters": [
+      "1604-2"
+     ],
+     "title": "Steel Guitar Rag",
+     "writers": [
+      "Merle Travis",
+      "Leon McAuliffe",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "Ca 384",
+      "Ca 15263",
+      "Ca F 2175",
+      "Ca H 9107"
+     ],
+     "albums": [
+      "T 2662"
+     ],
+     "cds": [
+      "BCD 15637-3/3"
+     ]
+    },
+    {
+     "number": "055",
+     "masters": [
+      "1605"
+     ],
+     "title": "Lawdy, What A Gal",
+     "writers": [
+      "Merle Travis",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "Ca 40006"
+     ],
+     "cds": [
+      "BCD 15637-3/4"
+     ]
+    },
+    {
+     "number": "056",
+     "masters": [
+      "1606"
+     ],
+     "title": "Sioux City Sue",
+     "writers": [
+      "Dick Thomas",
+      "Ray Freedman"
+     ],
+     "singles": [
+      "AD 55 (48004)",
+      "ADF 4000 (34-40143)",
+      "EBF 4000 (1-4000)"
+     ],
+     "cds": [
+      "BCD 15637-3/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "EBF 4000 is printed here and EDF 4000 at no. 013, for the same album. One of the two is probably a misprint."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 11, 1947",
+   "details": "22:45-01:00, session #578",
+   "place": "Radio Recorders, Studio B, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "057",
+     "masters": [
+      "1833-1"
+     ],
+     "title": "Muskrat",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "AD 50 (48003)"
+     ],
+     "albums": [
+      "T 891"
+     ],
+     "cds": [
+      "BCD 15637-3/6"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This was a split-session with Herman, The Hermit, who recorded four other songs."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 1, 1947",
+   "details": "20:00-01:00, session #646",
+   "place": "Radio Recorders, Studio A, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Noel Edwin Boggs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Cliffie Stone (Clifford G. Snyder)",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Joel Duroe",
+     "role": "drums"
+    },
+    {
+     "name": "Shelby D. 'Tex' Atchison",
+     "role": "fiddle"
+    },
+    {
+     "name": "Paul L. Sells",
+     "role": "accordion"
+    },
+    {
+     "name": "Ossie J. Godson",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "058",
+     "masters": [
+      "2090-5"
+     ],
+     "title": "Fat Gal",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca 40026"
+     ],
+     "albums": [
+      "T 2662"
+     ],
+     "cds": [
+      "BCD 15637-3/8"
+     ]
+    },
+    {
+     "number": "059",
+     "masters": [
+      "2091-1"
+     ],
+     "title": "I Like My Chicken Fryin' Size",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca 40050"
+     ],
+     "albums": [
+      "JM 6040"
+     ],
+     "cds": [
+      "BCD 15637-3/9"
+     ]
+    },
+    {
+     "number": "060",
+     "masters": [
+      "2092-2"
+     ],
+     "title": "Merle's Boogie Woogie",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca 40026",
+      "Ca F 2175"
+     ],
+     "cds": [
+      "BCD 15637-3/11"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 21, 1947",
+   "details": "13:00-17:00, session #791",
+   "place": "Radio Recorders, Studio A, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Jack Rogers",
+     "role": "bass"
+    },
+    {
+     "name": "Phil F. Marx, Jr",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Shelby D. 'Tex' Atchison",
+     "role": "fiddle"
+    },
+    {
+     "name": "William 'Billy' Liebert",
+     "role": "accordion"
+    },
+    {
+     "name": "Vic Davis",
+     "role": "piano"
+    },
+    {
+     "name": "Virginia 'Ginny' Cushman",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "061",
+     "masters": [
+      "2570-2"
+     ],
+     "title": "Dapper Dan",
+     "writers": [
+      "Albert Van Tilzer"
+     ],
+     "singles": [
+      "Ca 15317"
+     ],
+     "cds": [
+      "BCD 15637-3/12"
+     ]
+    },
+    {
+     "number": "062",
+     "masters": [
+      "2571-4"
+     ],
+     "title": "When My Baby Double Talks To Me",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca 40100"
+     ],
+     "cds": [
+      "BCD 15637-3/13"
+     ]
+    },
+    {
+     "number": "063",
+     "masters": [
+      "2572-3"
+     ],
+     "title": "I'm Pickin' Up The Pieces Of My Heart",
+     "writers": [
+      "Tex Atchison",
+      "Billie Webber"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-3/14"
+     ]
+    },
+    {
+     "number": "064",
+     "masters": [
+      "2573-2"
+     ],
+     "title": "Information Please",
+     "writers": [
+      "Merle Travis",
+      "Harold Hensley",
+      "Red Murrell"
+     ],
+     "singles": [
+      "Ca 40072"
+     ],
+     "albums": [
+      "JM 6040"
+     ],
+     "cds": [
+      "BCD 15637-3/15"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 21, 1947",
+   "details": "18:30-23:15, session #795",
+   "place": "Capitol Lounge, Sunset & Vine, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Jack Rogers",
+     "role": "bass"
+    },
+    {
+     "name": "Phil Marx, Jr",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Shelby D. 'Tex' Atchison",
+     "role": "fiddle"
+    },
+    {
+     "name": "William 'Billy' Liebert",
+     "role": "accordion"
+    },
+    {
+     "name": "Vic Davis",
+     "role": "piano"
+    },
+    {
+     "name": "Virginia 'Ginny' Cushman",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "065",
+     "masters": [
+      "2574-5"
+     ],
+     "title": "Any Old Time",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-3/16"
+     ]
+    },
+    {
+     "number": "066",
+     "masters": [
+      "2575-3"
+     ],
+     "title": "Kentucky Means Paradise",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca 40100"
+     ],
+     "cds": [
+      "BCD 15637-3/17"
+     ]
+    },
+    {
+     "number": "067",
+     "masters": [
+      "2576-2"
+     ],
+     "title": "Leave My Honey Bee Alone",
+     "writers": [
+      "Buck Nation",
+      "Smokey Rogers"
+     ],
+     "singles": [
+      "Ca 15212"
+     ],
+     "cds": [
+      "BCD 15637-3/18"
+     ]
+    },
+    {
+     "number": "068",
+     "masters": [
+      "2577-3"
+     ],
+     "title": "I'm A Natural Born Gamblin' Man",
+     "writers": [
+      "Merle Travis",
+      "Tex Atchison"
+     ],
+     "singles": [
+      "Ca 15143"
+     ],
+     "albums": [
+      "T 2662"
+     ],
+     "cds": [
+      "BCD 15637-3/19"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 25, 1947",
+   "details": "22:00-01:30, session #801",
+   "place": "Radio Recorders, Studio A, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Phil Marx, Jr",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Jack Rogers",
+     "role": "bass"
+    },
+    {
+     "name": "Shelby D. 'Tex' Atchison",
+     "role": "fiddle"
+    },
+    {
+     "name": "William 'Billy' Liebert",
+     "role": "accordion"
+    },
+    {
+     "name": "Vic Davis",
+     "role": "piano"
+    },
+    {
+     "name": "Virginia 'Ginny' Cushman",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "069",
+     "masters": [
+      "2611-1"
+     ],
+     "title": "Get Along Blues",
+     "writers": [
+      "Merle Travis",
+      "Charles R. Hayes"
+     ],
+     "singles": [
+      "Ca 57-40171"
+     ],
+     "albums": [
+      "JM 6040"
+     ],
+     "cds": [
+      "BCD 15637-3/20"
+     ]
+    },
+    {
+     "number": "070",
+     "masters": [
+      "2612-3"
+     ],
+     "title": "A Too Fast Past",
+     "writers": [
+      "Merle Travis",
+      "Tex Atchison"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-3/21"
+     ]
+    },
+    {
+     "number": "071",
+     "masters": [
+      "2613-3"
+     ],
+     "title": "Crazy Boogie",
+     "writers": [
+      "Ike Cargill"
+     ],
+     "singles": [
+      "Ca 15143"
+     ],
+     "cds": [
+      "BCD 15637-3/22"
+     ]
+    },
+    {
+     "number": "072",
+     "masters": [
+      "2614-1"
+     ],
+     "title": "You Better Try Another Man",
+     "writers": [
+      "Ike Cargill",
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-3/23"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 23, 1947",
+   "details": "22:30-01:00, session #900",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Tex Williams Western Caravan",
+     "role": "'Smokey' Rogers: guitar"
+    },
+    {
+     "name": "Johnny Weiss",
+     "role": "guitar"
+    },
+    {
+     "name": "Earl James 'Joaquin' Murphey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Deuce Spriggins",
+     "role": "bass"
+    },
+    {
+     "name": "poss. Max Fiedler",
+     "role": "fiddle"
+    },
+    {
+     "name": "Mannie Klein",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "073",
+     "masters": [
+      "3060-1"
+     ],
+     "title": "T For Texas (Blue Yodel #1)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Ca 15212"
+     ],
+     "cds": [
+      "BCD 15637-1/28"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Tex Williams recorded two other songs at this session, one a duet with Jo Stafford."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 25, 1948",
+   "details": "15:00-15:45, session #967",
+   "place": "Capitol Lounge, Sunset & Vine, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "spoken recitation"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "074",
+     "masters": [
+      "3270-3"
+     ],
+     "title": "Deck Of Cards",
+     "writers": [
+      "T. Texas Tyler"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-3/24"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 18, 1949",
+   "details": "18:15-23:00, session #1205A",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Kay Starr",
+     "role": "vocal"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "rhythm guitar/leader"
+    },
+    {
+     "name": "Alvino Rey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Allen J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Harold Glen Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Aubrey Moon Mullican",
+     "role": "piano"
+    },
+    {
+     "name": "William 'Billy' Liebert",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "075",
+     "masters": [
+      "3987-3"
+     ],
+     "title": "Wabash Cannon Ball",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Ca 15419",
+      "Ca 54-585",
+      "Ca F 1660"
+     ],
+     "cds": [
+      "BCD 15637-3/25"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 7, 1949",
+   "details": "session #1387",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "acoustic guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "000",
+     "masters": [
+      "4632"
+     ],
+     "title": "Walking The Strings/Fuller Blues",
+     "writers": [
+      "Merle Travis/traditional"
+     ],
+     "singles": [
+      "Ca 57-40214"
+     ],
+     "albums": [
+      "G 11",
+      "T 1391"
+     ]
+    },
+    {
+     "number": "000",
+     "masters": [
+      "4633"
+     ],
+     "title": "Blue Smoke",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca 57-40214"
+     ],
+     "albums": [
+      "G 11",
+      "T 1391"
+     ]
+    },
+    {
+     "number": "000",
+     "masters": [
+      "4850"
+     ],
+     "title": "Cane Brake Blues",
+     "writers": [
+      "Merle Travis"
+     ],
+     "albums": [
+      "G 82",
+      "T 1391"
+     ]
+    },
+    {
+     "number": "000",
+     "masters": [
+      "4851"
+     ],
+     "title": "Cannonball Stomp",
+     "writers": [
+      "Merle Travis"
+     ],
+     "albums": [
+      "G 11",
+      "T 1391"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This session was a re-recording session. The above instrumentals were dubbed off Capitol Transcription. These are strictly spoken not Capitol recordings, and therefore not included on this CD set. T 1391 contains futher sides from these transcriptions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 11, 1949",
+   "details": "12:00-15:00, session #1497",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "'Tennessee' Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Wesley 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Cliffie Stone (Clifford G. Snyder)",
+     "role": "vocal/bass/leader"
+    },
+    {
+     "name": "Harold Glen Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William 'Billy' Liebert",
+     "role": "piano/accordion*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "076",
+     "masters": [
+      "5063-2"
+     ],
+     "title": "Blues Stay Away From Me*",
+     "writers": [
+      "Alton & Rabon Delmore",
+      "Wayne Raney",
+      "Henry Glover"
+     ],
+     "singles": [
+      "Ca 40254"
+     ],
+     "cds": [
+      "BCD 15637-3/26"
+     ]
+    },
+    {
+     "number": "077",
+     "masters": [
+      "5064-3"
+     ],
+     "title": "Philosophy",
+     "writers": [
+      "Al Trace",
+      "Oakley Haldeman",
+      "Lew Mitchell",
+      "Teepee Porter"
+     ],
+     "singles": [
+      "Ca 40254"
+     ],
+     "cds": [
+      "BCD 15637-3/27"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 22, 1949",
+   "details": "14:15-19:15, session #1551",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "John Alan 'Dick' Reinhardt",
+     "role": "bass"
+    },
+    {
+     "name": "Shelby D. 'Tex' Atchison",
+     "role": "fiddle"
+    },
+    {
+     "name": "William 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "078",
+     "masters": [
+      "5229-2"
+     ],
+     "title": "I Got A Mean Old Woman",
+     "writers": [
+      "Harold Hensley"
+     ],
+     "singles": [
+      "Ca F 965"
+     ],
+     "cds": [
+      "BCD 15637-3/28"
+     ]
+    },
+    {
+     "number": "079",
+     "masters": [
+      "5255-6"
+     ],
+     "title": "Start Even",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 965"
+     ],
+     "cds": [
+      "BCD 15637-4/3"
+     ]
+    },
+    {
+     "number": "080",
+     "masters": [
+      "5256-5"
+     ],
+     "title": "I'm Picking Up The Pieces Of My Heart",
+     "writers": [
+      "Tex Atchison",
+      "Billie Webber"
+     ],
+     "singles": [
+      "Ca 40272"
+     ],
+     "cds": [
+      "BCD 15637-4/1"
+     ]
+    },
+    {
+     "number": "081",
+     "masters": [
+      "5257-6"
+     ],
+     "title": "Petticoat Fever",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca 40272"
+     ],
+     "cds": [
+      "BCD 15637-4/2"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 21, 1950",
+   "details": "19:30-24:00, session #1718",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Wesley 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Cliffie Stone (Clifford G. Snyder)",
+     "role": "bass"
+    },
+    {
+     "name": "Harold Glen Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "082",
+     "masters": [
+      "5890-3"
+     ],
+     "title": "Guitar Rag",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 1029"
+     ],
+     "cds": [
+      "BCD 15637-4/4"
+     ]
+    },
+    {
+     "number": "083",
+     "masters": [
+      "5891-5"
+     ],
+     "title": "Cane Bottom Chair",
+     "writers": [
+      "Johnny Marks",
+      "Willard Robison"
+     ],
+     "singles": [
+      "Ca F 1029"
+     ],
+     "cds": [
+      "BCD 15637-4/5"
+     ]
+    },
+    {
+     "number": "084",
+     "masters": [
+      "5892-3"
+     ],
+     "title": "I'm Knee Deep In Trouble",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-4/6"
+     ]
+    },
+    {
+     "number": "085",
+     "masters": [
+      "5893-2"
+     ],
+     "title": "Little Miss Sherlock Holmes",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-4/7"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 1, 1950",
+   "details": "session #1745",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "The Whippoorwills**",
+     "role": "Roy Lanham: guitar/lead guitar/vocal"
+    },
+    {
+     "name": "Arthur Douglas Dalton",
+     "role": "mandolin/vocal"
+    },
+    {
+     "name": "Gene Mombeck",
+     "role": "rhythm guitar/vocal"
+    },
+    {
+     "name": "Donald 'Dusty' Rhodes",
+     "role": "bass"
+    },
+    {
+     "name": "Georgia Brown",
+     "role": "vocal"
+    },
+    {
+     "name": "Judy Hayden",
+     "role": "vocal*"
+    },
+    {
+     "name": "more details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "086",
+     "masters": [
+      "5993-2"
+     ],
+     "title": "Too Much Sugar For A Dime*",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 1146"
+     ],
+     "cds": [
+      "BCD 15637-4/8"
+     ]
+    },
+    {
+     "number": "087",
+     "masters": [
+      "5994-3"
+     ],
+     "title": "Spoonin' Moon*",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 1146"
+     ],
+     "cds": [
+      "BCD 15637-4/9"
+     ]
+    },
+    {
+     "number": "088",
+     "masters": [
+      "5995-1"
+     ],
+     "title": "Trouble, Trouble**",
+     "writers": [
+      "Roy Lanham"
+     ],
+     "singles": [
+      "Ca F 1241"
+     ],
+     "cds": [
+      "BCD 15637-4/10"
+     ]
+    },
+    {
+     "number": "089",
+     "masters": [
+      "5996-2"
+     ],
+     "title": "El Reno*",
+     "writers": [
+      "Rudy Sooter"
+     ],
+     "singles": [
+      "Ca F 1241"
+     ],
+     "cds": [
+      "BCD 15637-4/11"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 14, 1950",
+   "details": "14:15-17:15, session #1952",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Wesley 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Cliffie Stone (Clifford G. Snyder)",
+     "role": "bass"
+    },
+    {
+     "name": "Harold Glen Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William 'Billy' Liebert",
+     "role": "piano"
+    },
+    {
+     "name": "Danny Alguire",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "090",
+     "masters": [
+      "6751-8"
+     ],
+     "title": "Won'tcha Be My Baby",
+     "writers": [
+      "Merle Travis",
+      "Harold Hensley"
+     ],
+     "singles": [
+      "Ca F 1337"
+     ],
+     "cds": [
+      "BCD 15637-4/12"
+     ]
+    },
+    {
+     "number": "091",
+     "masters": [
+      "6752-27"
+     ],
+     "title": "Dry Bread",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 1337"
+     ],
+     "cds": [
+      "BCD 15637-4/13"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 20, 1951",
+   "details": "14:30-18:00, session #2107",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Roy Lanham",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Gene Mombeck",
+     "role": "guitar"
+    },
+    {
+     "name": "Arthur Douglas Dalton",
+     "role": "mandolin"
+    },
+    {
+     "name": "Donald 'Dusty' Rhodes",
+     "role": "bass"
+    },
+    {
+     "name": "George Tracy",
+     "role": "harmonica"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "092",
+     "masters": [
+      "7320-8"
+     ],
+     "title": "Lost John Boogie",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 1737"
+     ],
+     "cds": [
+      "BCD 15637-4/14"
+     ]
+    },
+    {
+     "number": "093",
+     "masters": [
+      "7321-12"
+     ],
+     "title": "Deep South",
+     "writers": [
+      "Merle Travis",
+      "Woodie Hill"
+     ],
+     "singles": [
+      "Ca F 1519"
+     ],
+     "cds": [
+      "BCD 15637-4/15"
+     ]
+    },
+    {
+     "number": "094",
+     "masters": [
+      "7322-21"
+     ],
+     "title": "Boogie In Minor",
+     "writers": [
+      "Johnny Crockett"
+     ],
+     "singles": [
+      "Ca F 1519"
+     ],
+     "cds": [
+      "BCD 15637-4/16"
+     ]
+    },
+    {
+     "number": "095",
+     "masters": [
+      "7323-6"
+     ],
+     "title": "Let's Settle Down (To Runnin' Around Together)",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 1737"
+     ],
+     "cds": [
+      "BCD 15637-4/17"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 30, 1951",
+   "details": "20:15-23:45, session #2146",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Johnny Bond",
+     "role": "guitar"
+    },
+    {
+     "name": "Leodie Jackson",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Cliffie Stone (Clifford G. Snyder)",
+     "role": "bass"
+    },
+    {
+     "name": "Shelby D. 'Tex' Atchison",
+     "role": "fiddle"
+    },
+    {
+     "name": "Vic Davis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "096",
+     "masters": [
+      "7482-22"
+     ],
+     "title": "Done Rovin'",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Ca F 1800"
+     ],
+     "cds": [
+      "BCD 15637-4/18"
+     ]
+    },
+    {
+     "number": "097",
+     "masters": [
+      "7483-25"
+     ],
+     "title": "Faithful Fool",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 1800"
+     ],
+     "cds": [
+      "BCD 15637-4/19"
+     ]
+    },
+    {
+     "number": "098",
+     "masters": [
+      "7454-3"
+     ],
+     "title": "Love Must Be Ketchin'",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 2902"
+     ],
+     "cds": [
+      "BCD 15637-4/20"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "7454-3 is probably a misprint for 7484-3, which fits the numbers around it and is the number on Praguefrank's list."
+      }
+     ]
+    },
+    {
+     "number": "099",
+     "masters": [
+      "7485-18"
+     ],
+     "title": "Kinfolks In Carolina",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-4/21"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 13, 1952",
+   "details": "14:00-17:00, session #2527",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Otis 'Joe' Maphis",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Dale Warren",
+     "role": "bass"
+    },
+    {
+     "name": "Vic Davis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "100",
+     "masters": [
+      "9697-6"
+     ],
+     "title": "Kinfolks In Carolina",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 2014"
+     ],
+     "cds": [
+      "BCD 15637-4/22"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "9698-17"
+     ],
+     "title": "Rainy Day Feelin'",
+     "writers": [
+      "Harold Hensley",
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 2014"
+     ],
+     "cds": [
+      "BCD 15637-4/23"
+     ]
+    },
+    {
+     "number": "102",
+     "masters": [
+      "9699-5"
+     ],
+     "title": "A Too Fast Past",
+     "writers": [
+      "Merle Travis",
+      "Tex Atchison"
+     ],
+     "singles": [
+      "Ca F 2136"
+     ],
+     "cds": [
+      "BCD 15637-4/24"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 16, 1952",
+   "details": "14:15-17:15, session #2634",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Wesley L. Tuttle",
+     "role": "guitar"
+    },
+    {
+     "name": "Fred 'Travanis' Tavares",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Dale Warren",
+     "role": "bass"
+    },
+    {
+     "name": "Otis 'Joe' Maphis",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jo Ella Wright",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "103",
+     "masters": [
+      "10177-8"
+     ],
+     "title": "Knee Deep In Trouble",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 2336"
+     ],
+     "cds": [
+      "BCD 15637-4/25"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "10178-23"
+     ],
+     "title": "Ain't That A Cryin' Shame",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 2136"
+     ],
+     "cds": [
+      "BCD 15637-4/26"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 3, 1952",
+   "details": "14:30-17:30, session #2753",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Dale Warren",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "105",
+     "masters": [
+      "10604-15"
+     ],
+     "title": "I'll See You In My Dreams",
+     "writers": [
+      "Isham Jones",
+      "Gus Kahn"
+     ],
+     "singles": [
+      "Ca F 2245"
+     ],
+     "cds": [
+      "BCD 15637-4/27"
+     ]
+    },
+    {
+     "number": "106",
+     "masters": [
+      "10605-9"
+     ],
+     "title": "Cannon Ball Rag",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 2245"
+     ],
+     "cds": [
+      "BCD 15637-4/28"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 4, 1952",
+   "details": "20:00-23:30, session #2840",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Jack Rogers",
+     "role": "guitar"
+    },
+    {
+     "name": "Dick Stubbs, Jr",
+     "role": "guitar"
+    },
+    {
+     "name": "Dale Warren",
+     "role": "bass"
+    },
+    {
+     "name": "Robert 'Buddy Ray' Roy",
+     "role": "fiddle"
+    },
+    {
+     "name": "Margie Ann Warren",
+     "role": "fiddle"
+    },
+    {
+     "name": "William 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "107",
+     "masters": [
+      "10879-5"
+     ],
+     "title": "I'll Have Myself A Ball",
+     "writers": [
+      "Carl Cody"
+     ],
+     "singles": [
+      "Ca F 2453"
+     ],
+     "cds": [
+      "BCD 15637-4/29"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "10880-16"
+     ],
+     "title": "Bayou Baby (A Cajun Lullaby)",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 2336"
+     ],
+     "cds": [
+      "BCD 15637-4/30"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "10881-1"
+     ],
+     "title": "Green Cheese",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 2453"
+     ],
+     "cds": [
+      "BCD 15637-4/31"
+     ]
+    },
+    {
+     "number": "110",
+     "masters": [
+      "10890-10"
+     ],
+     "title": "Louisiana Boogie",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 2902"
+     ],
+     "cds": [
+      "BCD 15637-5/1"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 5, 1952",
+   "details": "20:00-23:00, session #2841",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "111",
+     "masters": [
+      "10896"
+     ],
+     "title": "Dance Of The Golden Rod",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca unissued/lost"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "10897-6"
+     ],
+     "title": "Guitar Rag",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-5/2"
+     ]
+    },
+    {
+     "number": "113",
+     "masters": [
+      "10898"
+     ],
+     "title": "Blue Bell",
+     "writers": [
+      "Theodore Morse",
+      "Edward Madden"
+     ],
+     "singles": [
+      "Ca unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 30, 1953",
+   "details": "session #2915",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "more details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "114",
+     "masters": [
+      "10892"
+     ],
+     "title": "Saturday Night Shuffle",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-5/3"
+     ]
+    },
+    {
+     "number": "115",
+     "masters": [
+      "10893"
+     ],
+     "title": "The Waltz You Saved For Me",
+     "writers": [
+      "Wayne King",
+      "Fail Flindt",
+      "Gus Kahn"
+     ],
+     "singles": [
+      "EAP 1-650"
+     ],
+     "albums": [
+      "T 650"
+     ],
+     "cds": [
+      "BCD 15637-5/4"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 21, 1953",
+   "details": "19:30-23:30, session #3051",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Gene Mombeck",
+     "role": "guitar"
+    },
+    {
+     "name": "Dick Stubbs, Jr",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald 'Dusty' Rhodes",
+     "role": "bass"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Glen Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Robert 'Buddy Ray' Roy",
+     "role": "fiddle"
+    },
+    {
+     "name": "William 'Billy' Liebert",
+     "role": "piano"
+    },
+    {
+     "name": "unidentified",
+     "role": "vocals"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "116",
+     "masters": [
+      "11552-7"
+     ],
+     "title": "Crazy 'Bout You",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-5/5"
+     ]
+    },
+    {
+     "number": "117",
+     "masters": [
+      "11553-19"
+     ],
+     "title": "Dance Of The Golden Rod",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca unissued/lost"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "11554-6"
+     ],
+     "title": "Re-Enlistment Blues",
+     "writers": [
+      "Bob Wells",
+      "James Jones",
+      "Freddie Karger"
+     ],
+     "singles": [
+      "Ca F 2563"
+     ],
+     "cds": [
+      "BCD 15637-5/6"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Re-Enlistment Blues is from the movie 'From Here To Eternity'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 30, 1953",
+   "details": "17:30-20:30, session #3083",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Dick Stubbs, Jr",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald 'Dusty' Rhodes",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Glen Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Robert 'Buddy Ray' Roy",
+     "role": "fiddle"
+    },
+    {
+     "name": "James 'Jimmy' Pruett",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "117A",
+     "masters": [
+      "11553-31"
+     ],
+     "title": "Dance Of The Golden Rod",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca F 2563"
+     ],
+     "cds": [
+      "BCD 15637-5/7"
+     ]
+    },
+    {
+     "number": "119",
+     "masters": [
+      "11646-10"
+     ],
+     "title": "Gambler's Guitar",
+     "writers": [
+      "Jim Lowe"
+     ],
+     "singles": [
+      "Ca F 2544"
+     ],
+     "cds": [
+      "BCD 15637-5/8"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "11647-16"
+     ],
+     "title": "Shut Up And Drink Your Beer",
+     "writers": [
+      "Bob Newman"
+     ],
+     "singles": [
+      "Ca F 2544"
+     ],
+     "cds": [
+      "BCD 15637-5/9"
+     ]
+    },
+    {
+     "number": "121",
+     "masters": [
+      "11648-1"
+     ],
+     "title": "Seminole Drag",
+     "writers": [
+      "Dick Stubbs"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-5/10"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 17, 1954",
+   "details": "16:30-19:30, session #3326",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Dick Stubbs, Jr",
+     "role": "guitar"
+    },
+    {
+     "name": "Jimmie Widener",
+     "role": "guitar"
+    },
+    {
+     "name": "Hartle Patterson",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Otis 'Joe' Maphis",
+     "role": "fiddle"
+    },
+    {
+     "name": "James 'Jimmy' Pruett",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "122",
+     "masters": [
+      "12330-20"
+     ],
+     "title": "Jolie Fille (Pretty Girl)",
+     "writers": [
+      "Gene Rodriguez"
+     ],
+     "singles": [
+      "Ca F 2757"
+     ],
+     "cds": [
+      "BCD 15637-5/11"
+     ]
+    },
+    {
+     "number": "123",
+     "masters": [
+      "12331-11"
+     ],
+     "title": "I Can't Afford The Coffee (I'm Tired Of Drinkin' Weak Tea Blues)",
+     "writers": [
+      "Marjorie Thrasher",
+      "Moya Del Monte"
+     ],
+     "singles": [
+      "Ca F 2757"
+     ],
+     "cds": [
+      "BCD 15637-5/12"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 20, 1954",
+   "details": "14:00-17:00, session #3614",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Dick Stubbs, Jr",
+     "role": "guitar"
+    },
+    {
+     "name": "Bert Dodson",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "124",
+     "masters": [
+      "13318-8"
+     ],
+     "title": "Blue Bell",
+     "writers": [
+      "Theodore Morse",
+      "Edward Madden"
+     ],
+     "singles": [
+      "EAP 2-650"
+     ],
+     "albums": [
+      "T 650"
+     ],
+     "cds": [
+      "BCD 15637-5/13"
+     ]
+    },
+    {
+     "number": "125",
+     "masters": [
+      "13319"
+     ],
+     "title": "Blue Smoke",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "Ca unissued/lost"
+     ]
+    },
+    {
+     "number": "126",
+     "masters": [
+      "13320"
+     ],
+     "title": "Memphis Blues",
+     "writers": [
+      "W.C. Handy",
+      "George A. Norton"
+     ],
+     "singles": [
+      "EAP 3-650"
+     ],
+     "albums": [
+      "T 650"
+     ],
+     "cds": [
+      "BCD 15637-5/14"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 21, 1954",
+   "details": "14:00-18:00, session #3605",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Dick Stubbs, Jr",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "127",
+     "masters": [
+      "13239"
+     ],
+     "title": "The Sheik Of Araby",
+     "writers": [
+      "Ted Snyder",
+      "Harry B. Smith",
+      "Francis Wheeler"
+     ],
+     "singles": [
+      "EAP 2-650"
+     ],
+     "albums": [
+      "T 650"
+     ],
+     "cds": [
+      "BCD 15637-5/15"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The session and master numbers of December 21 are lower than those of December 20. They are given as printed; Praguefrank has the same."
+      }
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "13240"
+     ],
+     "title": "On A Bicycle Built For Two (Daisy Belle)",
+     "writers": [
+      "Harry Dacre"
+     ],
+     "singles": [
+      "EAP 2-650"
+     ],
+     "albums": [
+      "T 650"
+     ],
+     "cds": [
+      "BCD 15637-5/16"
+     ]
+    },
+    {
+     "number": "129",
+     "masters": [
+      "13244"
+     ],
+     "title": "Black Diamond Blues",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "EAP 1-650"
+     ],
+     "albums": [
+      "T 650"
+     ],
+     "cds": [
+      "BCD 15637-5/17"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 28, 1954",
+   "details": "14:30-18:00, session #3642",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Dick Stubbs, Jr",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "125A",
+     "masters": [
+      "13319"
+     ],
+     "title": "Blue Smoke (remake)",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "EAP 1-650"
+     ],
+     "albums": [
+      "T 650"
+     ],
+     "cds": [
+      "BCD 15637-5/18"
+     ]
+    },
+    {
+     "number": "130",
+     "masters": [
+      "13381-7"
+     ],
+     "title": "Walking The Strings",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "EAP 3-650"
+     ],
+     "albums": [
+      "T 650"
+     ],
+     "cds": [
+      "BCD 15637-5/19"
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "13382"
+     ],
+     "title": "Saturday Night Shuffle",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "EAP 2-650"
+     ],
+     "albums": [
+      "T 650"
+     ],
+     "cds": [
+      "BCD 15637-5/20"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 14, 1955",
+   "details": "14:00-17:00, session #3742",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "132",
+     "masters": [
+      "13689"
+     ],
+     "title": "Sleepy Time Gal",
+     "writers": [
+      "Ange Lorenzo",
+      "Richard A. Whiting",
+      "Joseph R. Alden",
+      "Raymond B. Egan"
+     ],
+     "singles": [
+      "Ca unissued"
+     ],
+     "cds": [
+      "BCD 15637-5/21"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 21, 1955",
+   "details": "14:00-17:30, session #3750",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "133",
+     "masters": [
+      "13599"
+     ],
+     "title": "Tuck Me To Sleep In My Old 'Tucky Home",
+     "writers": [
+      "Sam Lewis",
+      "Joe Young"
+     ],
+     "singles": [
+      "EAP 3-650"
+     ],
+     "albums": [
+      "T 650"
+     ],
+     "cds": [
+      "BCD 15637-5/22"
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "13600"
+     ],
+     "title": "Rockabye Rock",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "EAP 1-650"
+     ],
+     "albums": [
+      "T 650"
+     ],
+     "cds": [
+      "BCD 15637-5/23"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 27, 1955",
+   "details": "14:00-17:00 & 17:00-18:00, session #3757",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "guitar/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "135",
+     "masters": [
+      "13753"
+     ],
+     "title": "Bugle Call Rag",
+     "writers": [
+      "Elmer Schoebel",
+      "Billy Meyers",
+      "Jack Pettis"
+     ],
+     "singles": [
+      "EAP 3-650"
+     ],
+     "albums": [
+      "T 650"
+     ],
+     "cds": [
+      "BCD 15637-5/24"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 21, 1955",
+   "details": "14:00-17:00 & 17:00-18:00, session #3843",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Donald 'Dusty' Rhodes",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas T. Mills",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "136",
+     "masters": [
+      "14030"
+     ],
+     "title": "Cuddle Up A Little Closer, Lovey Mine",
+     "writers": [
+      "Karl Hoschna",
+      "Otto Harbach"
+     ],
+     "singles": [
+      "Ca F 3194"
+     ],
+     "cds": [
+      "BCD 15637-5/25"
+     ]
+    },
+    {
+     "number": "137",
+     "masters": [
+      "14031*"
+     ],
+     "title": "Beer Barrel Polka",
+     "writers": [
+      "Lew Brown",
+      "Wladimir A. Timm",
+      "Jaromir Vejvoda"
+     ],
+     "singles": [
+      "Ca F 3194"
+     ],
+     "cds": [
+      "BCD 15637-5/26"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Overdub session*: June 23, 1955, 13:00-16:00, session #3843A, Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California; Producer: Ken Nelson",
+     "personnel": [
+      {
+       "name": "Merle Travis",
+       "role": "vocal/guitar/leader"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 19, 1955",
+   "details": "15:00-18:00, session #3941",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "The Whippoorwills",
+     "role": "Roy Lanham: guitar/lead guitar/vocal"
+    },
+    {
+     "name": "Arthur Douglas Dalton",
+     "role": "mandolin/vocal"
+    },
+    {
+     "name": "Gene Mombeck",
+     "role": "rhythm guitar/vocal"
+    },
+    {
+     "name": "Donald 'Dusty' Rhodes",
+     "role": "steel guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "138",
+     "masters": [
+      "14330-6"
+     ],
+     "title": "Turn My Picture Upside Down",
+     "writers": [
+      "Dean Eaker",
+      "Spade Cooley"
+     ],
+     "singles": [
+      "Ca F 3362"
+     ],
+     "cds": [
+      "BCD 15637-5/27"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Donald 'Dusty' Rhodes is credited with steel guitar here and with bass on all his other sessions in the book. Praguefrank has bass here too."
+      }
+     ]
+    },
+    {
+     "number": "139",
+     "masters": [
+      "14331-5"
+     ],
+     "title": "If You Want It, I've Got It",
+     "writers": [
+      "Woody Hill",
+      "Ina Hill"
+     ],
+     "singles": [
+      "Ca F 3247"
+     ],
+     "cds": [
+      "BCD 15637-5/28"
+     ]
+    },
+    {
+     "number": "140",
+     "masters": [
+      "14332-6"
+     ],
+     "title": "Lazy River",
+     "writers": [
+      "Hoagy Carmichael",
+      "Sidney Arodin"
+     ],
+     "singles": [
+      "Ca F 3362"
+     ],
+     "cds": [
+      "BCD 15637-5/29"
+     ]
+    },
+    {
+     "number": "141",
+     "masters": [
+      "14333-6"
+     ],
+     "title": "Hunky Dory",
+     "writers": [
+      "Woody Hill",
+      "Ina Hill"
+     ],
+     "singles": [
+      "Ca F 3247"
+     ],
+     "cds": [
+      "BCD 15637-5/30"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "T 650": "The Merle Travis Guitar",
+  "T 891": "Back Home",
+  "T 1391": "Walkin' The Strings",
+  "T 2662": "The Best Of Merle Travis",
+  "JM 6040": "Merle Travis, Our Man From Kentucky",
+  "KLP 847": "Nashville Bandstand, Volume 2 (various artists)",
+  "KLP 1006": "25 Years Of Country & Western Hits By 24 Great Artists (various artists)",
+  "AL 1546": "Swing Billies: Western Swing For Dancers Only (various artists)",
+  "G 11": "Capitol Transcription G 11",
+  "G 82": "Capitol Transcription G 82",
+  "BCD 15637": "Guitar Rags And A Too Fast Past"
+ }
+}

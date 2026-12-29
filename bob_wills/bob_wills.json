@@ -1,0 +1,8496 @@
+{
+ "title": "Bob Wills",
+ "page": "https://pkeane.github.io/discographies/bob_wills/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "San Antonio Rose",
+   "number": "BCD 15933",
+   "period": "1929–1947",
+   "compilers": [
+    "Bob Pinson"
+   ],
+   "other_credits": [
+    "discographical assistance: Kevin Coffey"
+   ]
+  }
+ ],
+ "labels": {
+  "Vo": "Vocalion",
+  "OK": "Okeh",
+  "Co": "Columbia",
+  "Cq": "Conqueror",
+  "An": "Antone’s",
+  "Br": "Brunswick",
+  "Vi": "Victor",
+  "Bb": "Bluebird",
+  "Sr": "Sunrise",
+  "MW": "Montgomery Ward",
+  "Eld": "Electradisk",
+  "Aur": "Aurora",
+  "Rz": "Regal Zonophone",
+  "ARC": "American Record Corporation, numbers used on several of its labels",
+  "HL": "Harmony LP",
+  "TLCW": "Time-Life LP",
+  "TL": "Time-Life LP",
+  "CMF": "Country Music Foundation LP",
+  "C": "Columbia LP",
+  "FC": "Columbia LP",
+  "KG": "Columbia LP",
+  "BCD": "Bear Family CD",
+  "CK": "Columbia CD"
+ },
+ "sessions": [
+  {
+   "date": "November 1, 1929",
+   "place": "poss. KRLD Studio, Adolphus Hotel, Dallas, Texas",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Herman Arnspiger",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "masters": [
+      "TDA 569"
+     ],
+     "title": "Gulf Coast Blues",
+     "writers": [
+      "Clarence Williams"
+     ],
+     "singles": [
+      "Br lost"
+     ]
+    },
+    {
+     "number": "002",
+     "masters": [
+      "TDA 570"
+     ],
+     "title": "Wills Breakdown",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Br lost"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Brunswick recording ledger gives artist credit to Jim Rob Wills and Herman Arnspiger."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 9, 1932",
+   "place": "Jefferson Hotel, Dallas, Texas",
+   "personnel": [
+    {
+     "name": "Milton Brown",
+     "role": "vocal"
+    },
+    {
+     "name": "Derwood Brown",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton G. 'Sleepy' Johnson",
+     "role": "tenor guitar"
+    },
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "003",
+     "masters": [
+      "BVE 70670-1"
+     ],
+     "title": "Sunbonnet Sue",
+     "writers": [
+      "Milton Brown"
+     ],
+     "singles": [
+      "Vi 23653",
+      "Bb B 5257",
+      "Eld 2137",
+      "Sr 3340",
+      "MW M 4416",
+      "MW M 4757",
+      "Aur 415 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-1/1"
+     ],
+     "vocal": "Brown"
+    },
+    {
+     "number": "004",
+     "masters": [
+      "BVE 70671-1"
+     ],
+     "title": "Nancy Jane",
+     "writers": [
+      "Milton Brown"
+     ],
+     "singles": [
+      "Vi 23653",
+      "Bb B 5257",
+      "Eld 2137",
+      "Sr 3340",
+      "MW M 4416",
+      "MW M 4757",
+      "Aur 415 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-1/2"
+     ],
+     "vocal": "Brown, D. Brown on chorus",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Artist credit to Fort Worth Doughboys, except MW M 4757, which is credited to Milton Brown and his Musical Brownies."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 23, 1935",
+   "place": "Brunswick Warehouse, 508 Park Avenue, Dallas, Texas",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal/poss. tenor saxophone**"
+    },
+    {
+     "name": "Herman Arnspiger",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton G. 'Sleepy' Johnson",
+     "role": "guitar"
+    },
+    {
+     "name": "Johnnie Lee Wills",
+     "role": "banjo"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar/lead guitar*"
+    },
+    {
+     "name": "Thomas C. 'Son' Lansford",
+     "role": "bass"
+    },
+    {
+     "name": "William E. 'Smoky' Dacus",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Arthur D. 'Art' Haynes",
+     "role": "fiddle/trombone"
+    },
+    {
+     "name": "Ruth McMaster",
+     "role": "fiddle (Blue River only)"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    },
+    {
+     "name": "Robert 'Zeb' McNally",
+     "role": "alto saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "005",
+     "masters": [
+      "DAL 126-2"
+     ],
+     "title": "Osage Stomp",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Vo/OK 03096",
+      "Co 37701/20280"
+     ],
+     "cds": [
+      "BCD 15933-1/3"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "006",
+     "masters": [
+      "DAL 127-1"
+     ],
+     "title": "Get With It*",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "Vo/OK 03096",
+      "Co 37701/20280"
+     ],
+     "cds": [
+      "BCD 15933-1/4"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "007",
+     "masters": [
+      "DAL 128-1, 2"
+     ],
+     "title": "Pray For The Lights To Go Out",
+     "writers": [
+      "Will E. Skidmore"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ]
+    },
+    {
+     "number": "008",
+     "masters": [
+      "DAL 129-2"
+     ],
+     "title": "I Can't Give You Anything But Love**",
+     "writers": [
+      "Fields",
+      "McHugh"
+     ],
+     "singles": [
+      "Vo/OK 03264",
+      "Co 37703/20282"
+     ],
+     "cds": [
+      "BCD 15933-1/5"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "009",
+     "masters": [
+      "DAL 130-1"
+     ],
+     "title": "Spanish Two Step",
+     "writers": [
+      "Bob Wills"
+     ],
+     "singles": [
+      "Vo/OK 03230",
+      "Co 20498"
+     ],
+     "cds": [
+      "BCD 15933-1/6"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "010",
+     "masters": [
+      "DAL 131-1"
+     ],
+     "title": "Maiden's Prayer",
+     "writers": [
+      "Bob Wills"
+     ],
+     "singles": [
+      "Vo/OK 03924",
+      "Co 20473",
+      "Co 1157 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-1/7"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "011",
+     "masters": [
+      "DAL 132-1"
+     ],
+     "title": "Wang Wang Blues",
+     "writers": [
+      "Wood",
+      "Mueller",
+      "Johnson",
+      "Busse"
+     ],
+     "singles": [
+      "Vo/OK 03173"
+     ],
+     "cds": [
+      "BCD 15933-1/8"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "012",
+     "masters": [
+      "DAL 133-1"
+     ],
+     "title": "St. Louis Blues*",
+     "writers": [
+      "W. C. Handy"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "TXR 2709"
+     ],
+     "vocal": "Wills/Duncan"
+    },
+    {
+     "number": "012A",
+     "masters": [
+      "DAL 133-2"
+     ],
+     "title": "St. Louis Blues*",
+     "writers": [
+      "W. C. Handy"
+     ],
+     "singles": [
+      "Vo/OK 03076",
+      "Co 37605/20204"
+     ],
+     "cds": [
+      "BCD 15933-1/9"
+     ],
+     "vocal": "Wills/Duncan"
+    },
+    {
+     "number": "013",
+     "masters": [
+      "DAL 134-1"
+     ],
+     "title": "Good Old Oklahoma",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "Vo/OK 03086",
+      "Co 37607/20206"
+     ],
+     "cds": [
+      "BCD 15933-1/10"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "014",
+     "masters": [
+      "DAL 135-2"
+     ],
+     "title": "Blue River",
+     "writers": [
+      "St. Leon",
+      "Allee"
+     ],
+     "singles": [
+      "Vo/OK 03230"
+     ],
+     "cds": [
+      "BCD 15933-1/11"
+     ],
+     "vocal": "Johnson/Wills/Duncan"
+    },
+    {
+     "number": "015",
+     "masters": [
+      "DAL 136-1"
+     ],
+     "title": "Mexicali Rose",
+     "writers": [
+      "Tenney",
+      "Stone"
+     ],
+     "singles": [
+      "Vo/OK 03086",
+      "Cq 9169",
+      "Co 37607/20206"
+     ],
+     "cds": [
+      "BCD 15933-1/12"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "016",
+     "masters": [
+      "DAL 137-1"
+     ],
+     "title": "I Ain't Got Nobody",
+     "writers": [
+      "Spencer Williams",
+      "Roger Graham"
+     ],
+     "singles": [
+      "Vo/OK 03206",
+      "An 102"
+     ],
+     "cds": [
+      "BCD 15933-1/13"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "017",
+     "masters": [
+      "DAL 138-2"
+     ],
+     "title": "Never No More Blues",
+     "writers": [
+      "Rodgers",
+      "McWilliams"
+     ],
+     "singles": [
+      "Vo/OK 03264",
+      "Co 37703/20282"
+     ],
+     "cds": [
+      "BCD 15933-1/14"
+     ],
+     "vocal": "Duncan",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Reverse side of Cq 9169 is by the Hoosier Hot Shots."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 24, 1935",
+   "place": "Brunswick Warehouse, 508 Park Avenue, Dallas, Texas",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Herman Arnspiger",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton G. 'Sleepy' Johnson",
+     "role": "guitar"
+    },
+    {
+     "name": "Johnnie Lee Wills",
+     "role": "banjo"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar/lead guitar*"
+    },
+    {
+     "name": "Thomas C. 'Son' Lansford",
+     "role": "bass"
+    },
+    {
+     "name": "William E. 'Smoky' Dacus",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Arthur D. 'Art' Haynes",
+     "role": "fiddle/trombone"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    },
+    {
+     "name": "Robert 'Zeb' McNally",
+     "role": "saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "018",
+     "masters": [
+      "DAL 139-1"
+     ],
+     "title": "Who Walks In When I Walk Out*",
+     "writers": [
+      "Hoffman",
+      "Goodhart",
+      "Freed"
+     ],
+     "singles": [
+      "Vo/OK 03206",
+      "An 102"
+     ],
+     "cds": [
+      "BCD 15933-1/15"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "019",
+     "masters": [
+      "DAL 140-2"
+     ],
+     "title": "Old Fashioned Love",
+     "writers": [
+      "Mack",
+      "Johnson"
+     ],
+     "singles": [
+      "Vo/OK 03295",
+      "Co 37616/20215"
+     ],
+     "cds": [
+      "BCD 15933-1/16"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "020",
+     "masters": [
+      "DAL 141-2"
+     ],
+     "title": "Oklahoma Rag*",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Vo/OK 03295",
+      "Co 37616/20215"
+     ],
+     "cds": [
+      "BCD 15933-1/17"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "021",
+     "masters": [
+      "DAL 142-1"
+     ],
+     "title": "Black And Blue Rag",
+     "writers": [
+      "Hal Nichols"
+     ],
+     "singles": [
+      "Vo/OK 03139",
+      "Co 37612/20211"
+     ],
+     "cds": [
+      "BCD 15933-1/18"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "022",
+     "masters": [
+      "DAL 143-2"
+     ],
+     "title": "Sittin' On Top Of The World*",
+     "writers": [
+      "Lonnie Carter",
+      "Walter Vinson"
+     ],
+     "singles": [
+      "Vo/OK 03139",
+      "Co 37612/20211"
+     ],
+     "cds": [
+      "BCD 15933-1/19"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "023",
+     "masters": [
+      "DAL 144-1"
+     ],
+     "title": "Four Or Five Times",
+     "writers": [
+      "Hellman",
+      "Gay"
+     ],
+     "singles": [
+      "Vo/OK 03076",
+      "Co 37605/20204"
+     ],
+     "cds": [
+      "BCD 15933-1/20"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "023A",
+     "masters": [
+      "DAL 144-2"
+     ],
+     "title": "Four Or Five Times",
+     "writers": [
+      "Hellman",
+      "Gay"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "C2 40149"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "024",
+     "masters": [
+      "DAL 145-2"
+     ],
+     "title": "I Can't Be Satisfied*",
+     "writers": [
+      "Willie Broonzy"
+     ],
+     "singles": [
+      "Vo/OK 03173"
+     ],
+     "cds": [
+      "BCD 15933-1/21"
+     ],
+     "vocal": "Duncan"
+    }
+   ]
+  },
+  {
+   "date": "September 25, 1935",
+   "place": "Brunswick Warehouse, 508 Park Avenue, Dallas, Texas",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Clifton G. 'Sleepy' Johnson",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "025",
+     "masters": [
+      "DAL 146-1"
+     ],
+     "title": "Smith's Reel",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "ARC 6-11-58"
+     ],
+     "cds": [
+      "BCD 15933-1/22"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "026",
+     "masters": [
+      "DAL 147-1"
+     ],
+     "title": "Harmony",
+     "writers": [
+      "Hal Nichols"
+     ],
+     "singles": [
+      "ARC 6-11-58"
+     ],
+     "cds": [
+      "BCD 15933-1/23"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "027",
+     "masters": [
+      "DAL 148-1"
+     ],
+     "title": "Tulsa Waltz",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "ARC unissued"
+     ],
+     "albums": [
+      "CMF 010"
+     ],
+     "cds": [
+      "BCD 15933-1/24"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "028",
+     "masters": [
+      "DAL 149-1"
+     ],
+     "title": "Waltz In D",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "ARC unissued"
+     ],
+     "albums": [
+      "CMF 010"
+     ],
+     "cds": [
+      "BCD 15933-1/25"
+     ],
+     "vocal": "instr.",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Artist credit to Bob Wills and Sleepy Johnson on ARC releases."
+      },
+      {
+       "from": "source",
+       "text": "Waltz in D, later becomes Texas Playboy Rag."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 29, 1936",
+   "place": "poss. Furniture Mart Building (Warner Brothers Studios), Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Herman Arnspiger",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton G. 'Sleepy' Johnson",
+     "role": "guitar"
+    },
+    {
+     "name": "Johnnie Lee Wills",
+     "role": "banjo"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar/guitar**"
+    },
+    {
+     "name": "Joe Frank Ferguson",
+     "role": "bass"
+    },
+    {
+     "name": "William E. 'Smoky' Dacus",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    },
+    {
+     "name": "Ray DeGeer",
+     "role": "saxophone/clarinet"
+    },
+    {
+     "name": "Robert 'Zeb' McNally",
+     "role": "saxophone"
+    },
+    {
+     "name": "Everett Stover",
+     "role": "trumpet"
+    },
+    {
+     "name": "Unidentified",
+     "role": "bass (poss. Duncan or Johnson)*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "029",
+     "masters": [
+      "C 1475-2"
+     ],
+     "title": "She's Killing Me",
+     "writers": [
+      "Claude Nichols"
+     ],
+     "singles": [
+      "Vo/OK 03424",
+      "Co 37622/20221"
+     ],
+     "cds": [
+      "BCD 15933-2/1"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "030",
+     "masters": [
+      "C 1476-1"
+     ],
+     "title": "Weary Of The Same Ol' Stuff",
+     "writers": [
+      "Bill Gaither"
+     ],
+     "singles": [
+      "Vo/OK 03343",
+      "Cq 9041"
+     ],
+     "cds": [
+      "BCD 15933-2/2"
+     ],
+     "vocal": "Ashlock"
+    },
+    {
+     "number": "031",
+     "masters": [
+      "C 1477-2"
+     ],
+     "title": "No Matter How She Done It*",
+     "writers": [
+      "Whittaker"
+     ],
+     "singles": [
+      "Vo/OK 03537",
+      "Co 37625/20224"
+     ],
+     "cds": [
+      "BCD 15933-2/3"
+     ],
+     "vocal": "Ferguson"
+    },
+    {
+     "number": "032",
+     "masters": [
+      "C 1478-2"
+     ],
+     "title": "Bluin' The Blues",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK 03614"
+     ],
+     "cds": [
+      "BCD 15933-2/4"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "033",
+     "masters": [
+      "C 1479-1"
+     ],
+     "title": "Steel Guitar Rag",
+     "writers": [
+      "Leon McAuliffe"
+     ],
+     "singles": [
+      "OK 03394"
+     ],
+     "albums": [
+      "P 15813"
+     ],
+     "cds": [
+      "BCD 15933-10/1"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "033A",
+     "masters": [
+      "C 1479-2"
+     ],
+     "title": "Steel Guitar Rag",
+     "writers": [
+      "Leon McAuliffe"
+     ],
+     "singles": [
+      "Vo/OK 03394",
+      "Co 37620/20219"
+     ],
+     "cds": [
+      "BCD 15933-2/5"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "034",
+     "masters": [
+      "C 1480-2"
+     ],
+     "title": "Get Along Home Cindy",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK 03451",
+      "Co 37623/20222"
+     ],
+     "cds": [
+      "BCD 15933-2/6"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "035",
+     "masters": [
+      "C 1481-2"
+     ],
+     "title": "Trouble In Mind",
+     "writers": [
+      "Richard M. Jones"
+     ],
+     "singles": [
+      "Vo/OK 03343",
+      "Cq 9041",
+      "Co 6366 (CDN)",
+      "Co 37306/20109"
+     ],
+     "cds": [
+      "BCD 15933-2/7"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "036",
+     "masters": [
+      "C 1482-2"
+     ],
+     "title": "What's The Matter With The Mill?",
+     "writers": [
+      "arr. Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "Vo/OK 03424",
+      "Co 37622/20221"
+     ],
+     "cds": [
+      "BCD 15933-2/8"
+     ],
+     "vocal": "Duncan/Wills"
+    },
+    {
+     "number": "037",
+     "masters": [
+      "C 1483-2"
+     ],
+     "title": "Sugar Blues",
+     "writers": [
+      "Fletcher",
+      "Williams"
+     ],
+     "singles": [
+      "Vo/OK 03361",
+      "Co 37619/20218"
+     ],
+     "cds": [
+      "BCD 15933-2/9"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "038",
+     "masters": [
+      "C 1484-2"
+     ],
+     "title": "Basin Street Blues",
+     "writers": [
+      "Williams"
+     ],
+     "singles": [
+      "Vo/OK 03344",
+      "Cq 9040",
+      "Co 37618/20217"
+     ],
+     "cds": [
+      "BCD 15933-2/10"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "039",
+     "masters": [
+      "C 1485-2"
+     ],
+     "title": "Red Hot Gal Of Mine",
+     "writers": [
+      "Stricklin",
+      "Mayo"
+     ],
+     "singles": [
+      "Vo/OK 03344",
+      "Cq 9040",
+      "Co 37618/20217"
+     ],
+     "cds": [
+      "BCD 15933-2/11"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "040",
+     "masters": [
+      "C 1486-1"
+     ],
+     "title": "Darktown Strutters' Ball",
+     "writers": [
+      "Shelton Brooks"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "P 14390"
+     ],
+     "vocal": "Duncan/Wills"
+    },
+    {
+     "number": "040A",
+     "masters": [
+      "C 1486-2"
+     ],
+     "title": "Darktown Strutters' Ball",
+     "writers": [
+      "Shelton Brooks"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-2/12"
+     ],
+     "vocal": "Duncan/Wills"
+    },
+    {
+     "number": "041",
+     "masters": [
+      "C 1487-1"
+     ],
+     "title": "Too Busy",
+     "writers": [
+      "Miller",
+      "Cohn"
+     ],
+     "singles": [
+      "Vo/OK 03537",
+      "Co 37625/20224"
+     ],
+     "cds": [
+      "BCD 15933-2/13"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "042",
+     "masters": [
+      "C 1488-1"
+     ],
+     "title": "Back Home Again In Indiana",
+     "writers": [
+      "MacDonald",
+      "Hanley"
+     ],
+     "singles": [
+      "Vo/OK 03578",
+      "Co 910 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-2/14"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "043",
+     "masters": [
+      "C 1489-1, 2"
+     ],
+     "title": "There's A Quaker Down In Quaker Town",
+     "writers": [
+      "Alfred Solmon",
+      "David Berg"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ]
+    },
+    {
+     "number": "044",
+     "masters": [
+      "C 1490-2"
+     ],
+     "title": "Away Out There",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "FC 37468"
+     ],
+     "cds": [
+      "BCD 15933-2/15"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "045",
+     "masters": [
+      "C 1491-1, 2"
+     ],
+     "title": "Just Friends**",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "046",
+     "masters": [
+      "C 1492-2"
+     ],
+     "title": "Crippled Turkey**",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "CMF 010"
+     ],
+     "cds": [
+      "BCD 15933-2/16"
+     ],
+     "vocal": "instr.",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Artist credit to Bob Wills, Sleepy Johnson and Leon McAuliffe on C 1491 and C 1492."
+      },
+      {
+       "from": "source",
+       "text": "C 1479-1 appears on just a small press run of OK 03394."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 30, 1936",
+   "place": "poss. Furniture Mart Building (Warner Brothers Studios), Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Herman Arnspiger",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton G. 'Sleepy' Johnson",
+     "role": "guitar"
+    },
+    {
+     "name": "Johnnie Lee Wills",
+     "role": "banjo"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joe Frank Ferguson",
+     "role": "bass"
+    },
+    {
+     "name": "William E. 'Smoky' Dacus",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    },
+    {
+     "name": "Ray DeGeer",
+     "role": "saxophone/clarinet"
+    },
+    {
+     "name": "Robert 'Zeb' McNally",
+     "role": "saxophone"
+    },
+    {
+     "name": "Everett Stover",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "047",
+     "masters": [
+      "C 1493-1"
+     ],
+     "title": "Fan It",
+     "writers": [
+      "Jaxon"
+     ],
+     "singles": [
+      "Vo/OK 03361",
+      "Co 37619/20218"
+     ],
+     "cds": [
+      "BCD 15933-2/17"
+     ],
+     "vocal": "J.L. Wills"
+    },
+    {
+     "number": "048",
+     "masters": [
+      "C 1494-1"
+     ],
+     "title": "Red Head",
+     "writers": [
+      "Everett Stover"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "P 14390"
+     ],
+     "vocal": "Stover"
+    },
+    {
+     "number": "048A",
+     "masters": [
+      "C 1494-2"
+     ],
+     "title": "Red Head",
+     "writers": [
+      "Everett Stover"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-2/18"
+     ],
+     "vocal": "Stover"
+    },
+    {
+     "number": "049",
+     "masters": [
+      "C 1495-2"
+     ],
+     "title": "Mean Mama Blues",
+     "writers": [
+      "Rodgers",
+      "O'Neal",
+      "Sawyer"
+     ],
+     "singles": [
+      "Vo/OK 03492",
+      "Co 37624/20223"
+     ],
+     "cds": [
+      "BCD 15933-2/19"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "050",
+     "masters": [
+      "C 1496-2"
+     ],
+     "title": "There's No Disappointment In Heaven",
+     "writers": [
+      "F. M. Lehman"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "P 15813"
+     ],
+     "cds": [
+      "BCD 15933-2/20"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "051",
+     "masters": [
+      "C 1497-2"
+     ],
+     "title": "Rockin' Alone In An Old Rockin' Chair",
+     "writers": [
+      "Bob Miller"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "P4 15542"
+     ],
+     "cds": [
+      "BCD 15933-2/21"
+     ]
+    },
+    {
+     "number": "052",
+     "masters": [
+      "C 1498-1, 2"
+     ],
+     "title": "Bear Cat Mama",
+     "writers": [
+      "Gene Autry"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ]
+    },
+    {
+     "number": "053",
+     "masters": [
+      "C 1499-1"
+     ],
+     "title": "Sleepy Time In Sleepy Hollow",
+     "writers": [
+      "Al Goodhart",
+      "Al Hoffman"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-2/22"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "054",
+     "masters": [
+      "C 1500-1"
+     ],
+     "title": "Bring It On Down To My House",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK 03492",
+      "Co 37624/20223"
+     ],
+     "cds": [
+      "BCD 15933-2/23"
+     ],
+     "vocal": "Duncan/Wills"
+    },
+    {
+     "number": "055",
+     "masters": [
+      "C 1501-2"
+     ],
+     "title": "I've Got The Wonder Where She Went (Blues)",
+     "writers": [
+      "Tommy Lyman",
+      "George A. Little"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "TLCW 07"
+     ],
+     "cds": [
+      "BCD 15933-2/24"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "056",
+     "masters": [
+      "C 1502-1, 2"
+     ],
+     "title": "Roll Along Kentucky Moon",
+     "writers": [
+      "Bill Halley"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ]
+    },
+    {
+     "number": "057",
+     "masters": [
+      "C 1503-2"
+     ],
+     "title": "Right Or Wrong",
+     "writers": [
+      "Sizemore",
+      "Gillespie",
+      "Biese"
+     ],
+     "singles": [
+      "Vo/OK 03451",
+      "Co 37623/20222"
+     ],
+     "cds": [
+      "BCD 15933-2/25"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "058",
+     "masters": [
+      "C 1504-1"
+     ],
+     "title": "Swing Blues #1",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Vo/OK 03394",
+      "Co 37620/20219"
+     ],
+     "cds": [
+      "BCD 15933-2/26"
+     ],
+     "vocal": "Duncan/Wills"
+    },
+    {
+     "number": "058A",
+     "masters": [
+      "C 1504-2"
+     ],
+     "title": "Swing Blues #1",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "TXR 2709"
+     ],
+     "cds": [
+      "BCD 15933-10/2"
+     ],
+     "vocal": "Duncan/Wills"
+    },
+    {
+     "number": "059",
+     "masters": [
+      "C 1505-2"
+     ],
+     "title": "Swing Blues #2",
+     "writers": [
+      "prob. Wills"
+     ],
+     "singles": [
+      "Vo/OK 03578"
+     ],
+     "cds": [
+      "BCD 15933-2/27"
+     ],
+     "vocal": "Duncan/Wills"
+    }
+   ]
+  },
+  {
+   "date": "June 7, 1937",
+   "place": "Brunswick Warehouse, 508 Park Avenue, Dallas, Texas",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Herman Arnspiger",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton G. 'Sleepy' Johnson",
+     "role": "guitar"
+    },
+    {
+     "name": "Johnnie Lee Wills",
+     "role": "banjo"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joe Frank Ferguson",
+     "role": "bass"
+    },
+    {
+     "name": "William E. 'Smoky' Dacus",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Cecil Brower",
+     "role": "fiddle"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    },
+    {
+     "name": "Ray DeGeer",
+     "role": "saxophone/clarinet"
+    },
+    {
+     "name": "Robert 'Zeb' McNally",
+     "role": "saxophone"
+    },
+    {
+     "name": "Everett Stover",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "060",
+     "masters": [
+      "DAL 212-2"
+     ],
+     "title": "White Heat",
+     "writers": [
+      "Will Hudson"
+     ],
+     "singles": [
+      "Vo/OK 03614"
+     ],
+     "cds": [
+      "BCD 15933-3/1"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "061",
+     "masters": [
+      "DAL 213-1, 2"
+     ],
+     "title": "I'll Get Mine",
+     "writers": [
+      "Jimmie Davis"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ]
+    },
+    {
+     "number": "062",
+     "masters": [
+      "DAL 214-1"
+     ],
+     "title": "Dedicated To You",
+     "writers": [
+      "Cahn",
+      "Chaplin",
+      "Zaret"
+     ],
+     "singles": [
+      "Vo/OK 03597"
+     ],
+     "cds": [
+      "BCD 15933-3/2"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "063",
+     "masters": [
+      "DAL 215-1"
+     ],
+     "title": "Playboy Stomp",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Vo 03854"
+     ],
+     "cds": [
+      "BCD 15933-3/3"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "064",
+     "masters": [
+      "DAL 216-1/3"
+     ],
+     "title": "Steel Guitar Stomp",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Vo/OK 03997",
+      "Cq 9039",
+      "Co 37628/20227"
+     ],
+     "cds": [
+      "BCD 15933-3/4"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "064A",
+     "masters": [
+      "DAL 216-2"
+     ],
+     "title": "Steel Guitar Stomp",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "C2 40149"
+     ],
+     "cds": [
+      "BCD 15933-10/3"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "065",
+     "masters": [
+      "DAL 217-1"
+     ],
+     "title": "Rosetta",
+     "writers": [
+      "Hines",
+      "Woods"
+     ],
+     "singles": [
+      "Vo/OK 03659",
+      "An 103"
+     ],
+     "cds": [
+      "BCD 15933-3/5"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "066",
+     "masters": [
+      "DAL 218-2"
+     ],
+     "title": "Bleeding Hearted Blues",
+     "writers": [
+      "Austin"
+     ],
+     "singles": [
+      "Vo/OK 03597"
+     ],
+     "cds": [
+      "BCD 15933-3/6"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "067",
+     "masters": [
+      "DAL 219-1, 2"
+     ],
+     "title": "Down Hearted Blues",
+     "writers": [
+      "Lovie Austin",
+      "Alberta Hunter"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ]
+    },
+    {
+     "number": "068",
+     "masters": [
+      "DAL 220-1, 2"
+     ],
+     "title": "Old Jelly Roll Blues",
+     "writers": [
+      "Jelly Roll Morton"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Take 3 for DAL 216 is merely a re-mastering of take 1."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 8, 1937",
+   "place": "Brunswick Warehouse, 508 Park Avenue, Dallas, Texas",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Herman Arnspiger",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton G. 'Sleepy' Johnson",
+     "role": "guitar"
+    },
+    {
+     "name": "Johnnie Lee Wills",
+     "role": "banjo"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joe Frank Ferguson",
+     "role": "bass"
+    },
+    {
+     "name": "William E. 'Smoky' Dacus",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Cecil Brower",
+     "role": "fiddle"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    },
+    {
+     "name": "Ray DeGeer",
+     "role": "saxophone/clarinet"
+    },
+    {
+     "name": "Robert 'Zeb' McNally",
+     "role": "saxophone"
+    },
+    {
+     "name": "Everett Stover",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "069",
+     "masters": [
+      "DAL 221-2"
+     ],
+     "title": "Blue Yodel #1",
+     "writers": [
+      "Rodgers"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "KG 32416"
+     ],
+     "cds": [
+      "BCD 15933-3/7"
+     ]
+    },
+    {
+     "number": "070",
+     "masters": [
+      "DAL 222-1"
+     ],
+     "title": "Tulsa Stomp",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "P 15813"
+     ],
+     "cds": [
+      "BCD 15933-3/8"
+     ]
+    },
+    {
+     "number": "070A",
+     "masters": [
+      "DAL 222-2"
+     ],
+     "title": "Tulsa Stomp",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "TXR 2709"
+     ],
+     "cds": [
+      "BCD 15933-10/4"
+     ]
+    },
+    {
+     "number": "071",
+     "masters": [
+      "DAL 223-1, 2"
+     ],
+     "title": "There Are Two Sides To Every Story",
+     "writers": [
+      "Fred Ahlert",
+      "Joseph Young"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ]
+    },
+    {
+     "number": "072",
+     "masters": [
+      "DAL 224-1, 2"
+     ],
+     "title": "31st Street Blues",
+     "writers": [
+      "Billy Heagney"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ]
+    },
+    {
+     "number": "073",
+     "masters": [
+      "DAL 225-1, 2"
+     ],
+     "title": "Oh! You Beautiful Doll",
+     "writers": [
+      "Nat Ayer",
+      "Seymour Brown"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ]
+    },
+    {
+     "number": "074",
+     "masters": [
+      "DAL 226-1, 2"
+     ],
+     "title": "Mexicali Rose",
+     "writers": [
+      "Tenney",
+      "Stone"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ]
+    },
+    {
+     "number": "075",
+     "masters": [
+      "DAL 227-2"
+     ],
+     "title": "Tie Me To Your Apron Strings Again",
+     "writers": [
+      "Shay",
+      "Goodwin"
+     ],
+     "singles": [
+      "Vo 03854"
+     ],
+     "cds": [
+      "BCD 15933-3/9"
+     ],
+     "vocal": "Duncan/Wills"
+    },
+    {
+     "number": "076",
+     "masters": [
+      "DAL 228-1, 2"
+     ],
+     "title": "Keep Knocking But You Can't Come In",
+     "writers": [
+      "Bradford"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ]
+    },
+    {
+     "number": "077",
+     "masters": [
+      "DAL 229-1"
+     ],
+     "title": "Never No More Hard Times Blues",
+     "writers": [
+      "Rodgers"
+     ],
+     "singles": [
+      "Co 20473",
+      "Co 1157 (CDN)",
+      "Rz ME 79 (GB)",
+      "Rz IZ 1365 (IR)"
+     ],
+     "cds": [
+      "BCD 15933-10/5"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "077A",
+     "masters": [
+      "DAL 229-2"
+     ],
+     "title": "Never No More Hard Times Blues",
+     "writers": [
+      "Rodgers"
+     ],
+     "singles": [
+      "Vo/OK 03924"
+     ],
+     "cds": [
+      "BCD 15933-3/10"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "078",
+     "masters": [
+      "DAL 230-1"
+     ],
+     "title": "Sunbonnet Sue",
+     "writers": [
+      "Milton Brown"
+     ],
+     "singles": [
+      "Vo 03997",
+      "Cq 9039",
+      "Co 37628/20227"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "078A",
+     "masters": [
+      "DAL 230-2"
+     ],
+     "title": "Sunbonnet Sue",
+     "writers": [
+      "Milton Brown"
+     ],
+     "singles": [
+      "Vo/OK 03997"
+     ],
+     "cds": [
+      "BCD 15933-3/11"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "079",
+     "masters": [
+      "DAL 231-1, 2"
+     ],
+     "title": "La Golondrina",
+     "writers": [
+      "N. Serradell"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "080",
+     "masters": [
+      "DAL 232-1, 2, 3"
+     ],
+     "title": "At The Barn Dance (Introducing: The Girl I Left Behind Me)",
+     "singles": [
+      "Vo/OK lost"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "DAL 230-1 appears on just a small press run of Vo 03997."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 9, 1937",
+   "place": "Brunswick Warehouse, 508 Park Avenue, Dallas, Texas",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Herman Arnspiger",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton G. 'Sleepy' Johnson",
+     "role": "guitar"
+    },
+    {
+     "name": "Johnnie Lee Wills",
+     "role": "banjo"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joe Frank Ferguson",
+     "role": "bass"
+    },
+    {
+     "name": "William E. 'Smoky' Dacus",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    },
+    {
+     "name": "Ray DeGeer",
+     "role": "saxophone/clarinet"
+    },
+    {
+     "name": "Robert 'Zeb' McNally",
+     "role": "saxophone"
+    },
+    {
+     "name": "Everett Stover",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "081",
+     "masters": [
+      "DAL 233-1, 2"
+     ],
+     "title": "There Is A Tavern In The Town",
+     "writers": [
+      "William H. Hills"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ]
+    },
+    {
+     "number": "082",
+     "masters": [
+      "DAL 234-1, 2"
+     ],
+     "title": "Dallas Blues",
+     "writers": [
+      "Wand",
+      "Garrett",
+      "Williams"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "083",
+     "masters": [
+      "DAL 235-2"
+     ],
+     "title": "The New St. Louis Blues",
+     "writers": [
+      "W.C. Handy"
+     ],
+     "singles": [
+      "Vo/OK 03693",
+      "Co 37712/20289"
+     ],
+     "cds": [
+      "BCD 15933-3/12"
+     ],
+     "vocal": "Wills/Duncan"
+    },
+    {
+     "number": "084",
+     "masters": [
+      "DAL 236-3"
+     ],
+     "title": "Loveless Love",
+     "writers": [
+      "W. C. Handy",
+      "Spencer Williams"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-3/13"
+     ],
+     "vocal": "Wills/Duncan"
+    },
+    {
+     "number": "085",
+     "masters": [
+      "DAL 237-2"
+     ],
+     "title": "I'm A Ding Dong Daddy (From Dumas)",
+     "writers": [
+      "Phil Baxter"
+     ],
+     "singles": [
+      "Vo/OK 03659",
+      "An 103"
+     ],
+     "cds": [
+      "BCD 15933-3/14"
+     ],
+     "vocal": "Duncan/Wills"
+    },
+    {
+     "number": "086",
+     "masters": [
+      "DAL 238-1, 2"
+     ],
+     "title": "I Wish I Could Shimmy Like My Sister Kate",
+     "writers": [
+      "A. J. Piron"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ]
+    },
+    {
+     "number": "087",
+     "masters": [
+      "DAL 239-1"
+     ],
+     "title": "Oozlin' Daddy Blues",
+     "writers": [
+      "Bill Cox",
+      "Alton Delmore"
+     ],
+     "singles": [
+      "Vo/OK 03693",
+      "Co 37712/20289"
+     ],
+     "cds": [
+      "BCD 15933-3/15"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "087A",
+     "masters": [
+      "DAL 239-3"
+     ],
+     "title": "Oozlin' Daddy Blues",
+     "writers": [
+      "Bill Cox",
+      "Alton Delmore"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-10/6"
+     ],
+     "vocal": "Duncan",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Take 3 for DAL 236 is merely a re-mastering of take one or take two."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 16, 1938",
+   "place": "Brunswick Warehouse, 508 Park Avenue, Dallas, Texas",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal/prob. bass*"
+    },
+    {
+     "name": "Eldon Shamblin",
+     "role": "lead/rhythm guitar"
+    },
+    {
+     "name": "Clifton G. 'Sleepy' Johnson",
+     "role": "banjo"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joe Frank Ferguson",
+     "role": "bass"
+    },
+    {
+     "name": "William E. 'Smoky' Dacus",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    },
+    {
+     "name": "Charles Laughton",
+     "role": "saxophone/trumpet/clarinet"
+    },
+    {
+     "name": "Robert 'Zeb' McNally",
+     "role": "saxophone"
+    },
+    {
+     "name": "Everett Stover",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "088",
+     "masters": [
+      "DAL 562-1"
+     ],
+     "title": "Black Rider",
+     "writers": [
+      "Richard M. Jones",
+      "J. Mayo Williams"
+     ],
+     "singles": [
+      "OK 04132"
+     ],
+     "cds": [
+      "BCD 15933-10/7"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "088A",
+     "masters": [
+      "DAL 562-2"
+     ],
+     "title": "Black Rider",
+     "writers": [
+      "Richard M. Jones",
+      "J. Mayo Williams"
+     ],
+     "singles": [
+      "Vo/OK 04132"
+     ],
+     "cds": [
+      "BCD 15933-3/16"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "089",
+     "masters": [
+      "DAL 563-1"
+     ],
+     "title": "Everybody Does It In Hawaii",
+     "writers": [
+      "McWilliams",
+      "Rodgers"
+     ],
+     "singles": [
+      "Vo/OK 04132"
+     ],
+     "cds": [
+      "BCD 15933-3/17"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "089A",
+     "masters": [
+      "DAL 563-2"
+     ],
+     "title": "Everybody Does It In Hawaii",
+     "writers": [
+      "McWilliams",
+      "Rodgers"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-10/8"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "090",
+     "masters": [
+      "DAL 564-1, 2"
+     ],
+     "title": "I'm Free From The Chain Gang Now",
+     "writers": [
+      "Lou Herscher",
+      "Saul Klein"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "091",
+     "masters": [
+      "DAL 565-1"
+     ],
+     "title": "Alexander's Ragtime Band",
+     "writers": [
+      "Berlin"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-10/9"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "091A",
+     "masters": [
+      "DAL 565-2"
+     ],
+     "title": "Alexander's Ragtime Band",
+     "writers": [
+      "Berlin"
+     ],
+     "singles": [
+      "Vo/OK 04275",
+      "Cq 9156"
+     ],
+     "cds": [
+      "BCD 15933-3/18"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "092",
+     "masters": [
+      "DAL 566-1"
+     ],
+     "title": "Blue Prelude*",
+     "writers": [
+      "Jenkins",
+      "Bishop"
+     ],
+     "singles": [
+      "Vo/OK 05333"
+     ],
+     "cds": [
+      "BCD 15933-3/19"
+     ],
+     "vocal": "Ferguson"
+    },
+    {
+     "number": "093",
+     "masters": [
+      "DAL 567-1"
+     ],
+     "title": "Down Hearted Blues",
+     "writers": [
+      "Lovie Austin",
+      "Alberta Hunter"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "TLCW 07"
+     ],
+     "cds": [
+      "BCD 15933-3/20"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "094",
+     "masters": [
+      "DAL 568-1"
+     ],
+     "title": "Little Heaven Of The Seven Seas",
+     "writers": [
+      "M. K. Jerome",
+      "Jack Scholl"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "P 14390"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "094A",
+     "masters": [
+      "DAL 568-2"
+     ],
+     "title": "Little Heaven Of The Seven Seas",
+     "writers": [
+      "M. K. Jerome",
+      "Jack Scholl"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-3/21"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "095",
+     "masters": [
+      "DAL 569-1"
+     ],
+     "title": "Sophisticated Hula",
+     "writers": [
+      "Bright"
+     ],
+     "singles": [
+      "Vo/OK 05333"
+     ],
+     "cds": [
+      "BCD 15933-3/22"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "096",
+     "masters": [
+      "DAL 570-1"
+     ],
+     "title": "Pray For The Lights To Go Out",
+     "writers": [
+      "Tunnah",
+      "Skidmore"
+     ],
+     "singles": [
+      "Vo/OK 05401",
+      "Cq 9718",
+      "An 100"
+     ],
+     "cds": [
+      "BCD 15933-3/23"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "097",
+     "masters": [
+      "DAL 571-1"
+     ],
+     "title": "Gambling Polka Dot Blues",
+     "writers": [
+      "Rodgers",
+      "Hall"
+     ],
+     "singles": [
+      "Vo/OK 04275",
+      "Cq 9156"
+     ],
+     "cds": [
+      "BCD 15933-3/24"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "097A",
+     "masters": [
+      "DAL 571-2"
+     ],
+     "title": "Gambling Polka Dot Blues",
+     "writers": [
+      "Rodgers",
+      "Hall"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "C2 40149"
+     ],
+     "cds": [
+      "BCD 15933-10/10"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "098",
+     "masters": [
+      "DAL 572-1"
+     ],
+     "title": "Keep Knocking (But You Can't Come In)",
+     "writers": [
+      "Bradford"
+     ],
+     "singles": [
+      "Vo/OK 04184",
+      "Cq 9070",
+      "Co 37629/20228"
+     ],
+     "cds": [
+      "BCD 15933-3/25"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "099",
+     "masters": [
+      "DAL 573-1"
+     ],
+     "title": "Loveless Love",
+     "writers": [
+      "W.C. Handy",
+      "Spencer Williams"
+     ],
+     "singles": [
+      "Vo/OK 04387"
+     ],
+     "cds": [
+      "BCD 15933-3/26"
+     ],
+     "vocal": "Wills/Duncan"
+    }
+   ]
+  },
+  {
+   "date": "May 17, 1938",
+   "place": "Brunswick Warehouse, 508 Park Avenue, Dallas, Texas",
+   "personnel": [
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal/prob. bass*"
+    },
+    {
+     "name": "Eldon Shamblin",
+     "role": "lead/rhythm guitar"
+    },
+    {
+     "name": "Clifton G. 'Sleepy' Johnson",
+     "role": "banjo"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joe Frank Ferguson",
+     "role": "bass"
+    },
+    {
+     "name": "William E. 'Smoky' Dacus",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    },
+    {
+     "name": "Charles Laughton",
+     "role": "saxophone/trumpet/clarinet"
+    },
+    {
+     "name": "Robert 'Zeb' McNally",
+     "role": "saxophone"
+    },
+    {
+     "name": "Everett Stover",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "100",
+     "masters": [
+      "DAL 574-1"
+     ],
+     "title": "Oh, Lady Be Good",
+     "writers": [
+      "I. Gershwin",
+      "G. Gershwin"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-10/11"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "100A",
+     "masters": [
+      "DAL 574-2"
+     ],
+     "title": "Oh, Lady Be Good",
+     "writers": [
+      "I. Gershwin",
+      "G. Gershwin"
+     ],
+     "singles": [
+      "Vo/OK 04515",
+      "Co 37728/20305"
+     ],
+     "cds": [
+      "BCD 15933-3/27"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "101",
+     "masters": [
+      "DAL 575-1"
+     ],
+     "title": "Way Down Upon The Swanee River",
+     "writers": [
+      "arr. Wills & Band"
+     ],
+     "singles": [
+      "Vo/OK 04387"
+     ],
+     "cds": [
+      "BCD 15933-3/28"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "101A",
+     "masters": [
+      "DAL 575-2"
+     ],
+     "title": "Way Down Upon The Swanee River",
+     "writers": [
+      "arr. Wills & Band"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "C2 40149"
+     ],
+     "cds": [
+      "BCD 15933-10/12"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "102",
+     "masters": [
+      "DAL 576-1"
+     ],
+     "title": "Don't Stop Loving Me*",
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-3/29"
+     ],
+     "vocal": "Ferguson"
+    },
+    {
+     "number": "103",
+     "masters": [
+      "DAL 577-1"
+     ],
+     "title": "Oh You Beautiful Doll",
+     "writers": [
+      "Brown",
+      "Ayer"
+     ],
+     "singles": [
+      "Vo/OK 04515",
+      "Co 37728/20305"
+     ],
+     "cds": [
+      "BCD 15933-3/30"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "103A",
+     "masters": [
+      "DAL 577-2"
+     ],
+     "title": "Oh You Beautiful Doll",
+     "writers": [
+      "Brown",
+      "Ayer"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-10/13"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "104",
+     "masters": [
+      "DAL 578-1"
+     ],
+     "title": "Moonlight And Roses",
+     "writers": [
+      "Black",
+      "Moret"
+     ],
+     "singles": [
+      "Vo/OK 04439",
+      "Cq 9155",
+      "Co 37727/20304"
+     ],
+     "cds": [
+      "BCD 15933-4/1"
+     ],
+     "vocal": "trio"
+    },
+    {
+     "number": "105",
+     "masters": [
+      "DAL 579-1"
+     ],
+     "title": "William Tell",
+     "writers": [
+      "arr. Wills & Band"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "P 14390"
+     ],
+     "cds": [
+      "BCD 15933-4/2"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "106",
+     "masters": [
+      "DAL 580-1"
+     ],
+     "title": "I Wish I Could Shimmy Like My Sister Kate",
+     "writers": [
+      "Piron"
+     ],
+     "singles": [
+      "Vo/OK 04439",
+      "Cq 9155",
+      "Co 37727/20304"
+     ],
+     "cds": [
+      "BCD 15933-4/3"
+     ],
+     "vocal": "Ashlock"
+    },
+    {
+     "number": "107",
+     "masters": [
+      "DAL 581-1"
+     ],
+     "title": "Mississippi Delta Blues",
+     "writers": [
+      "Jack Neville",
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "P 14390"
+     ],
+     "cds": [
+      "BCD 15933-4/4"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "108",
+     "masters": [
+      "DAL 582-1"
+     ],
+     "title": "Tulsa Stomp",
+     "writers": [
+      "Bob Wills"
+     ],
+     "singles": [
+      "Vo/OK 04325",
+      "Cq 9400",
+      "Co 37725/20302"
+     ],
+     "cds": [
+      "BCD 15933-4/5"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "109",
+     "masters": [
+      "DAL 583-1"
+     ],
+     "title": "Empty Bed Blues",
+     "writers": [
+      "Johnson"
+     ],
+     "singles": [
+      "Vo/OK 04184",
+      "Cq 9070",
+      "Co 37629/20228"
+     ],
+     "cds": [
+      "BCD 15933-4/6"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "110",
+     "masters": [
+      "DAL 584-1, 2"
+     ],
+     "title": "Oh, You Pretty Woman",
+     "writers": [
+      "Dan Parker"
+     ],
+     "singles": [
+      "Vo/OK lost"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "111",
+     "masters": [
+      "DAL 585-1"
+     ],
+     "title": "Little Red Head*",
+     "writers": [
+      "Everett Stover"
+     ],
+     "singles": [
+      "Vo/OK 04325",
+      "Co 37725/20302"
+     ],
+     "cds": [
+      "BCD 15933-4/7"
+     ],
+     "vocal": "Ferguson"
+    },
+    {
+     "number": "112",
+     "masters": [
+      "DAL 586-1"
+     ],
+     "title": "I'll See You In My Dreams",
+     "writers": [
+      "G. Kahn",
+      "I. Jones"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "KG 32416"
+     ],
+     "cds": [
+      "BCD 15933-4/8"
+     ],
+     "vocal": "Johnson"
+    }
+   ]
+  },
+  {
+   "date": "November 28, 1938",
+   "place": "Brunswick Warehouse, 508 Park Avenue, Dallas, Texas",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Herman Arnspiger",
+     "role": "guitar"
+    },
+    {
+     "name": "Eldon Shamblin",
+     "role": "lead/rhythm guitar"
+    },
+    {
+     "name": "Johnnie Lee Wills",
+     "role": "banjo"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Thomas C. 'Son' Lansford",
+     "role": "bass"
+    },
+    {
+     "name": "William E. 'Smoky' Dacus",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Clifton G. 'Sleepy' Johnson",
+     "role": "fiddle"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    },
+    {
+     "name": "Charles Laughton",
+     "role": "trumpet"
+    },
+    {
+     "name": "Everett Stover",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "113",
+     "masters": [
+      "DAL 615-1"
+     ],
+     "title": "San Antonio Rose",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Vo/OK 04755",
+      "Cq 9226",
+      "Co 37009/20035",
+      "Co 52029",
+      "Rz ME 79 (GB)",
+      "Rz IZ 1365 (IR)",
+      "V-Disc 115"
+     ],
+     "cds": [
+      "BCD 15933-4/9"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "114",
+     "masters": [
+      "DAL 616-1"
+     ],
+     "title": "Little Girl, Go Ask Your Mama",
+     "writers": [
+      "McAuliffe"
+     ],
+     "singles": [
+      "Vo/OK 04625",
+      "Cq 9210",
+      "Co 37731/20308"
+     ],
+     "cds": [
+      "BCD 15933-4/10"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "115",
+     "masters": [
+      "DAL 617-1"
+     ],
+     "title": "Carolina In The Morning",
+     "writers": [
+      "Kahn",
+      "Donaldson"
+     ],
+     "singles": [
+      "Vo/OK 05079",
+      "Cq 9354",
+      "Co 37735/20312"
+     ],
+     "cds": [
+      "BCD 15933-4/11"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "116",
+     "masters": [
+      "DAL 618-1/2"
+     ],
+     "title": "The Convict And The Rose",
+     "writers": [
+      "Chapin"
+     ],
+     "singles": [
+      "Vo/OK 04755",
+      "Cq 9226",
+      "Co 37009/20035"
+     ],
+     "cds": [
+      "BCD 15933-4/12"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "117",
+     "masters": [
+      "DAL 619-1"
+     ],
+     "title": "Silver Bells",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK 04934",
+      "Cq 9721",
+      "Co 20498"
+     ],
+     "cds": [
+      "BCD 15933-4/13"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "118",
+     "masters": [
+      "DAL 620-1"
+     ],
+     "title": "Dreamy Eyes Waltz",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK 05161"
+     ],
+     "cds": [
+      "BCD 15933-4/14"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "119",
+     "masters": [
+      "DAL 621-1"
+     ],
+     "title": "Beaumont Rag",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK 04999",
+      "Cq 9718",
+      "Co 37642/20241"
+     ],
+     "cds": [
+      "BCD 15933-4/15"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "120",
+     "masters": [
+      "DAL 622-1"
+     ],
+     "title": "Twinkle, Twinkle Little Star",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK 05401",
+      "An 104"
+     ],
+     "cds": [
+      "BCD 15933-4/16"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "121",
+     "masters": [
+      "DAL 625-1"
+     ],
+     "title": "If I Could Bring Back My Buddy",
+     "writers": [
+      "Jimmy & Beverly Long"
+     ],
+     "singles": [
+      "Vo/OK 05228"
+     ],
+     "cds": [
+      "BCD 15933-4/17"
+     ],
+     "vocal": "trio"
+    },
+    {
+     "number": "122",
+     "masters": [
+      "DAL 626-1"
+     ],
+     "title": "Whoa Babe",
+     "writers": [
+      "Clinton"
+     ],
+     "singles": [
+      "Vo/OK 04625",
+      "Cq 9210",
+      "Co 37731/20308"
+     ],
+     "cds": [
+      "BCD 15933-4/18"
+     ],
+     "vocal": "McAuliffe",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Take 2 for DAL 618 is merely a re-mastering of take 1."
+      },
+      {
+       "from": "source",
+       "text": "While Charles Laughton plays trumpet on DAL 626, Everett Stover may well be trumpeter on DAL 618 & 625. No trumpet is heard elsewhere."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 29, 1938",
+   "place": "Brunswick Warehouse, 508 Park Avenue, Dallas, Texas",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Herman Arnspiger",
+     "role": "guitar"
+    },
+    {
+     "name": "Eldon Shamblin",
+     "role": "lead/rhythm guitar"
+    },
+    {
+     "name": "Johnnie Lee Wills",
+     "role": "banjo"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Thomas C. 'Son' Lansford",
+     "role": "bass"
+    },
+    {
+     "name": "William E. 'Smoky' Dacus",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Clifton G. 'Sleepy' Johnson",
+     "role": "fiddle"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    },
+    {
+     "name": "Joe Frank Ferguson",
+     "role": "saxophone"
+    },
+    {
+     "name": "Charles Laughton",
+     "role": "saxophone/trumpet"
+    },
+    {
+     "name": "Robert 'Zeb' McNally",
+     "role": "saxophone"
+    },
+    {
+     "name": "Everett Stover",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "123",
+     "masters": [
+      "DAL 623-1"
+     ],
+     "title": "Ida Red",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK 05079",
+      "Co 37735/20312"
+     ],
+     "cds": [
+      "BCD 15933-4/19"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "124",
+     "masters": [
+      "DAL 624-1"
+     ],
+     "title": "Yearning",
+     "writers": [
+      "Davis",
+      "Burke"
+     ],
+     "singles": [
+      "Vo/OK 04934",
+      "Cq 9721"
+     ],
+     "cds": [
+      "BCD 15933-4/20"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "125",
+     "masters": [
+      "DAL 627-1"
+     ],
+     "title": "I Wonder If You Feel The Way I Do",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Vo/OK 04566",
+      "Cq 9206",
+      "Co 37637/20236",
+      "Co 983 (CDN)",
+      "Rz G 23970 (AUS)"
+     ],
+     "cds": [
+      "BCD 15933-4/21"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "126",
+     "masters": [
+      "DAL 631-1"
+     ],
+     "title": "Prosperity Special",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK 05228"
+     ],
+     "cds": [
+      "BCD 15933-4/22"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "127",
+     "masters": [
+      "DAL 633-1"
+     ],
+     "title": "Drunkard's Blues",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK 05282",
+      "Cq 9604",
+      "Co 37739/20316"
+     ],
+     "cds": [
+      "BCD 15933-4/23"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "128",
+     "masters": [
+      "DAL 634-1"
+     ],
+     "title": "You're Okay",
+     "writers": [
+      "Parrish",
+      "Bloom"
+     ],
+     "singles": [
+      "Vo/OK 04839",
+      "Cq 9213",
+      "Co 37639/20238"
+     ],
+     "cds": [
+      "BCD 15933-4/24"
+     ],
+     "vocal": "Ferguson"
+    },
+    {
+     "number": "129",
+     "masters": [
+      "DAL 635-1"
+     ],
+     "title": "Liza Pull Down The Shades",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Vo/OK 04839",
+      "Cq 9213",
+      "Co 37639/20238"
+     ],
+     "cds": [
+      "BCD 15933-4/25"
+     ],
+     "vocal": "instr.",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Reverse side of G 23970 is by the Light Crust Doughboys."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 30, 1938",
+   "place": "Brunswick Warehouse, 508 Park Avenue, Dallas, Texas",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Herman Arnspiger",
+     "role": "guitar"
+    },
+    {
+     "name": "Eldon Shamblin",
+     "role": "lead/rhythm guitar"
+    },
+    {
+     "name": "Johnnie Lee Wills",
+     "role": "banjo"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Thomas C. 'Son' Lansford",
+     "role": "bass"
+    },
+    {
+     "name": "William E. 'Smoky' Dacus",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Clifton G. 'Sleepy' Johnson",
+     "role": "fiddle"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    },
+    {
+     "name": "Joe Frank Ferguson",
+     "role": "saxophone"
+    },
+    {
+     "name": "Robert 'Zeb' McNally",
+     "role": "saxophone"
+    },
+    {
+     "name": "Charles Laughton",
+     "role": "saxophone/trumpet"
+    },
+    {
+     "name": "Everett Stover",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "130",
+     "masters": [
+      "DAL 628-1"
+     ],
+     "title": "That's What I Like 'Bout The South",
+     "writers": [
+      "Andy Razaf"
+     ],
+     "singles": [
+      "Vo/OK 04566",
+      "Cq 9206",
+      "Co 37637/20236",
+      "Co 983 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-4/26"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "131",
+     "masters": [
+      "DAL 629-1"
+     ],
+     "title": "My Window Faces The South",
+     "writers": [
+      "Silver",
+      "Parish",
+      "Livingston"
+     ],
+     "singles": [
+      "Vo/OK 05161",
+      "An 104",
+      "An 501"
+     ],
+     "cds": [
+      "BCD 15933-4/27"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "132",
+     "masters": [
+      "DAL 630-1"
+     ],
+     "title": "The Waltz You Saved For Me",
+     "writers": [
+      "Kahn",
+      "King",
+      "Flindt"
+     ],
+     "singles": [
+      "Vo/OK 04999",
+      "Cq 9354",
+      "Co 37642/20241"
+     ],
+     "cds": [
+      "BCD 15933-4/28"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "133",
+     "masters": [
+      "DAL 632-1"
+     ],
+     "title": "Don't Let The Deal Go Down",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK 05282",
+      "Co 37739/20316"
+     ],
+     "cds": [
+      "BCD 15933-4/29"
+     ],
+     "vocal": "instr."
+    }
+   ]
+  },
+  {
+   "date": "April 15, 1940",
+   "place": "Burrus Mill Studio, Saginaw, Texas",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "poss. Herman Arnspiger",
+     "role": "guitar"
+    },
+    {
+     "name": "Eldon Shamblin",
+     "role": "rhythm/lead guitar"
+    },
+    {
+     "name": "Johnnie Lee Wills",
+     "role": "banjo/rhythm guitar"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Thomas C. 'Son' Lansford",
+     "role": "bass"
+    },
+    {
+     "name": "William E. 'Smoky' Dacus",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Lewis E. 'Louie' Tierney",
+     "role": "fiddle"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "134",
+     "masters": [
+      "DAL 968-1"
+     ],
+     "title": "You Don't Love Me (But I'll Always Care)",
+     "writers": [
+      "Wayne"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "C2 40149"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "134A",
+     "masters": [
+      "DAL 968-2"
+     ],
+     "title": "You Don't Love Me (But I'll Always Care)",
+     "writers": [
+      "Wayne"
+     ],
+     "singles": [
+      "Vo/OK 05597",
+      "Cq 9720"
+     ],
+     "cds": [
+      "BCD 15933-5/1"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "135",
+     "masters": [
+      "DAL 969-2"
+     ],
+     "title": "No Wonder",
+     "writers": [
+      "Davis",
+      "Burke"
+     ],
+     "singles": [
+      "Vo/OK 05597",
+      "Cq 9720"
+     ],
+     "cds": [
+      "BCD 15933-5/2"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "136",
+     "masters": [
+      "DAL 970-1"
+     ],
+     "title": "Lone Star Rag",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "OK 05637",
+      "Cq 9604",
+      "Co 37749/20326",
+      "Co 910 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-5/3"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "136A",
+     "masters": [
+      "DAL 970-2"
+     ],
+     "title": "Lone Star Rag",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "P 14390"
+     ],
+     "cds": [
+      "BCD 15933-10/14"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "137",
+     "masters": [
+      "DAL 971-1"
+     ],
+     "title": "There's Going To Be A Party (For The Old Folks)",
+     "writers": [
+      "Duncan",
+      "Wills"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-10/15"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "137A",
+     "masters": [
+      "DAL 971-2"
+     ],
+     "title": "There's Going To Be A Party (For The Old Folks)",
+     "writers": [
+      "Duncan",
+      "Wills"
+     ],
+     "singles": [
+      "OK 05905",
+      "Cq 9386"
+     ],
+     "cds": [
+      "BCD 15933-5/4"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "138",
+     "masters": [
+      "DAL 972-1"
+     ],
+     "title": "I Don't Lov'A Nobody",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "OK 05637",
+      "Co 37749/20326"
+     ],
+     "cds": [
+      "BCD 15933-5/5"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "138A",
+     "masters": [
+      "DAL 972-2"
+     ],
+     "title": "I Don't Lov'A Nobody",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "CMF 010"
+     ],
+     "cds": [
+      "BCD 15933-10/16"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "139",
+     "masters": [
+      "DAL 973-1"
+     ],
+     "title": "That Brownskin Gal",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "CMF 010"
+     ],
+     "cds": [
+      "BCD 15933-10/17"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "139A",
+     "masters": [
+      "DAL 973-2"
+     ],
+     "title": "That Brownskin Gal",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Vo/OK 05753",
+      "Cq 9394"
+     ],
+     "cds": [
+      "BCD 15933-5/6"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "140",
+     "masters": [
+      "DAL 974-1"
+     ],
+     "title": "Corrine Corrina",
+     "writers": [
+      "Bo Chatmon",
+      "J. Mayo Williams"
+     ],
+     "singles": [
+      "OK 06530",
+      "Co 550 (CDN)",
+      "Co 37428/20155"
+     ],
+     "cds": [
+      "BCD 15933-5/7"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "140A",
+     "masters": [
+      "DAL 974-2"
+     ],
+     "title": "Corrine Corrina",
+     "writers": [
+      "Bo Chatmon",
+      "J. Mayo Williams"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-10/18"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "141",
+     "masters": [
+      "DAL 975-1"
+     ],
+     "title": "Let Me Call You Sweetheart",
+     "writers": [
+      "Whitson",
+      "Friedman"
+     ],
+     "singles": [
+      "Co 20513"
+     ],
+     "cds": [
+      "BCD 15933-5/8"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "142",
+     "masters": [
+      "DAL 976-1"
+     ],
+     "title": "Blue Bonnet Rag",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Vo/OK unissued"
+     ],
+     "albums": [
+      "C2 40149"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "142A",
+     "masters": [
+      "DAL 976-2"
+     ],
+     "title": "Blue Bonnet Rag",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Vo/OK 05523",
+      "Co 37647/20246"
+     ],
+     "cds": [
+      "BCD 15933-5/9"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "143",
+     "masters": [
+      "DAL 978-1"
+     ],
+     "title": "Time Changes Everything",
+     "writers": [
+      "Tommy Duncan"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "CK 48958"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "143A",
+     "masters": [
+      "DAL 978-2"
+     ],
+     "title": "Time Changes Everything",
+     "writers": [
+      "Tommy Duncan"
+     ],
+     "singles": [
+      "OK 05753",
+      "Cq 9394",
+      "Co 37308/20111",
+      "Co 6368 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-5/10"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "144",
+     "masters": [
+      "DAL 979-2"
+     ],
+     "title": "Medley Of Spanish Waltzes (La Golondrina, Lady Of Spain, Cielito Lindo)",
+     "writers": [
+      "Serradell/Reaves",
+      "Evans/-"
+     ],
+     "singles": [
+      "Vo/OK 05523",
+      "Cq 9603",
+      "Co 37647/20246"
+     ],
+     "cds": [
+      "BCD 15933-5/11"
+     ],
+     "vocal": "trio",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Liner notes for P 14390 incorrectly cite take one for DAL 970, rather than take two."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 16, 1940",
+   "place": "prob. Blackstone Hotel, Fort Worth, Texas",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "poss. Herman Arnspiger",
+     "role": "guitar"
+    },
+    {
+     "name": "Eldon Shamblin",
+     "role": "lead/rhythm guitar"
+    },
+    {
+     "name": "Johnnie Lee Wills",
+     "role": "banjo/rhythm guitar"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Thomas C. 'Son' Lansford",
+     "role": "bass"
+    },
+    {
+     "name": "William E. 'Smoky' Dacus",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Lewis E. 'Louie' Tierney",
+     "role": "fiddle/saxophone"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    },
+    {
+     "name": "Joe Frank Ferguson",
+     "role": "saxophone"
+    },
+    {
+     "name": "Murel Wayne Johnson",
+     "role": "saxophone"
+    },
+    {
+     "name": "Robert 'Zeb' McNally",
+     "role": "saxophone"
+    },
+    {
+     "name": "poss. Lloyd E. 'Tiny' Mott",
+     "role": "saxophone"
+    },
+    {
+     "name": "Walter Earle 'Tubby' Lewis",
+     "role": "trumpet"
+    },
+    {
+     "name": "Everett Stover",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "145",
+     "masters": [
+      "DAL 977-1"
+     ],
+     "title": "Bob Wills Special",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "CMF 010"
+     ],
+     "cds": [
+      "BCD 15933-10/19"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "145A",
+     "masters": [
+      "DAL 977-2"
+     ],
+     "title": "Bob Wills Special",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "OK 05694",
+      "Cq 9400",
+      "Co 37014/20040",
+      "Co 150 (CDN)",
+      "Co 1026 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-5/12"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "146",
+     "masters": [
+      "DAL 980-1/1A"
+     ],
+     "title": "Big Beaver",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "OK 05905",
+      "Cq 9386"
+     ],
+     "cds": [
+      "BCD 15933-5/13"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "146A",
+     "masters": [
+      "DAL 980-1B/1C/2"
+     ],
+     "title": "Big Beaver",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Co 37308/20111",
+      "Co 6368 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-10/21"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "146B",
+     "masters": [
+      "DAL 980-3"
+     ],
+     "title": "Big Beaver",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-10/20"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "147",
+     "masters": [
+      "DAL 981-1"
+     ],
+     "title": "New San Antonio Rose",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "OK 05694",
+      "Cq 9603",
+      "Co 37014/20040",
+      "Co 37306/20109",
+      "Co 52029",
+      "V-Disc 115",
+      "Co 150 (CDN)",
+      "Co 1026 (CDN)",
+      "Co 6366 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-5/14"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "147A",
+     "masters": [
+      "DAL 981-2"
+     ],
+     "title": "New San Antonio Rose",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "B 2805 (EP)"
+     ],
+     "albums": [
+      "HL 9003"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "148",
+     "masters": [
+      "DAL 982-1"
+     ],
+     "title": "Wait 'Til You See",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-5/15"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "148A",
+     "masters": [
+      "DAL 982-2"
+     ],
+     "title": "Wait 'Til You See",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "P 14390"
+     ],
+     "vocal": "Wills",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Liner notes for P 14390 incorrectly cite take one for DAL 982, rather than take two."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 24, 1941",
+   "place": "Blackstone Hotel, Fort Worth, Texas",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Eldon Shamblin",
+     "role": "electric lead guitar/acoustic lead/rhythm guitar"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Thomas C. 'Son' Lansford",
+     "role": "bass"
+    },
+    {
+     "name": "Eugene Tomlins",
+     "role": "drums"
+    },
+    {
+     "name": "Lewis E. 'Louie' Tierney",
+     "role": "fiddle/saxophone"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    },
+    {
+     "name": "Don Harlan",
+     "role": "clarinet/saxophone"
+    },
+    {
+     "name": "Murel Wayne Johnson",
+     "role": "saxophone/clarinet"
+    },
+    {
+     "name": "Robert 'Zeb' McNally",
+     "role": "saxophone"
+    },
+    {
+     "name": "Walter Earle 'Tubby' Lewis",
+     "role": "trumpet"
+    },
+    {
+     "name": "Jamie McIntosh",
+     "role": "trumpet"
+    },
+    {
+     "name": "poss. Everett Stover",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "149",
+     "masters": [
+      "DAL 1168-1"
+     ],
+     "title": "Liebestraum",
+     "writers": [
+      "arr. Wills & Band"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "C2 40149"
+     ],
+     "cds": [
+      "BCD 15933-5/16"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "149A",
+     "masters": [
+      "DAL 1168-2"
+     ],
+     "title": "Liebestraum",
+     "writers": [
+      "arr. Wills & Band"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "TLCW 07"
+     ],
+     "cds": [
+      "BCD 15933-10/22"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "150",
+     "masters": [
+      "DAL 1169-1"
+     ],
+     "title": "Lyla Lou",
+     "writers": [
+      "Sims",
+      "Ferris"
+     ],
+     "singles": [
+      "OK 06327",
+      "Cq 9819"
+     ],
+     "cds": [
+      "BCD 15933-5/17"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "150A",
+     "masters": [
+      "DAL 1169-2"
+     ],
+     "title": "Lyla Lou",
+     "writers": [
+      "Sims",
+      "Ferris"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "FC 37468"
+     ],
+     "cds": [
+      "BCD 15933-10/23"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "151",
+     "masters": [
+      "DAL 1170-1"
+     ],
+     "title": "New Worried Mind",
+     "writers": [
+      "Davis",
+      "Daffan"
+     ],
+     "singles": [
+      "OK 06101",
+      "Cq 9818",
+      "Co 37019/20045",
+      "Co 331 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-5/18"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "151A",
+     "masters": [
+      "DAL 1170-3"
+     ],
+     "title": "New Worried Mind",
+     "writers": [
+      "Davis",
+      "Daffan"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-10/24"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "152",
+     "masters": [
+      "DAL 1171-2"
+     ],
+     "title": "La Paloma",
+     "writers": [
+      "arr. Wills & band"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "P 15813"
+     ],
+     "cds": [
+      "BCD 15933-5/19"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "153",
+     "masters": [
+      "DAL 1172-1"
+     ],
+     "title": "Maiden's Prayer",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "OK 06205",
+      "Cq 9824"
+     ],
+     "cds": [
+      "BCD 15933-5/20"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "153A",
+     "masters": [
+      "DAL 1172-2"
+     ],
+     "title": "Maiden's Prayer",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "CK 48958"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "154",
+     "masters": [
+      "DAL 1173-1"
+     ],
+     "title": "Oh! You Pretty Woman",
+     "writers": [
+      "Dan Parker"
+     ],
+     "singles": [
+      "OK 06640",
+      "Cq 9821",
+      "Co 37022/20048"
+     ],
+     "cds": [
+      "BCD 15933-5/21"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "154A",
+     "masters": [
+      "DAL 1173-2"
+     ],
+     "title": "Oh! You Pretty Woman",
+     "writers": [
+      "Dan Parker"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "P 14390"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "155",
+     "masters": [
+      "DAL 1174-1"
+     ],
+     "title": "I Found A Dream",
+     "writers": [
+      "W. Johnson"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "KG 32416"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "155A",
+     "masters": [
+      "DAL 1174-2"
+     ],
+     "title": "I Found A Dream",
+     "writers": [
+      "W. Johnson"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-5/22"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "156",
+     "masters": [
+      "DAL 1175-1"
+     ],
+     "title": "The Girl I Left Behind Me",
+     "writers": [
+      "arr. Wills & band"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "C2 40149"
+     ],
+     "cds": [
+      "BCD 15933-10/25"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "156A",
+     "masters": [
+      "DAL 1175-2"
+     ],
+     "title": "The Girl I Left Behind Me",
+     "writers": [
+      "arr. Wills & band"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "E 37324"
+     ],
+     "cds": [
+      "BCD 15933-5/23"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "157",
+     "masters": [
+      "DAL 1176-1"
+     ],
+     "title": "I Knew The Moment I Lost You",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "OK 06640",
+      "Co 37022/20048"
+     ],
+     "cds": [
+      "BCD 15933-5/24"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "157A",
+     "masters": [
+      "DAL 1176-2"
+     ],
+     "title": "I Knew The Moment I Lost You",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-10/26"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "158",
+     "masters": [
+      "DAL 1177-1"
+     ],
+     "title": "Done And Gone",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "Cq 9821"
+     ],
+     "cds": [
+      "BCD 15933-5/25"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "158A",
+     "masters": [
+      "DAL 1177-2"
+     ],
+     "title": "Done And Gone",
+     "writers": [
+      "arr. Wills"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "P 14390"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "159",
+     "masters": [
+      "DAL 1178-1"
+     ],
+     "title": "Twin Guitar Special",
+     "writers": [
+      "McAuliffe",
+      "Shamblin"
+     ],
+     "singles": [
+      "OK 06327",
+      "Cq 9819"
+     ],
+     "cds": [
+      "BCD 15933-5/26"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "159A",
+     "masters": [
+      "DAL 1178-2"
+     ],
+     "title": "Twin Guitar Special",
+     "writers": [
+      "McAuliffe",
+      "Shamblin"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "P 14390"
+     ],
+     "cds": [
+      "BCD 15933-10/27"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "159B",
+     "masters": [
+      "DAL 1178-3"
+     ],
+     "title": "Twin Guitar Special",
+     "writers": [
+      "McAuliffe",
+      "Shamblin"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-10/28"
+     ],
+     "vocal": "instr.",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Liner notes for E 37324 incorrectly cite take one for DAL 1175, rather than take two."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 25, 1941",
+   "place": "Blackstone Hotel, Fort Worth, Texas",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Eldon Shamblin",
+     "role": "electric lead guitar/acoustic lead/rhythm guitar"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Thomas C. 'Son' Lansford",
+     "role": "bass"
+    },
+    {
+     "name": "Eugene Tomlins",
+     "role": "drums"
+    },
+    {
+     "name": "Lewis E. 'Louie' Tierney",
+     "role": "fiddle"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "160",
+     "masters": [
+      "DAL 1179-1"
+     ],
+     "title": "Mississippi Delta Blues",
+     "writers": [
+      "J. Neville",
+      "J. Rodgers"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "KG 32416"
+     ],
+     "cds": [
+      "BCD 15933-5/27"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "161",
+     "masters": [
+      "DAL 1180-1"
+     ],
+     "title": "Take Me Back To Tulsa",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "OK 06101",
+      "Cq 9818",
+      "Co 37019/20045",
+      "Co 37307/20110",
+      "Co 331 (CDN)",
+      "Co 6367 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-5/28"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "161A",
+     "masters": [
+      "DAL 1180-2"
+     ],
+     "title": "Take Me Back To Tulsa",
+     "writers": [
+      "Wills"
+     ],
+     "albums": [
+      "HL 9003"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "162",
+     "masters": [
+      "DAL 1181-1"
+     ],
+     "title": "Takin' It Home",
+     "writers": [
+      "Shamblin",
+      "Tierney"
+     ],
+     "singles": [
+      "OK 06205",
+      "Cq 9824"
+     ],
+     "cds": [
+      "BCD 15933-5/29"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "162A",
+     "masters": [
+      "DAL 1181-2"
+     ],
+     "title": "Takin' It Home",
+     "writers": [
+      "Shamblin",
+      "Tierney"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-10/29"
+     ],
+     "vocal": "instr."
+    }
+   ]
+  },
+  {
+   "date": "February 26, 1941",
+   "place": "Blackstone Hotel, Fort Worth, Texas",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Eldon Shamblin",
+     "role": "electric lead guitar/acoustic lead/rhythm guitar"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Thomas C. 'Son' Lansford",
+     "role": "bass"
+    },
+    {
+     "name": "Eugene Tomlins",
+     "role": "drums"
+    },
+    {
+     "name": "Lewis E. 'Louie' Tierney",
+     "role": "fiddle"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "163",
+     "masters": [
+      "DAL 1182-1"
+     ],
+     "title": "I'm Sorry We Said Goodbye",
+     "writers": [
+      "H. Huggins"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-6/1"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "164",
+     "masters": [
+      "DAL 1183-1"
+     ],
+     "title": "Honey, What You Gonna Do",
+     "writers": [
+      "L. McAuliffe",
+      "E. Shamblin"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "KG 32416"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "164",
+     "masters": [
+      "DAL 1183-2"
+     ],
+     "title": "Honey, What You Gonna Do",
+     "writers": [
+      "L. McAuliffe",
+      "E. Shamblin"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-6/2"
+     ],
+     "vocal": "Duncan",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Printed 164, the same as the entry before it. Other alternate takes have an A, so probably 164A."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 23, 1941",
+   "details": "21:00-24:00",
+   "place": "Columbia Studio, 6121 Sunset Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Eldon Shamblin",
+     "role": "acoustic lead/rhythm guitar"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Darrell Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Eugene Tomlins",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Lewis E. 'Louie' Tierney",
+     "role": "fiddle/saxophone"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    },
+    {
+     "name": "Don Harlan",
+     "role": "clarinet/saxophone"
+    },
+    {
+     "name": "Murel Wayne Johnson",
+     "role": "clarinet/saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "000",
+     "masters": [
+      "H 372-pre"
+     ],
+     "title": "Blue Bonnet Lane",
+     "writers": [
+      "Walker"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/1"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "165",
+     "masters": [
+      "H 372-2"
+     ],
+     "title": "Blue Bonnet Lane",
+     "writers": [
+      "Walker"
+     ],
+     "singles": [
+      "Cq 9822"
+     ],
+     "cds": [
+      "BCD 15933-6/3"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "165A",
+     "masters": [
+      "H 372-3"
+     ],
+     "title": "Blue Bonnet Lane",
+     "writers": [
+      "Walker"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/2"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "166",
+     "masters": [
+      "H 373-1"
+     ],
+     "title": "Bob Wills Stomp",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "OK 06371",
+      "Cq 9820",
+      "Co 37664/20263"
+     ],
+     "cds": [
+      "BCD 15933-6/4"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "166A",
+     "masters": [
+      "H 373-2"
+     ],
+     "title": "Bob Wills Stomp",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "CMF 010"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "167",
+     "masters": [
+      "H 374-1"
+     ],
+     "title": "Lil Liza Jane",
+     "writers": [
+      "deLachau"
+     ],
+     "singles": [
+      "OK 06371",
+      "Cq 9820",
+      "Co 37664/20263"
+     ],
+     "cds": [
+      "BCD 15933-6/5"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "167A",
+     "masters": [
+      "H 374-2"
+     ],
+     "title": "Lil Liza Jane",
+     "writers": [
+      "deLachau"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/3"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "168",
+     "masters": [
+      "H 375-1"
+     ],
+     "title": "Please Don't Leave Me",
+     "writers": [
+      "Ashlock"
+     ],
+     "singles": [
+      "OK 6681",
+      "Co 36593",
+      "Co 37025/20051"
+     ],
+     "cds": [
+      "BCD 15933-6/6"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "169",
+     "masters": [
+      "H 376-1"
+     ],
+     "title": "Don't Count Your Chickens",
+     "writers": [
+      "Walker"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "TLCW 07"
+     ],
+     "cds": [
+      "BCD 15933-6/7"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "170",
+     "masters": [
+      "H 377-1"
+     ],
+     "title": "Cherokee Maiden",
+     "writers": [
+      "Walker"
+     ],
+     "singles": [
+      "OK 06568",
+      "Cq 9822",
+      "Co 37422/20149"
+     ],
+     "cds": [
+      "BCD 15933-6/8"
+     ],
+     "vocal": "Duncan"
+    }
+   ]
+  },
+  {
+   "date": "July 24, 1941",
+   "details": "20:00-23:00",
+   "place": "Columbia Studio, 6121 Sunset Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Eldon Shamblin",
+     "role": "acoustic lead/rhythm guitar"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Darrell Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Eugene Tomlins",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Lewis E. 'Louie' Tierney",
+     "role": "fiddle/saxophone"
+    },
+    {
+     "name": "Alton Meeks 'Al' Stricklin",
+     "role": "piano"
+    },
+    {
+     "name": "Don Harlan",
+     "role": "clarinet/saxophone"
+    },
+    {
+     "name": "Murel Wayne Johnson",
+     "role": "clarinet/saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "171",
+     "masters": [
+      "none"
+     ],
+     "title": "New San Antonio Rose",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "TLCW 07"
+     ],
+     "cds": [
+      "BCD 15933-6/9"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "172",
+     "masters": [
+      "H 378-1"
+     ],
+     "title": "Ride On! (My Prairie Pinto)",
+     "writers": [
+      "Blackmore",
+      "Cortez"
+     ],
+     "singles": [
+      "OK 06568",
+      "Co 37422/20149"
+     ],
+     "cds": [
+      "BCD 15933-6/10"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "172A",
+     "masters": [
+      "H 378-2"
+     ],
+     "title": "Ride On! (My Prairie Pinto)",
+     "writers": [
+      "Blackmore",
+      "Cortez"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/4"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "173",
+     "masters": [
+      "H 379-1"
+     ],
+     "title": "Got A Letter From My Kid Today",
+     "writers": [
+      "Zaret",
+      "Whitney",
+      "Kramer"
+     ],
+     "singles": [
+      "Cq 9823"
+     ],
+     "cds": [
+      "BCD 15933-6/11"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "174",
+     "masters": [
+      "H 380-1"
+     ],
+     "title": "It's All Your Fault",
+     "writers": [
+      "Walker"
+     ],
+     "singles": [
+      "OK 06598",
+      "Co 37420/20147"
+     ],
+     "cds": [
+      "BCD 15933-6/12"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "174A",
+     "masters": [
+      "H 380-2"
+     ],
+     "title": "It's All Your Fault",
+     "writers": [
+      "Walker"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/5"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "175",
+     "masters": [
+      "H 381-1"
+     ],
+     "title": "Goodnight Little Sweetheart",
+     "writers": [
+      "Justice"
+     ],
+     "singles": [
+      "OK 06530",
+      "Cq 9823",
+      "Co 37428/20155",
+      "Co 550 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-6/13"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "176",
+     "masters": [
+      "H 382-1"
+     ],
+     "title": "Dusty Skies",
+     "writers": [
+      "Walker"
+     ],
+     "singles": [
+      "OK 06598",
+      "Co 37420/20147"
+     ],
+     "cds": [
+      "BCD 15933-6/14"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "177",
+     "masters": [
+      "H 383-1"
+     ],
+     "title": "My Life's Been A Pleasure",
+     "writers": [
+      "Ashlock"
+     ],
+     "singles": [
+      "OK 6681",
+      "Co 36593",
+      "Co 37025/20051"
+     ],
+     "cds": [
+      "BCD 15933-6/15"
+     ],
+     "vocal": "McAuliffe"
+    }
+   ]
+  },
+  {
+   "date": "July 14, 1942",
+   "details": "18:30-21:30",
+   "place": "Columbia Studio, 6121 Sunset Boulevard, Hollywood, California",
+   "producer": "Art Satherley",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Leon Huff",
+     "role": "vocal"
+    },
+    {
+     "name": "Doyle Salathiel",
+     "role": "guitar"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Darrell Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Robert 'Bob' Fitzgerald",
+     "role": "drums"
+    },
+    {
+     "name": "James 'Joe' Holley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Lewis E. 'Louie' Tierney",
+     "role": "fiddle"
+    },
+    {
+     "name": "Morris 'Moe' Billington, Jr",
+     "role": "piano"
+    },
+    {
+     "name": "Woodrow 'Woody' Wood",
+     "role": "clarinet"
+    },
+    {
+     "name": "Reuben Daniel 'Danny' Alguire",
+     "role": "vocal/poss. trumpet*"
+    },
+    {
+     "name": "poss. William Alex Brashear or Benny Strickler",
+     "role": "trumpet*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "178",
+     "masters": [
+      "H 834-1"
+     ],
+     "title": "We Might As Well Forget It*",
+     "writers": [
+      "Bond"
+     ],
+     "singles": [
+      "OK 6722",
+      "Co 37034/20059"
+     ],
+     "cds": [
+      "BCD 15933-6/16"
+     ],
+     "vocal": "Huff"
+    },
+    {
+     "number": "179",
+     "masters": [
+      "H 835-1"
+     ],
+     "title": "Drop Us Off At Bob's Place",
+     "writers": [
+      "Bond"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "TLCW 07"
+     ],
+     "cds": [
+      "BCD 15933-6/17"
+     ],
+     "vocal": "Huff"
+    },
+    {
+     "number": "180",
+     "masters": [
+      "H 836-1"
+     ],
+     "title": "Home In San Antone",
+     "writers": [
+      "F. Jenkins"
+     ],
+     "singles": [
+      "OK 6710",
+      "V-Disc 340"
+     ],
+     "cds": [
+      "BCD 15933-6/18"
+     ],
+     "vocal": "Alguire"
+    },
+    {
+     "number": "181",
+     "masters": [
+      "H 837-1"
+     ],
+     "title": "That Hot Lick Fiddlin' Man",
+     "writers": [
+      "Wills",
+      "Walker"
+     ],
+     "singles": [
+      "Co 20531"
+     ],
+     "cds": [
+      "BCD 15933-6/19"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "182",
+     "masters": [
+      "H 838-1"
+     ],
+     "title": "Liberty",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Co 37926/20373",
+      "Co 958 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-6/20"
+     ],
+     "vocal": "instr.",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Only one trumpet is heard on H-834, but the musician has not been ascertained."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 15, 1942",
+   "details": "19:00-22:30",
+   "place": "Columbia Studio, 6121 Sunset Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Leon Huff",
+     "role": "vocal"
+    },
+    {
+     "name": "Doyle Salathiel",
+     "role": "guitar"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Darrell Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Robert 'Bob' Fitzgerald",
+     "role": "drums"
+    },
+    {
+     "name": "James 'Joe' Holley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Lewis E. 'Louie' Tierney",
+     "role": "fiddle"
+    },
+    {
+     "name": "Morris 'Moe' Billington, Jr",
+     "role": "piano"
+    },
+    {
+     "name": "Cornelius 'Neil' Duer",
+     "role": "trombone*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "000",
+     "masters": [
+      "H 839-inc"
+     ],
+     "title": "Miss Molly",
+     "writers": [
+      "C. Walker"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/6"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "183",
+     "masters": [
+      "H 839-1"
+     ],
+     "title": "Miss Molly",
+     "writers": [
+      "C. Walker"
+     ],
+     "singles": [
+      "OK 6710",
+      "V-Disc 340",
+      "Co 37309/20112",
+      "Co 6369 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-6/21"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "183A",
+     "masters": [
+      "H 839-2"
+     ],
+     "title": "Miss Molly",
+     "writers": [
+      "C. Walker"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "TLCW 07"
+     ],
+     "cds": [
+      "BCD 15933-11/7"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "184",
+     "masters": [
+      "H 840-1"
+     ],
+     "title": "It Never Can Be",
+     "writers": [
+      "C. Walker"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-6/22"
+     ],
+     "vocal": "Huff"
+    },
+    {
+     "number": "184A",
+     "masters": [
+      "H 840-2"
+     ],
+     "title": "It Never Can Be*",
+     "writers": [
+      "C. Walker"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/8"
+     ],
+     "vocal": "Huff"
+    },
+    {
+     "number": "185",
+     "masters": [
+      "H 841-1"
+     ],
+     "title": "Honeymoon Trail*",
+     "writers": [
+      "C. Walker"
+     ],
+     "singles": [
+      "Co 20487",
+      "Co 1175 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-6/23"
+     ],
+     "vocal": "trio"
+    },
+    {
+     "number": "186",
+     "masters": [
+      "H 842-1"
+     ],
+     "title": "It Seems Like Yesterday*",
+     "writers": [
+      "Red Agnew",
+      "Bob Wills"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-6/24"
+     ],
+     "vocal": "Huff"
+    },
+    {
+     "number": "187",
+     "masters": [
+      "H 843-1"
+     ],
+     "title": "You're From Texas",
+     "writers": [
+      "Walker"
+     ],
+     "singles": [
+      "OK 6722",
+      "Co 37034/20059"
+     ],
+     "cds": [
+      "BCD 15933-6/25"
+     ],
+     "vocal": "McAuliffe"
+    },
+    {
+     "number": "188",
+     "masters": [
+      "H 844-1"
+     ],
+     "title": "Goodbye, Liza Jane",
+     "writers": [
+      "Duncan"
+     ],
+     "singles": [
+      "Co 20555"
+     ],
+     "cds": [
+      "BCD 15933-6/26"
+     ],
+     "vocal": "McAuliffe",
+     "notes": [
+      {
+       "from": "source",
+       "text": "TLCW 07 cites take one for Miss Molly but take 2 is used."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 16, 1942",
+   "details": "18:30-22:30",
+   "place": "Columbia Studio, 6121 Sunset Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Robert Emerson 'Bob' Lee",
+     "role": "vocal"
+    },
+    {
+     "name": "Leon Huff",
+     "role": "vocal"
+    },
+    {
+     "name": "Doyle Salathiel",
+     "role": "electric guitar"
+    },
+    {
+     "name": "William Leon McAuliffe",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Darrell Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Robert 'Bob' Fitzgerald",
+     "role": "drums"
+    },
+    {
+     "name": "James 'Joe' Holley",
+     "role": "fiddle*"
+    },
+    {
+     "name": "Lewis E. 'Louie' Tierney",
+     "role": "fiddle/tenor saxophone"
+    },
+    {
+     "name": "Morris 'Moe' Billington, Jr",
+     "role": "piano"
+    },
+    {
+     "name": "George Balay",
+     "role": "clarinet/tenor saxophone"
+    },
+    {
+     "name": "Don Harlan",
+     "role": "clarinet/alto saxophone/poss. baritone saxophone on H-846-2"
+    },
+    {
+     "name": "Woodrow 'Woody' Wood",
+     "role": "clarinet/alto saxophone"
+    },
+    {
+     "name": "Cornelius 'Neil' Duer",
+     "role": "trombone"
+    },
+    {
+     "name": "Reuben Daniel 'Danny' Alguire",
+     "role": "trumpet"
+    },
+    {
+     "name": "William Alex Brashear",
+     "role": "trumpet"
+    },
+    {
+     "name": "Benny Strickler",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "189",
+     "masters": [
+      "H 845-1"
+     ],
+     "title": "My Confession*",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "OK 6703",
+      "Co 37030/20055"
+     ],
+     "cds": [
+      "BCD 15933-7/1"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "189A",
+     "masters": [
+      "H 845-?"
+     ],
+     "title": "My Confession*",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "HL 7304"
+     ],
+     "vocal": "Wills"
+    },
+    {
+     "number": "190",
+     "masters": [
+      "H 846-1"
+     ],
+     "title": "Ten Years",
+     "writers": [
+      "Johnny Bond"
+     ],
+     "singles": [
+      "OK 6692",
+      "Co 37405/20132"
+     ],
+     "cds": [
+      "BCD 15933-7/2"
+     ],
+     "vocal": "Huff"
+    },
+    {
+     "number": "190A",
+     "masters": [
+      "H 846-2"
+     ],
+     "title": "Ten Years",
+     "writers": [
+      "Johnny Bond"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "TLCW 07"
+     ],
+     "vocal": "Huff"
+    },
+    {
+     "number": "191",
+     "masters": [
+      "H 847-1"
+     ],
+     "title": "This Little Rosary",
+     "writers": [
+      "C. Walker"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-7/3"
+     ],
+     "vocal": "Lee"
+    },
+    {
+     "number": "192",
+     "masters": [
+      "H 848-1"
+     ],
+     "title": "When It's Honey Suckle Time In The Valley",
+     "writers": [
+      "Jack Baxley",
+      "Vince Morgan"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "albums": [
+      "C2 40149"
+     ],
+     "cds": [
+      "BCD 15933-7/4"
+     ],
+     "vocal": "Huff"
+    },
+    {
+     "number": "193",
+     "masters": [
+      "H 849-1"
+     ],
+     "title": "Let's Ride With Bob",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "OK 6692",
+      "Co 37405/20132"
+     ],
+     "cds": [
+      "BCD 15933-7/5"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "194",
+     "masters": [
+      "H 850-1"
+     ],
+     "title": "My Laddie",
+     "writers": [
+      "Tommy Duncan"
+     ],
+     "singles": [
+      "OK unissued"
+     ],
+     "cds": [
+      "BCD 15933-7/6"
+     ],
+     "vocal": "Huff"
+    },
+    {
+     "number": "195",
+     "masters": [
+      "H 851-1"
+     ],
+     "title": "Whose Heart Are You Breaking Now?",
+     "writers": [
+      "F. Jenkins"
+     ],
+     "singles": [
+      "OK 6703",
+      "Co 37030/20055"
+     ],
+     "cds": [
+      "BCD 15933-7/7"
+     ],
+     "vocal": "Huff"
+    }
+   ]
+  },
+  {
+   "date": "January 24, 1945",
+   "details": "21:30-01:30",
+   "place": "Columbia Studio, 6121 Sunset Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Maurice Cameron Hill",
+     "role": "electric guitar"
+    },
+    {
+     "name": "James Otis 'Jimmy' Wyble",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Noel Edwin Boggs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ted Adams",
+     "role": "bass"
+    },
+    {
+     "name": "John Melvin 'Monte' Mountjoy",
+     "role": "drums"
+    },
+    {
+     "name": "James 'Joe' Holley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Millard Kelso",
+     "role": "piano"
+    },
+    {
+     "name": "William Alex Brashear",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "196",
+     "masters": [
+      "H 1241-3"
+     ],
+     "title": "Hang Your Head In Shame",
+     "writers": [
+      "E.G. Nelson",
+      "S. Nelson",
+      "Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "albums": [
+      "C2 40149"
+     ],
+     "cds": [
+      "BCD 15933-7/8"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "196A",
+     "masters": [
+      "H 1241-4"
+     ],
+     "title": "Hang Your Head In Shame",
+     "writers": [
+      "E.G. Nelson",
+      "S. Nelson",
+      "Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "albums": [
+      "HL 7304"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "197",
+     "masters": [
+      "H 1242-3"
+     ],
+     "title": "Smoke On The Water",
+     "writers": [
+      "Nunn",
+      "Clements"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-7/9"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "198",
+     "masters": [
+      "H 1243-1"
+     ],
+     "title": "Texas Playboy Rag",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "albums": [
+      "HL 7304"
+     ],
+     "cds": [
+      "BCD 15933-7/10"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "199",
+     "masters": [
+      "H 1244-1"
+     ],
+     "title": "Bluer Than Blue",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "albums": [
+      "TLCW 07"
+     ],
+     "cds": [
+      "BCD 15933-7/11"
+     ],
+     "vocal": "Duncan"
+    }
+   ]
+  },
+  {
+   "date": "January 26, 1945",
+   "details": "20:15-24:15",
+   "place": "Columbia Studio, 6121 Sunset Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Maurice Cameron Hill",
+     "role": "electric guitar"
+    },
+    {
+     "name": "James Otis 'Jimmy' Wyble",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Noel Edwin Boggs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ted Adams",
+     "role": "bass"
+    },
+    {
+     "name": "John Melvin 'Monte' Mountjoy",
+     "role": "drums"
+    },
+    {
+     "name": "James 'Joe' Holley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Millard Kelso",
+     "role": "piano"
+    },
+    {
+     "name": "William Alex Brashear",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "200",
+     "masters": [
+      "H 1241-2"
+     ],
+     "title": "Hang Your Head In Shame",
+     "writers": [
+      "E. Nelson",
+      "S. Nelson",
+      "Fred Rose"
+     ],
+     "singles": [
+      "OK 6736"
+     ],
+     "cds": [
+      "BCD 15933-7/12"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "201",
+     "masters": [
+      "H 1242-2"
+     ],
+     "title": "Smoke On The Water",
+     "writers": [
+      "Nunn",
+      "Clements"
+     ],
+     "singles": [
+      "OK 6736"
+     ],
+     "cds": [
+      "BCD 15933-7/13"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "202",
+     "masters": [
+      "H 1243-2"
+     ],
+     "title": "Texas Playboy Rag",
+     "writers": [
+      "Wills"
+     ],
+     "singles": [
+      "Co 36841/20002",
+      "Co 762 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-7/14"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "203",
+     "masters": [
+      "H 1244-1"
+     ],
+     "title": "Bluer Than Blue",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "albums": [
+      "TLCW 07"
+     ],
+     "cds": [
+      "BCD 15933-7/15"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "000",
+     "masters": [
+      "H 1245-inc"
+     ],
+     "title": "Roly Poly",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-7/16"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "204",
+     "masters": [
+      "H 1245-1"
+     ],
+     "title": "Roly Poly",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co 36966/20019",
+      "Co 37309/20112",
+      "Co 801 (CDN)",
+      "Co 6369 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-7/17"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "204A",
+     "masters": [
+      "H 1245-2"
+     ],
+     "title": "Roly Poly",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/9"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "000",
+     "masters": [
+      "practice"
+     ],
+     "title": "Frankie Jean",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-7/18"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "205",
+     "masters": [
+      "H 1246-1"
+     ],
+     "title": "You Don't Care What Happens To Me",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "OK 6742"
+     ],
+     "cds": [
+      "BCD 15933-7/19"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "205A",
+     "masters": [
+      "H 1246-2"
+     ],
+     "title": "You Don't Care What Happens To Me",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/10"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "206",
+     "masters": [
+      "H 1247-1"
+     ],
+     "title": "Stay A Little Longer",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "Co 37097/20078"
+     ],
+     "cds": [
+      "BCD 15933-7/20"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "206A",
+     "masters": [
+      "H 1247-2"
+     ],
+     "title": "Stay A Little Longer",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "albums": [
+      "C2 40149"
+     ],
+     "cds": [
+      "BCD 15933-11/11"
+     ],
+     "vocal": "Duncan",
+     "notes": [
+      {
+       "from": "source",
+       "text": "H 1244-1 from January 26 does not duplicate H 1244-1 from January 24 since master and take numbers were re-used."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 28, 1945",
+   "details": "18:30-21:45",
+   "place": "Columbia Studio, 6121 Sunset Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Maurice Cameron Hill",
+     "role": "electric guitar"
+    },
+    {
+     "name": "James Otis 'Jimmy' Wyble",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Noel Edwin Boggs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ted Adams",
+     "role": "bass"
+    },
+    {
+     "name": "John Melvin 'Monte' Mountjoy",
+     "role": "drums"
+    },
+    {
+     "name": "James 'Joe' Holley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Millard Kelso",
+     "role": "piano"
+    },
+    {
+     "name": "William Alex Brashear",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "207",
+     "masters": [
+      "H 1250-1"
+     ],
+     "title": "You Should Have Thought Of That Before",
+     "writers": [
+      "Browne"
+     ],
+     "singles": [
+      "Co 37824/20359",
+      "Co 952 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-7/21"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "207A",
+     "masters": [
+      "H 1250-2"
+     ],
+     "title": "You Should Have Thought Of That Before",
+     "writers": [
+      "Browne"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/12"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "208",
+     "masters": [
+      "H 1251-1"
+     ],
+     "title": "I Can't Go On This Way",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co 37097/20078",
+      "Co 37307/20110",
+      "Co 6367 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-7/22"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "209",
+     "masters": [
+      "H 1252-1"
+     ],
+     "title": "I'm Thru Wastin' Time On You",
+     "writers": [
+      "Tommy Duncan",
+      "Ekko Whelan"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-7/23"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "210",
+     "masters": [
+      "H 1253-1"
+     ],
+     "title": "Easy Rockin' Chair",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-7/24"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "211",
+     "masters": [
+      "H 1254-1"
+     ],
+     "title": "Just A Plain Old Country Boy",
+     "writers": [
+      "Tommy Duncan"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "albums": [
+      "P 15813"
+     ],
+     "cds": [
+      "BCD 15933-7/25"
+     ],
+     "vocal": "Duncan"
+    }
+   ]
+  },
+  {
+   "date": "April 20, 1945",
+   "details": "3 hours",
+   "place": "Columbia Studio, 6121 Sunset Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "James Otis 'Jimmy' Wyble",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Noel Edwin Boggs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ted Adams",
+     "role": "bass"
+    },
+    {
+     "name": "John Melvin 'Monte' Mountjoy",
+     "role": "drums"
+    },
+    {
+     "name": "Felton 'Preacher' Harkness",
+     "role": "fiddle"
+    },
+    {
+     "name": "James 'Joe' Holley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Millard Kelso",
+     "role": "piano"
+    },
+    {
+     "name": "William Alex Brashear",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "212",
+     "masters": [
+      "H 1366-1"
+     ],
+     "title": "Stars And Stripes On Iwo Jima",
+     "writers": [
+      "Wills",
+      "C. Johnsen"
+     ],
+     "singles": [
+      "OK 6742"
+     ],
+     "cds": [
+      "BCD 15933-8/1"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "213",
+     "masters": [
+      "H 1367-1"
+     ],
+     "title": "Silver Dew On The Blue Grass Tonight",
+     "writers": [
+      "Burt"
+     ],
+     "singles": [
+      "Co 36841/20002",
+      "Co 762 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-8/2"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "214",
+     "masters": [
+      "H 1368-1"
+     ],
+     "title": "I'm So Glad I Met You",
+     "writers": [
+      "Holley",
+      "Wills"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-8/3"
+     ],
+     "vocal": "Holley"
+    },
+    {
+     "number": "215",
+     "masters": [
+      "H 1369-1"
+     ],
+     "title": "New Spanish Two Step",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "Co 36966/20019",
+      "Co 801 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-8/4"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "215A",
+     "masters": [
+      "H 1369-2"
+     ],
+     "title": "New Spanish Two Step",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/13"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "215B",
+     "masters": [
+      "H 1369-3"
+     ],
+     "title": "New Spanish Two Step",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "albums": [
+      "C2 40149"
+     ],
+     "vocal": "Duncan"
+    }
+   ]
+  },
+  {
+   "date": "October 3, 1945",
+   "details": "19:45-23:45",
+   "place": "Columbia Studio, 6121 Sunset Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Lester Barnard, Jr",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Harley Huggins",
+     "role": "guitar"
+    },
+    {
+     "name": "Bill Mounce",
+     "role": "banjo"
+    },
+    {
+     "name": "Clelland Irving 'Les' Anderson",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Jack Wills",
+     "role": "bass"
+    },
+    {
+     "name": "Edward John 'Johnnie Edwards' Courville",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "James 'Joe' Holley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Lewis E. 'Louie' Tierney",
+     "role": "fiddle"
+    },
+    {
+     "name": "Millard Kelso",
+     "role": "piano"
+    },
+    {
+     "name": "William Alex Brashear",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "216",
+     "masters": [
+      "H 1551-1"
+     ],
+     "title": "Empty Chair At The Christmas Table",
+     "writers": [
+      "Wills",
+      "Johnsen",
+      "Sundin"
+     ],
+     "singles": [
+      "Co 36881/20008"
+     ],
+     "cds": [
+      "BCD 15933-8/5"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "217",
+     "masters": [
+      "H 1552-1"
+     ],
+     "title": "I'm Feelin' Bad",
+     "writers": [
+      "Wills",
+      "Huggins"
+     ],
+     "singles": [
+      "Co 20555"
+     ],
+     "cds": [
+      "BCD 15933-8/6"
+     ],
+     "vocal": "Huggins"
+    },
+    {
+     "number": "217A",
+     "masters": [
+      "H 1552-2"
+     ],
+     "title": "I'm Feelin' Bad",
+     "writers": [
+      "Wills",
+      "Huggins"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/14"
+     ],
+     "vocal": "Huggins"
+    },
+    {
+     "number": "218",
+     "masters": [
+      "H 1553-1"
+     ],
+     "title": "White Cross On Okinawa",
+     "writers": [
+      "Wills",
+      "Johnsen",
+      "Sundin"
+     ],
+     "singles": [
+      "Co 36881/20008"
+     ],
+     "cds": [
+      "BCD 15933-8/7"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "219",
+     "masters": [
+      "H 1554-1"
+     ],
+     "title": "This Is Southland",
+     "writers": [
+      "Wills",
+      "Anderson"
+     ],
+     "singles": [
+      "Co 38137/20412",
+      "Co 1051 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-8/8"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "219A",
+     "masters": [
+      "H 1554-2"
+     ],
+     "title": "This Is Southland",
+     "writers": [
+      "Wills",
+      "Anderson"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/15"
+     ],
+     "vocal": "instr."
+    }
+   ]
+  },
+  {
+   "date": "September 3, 1946",
+   "details": "22:00-01:10",
+   "place": "Columbia Studio, 6121 Sunset Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Dean & Evelyn McKinney",
+     "role": "vocal"
+    },
+    {
+     "name": "Lester Barnard, Jr",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Jimmie Widener",
+     "role": "banjo"
+    },
+    {
+     "name": "Billie M. 'Tiny' Moore",
+     "role": "electric mandolin"
+    },
+    {
+     "name": "Herbert L. 'Herb' Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Jack Wills",
+     "role": "bass"
+    },
+    {
+     "name": "Johnny Cuviello",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "James 'Joe' Holley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Millard Kelso",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "000",
+     "masters": [
+      "H 2004-inc"
+     ],
+     "title": "Cotton Eyed Joe",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-8/9"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "220",
+     "masters": [
+      "H 2004-1"
+     ],
+     "title": "Cotton Eyed Joe",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "Co 37212/20094"
+     ],
+     "cds": [
+      "BCD 15933-8/10"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "221",
+     "masters": [
+      "H 2005-1"
+     ],
+     "title": "Staccato Waltz",
+     "writers": [
+      "Allender"
+     ],
+     "singles": [
+      "Co 37212/20094"
+     ],
+     "cds": [
+      "BCD 15933-8/11"
+     ],
+     "vocal": "trio"
+    },
+    {
+     "number": "221A",
+     "masters": [
+      "H 2005-2"
+     ],
+     "title": "Staccato Waltz",
+     "writers": [
+      "Allender"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "albums": [
+      "HL 7345"
+     ],
+     "vocal": "trio"
+    },
+    {
+     "number": "222",
+     "masters": [
+      "H 2006-1"
+     ],
+     "title": "Punkin' Stomp",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "Co 37564/20188"
+     ],
+     "cds": [
+      "BCD 15933-8/12"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "222A",
+     "masters": [
+      "H 2006-2"
+     ],
+     "title": "Punkin' Stomp",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/16"
+     ],
+     "vocal": "instr."
+    }
+   ]
+  },
+  {
+   "date": "September 5, 1946",
+   "details": "22:30-02:00",
+   "place": "Columbia Studio, 6121 Sunset Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Dean & Evelyn McKinney",
+     "role": "vocal"
+    },
+    {
+     "name": "Lester Barnard, Jr",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Jimmie Widener",
+     "role": "banjo"
+    },
+    {
+     "name": "Billie M. 'Tiny' Moore",
+     "role": "electric mandolin"
+    },
+    {
+     "name": "Herbert L. 'Herb' Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Jack Wills",
+     "role": "bass"
+    },
+    {
+     "name": "Johnny Cuviello",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "James 'Joe' Holley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Millard Kelso",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "223",
+     "masters": [
+      "H 2007-1"
+     ],
+     "title": "Sugar Moon",
+     "writers": [
+      "Wills",
+      "Walker"
+     ],
+     "singles": [
+      "Co 37313/20113",
+      "Co 877 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-8/13"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "223A",
+     "masters": [
+      "H 2007-2"
+     ],
+     "title": "Sugar Moon",
+     "writers": [
+      "Wills",
+      "Walker"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "albums": [
+      "TL P 15836 STW-119"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "223B",
+     "masters": [
+      "H 2007-3"
+     ],
+     "title": "Sugar Moon",
+     "writers": [
+      "Wills",
+      "Walker"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "CK 48958"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "224",
+     "masters": [
+      "H 2008-1"
+     ],
+     "title": "Rose Of Old Pawnee",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co 37357/20122",
+      "Co 888 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-8/14"
+     ],
+     "vocal": "McKinneys"
+    },
+    {
+     "number": "225",
+     "masters": [
+      "H 2009-1"
+     ],
+     "title": "How Can It Be Wrong",
+     "writers": [
+      "Wills",
+      "Walker"
+     ],
+     "singles": [
+      "Co 37564/20188"
+     ],
+     "cds": [
+      "BCD 15933-8/15"
+     ],
+     "vocal": "Widener"
+    },
+    {
+     "number": "225A",
+     "masters": [
+      "H 2009-2"
+     ],
+     "title": "How Can It Be Wrong",
+     "writers": [
+      "Wills",
+      "Walker"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/17"
+     ],
+     "vocal": "Widener"
+    },
+    {
+     "number": "226",
+     "masters": [
+      "H 2010-1"
+     ],
+     "title": "Brain Cloudy Blues",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "Co 37313/20113",
+      "Co 877 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-8/16"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "226A",
+     "masters": [
+      "H 2010-2"
+     ],
+     "title": "Brain Cloudy Blues",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/18"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "227",
+     "masters": [
+      "H 2011-1"
+     ],
+     "title": "Bob Wills Boogie",
+     "writers": [
+      "Wills",
+      "Kelso",
+      "Barnard"
+     ],
+     "singles": [
+      "Co 37357/20122",
+      "Co 888 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-8/17"
+     ],
+     "vocal": "instr."
+    }
+   ]
+  },
+  {
+   "date": "September 6, 1946",
+   "details": "03:00-06:00",
+   "place": "Columbia Studio, 6121 Sunset Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Dean & Evelyn McKinney",
+     "role": "vocal"
+    },
+    {
+     "name": "Lester Barnard, Jr",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Jimmie Widener",
+     "role": "banjo"
+    },
+    {
+     "name": "Billie M. 'Tiny' Moore",
+     "role": "electric mandolin"
+    },
+    {
+     "name": "Herbert L. 'Herb' Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Jack Wills",
+     "role": "bass"
+    },
+    {
+     "name": "Johnny Cuviello",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "James 'Joe' Holley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Millard Kelso",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "228",
+     "masters": [
+      "H 2012-1"
+     ],
+     "title": "There's A Big Rock In The Road",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co 37205/20093",
+      "Co 855 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-8/18"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "229",
+     "masters": [
+      "H 2013-1"
+     ],
+     "title": "I Got A Cinder In My Eye",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-8/19"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "230",
+     "masters": [
+      "H 2014-1"
+     ],
+     "title": "Go To Sleep Our Baby",
+     "writers": [
+      "Nicholas Daniel Allender"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-8/20"
+     ],
+     "vocal": "McKinneys"
+    },
+    {
+     "number": "231",
+     "masters": [
+      "H 2015-1"
+     ],
+     "title": "Virginia",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "albums": [
+      "TLCW 07"
+     ],
+     "cds": [
+      "BCD 15933-8/21"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "231A",
+     "masters": [
+      "H 2015-2"
+     ],
+     "title": "Virginia",
+     "writers": [
+      "Wills",
+      "Duncan"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/19"
+     ],
+     "vocal": "Duncan"
+    }
+   ]
+  },
+  {
+   "date": "September 6, 1946",
+   "details": "23:00-02:00",
+   "place": "Columbia Studio, 6121 Sunset Boulevard, Hollywood, California",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Dean & Evelyn McKinney",
+     "role": "vocal"
+    },
+    {
+     "name": "Lester Barnard, Jr",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Jimmie Widener",
+     "role": "banjo"
+    },
+    {
+     "name": "Billie M. 'Tiny' Moore",
+     "role": "electric mandolin"
+    },
+    {
+     "name": "Herbert L. 'Herb' Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Jack Wills",
+     "role": "bass"
+    },
+    {
+     "name": "Johnny Cuviello",
+     "role": "drums"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "James 'Joe' Holley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Millard Kelso",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "232",
+     "masters": [
+      "H 2016-1"
+     ],
+     "title": "I'm Gonna Be Boss From Now On",
+     "writers": [
+      "Wills",
+      "Ashlock"
+     ],
+     "singles": [
+      "Co 37205/20093",
+      "Co 855 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-8/22"
+     ],
+     "vocal": "Ashlock"
+    },
+    {
+     "number": "232A",
+     "masters": [
+      "H 2016-2"
+     ],
+     "title": "I'm Gonna Be Boss From Now On",
+     "writers": [
+      "Wills",
+      "Ashlock"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "albums": [
+      "C2 40149"
+     ],
+     "cds": [
+      "BCD 15933-11/20"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "233",
+     "masters": [
+      "H 2017-1"
+     ],
+     "title": "Fat Boy Rag",
+     "writers": [
+      "Wills",
+      "Barnard"
+     ],
+     "singles": [
+      "Co 37824/20359",
+      "Co 952 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-8/23"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "000",
+     "masters": [
+      "none"
+     ],
+     "title": "Drum Test",
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-8/24"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "234",
+     "masters": [
+      "H 2018-1"
+     ],
+     "title": "The Kind Of Love I Can't Forget",
+     "writers": [
+      "Wills",
+      "Ashlock"
+     ],
+     "singles": [
+      "Co 37926/20373",
+      "Co 958 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-8/25"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "235",
+     "masters": [
+      "H 2019-1"
+     ],
+     "title": "There's Two Sides To Every Story",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/21"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "235A",
+     "masters": [
+      "H 2019-3"
+     ],
+     "title": "There's Two Sides To Every Story",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-8/26"
+     ],
+     "vocal": "Duncan"
+    }
+   ]
+  },
+  {
+   "date": "October 15, 1947",
+   "place": "Wrigley Building, Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Eldon Shamblin",
+     "role": "electric guitar/acoustic guitar*"
+    },
+    {
+     "name": "Ocie Stockard",
+     "role": "banjo/fiddle"
+    },
+    {
+     "name": "Billie M. 'Tiny' Moore",
+     "role": "electric mandolin/fiddle"
+    },
+    {
+     "name": "Herbert L. 'Herb' Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Jack Wills",
+     "role": "bass"
+    },
+    {
+     "name": "Johnny Cuviello",
+     "role": "drums"
+    },
+    {
+     "name": "Millard Kelso",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "236",
+     "masters": [
+      "CCO 4858-1"
+     ],
+     "title": "The Devil Ain't Lazy",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co 20458"
+     ],
+     "cds": [
+      "BCD 15933-9/1"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "236A",
+     "masters": [
+      "CCO 4858-2"
+     ],
+     "title": "The Devil Ain't Lazy",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/22"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "237",
+     "masters": [
+      "CCO 4859-1"
+     ],
+     "title": "A Sweet Kind Of Love",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co 37988/20391",
+      "Co 993 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-9/2"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "238",
+     "masters": [
+      "CCO 4860-1"
+     ],
+     "title": "Hometown Stomp",
+     "writers": [
+      "Wills",
+      "Remington"
+     ],
+     "singles": [
+      "Co 20487",
+      "Co 1175 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-9/3"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "238A",
+     "masters": [
+      "CCO 4860-2"
+     ],
+     "title": "Hometown Stomp",
+     "writers": [
+      "Wills",
+      "Remington"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/23"
+     ],
+     "vocal": "instr."
+    },
+    {
+     "number": "239",
+     "masters": [
+      "CCO 4861-1"
+     ],
+     "title": "Cowboy Stomp",
+     "writers": [
+      "Wills",
+      "Moore"
+     ],
+     "singles": [
+      "Co 37988/20931",
+      "Co 993 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-9/4"
+     ],
+     "vocal": "instr.",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Printed Co 37988/20931. No. 237, the other side of 37988, has 20391. Two digits are probably reversed here. Praguefrank’s list has 20391 for both."
+      }
+     ]
+    },
+    {
+     "number": "240",
+     "masters": [
+      "CCO 4862-1"
+     ],
+     "title": "Misery",
+     "writers": [
+      "Wills",
+      "Duncan",
+      "Moore"
+     ],
+     "singles": [
+      "Co 20582"
+     ],
+     "cds": [
+      "BCD 15933-9/5"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "240A",
+     "masters": [
+      "CCO 4862-3"
+     ],
+     "title": "Misery",
+     "writers": [
+      "Wills",
+      "Duncan",
+      "Moore"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/24"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "241",
+     "masters": [
+      "CCO 4863-1"
+     ],
+     "title": "Down In My Neck Of The Woods",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-9/6"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "241A",
+     "masters": [
+      "CCO 4863-2"
+     ],
+     "title": "Down In My Neck Of The Woods",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/25"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "242",
+     "masters": [
+      "CCO 4864-1"
+     ],
+     "title": "Bob Wills Schottische*",
+     "writers": [
+      "Wills",
+      "Moore"
+     ],
+     "singles": [
+      "Co 20458"
+     ],
+     "cds": [
+      "BCD 15933-9/7"
+     ],
+     "vocal": "calls by Duncan"
+    },
+    {
+     "number": "243",
+     "masters": [
+      "CCO 4865-1"
+     ],
+     "title": "I Just Don't Want That Kind Of Love",
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-9/8"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "243A",
+     "masters": [
+      "CCO 4865-3"
+     ],
+     "title": "I Just Don't Want That Kind Of Love",
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/26"
+     ],
+     "vocal": "Duncan"
+    }
+   ]
+  },
+  {
+   "date": "October 16, 1947",
+   "place": "Wrigley Building, Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Dean & Evelyn McKinney",
+     "role": "vocal"
+    },
+    {
+     "name": "Eldon Shamblin",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Ocie Stockard",
+     "role": "banjo/fiddle"
+    },
+    {
+     "name": "Billie M. 'Tiny' Moore",
+     "role": "electric mandolin/fiddle"
+    },
+    {
+     "name": "Herbert L. 'Herb' Remington",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Jack Wills",
+     "role": "bass"
+    },
+    {
+     "name": "Johnny Cuviello",
+     "role": "drums"
+    },
+    {
+     "name": "Millard Kelso",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "244",
+     "masters": [
+      "CCO 4866-1"
+     ],
+     "title": "Texarkana Baby",
+     "writers": [
+      "Fred Rose",
+      "Clark"
+     ],
+     "singles": [
+      "Co 38179/20424",
+      "Co 1080 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-9/9"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "244A",
+     "masters": [
+      "CCO 4866-2"
+     ],
+     "title": "Texarkana Baby",
+     "writers": [
+      "Fred Rose",
+      "Clark"
+     ],
+     "albums": [
+      "P 15813"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "245",
+     "masters": [
+      "CCO 4867-1"
+     ],
+     "title": "Good Time Cake-Walk",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co 20531"
+     ],
+     "cds": [
+      "BCD 15933-9/10"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "245A",
+     "masters": [
+      "CCO 4867-3"
+     ],
+     "title": "Good Time Cake-Walk",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/27"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "246",
+     "masters": [
+      "CCO 4868-1"
+     ],
+     "title": "Can't Get Enough Of Texas",
+     "writers": [
+      "Wills",
+      "Dilbeck"
+     ],
+     "singles": [
+      "Co 20513"
+     ],
+     "cds": [
+      "BCD 15933-9/11"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "246A",
+     "masters": [
+      "CCO 4868-2"
+     ],
+     "title": "Can't Get Enough Of Texas",
+     "writers": [
+      "Wills",
+      "Dilbeck"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/28"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "247",
+     "masters": [
+      "CCO 4869-1"
+     ],
+     "title": "You're There",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co 20582"
+     ],
+     "cds": [
+      "BCD 15933-9/12"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "248",
+     "masters": [
+      "CCO 4870-2"
+     ],
+     "title": "Thanks For The Heartaches (Thanks For The Tears)",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-9/13"
+     ],
+     "vocal": "McKinneys"
+    },
+    {
+     "number": "249",
+     "masters": [
+      "CCO 4871-1"
+     ],
+     "title": "New Texas Playboy Rag",
+     "writers": [
+      "Wills",
+      "Walker"
+     ],
+     "singles": [
+      "Co 38179/20424",
+      "Co 1080 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-9/14"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "249A",
+     "masters": [
+      "CCO 4871-3"
+     ],
+     "title": "New Texas Playboy Rag",
+     "writers": [
+      "Wills",
+      "Walker"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-11/29"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "250",
+     "masters": [
+      "CCO 4872-1"
+     ],
+     "title": "What's The Use To Take You Back Again",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15933-9/15"
+     ],
+     "vocal": "Duncan"
+    },
+    {
+     "number": "251",
+     "masters": [
+      "CCO 4873-1"
+     ],
+     "title": "Deep Water",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "Co 38137/20412",
+      "Co 1051 (CDN)"
+     ],
+     "cds": [
+      "BCD 15933-9/16"
+     ],
+     "vocal": "Duncan"
+    }
+   ]
+  },
+  {
+   "part": "Airchecks",
+   "date": "December 7, 1943",
+   "place": "KMTR Radio Station, Hollywood, California",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle/leader"
+    },
+    {
+     "name": "Laura Lee Owens",
+     "role": "vocal"
+    },
+    {
+     "name": "Richard 'Dick' Hamilton",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Clelland 'Les' Anderson",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifton 'Rip' Ramsey",
+     "role": "bass"
+    },
+    {
+     "name": "Howard Davis",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Paul Stambaugh",
+     "role": "piano"
+    },
+    {
+     "name": "Lewis E. 'Louie' Tierney",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jesse Thedford Ashlock",
+     "role": "fiddle"
+    },
+    {
+     "name": "Lloyd E. 'Tiny' Mott",
+     "role": "clarinet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "none"
+     ],
+     "title": "Cimarron",
+     "writers": [
+      "Johnny Bond"
+     ],
+     "cds": [
+      "BCD 15933-9/18"
+     ],
+     "vocal": "Laura Lee Owens"
+    }
+   ]
+  },
+  {
+   "part": "Airchecks",
+   "date": "c. Fall 1944",
+   "place": "prob. Hollywood, California",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle/leader"
+    },
+    {
+     "name": "Thomas Elmer 'Tommy' Duncan",
+     "role": "vocal"
+    },
+    {
+     "name": "Maurice Cameron Hill",
+     "role": "electric guitar"
+    },
+    {
+     "name": "James Otis 'Jimmy' Wyble",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Noel Edwin Boggs",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifton 'Rip' Ramsey",
+     "role": "bass"
+    },
+    {
+     "name": "John Melvin 'Monte' Mountjoy",
+     "role": "drums"
+    },
+    {
+     "name": "Millard Kelso",
+     "role": "piano"
+    },
+    {
+     "name": "James 'Joe' Holley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Lewis E. 'Louie' Tierney",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "2",
+     "masters": [
+      "none"
+     ],
+     "title": "Have I Stayed Away Too Long",
+     "writers": [
+      "Frank Loesser"
+     ],
+     "singles": [
+      "An 100",
+      "An 501"
+     ],
+     "cds": [
+      "BCD 15933-9/17"
+     ],
+     "vocal": "Duncan"
+    }
+   ]
+  },
+  {
+   "part": "Airchecks",
+   "date": "c. Fall 1945",
+   "place": "prob. KMJ, Fresno, California",
+   "personnel": [
+    {
+     "name": "James Robert 'Bob' Wills",
+     "role": "fiddle/leader"
+    },
+    {
+     "name": "Clelland 'Les' Anderson",
+     "role": "vocal"
+    },
+    {
+     "name": "Lester 'Junior' Barnard, Jr",
+     "role": "electric guitar"
+    },
+    {
+     "name": "poss. Harley Huggins",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Bill Mounce",
+     "role": "banjo"
+    },
+    {
+     "name": "Billy Jack Wills",
+     "role": "bass"
+    },
+    {
+     "name": "Edward John 'Johnny Edwards' Courville",
+     "role": "drums"
+    },
+    {
+     "name": "Millard Kelso",
+     "role": "piano"
+    },
+    {
+     "name": "James 'Joe' Holley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Lewis E. 'Louie' Tierney",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Alex Bashear",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "3",
+     "masters": [
+      "none"
+     ],
+     "title": "Stardust",
+     "writers": [
+      "Hoagy Carmichael",
+      "Mitchell Parish"
+     ],
+     "cds": [
+      "BCD 15933-9/19"
+     ],
+     "vocal": "Les Anderson"
+    },
+    {
+     "number": "4",
+     "masters": [
+      "none"
+     ],
+     "title": "My Buddy",
+     "writers": [
+      "Gus Kahn",
+      "Walter Donaldson"
+     ],
+     "cds": [
+      "BCD 15933-9/20"
+     ],
+     "vocal": "Les Anderson"
+    },
+    {
+     "number": "5",
+     "masters": [
+      "none"
+     ],
+     "title": "Tears On My Pillow",
+     "writers": [
+      "Gene Autry",
+      "Fred Rose"
+     ],
+     "cds": [
+      "BCD 15933-9/21"
+     ],
+     "vocal": "Les Anderson"
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "HL 9003": "Bob Wills Round-Up",
+  "HL 7304": "The Best Of Bob Wills And His Texas Playboys",
+  "HL 7345": "The Great Bob Wills",
+  "KG 32416": "The Bob Wills Anthology",
+  "P 14390": "Lone Star Rag",
+  "P 15813": "Bob Wills Special",
+  "P4 15542": "Legendary Songs Of The Old West",
+  "TL P 15836 STW-119": "Country Music: Bob Wills",
+  "TLCW 07": "Country & Western Classics: Bob Wills",
+  "FC 37468": "Columbia Historic Edition",
+  "E 37324": "OKeh Western Swing",
+  "TXR 2709": "1932–41",
+  "CMF 010": "Fiddle",
+  "C2 40149": "The Golden Era",
+  "CK 48958": "The Essential Bob Wills 1935–1947",
+  "BCD 15933": "San Antonio Rose"
+ },
+ "parts": [
+  {
+   "heading": "Airchecks",
+   "short": "Airchecks"
+  }
+ ]
+}

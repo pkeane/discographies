@@ -77,6 +77,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Louvin Brothers</h1>
 <p>Discography, 1947–1963: Apollo, Decca, MGM and Capitol, and radio shows. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters. The session data is from a web list (see Notes).</p>
+<p><a href="louvin_brothers.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -96,6 +97,7 @@ N|note taken from the list
 E|note added by the editor
 A|LP or CD number|album title                (end of file)
 Several values in one field: separated by "; ". Writers: separated by " - ".
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|Louvin Brothers: recordings of 1947–1963|1947–1963
@@ -545,6 +547,26 @@ A|REB 852|The Best Of The Early Louvin Brothers
 A|CMF 009|Radio Favorites 1951–57
 A|SDLP 044|The Louvin Brothers
 A|CCLP 0105|The Louvin Brothers Live At New River Ranch
+L|Ca|Capitol
+L|De|Decca
+L|EAP|Capitol EP
+L|E|MGM LP
+L|MGM K|MGM single
+L|T, ST, STBB|Capitol LP
+L|DT|Tower LP
+L|MS|Metro LP
+L|JS|Hilltop or Pickwick LP
+L|VL|Vocalion LP
+L|SS|Rounder LP
+L|LP|Golden Country LP
+L|REB|Rebel LP
+L|CMF|Country Music Foundation LP
+L|SDLP|Sundown LP
+L|CCLP|Copper Creek LP
+L|ECS|Capitol LP (Japan)
+L|ACM|Anthology Of Country Music LP
+L|CR|Charly
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -579,6 +601,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), by:f[7], s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

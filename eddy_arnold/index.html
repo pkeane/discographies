@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Eddy Arnold</h1>
 <p>Bluebird and RCA Victor discography, 1944–1950, and the 25 recordings of 1959–1962 on one CD. Recording sessions, personnel, master numbers, 78 rpm, 45 rpm and LP releases, and songwriters.</p>
+<p><a href="eddy_arnold.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -93,6 +94,7 @@ T|number|masters (;)|title|writers|45s and EPs (;)|LPs (;)|CDs (;)     BCD 15726
 N|note printed in the books
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|The Tennessee Plowboy And His Guitar, 1944–1950|1944–1950
@@ -348,6 +350,12 @@ A|LPM/LSP 2036|Thereby Hangs A Tale
 A|LPM/LSP 2578|Cattle Call
 A|BCD 15726|The Tennessee Plowboy And His Guitar
 A|BCD 15441|Cattle Call / Thereby Hangs A Tale
+L|20-, 21-, 37-, 47-, 48-, 61-|RCA Victor single, 20 and 21 on 78 rpm, 47 and 48 on 45 rpm
+L|P|RCA Victor album set, 78 rpm
+L|WP|RCA Victor album set, 45 rpm
+L|EPA, EPB|RCA Victor EP
+L|LPM, LSP|RCA Victor LP
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -384,6 +392,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

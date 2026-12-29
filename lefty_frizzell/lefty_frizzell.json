@@ -1,0 +1,9105 @@
+{
+ "title": "Lefty Frizzell",
+ "page": "https://pkeane.github.io/discographies/lefty_frizzell/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Life’s Like Poetry",
+   "number": "BCD 15550",
+   "period": "1950–1974",
+   "compilers": [
+    "Richard Weize"
+   ]
+  }
+ ],
+ "labels": {
+  "Co": "Columbia",
+  "B": "Columbia EP",
+  "H": "Columbia EP",
+  "ABC": "ABC",
+  "CL": "Columbia LP",
+  "C": "Columbia LP",
+  "KC": "Columbia LP",
+  "FC": "Columbia LP",
+  "HL": "Harmony LP",
+  "HS": "Harmony LP",
+  "H 30346": "Harmony LP",
+  "ROU SS": "Rounder LP",
+  "ABCD": "ABC LP",
+  "ABCX": "ABC LP",
+  "AC": "ABC LP",
+  "MCA": "MCA LP",
+  "BFX": "Bear Family LP",
+  "BCD": "Bear Family CD",
+  "CK": "Columbia CD",
+  "GP": "Columbia LP"
+ },
+ "sessions": [
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "July 25, 1950",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Art Satherley & Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Norman Stevens",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Jimmie Curtis",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bobby Williamson",
+     "role": "bass"
+    },
+    {
+     "name": "Pee Wee Stewart",
+     "role": "fiddle"
+    },
+    {
+     "name": "Madge Sutee",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "RHCO 4188-1"
+     ],
+     "title": "I Love You A Thousand Ways",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 20739-4",
+      "B 2802",
+      "H 17/H4 17 (20959)",
+      "Co 52019-4"
+     ],
+     "albums": [
+      "HL 9021",
+      "KC 33882",
+      "CL 1257/CS 8776",
+      "FC 37466",
+      "BFX 15100"
+     ],
+     "cds": [
+      "R2 71005",
+      "BCD 15550-1/1"
+     ]
+    },
+    {
+     "number": "2",
+     "masters": [
+      "RHCO 4189-1"
+     ],
+     "title": "If You've Got The Money, I've Got The Time",
+     "writers": [
+      "Lefty Frizzell",
+      "Jim Beck"
+     ],
+     "singles": [
+      "Co 20739-4",
+      "B 2802",
+      "H 17/H4 17 (20958)",
+      "Co 52019-4",
+      "Co 4-33040"
+     ],
+     "albums": [
+      "HL 9021",
+      "KC 33882",
+      "CL 1257/CS 8776",
+      "CL 2544",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/2",
+      "R2 71005"
+     ]
+    },
+    {
+     "number": "3",
+     "masters": [
+      "RHCO 4190-1"
+     ],
+     "title": "Shine, Shave, Shower (It's Saturday)",
+     "writers": [
+      "Lefty Frizzell",
+      "Jim Beck"
+     ],
+     "singles": [
+      "Co 20772-4"
+     ],
+     "albums": [
+      "CL 2488/CS 9288",
+      "ROU SS 11",
+      "BFX 15100"
+     ],
+     "cds": [
+      "R2 71005",
+      "BCD 15550-1/3"
+     ]
+    },
+    {
+     "number": "4",
+     "masters": [
+      "RHCO 4191-1"
+     ],
+     "title": "Cold Feet",
+     "writers": [
+      "Lefty Frizzell",
+      "Aubrey Freeman",
+      "Jim Beck"
+     ],
+     "albums": [
+      "FC 37466",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/4"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "According to Joe Knight, the above songs have been recorded in two sessions, and that both Jimmy Rollins (lead guitar) and Buddy Griffin (rhythm guitar) played on RHCO 4190 and RHCO 4191."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "September 21, 1950",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Buddy Griffin",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Jimmy Kelly",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Eddie Duncan",
+     "role": "bass"
+    },
+    {
+     "name": "Eddie Caldwell",
+     "role": "fiddle"
+    },
+    {
+     "name": "Madge Sutee",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "5",
+     "masters": [
+      "RHCO 4280"
+     ],
+     "title": "Don't Think It Ain't Been Fun Dear",
+     "writers": [
+      "Lefty Frizzell",
+      "Elizabeth Jane Cozza",
+      "Jim Beck"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/5"
+     ]
+    },
+    {
+     "number": "6",
+     "masters": [
+      "RHCO 4281"
+     ],
+     "title": "When Payday Comes Around",
+     "writers": [
+      "Lefty Frizzell",
+      "Aubrey Freeman",
+      "Jim Beck"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/6"
+     ]
+    },
+    {
+     "number": "7",
+     "masters": [
+      "RHCO 4282"
+     ],
+     "title": "My Baby's Just Like Money",
+     "writers": [
+      "Lefty Frizzell",
+      "Jim Beck"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/7"
+     ]
+    },
+    {
+     "number": "8",
+     "masters": [
+      "RHCO 4283-1"
+     ],
+     "title": "Look What Thoughts Will Do",
+     "writers": [
+      "Lefty Frizzell",
+      "Jim Beck",
+      "Dub Dickerson"
+     ],
+     "singles": [
+      "Co 20772-4",
+      "H 17/H4 17 (20958)"
+     ],
+     "albums": [
+      "HL 9021",
+      "ROU SS 11",
+      "P 15595",
+      "BFX 15100"
+     ],
+     "cds": [
+      "CK 45067",
+      "BCD 15550-1/8",
+      "R2 71005"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "January 11, 1951",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "C.B. White",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bill Callahan",
+     "role": "bass"
+    },
+    {
+     "name": "Eddie Caldwell",
+     "role": "fiddle"
+    },
+    {
+     "name": "Vernon 'Chubby' Crank",
+     "role": "drums"
+    },
+    {
+     "name": "Madge Sutee",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "9",
+     "masters": [
+      "CO 45062"
+     ],
+     "title": "My Baby's Just Like Money",
+     "writers": [
+      "Lefty Frizzell",
+      "Jim Beck"
+     ],
+     "singles": [
+      "Co 20799-4"
+     ],
+     "albums": [
+      "HL 7386/HS 11186",
+      "ROU SS 11",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/9"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "CO 45063"
+     ],
+     "title": "You Want Everything But Me",
+     "writers": [
+      "Aubrey Freeman"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/10"
+     ]
+    },
+    {
+     "number": "11",
+     "masters": [
+      "CO 45064"
+     ],
+     "title": "I Want To Be With You Always",
+     "writers": [
+      "Lefty Frizzell",
+      "Jim Beck"
+     ],
+     "singles": [
+      "Co 20799-4",
+      "Co 52020-4",
+      "H 17/H4 17 (20959)",
+      "B 2822"
+     ],
+     "albums": [
+      "HL 9021",
+      "FC 37466",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/11",
+      "CK 45067",
+      "R2 71005"
+     ]
+    },
+    {
+     "number": "12",
+     "masters": [
+      "CO 45065"
+     ],
+     "title": "Give Me More, More, More (Of Your Kisses)",
+     "writers": [
+      "Ray Price",
+      "Lefty Frizzell",
+      "Jim Beck"
+     ],
+     "singles": [
+      "Co 20885-4",
+      "B 2822"
+     ],
+     "albums": [
+      "HL 7386/HS 11186",
+      "KC 33882",
+      "P 15595",
+      "BFX 15100"
+     ],
+     "cds": [
+      "R2 71005",
+      "BCD 15550-1/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "May 24, 1951",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Harold L. 'Curly' Chalker",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Pee Wee Reid",
+     "role": "bass"
+    },
+    {
+     "name": "Jimmy Dennis",
+     "role": "drums"
+    },
+    {
+     "name": "Jerry Rowley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Evelyn Rowley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "13",
+     "masters": [
+      "JB 37",
+      "CO 46263"
+     ],
+     "title": "How Long Will It Take (To Stop Loving You)",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 20885-4"
+     ],
+     "albums": [
+      "ROU SS 11",
+      "P 15595",
+      "BFX 15100"
+     ],
+     "cds": [
+      "R2 71005",
+      "BCD 15550-1/13"
+     ]
+    },
+    {
+     "number": "14",
+     "masters": [
+      "JB 38",
+      "CO 46264"
+     ],
+     "title": "Always Late (With Your Kisses)",
+     "writers": [
+      "Lefty Frizzell",
+      "Blackie Crawford"
+     ],
+     "singles": [
+      "Co 20837-4",
+      "B 2802",
+      "H 17/H4 17 (20960)",
+      "Co 52002-4"
+     ],
+     "albums": [
+      "HL 9021",
+      "KC 33882",
+      "CL 1257/CS 8776",
+      "FC 37466",
+      "CL 2544",
+      "BFX 15100"
+     ],
+     "cds": [
+      "CK 45067",
+      "R2 71005",
+      "BCD 15550-1/14"
+     ]
+    },
+    {
+     "number": "15",
+     "masters": [
+      "JB 39",
+      "CO 46265"
+     ],
+     "title": "Mom And Dad's Waltz",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 20837-4",
+      "B 2802",
+      "H 17/H4 17 (20960)",
+      "Co 52002-4",
+      "Co 33040-4"
+     ],
+     "albums": [
+      "HL 9021",
+      "CL 1257/CS 8776",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/15",
+      "CK 45067",
+      "R2 71005"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints this single as 33040-4 here and 4-33040 at no. 2. They are taken as the two sides of one record."
+      }
+     ]
+    },
+    {
+     "number": "16",
+     "masters": [
+      "JB 40",
+      "CO 46266"
+     ],
+     "title": "You Can Go On Your Way Now",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "June 1, 1951",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar/prob. harmonica"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Harold L. 'Curly' Chalker",
+     "role": "dobro"
+    },
+    {
+     "name": "Pee Wee Reid",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rowley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Evelyn Rowley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "17",
+     "masters": [
+      "JB 45",
+      "CO 46353"
+     ],
+     "title": "Treasure Untold",
+     "writers": [
+      "Cozzens",
+      "Rodgers"
+     ],
+     "singles": [
+      "Co 20840-4",
+      "B 2822",
+      "H 15/H4 15"
+     ],
+     "albums": [
+      "HL 9019",
+      "HL 7241",
+      "C 32249",
+      "ROU SS 11",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/17"
+     ]
+    },
+    {
+     "number": "18",
+     "masters": [
+      "JB 46",
+      "CO 46354"
+     ],
+     "title": "Blue Yodel #6",
+     "writers": [
+      "Rodgers"
+     ],
+     "singles": [
+      "Co 20842-4",
+      "H 15/H4 15"
+     ],
+     "albums": [
+      "HL 9019",
+      "HL 7241",
+      "C 32249",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/18"
+     ]
+    },
+    {
+     "number": "19",
+     "masters": [
+      "JB 47",
+      "CO 46355"
+     ],
+     "title": "Travellin' Blues",
+     "writers": [
+      "Jimmie Rodgers",
+      "Shelly Lee Alley"
+     ],
+     "singles": [
+      "Co 20842-4",
+      "B 2822",
+      "H 15/H4 15",
+      "H 2087"
+     ],
+     "albums": [
+      "HL 9019",
+      "HL 7241",
+      "C 32249",
+      "KC 33882",
+      "P 15595",
+      "BFX 15100"
+     ],
+     "cds": [
+      "R2 71005",
+      "BCD 15550-1/19"
+     ]
+    },
+    {
+     "number": "20",
+     "masters": [
+      "JB 48",
+      "CO 46356"
+     ],
+     "title": "My Old Pal",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Co 20841-4",
+      "H 2087",
+      "H 15/H4 15"
+     ],
+     "albums": [
+      "HL 9019",
+      "HL 7241",
+      "C 32249",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "June 1, 1951",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar/prob. harmonica"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Harold L. 'Curly' Chalker",
+     "role": "dobro"
+    },
+    {
+     "name": "Pee Wee Reid",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rowley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Evelyn Rowley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "21",
+     "masters": [
+      "JB 49",
+      "CO 46357"
+     ],
+     "title": "Blue Yodel, #2",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Co 20840-4",
+      "H 2087",
+      "H 15/H4 15"
+     ],
+     "albums": [
+      "HL 9019",
+      "HL 7241",
+      "C 32249",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/21"
+     ]
+    },
+    {
+     "number": "22",
+     "masters": [
+      "JB 50",
+      "CO 46358"
+     ],
+     "title": "Lullaby Yodel",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Co 20843-4",
+      "H 15/H4 15"
+     ],
+     "albums": [
+      "HL 9019",
+      "HL 7241",
+      "C 32249",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/22"
+     ]
+    },
+    {
+     "number": "23",
+     "masters": [
+      "JB 51",
+      "CO 46359"
+     ],
+     "title": "Brakeman's Blues",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Co 20841-4",
+      "H 2087",
+      "H 15/H4 15"
+     ],
+     "albums": [
+      "HL 9019",
+      "HL 7241",
+      "C 32249",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/23"
+     ]
+    },
+    {
+     "number": "24",
+     "masters": [
+      "JB 52",
+      "CO 46360"
+     ],
+     "title": "My Rough And Rowdy Ways",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Co 20843-4",
+      "H 15/H4 15"
+     ],
+     "albums": [
+      "HL 9019",
+      "HL 7241",
+      "C 32249",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "October 19, 1951",
+   "place": "ACA Studio, Houston, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "R.L. 'Blackie' Crawford",
+     "role": "guitar"
+    },
+    {
+     "name": "Joe Callahan",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold L. 'Curley' Chalker",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Pee Wee Stewart",
+     "role": "bass"
+    },
+    {
+     "name": "Unknown",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jimmy Dennis",
+     "role": "drums"
+    },
+    {
+     "name": "Unknown",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "25",
+     "masters": [
+      "ACA 2054",
+      "CO 46994"
+     ],
+     "title": "I Love You (Though You're No Good)",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/25"
+     ]
+    },
+    {
+     "number": "26",
+     "masters": [
+      "ACA 2055",
+      "CO 46995"
+     ],
+     "title": "It's Just You (I Could Love Always)",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/26"
+     ]
+    },
+    {
+     "number": "27",
+     "masters": [
+      "ACA 2056",
+      "CO 46996"
+     ],
+     "title": "(Darling Now) You're Here So Everything's Alright",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/27"
+     ]
+    },
+    {
+     "number": "28",
+     "masters": [
+      "ACA 2057",
+      "CO 46997"
+     ],
+     "title": "I've Got Reasons To Hate You",
+     "writers": [
+      "Lefty Frizzell",
+      "Boots Bryan",
+      "Jack Starnes, Jr."
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-1/28"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "January 8, 1952",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "George McCoy",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Artie Glenn",
+     "role": "bass"
+    },
+    {
+     "name": "Johnny Gimble",
+     "role": "fiddle"
+    },
+    {
+     "name": "Harold Carmack",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "29",
+     "masters": [
+      "JB 69",
+      "CO 47607"
+     ],
+     "title": "I Love You (Though You're No Good)",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/1"
+     ]
+    },
+    {
+     "number": "30",
+     "masters": [
+      "JB 70",
+      "CO 47608"
+     ],
+     "title": "Don't Stay Away (Till Love Grows Cold)",
+     "writers": [
+      "Lefty Frizzell",
+      "Sutherland"
+     ],
+     "singles": [
+      "Co 20911-4",
+      "H 16/H4 16",
+      "H 17/H4 17 (20961)"
+     ],
+     "albums": [
+      "HL 9021",
+      "HL 9020",
+      "P 15595",
+      "BFX 15100"
+     ],
+     "cds": [
+      "CK 45067",
+      "R2 71005",
+      "BCD 15550-2/2"
+     ]
+    },
+    {
+     "number": "31",
+     "masters": [
+      "JB 71",
+      "CO 47609"
+     ],
+     "title": "It's Just You (I Could Love Always)",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 20950-4"
+     ],
+     "albums": [
+      "ROU SS 11",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/3"
+     ]
+    },
+    {
+     "number": "32",
+     "masters": [
+      "JB 72",
+      "CO 47610"
+     ],
+     "title": "(Darling Now) You're Here So Everything's Alright",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 20911-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "R2 71005",
+      "BCD 15550-2/4"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank's track list of R2 71005 has 18 titles and does not include this one. The other 18 numbers given here for R2 71005 agree with it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "April 4, 1952",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "George McCoy",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Artie Glenn",
+     "role": "bass"
+    },
+    {
+     "name": "Johnny Gimble",
+     "role": "fiddle"
+    },
+    {
+     "name": "Harold Carmack",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "33",
+     "masters": [
+      "JB 94",
+      "CO 47788"
+     ],
+     "title": "If You Can Spare The Time (I Won't Miss The Money)",
+     "writers": [
+      "Lefty Frizzell",
+      "Guidry Tassin"
+     ],
+     "singles": [
+      "Co 20950-4",
+      "H 17/H4 17 (20961)"
+     ],
+     "albums": [
+      "HL 9021",
+      "ROU SS 11",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/5"
+     ]
+    },
+    {
+     "number": "34",
+     "masters": [
+      "JB 95",
+      "CO 47789"
+     ],
+     "title": "A King Without A Queen",
+     "writers": [
+      "Bob Wills",
+      "D. Moore",
+      "B.J. Wills"
+     ],
+     "singles": [
+      "Co 21241-4"
+     ],
+     "albums": [
+      "HL 7386/HS 11186",
+      "FC 37466",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/6"
+     ]
+    },
+    {
+     "number": "35",
+     "masters": [
+      "JB 96",
+      "CO 47790"
+     ],
+     "title": "Forever (And Always)",
+     "writers": [
+      "Lefty Frizzell",
+      "Lessie Lyle"
+     ],
+     "singles": [
+      "Co 20997-4"
+     ],
+     "albums": [
+      "FC 37466",
+      "P 15595",
+      "BFX 15100"
+     ],
+     "cds": [
+      "CK 45067",
+      "R2 71005",
+      "BCD 15550-2/7"
+     ]
+    },
+    {
+     "number": "36",
+     "masters": [
+      "JB 97",
+      "CO 47791"
+     ],
+     "title": "I Know You're Lonesome (While Waiting For Me)",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 20997-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "c. July 10, 1952",
+   "details": "Rehearsal session",
+   "place": "Miller's Shop, 218 North Parkerson, Crowley, Louisiana",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Woody Guidry",
+     "role": "guitar"
+    },
+    {
+     "name": "Herby Hall",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Henderson",
+     "role": "fiddle"
+    },
+    {
+     "name": "Benny Fruge",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "000",
+     "title": "Lost Love Blues",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "FLY 596"
+     ],
+     "cds": [
+      "BCD 15550-2/9"
+     ]
+    },
+    {
+     "number": "000",
+     "title": "That's Me Without You",
+     "writers": [
+      "J.D. Miller",
+      "Bennett Wyatt"
+     ],
+     "albums": [
+      "FLY 596"
+     ],
+     "cds": [
+      "BCD 15550-2/10"
+     ]
+    },
+    {
+     "number": "000",
+     "title": "Send Her Here To Be Mine",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "FLY 596"
+     ],
+     "cds": [
+      "BCD 15550-2/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "July 14, 1952",
+   "place": "Fort Worth, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Woody Guidry",
+     "role": "guitar"
+    },
+    {
+     "name": "J.D. Miller",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Herby Hall",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Henderson",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "37",
+     "masters": [
+      "FW 10",
+      "CO 48232"
+     ],
+     "title": "Lost Love Blues",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "HL 7460/HS 11260",
+      "ROU SS 16",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/12"
+     ]
+    },
+    {
+     "number": "38",
+     "masters": [
+      "FW 11",
+      "CO 48233"
+     ],
+     "title": "That's Me Without You",
+     "writers": [
+      "J.D. Miller",
+      "Bennett Wyatt"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "October 7, 1952",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Eddie Duncan",
+     "role": "bass"
+    },
+    {
+     "name": "Jack Youngblood",
+     "role": "fiddle"
+    },
+    {
+     "name": "Harold Carmack",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "39",
+     "masters": [
+      "JB 110",
+      "CO 48461"
+     ],
+     "title": "I Won't Be Good For Nothin'",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/14"
+     ]
+    },
+    {
+     "number": "40",
+     "masters": [
+      "JB 111",
+      "CO 48462"
+     ],
+     "title": "If I Lose You (I'll Lose My World)",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/15"
+     ]
+    },
+    {
+     "number": "41",
+     "masters": [
+      "JB 112",
+      "CO 48463"
+     ],
+     "title": "I'm An Old Old Man (Tryin' To Love While I Can)",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 21034-4"
+     ],
+     "albums": [
+      "FC 37466",
+      "BFX 15100"
+     ],
+     "cds": [
+      "R2 71005",
+      "BCD 15550-2/16"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Other sources have “Live” where the book has “Love”: MusicBrainz's track list of BCD 15550, and Praguefrank's track lists of FC 37466 and R2 71005."
+      }
+     ]
+    },
+    {
+     "number": "42",
+     "masters": [
+      "JB 113",
+      "CO 48464"
+     ],
+     "title": "You're Just Mine (Only In My Dreams)",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 21034-4"
+     ],
+     "albums": [
+      "HL 7386/HS 11186",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "February 6, 1953",
+   "details": "18:30-21:30",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "guitar"
+    },
+    {
+     "name": "Paul Blunt",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Eddie Duncan",
+     "role": "bass"
+    },
+    {
+     "name": "Jack Youngblood",
+     "role": "fiddle"
+    },
+    {
+     "name": "Fred Cantu",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Carmack",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "43",
+     "masters": [
+      "JB 1",
+      "CO 48962"
+     ],
+     "title": "I'll Try",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/18"
+     ]
+    },
+    {
+     "number": "44",
+     "masters": [
+      "JB 2",
+      "CO 48963"
+     ],
+     "title": "(Honey, Baby, Hurry) Bring Your Sweet Self Back To Me",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 21084-4",
+      "Co 52020-4"
+     ],
+     "albums": [
+      "HL 7386/HS 11186",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/19"
+     ]
+    },
+    {
+     "number": "45",
+     "masters": [
+      "JB 3",
+      "CO 48964"
+     ],
+     "title": "Time Changes Things",
+     "writers": [
+      "Lessie Lyles",
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 21084-4"
+     ],
+     "albums": [
+      "ROU SS 11",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/20"
+     ]
+    },
+    {
+     "number": "46",
+     "masters": [
+      "JB 4",
+      "CO 48965"
+     ],
+     "title": "All Of Me Loves All Of You",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "February 7, 1953",
+   "details": "20:30-23:30",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Roy Nichols",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lou Millet",
+     "role": "guitar"
+    },
+    {
+     "name": "Ernie Harvey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lum York",
+     "role": "bass"
+    },
+    {
+     "name": "Jack Youngblood",
+     "role": "fiddle"
+    },
+    {
+     "name": "Wayne Raney",
+     "role": "harmonica"
+    },
+    {
+     "name": "Tommy Perkins",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "47",
+     "masters": [
+      "JB 13",
+      "CO 48974"
+     ],
+     "title": "California Blues (Blue Yodel, #4)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Co 21102-4",
+      "H 1667"
+     ],
+     "albums": [
+      "HL 7241",
+      "C 32249",
+      "P 15595",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/22"
+     ]
+    },
+    {
+     "number": "48",
+     "masters": [
+      "JB 14",
+      "CO 48975"
+     ],
+     "title": "Never No' Mo' Blues",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Co 21101-4",
+      "H 1667"
+     ],
+     "albums": [
+      "HL 7419/HS 11219",
+      "C 32249",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/23"
+     ]
+    },
+    {
+     "number": "49",
+     "masters": [
+      "JB 15",
+      "CO 48976"
+     ],
+     "title": "We Crucified Our Jesus",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 21118-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/24"
+     ]
+    },
+    {
+     "number": "50",
+     "masters": [
+      "JB 16",
+      "CO 48977"
+     ],
+     "title": "When It Comes To Measuring Love",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 21118-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/25"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "March 9, 1953",
+   "place": "poss. Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Roy Nichols",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lou Millet",
+     "role": "guitar"
+    },
+    {
+     "name": "Ernie Harvey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lum York",
+     "role": "bass"
+    },
+    {
+     "name": "Jack Youngblood",
+     "role": "fiddle"
+    },
+    {
+     "name": "Wayne Raney",
+     "role": "harmonica"
+    },
+    {
+     "name": "Tommy Perkins",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "51",
+     "masters": [
+      "CO 49087"
+     ],
+     "title": "Sleep Baby Sleep",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Co 21101-4",
+      "H 1667"
+     ],
+     "albums": [
+      "HL 7241",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/26"
+     ]
+    },
+    {
+     "number": "52",
+     "masters": [
+      "CO 49088"
+     ],
+     "title": "(I'm) Lonely And Blue",
+     "writers": [
+      "Elsie McWilliams",
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Co 21102-4",
+      "H 1667"
+     ],
+     "albums": [
+      "HL 7419/HS 11219",
+      "C 32249",
+      "ROU SS 16",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-2/27"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "June 4, 1953",
+   "details": "15:00-18:00",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "guitar"
+    },
+    {
+     "name": "Paul Blunt",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Artie Glenn",
+     "role": "bass"
+    },
+    {
+     "name": "Jack Youngblood",
+     "role": "fiddle"
+    },
+    {
+     "name": "Fred Cantu",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Carmack",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "53",
+     "masters": [
+      "JB 47",
+      "CO 49503"
+     ],
+     "title": "Before You Go, Make Sure You Know",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 21142-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/1"
+     ]
+    },
+    {
+     "number": "54",
+     "masters": [
+      "JB 48",
+      "CO 49504"
+     ],
+     "title": "Two Friends Of Mine In Love",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 21142-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/2"
+     ]
+    },
+    {
+     "number": "55",
+     "masters": [
+      "JB 49",
+      "CO 49505"
+     ],
+     "title": "Hopeless Love",
+     "writers": [
+      "Lessie Lyle",
+      "Frizzell"
+     ],
+     "singles": [
+      "Co 21169-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/3"
+     ]
+    },
+    {
+     "number": "56",
+     "masters": [
+      "JB 50",
+      "CO 49506"
+     ],
+     "title": "Then I'll Come Back To You",
+     "writers": [
+      "Lefty Frizzell",
+      "Tassin S. Burton"
+     ],
+     "singles": [
+      "Co 21169-4"
+     ],
+     "albums": [
+      "ROU SS 11",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "November 14, 1953",
+   "details": "21:00-24:00",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Wayne Raney",
+     "role": "duet vocal"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Paul Blunt",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Artie Glenn",
+     "role": "bass"
+    },
+    {
+     "name": "Jack Youngblood",
+     "role": "fiddle"
+    },
+    {
+     "name": "Fred Cantu",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Carmack",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "57",
+     "masters": [
+      "JB 104",
+      "CO 50463"
+     ],
+     "title": "The Tragic Letter (The Letter That You Left)",
+     "writers": [
+      "Lefty Frizzell",
+      "H.P. Willis"
+     ],
+     "albums": [
+      "HL 7460/HS 11260",
+      "ROU SS 16",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/5"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "November 15, 1953",
+   "details": "01:00-04:00",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Wayne Raney",
+     "role": "duet vocal"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Paul Blunt",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Artie Glenn",
+     "role": "bass"
+    },
+    {
+     "name": "Jack Youngblood",
+     "role": "fiddle"
+    },
+    {
+     "name": "Fred Cantu",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Carmack",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "58",
+     "masters": [
+      "JB 105",
+      "CO 50464"
+     ],
+     "title": "Two Hearts Broken Now",
+     "writers": [
+      "Lefty Frizzell",
+      "H.P. Willis"
+     ],
+     "singles": [
+      "Co 21284-4"
+     ],
+     "albums": [
+      "HL 7386/HS 11186",
+      "ROU SS 16",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/6"
+     ]
+    },
+    {
+     "number": "59",
+     "masters": [
+      "JB 106",
+      "CO 50465"
+     ],
+     "title": "You Can Always Count On Me",
+     "writers": [
+      "Lefty Frizzell",
+      "H.P. Willis"
+     ],
+     "singles": [
+      "Co 21241-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/7"
+     ]
+    },
+    {
+     "number": "60",
+     "masters": [
+      "JB 107",
+      "CO 50466"
+     ],
+     "title": "I've Been Away Way Too Long",
+     "writers": [
+      "Lefty Frizzell",
+      "H.P. Willis"
+     ],
+     "singles": [
+      "Co 21208-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "November 17, 1953",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Paul Blunt",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Artie Glenn",
+     "role": "bass"
+    },
+    {
+     "name": "Wayne Raney",
+     "role": "harmonica"
+    },
+    {
+     "name": "Jack Youngblood",
+     "role": "fiddle"
+    },
+    {
+     "name": "Fred Cantu",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Carmack",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "61",
+     "masters": [
+      "JB 120",
+      "CO 50382"
+     ],
+     "title": "Run 'Em Off",
+     "writers": [
+      "Onie Wheeler",
+      "Tony Lee"
+     ],
+     "singles": [
+      "Co 21194-4"
+     ],
+     "albums": [
+      "HL 7386/HS 11186",
+      "ROU SS 11",
+      "BFX 15100"
+     ],
+     "cds": [
+      "R2 71005",
+      "BCD 15550-3/9"
+     ]
+    },
+    {
+     "number": "62",
+     "masters": [
+      "JB 121",
+      "CO 50383"
+     ],
+     "title": "The Darkest Moment (Is Just Before The Light Of Day)",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 21194-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/10"
+     ]
+    },
+    {
+     "number": "63",
+     "masters": [
+      "JB 122",
+      "CO 50453"
+     ],
+     "title": "You're Too Late",
+     "writers": [
+      "Lefty Frizzell",
+      "H.P. Willis"
+     ],
+     "singles": [
+      "Co 21284-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/11"
+     ]
+    },
+    {
+     "number": "64",
+     "masters": [
+      "JB 123",
+      "CO 50454"
+     ],
+     "title": "My Little Her And Him",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 21208-4"
+     ],
+     "albums": [
+      "HL 7419/HS 11219",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/12"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Break in New York Master numbers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "October 5, 1954",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Paul Blunt",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Grundy 'Slim' Harbert",
+     "role": "bass"
+    },
+    {
+     "name": "Johnny Gimble",
+     "role": "fiddle"
+    },
+    {
+     "name": "Fred Cantu",
+     "role": "drums"
+    },
+    {
+     "name": "William 'Bill' Simmons",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "65",
+     "masters": [
+      "CO 52607"
+     ],
+     "title": "I Love You Mostly",
+     "writers": [
+      "Lefty Frizzell",
+      "B. Adams"
+     ],
+     "singles": [
+      "Co 21328-4"
+     ],
+     "albums": [
+      "HL 7386/HS 11186",
+      "BFX 15100"
+     ],
+     "cds": [
+      "R2 71005",
+      "BCD 15550-3/13"
+     ]
+    },
+    {
+     "number": "66",
+     "masters": [
+      "CO 52608"
+     ],
+     "title": "You're There, I'm Here",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/14"
+     ]
+    },
+    {
+     "number": "67",
+     "masters": [
+      "CO 52609"
+     ],
+     "title": "Let It Be So",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/15"
+     ]
+    },
+    {
+     "number": "68",
+     "masters": [
+      "CO 52610"
+     ],
+     "title": "Mama!",
+     "writers": [
+      "Jesse Ashlock"
+     ],
+     "singles": [
+      "Co 21328-4"
+     ],
+     "albums": [
+      "HL 7419/HS 11219",
+      "FC 37466",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "January 19, 1955",
+   "details": "13:30-16:30 & 17:00-20:00",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Paul Buskirk",
+     "role": "mandolin"
+    },
+    {
+     "name": "Dale Gilley",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Grundy 'Slim' Harbert",
+     "role": "bass"
+    },
+    {
+     "name": "Eugene 'Buddy' Brady",
+     "role": "fiddle"
+    },
+    {
+     "name": "Freddie Cantu",
+     "role": "drums"
+    },
+    {
+     "name": "William 'Bill' Simmons",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "69",
+     "masters": [
+      "JB 259",
+      "CO 52987"
+     ],
+     "title": "Making Believe",
+     "writers": [
+      "Jimmie Work"
+     ],
+     "singles": [
+      "Co 21366-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/17"
+     ]
+    },
+    {
+     "number": "70",
+     "masters": [
+      "JB 260",
+      "CO 52988"
+     ],
+     "title": "Moonlight, Darling And You",
+     "writers": [
+      "Lefty Frizzell",
+      "Adams"
+     ],
+     "singles": [
+      "Co 21393-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/18"
+     ]
+    },
+    {
+     "number": "71",
+     "masters": [
+      "JB 261",
+      "CO 52989"
+     ],
+     "title": "I'll Sit Alone And Cry",
+     "writers": [
+      "Wooten",
+      "Potter",
+      "Sharp"
+     ],
+     "singles": [
+      "Co 21393-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/19"
+     ]
+    },
+    {
+     "number": "72",
+     "masters": [
+      "JB 262",
+      "CO 52990"
+     ],
+     "title": "A Forest Fire (Is In Your Heart)",
+     "writers": [
+      "Lefty Frizzell",
+      "Adams"
+     ],
+     "singles": [
+      "Co 21366-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/20"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Joe Knight is not listed on the AFM contract, but remembers that he played on the session."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "June 18, 1955",
+   "details": "13:00-17:00",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Paul Buskirk",
+     "role": "mandolin"
+    },
+    {
+     "name": "Harland Powell",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Paul Brawley",
+     "role": "bass"
+    },
+    {
+     "name": "Eugene 'Buddy' Brady",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Pecchi",
+     "role": "drums"
+    },
+    {
+     "name": "William 'Bill' Simmons",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "73",
+     "masters": [
+      "JB 309",
+      "CO 53573"
+     ],
+     "title": "Sweet Lies",
+     "writers": [
+      "J. Ross",
+      "J. Organ"
+     ],
+     "singles": [
+      "Co 21433-4"
+     ],
+     "albums": [
+      "HL 7386/HS 11186",
+      "ROU SS 16",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/21"
+     ]
+    },
+    {
+     "number": "74",
+     "masters": [
+      "JB 310",
+      "CO 53574"
+     ],
+     "title": "Your Tomorrows Will Never Come",
+     "writers": [
+      "Harper",
+      "L. Hayes"
+     ],
+     "singles": [
+      "Co 21458-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/22"
+     ]
+    },
+    {
+     "number": "75",
+     "masters": [
+      "JB 311",
+      "CO 53575"
+     ],
+     "title": "It Gets Late So Early",
+     "writers": [
+      "Lefty Frizzell",
+      "L. Hayes"
+     ],
+     "singles": [
+      "Co 21458-4"
+     ],
+     "albums": [
+      "HL 7460/HS 11260",
+      "ROU SS 16",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/23"
+     ]
+    },
+    {
+     "number": "76",
+     "masters": [
+      "JB 312",
+      "CO 53576"
+     ],
+     "title": "I'm Lost Between Right And Wrong",
+     "writers": [
+      "Lefty Frizzell",
+      "L. Hayes"
+     ],
+     "singles": [
+      "Co 21433-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/24"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Joe Knight is not listed on the AFM contract, but remembers that he played on the session."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "December 6, 1955",
+   "details": "15:00-18:00",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Paul Buskirk",
+     "role": "mandolin/guitar"
+    },
+    {
+     "name": "Bob Meadows",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Paul Brawley",
+     "role": "bass"
+    },
+    {
+     "name": "Eugene 'Buddy' Brady",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Pecchi",
+     "role": "drums"
+    },
+    {
+     "name": "William 'Bill' Simmons",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "77",
+     "masters": [
+      "JB 335",
+      "CO 54332"
+     ],
+     "title": "Promises (Promises, Promises)",
+     "writers": [
+      "J. Tucker"
+     ],
+     "singles": [
+      "Co 21506-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/25"
+     ]
+    },
+    {
+     "number": "78",
+     "masters": [
+      "JB 336",
+      "CO 54333"
+     ],
+     "title": "My Love And Baby's Gone",
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/26"
+     ]
+    },
+    {
+     "number": "79",
+     "masters": [
+      "JB 337",
+      "CO 54334"
+     ],
+     "title": "Today Is That Tomorrow (I Dreamed Of Yesterday)",
+     "writers": [
+      "J. Johnson"
+     ],
+     "singles": [
+      "Co 21506-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/27"
+     ]
+    },
+    {
+     "number": "80",
+     "masters": [
+      "JB 338",
+      "CO 54335"
+     ],
+     "title": "First To Have A Second Chance",
+     "writers": [
+      "Teddy Wilburn",
+      "Webb Pierce"
+     ],
+     "singles": [
+      "Co 21488-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-3/28"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "December 7, 1955",
+   "place": "Jim Beck Studio, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Joe Knight",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "poss. Paul Buskirk",
+     "role": "mandolin"
+    },
+    {
+     "name": "poss. Bob Meadows",
+     "role": "steel guitar"
+    },
+    {
+     "name": "poss. Paul Brawley",
+     "role": "bass"
+    },
+    {
+     "name": "Eugene 'Buddy' Brady",
+     "role": "fiddle"
+    },
+    {
+     "name": "poss. William Pecchi",
+     "role": "drums"
+    },
+    {
+     "name": "poss. William 'Bill' Simmons",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "81",
+     "masters": [
+      "JB 339",
+      "CO 54336"
+     ],
+     "title": "These Hands",
+     "writers": [
+      "Eddie Noack"
+     ],
+     "singles": [
+      "Co 21488-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/1"
+     ]
+    },
+    {
+     "number": "82",
+     "masters": [
+      "JB 340",
+      "CO 54337"
+     ],
+     "title": "You Can't Divorce My Heart",
+     "writers": [
+      "Chuck Rogers"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/2"
+     ]
+    },
+    {
+     "number": "83",
+     "masters": [
+      "JB 341",
+      "CO 54338"
+     ],
+     "title": "Treat Her Right",
+     "writers": [
+      "Buck Bryant"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "May 22, 1956",
+   "details": "19:30-22:30",
+   "place": "Music City Recording, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Samuel Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "84",
+     "masters": [
+      "OB 1133",
+      "CO 56199"
+     ],
+     "title": "Heart's Highway",
+     "writers": [
+      "E. Miller",
+      "A. Harper"
+     ],
+     "singles": [
+      "Co 21554-4"
+     ],
+     "albums": [
+      "FC 37466",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/4"
+     ]
+    },
+    {
+     "number": "85",
+     "masters": [
+      "OB 1134",
+      "CO 56200"
+     ],
+     "title": "I'm A Boy Left Alone",
+     "writers": [
+      "Peshoff",
+      "G. Miller"
+     ],
+     "singles": [
+      "Co 21554-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/5"
+     ]
+    },
+    {
+     "number": "86",
+     "masters": [
+      "OB 1135",
+      "CO 56201"
+     ],
+     "title": "Just Can't Live That Fast (Anymore)",
+     "writers": [
+      "Lefty Frizzell",
+      "J. Johnson"
+     ],
+     "singles": [
+      "Co 21530-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/6"
+     ]
+    },
+    {
+     "number": "87",
+     "masters": [
+      "OB 1136",
+      "CO 56202"
+     ],
+     "title": "The Waltz Of The Angels",
+     "writers": [
+      "D. Reynolds",
+      "J. Rhodes"
+     ],
+     "singles": [
+      "Co 21530-4"
+     ],
+     "albums": [
+      "HL 7419/HS 11219",
+      "ROU SS 11",
+      "P 15595",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "November 7/8, 1956",
+   "details": "22:45-02:15",
+   "place": "Music City Recording, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Johnny Sibert",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Walter Lenk",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "88",
+     "masters": [
+      "OB 1218",
+      "CO 56978"
+     ],
+     "title": "Lullaby Waltz",
+     "writers": [
+      "J.D. Miller"
+     ],
+     "singles": [
+      "Co 40818-4"
+     ],
+     "albums": [
+      "HL 7419/HS 11219",
+      "ROU SS 16",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/8"
+     ]
+    },
+    {
+     "number": "89",
+     "masters": [
+      "OB 1219",
+      "CO 56979"
+     ],
+     "title": "Glad I Found You",
+     "writers": [
+      "Joe E. Johnson",
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 40818-4"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/9"
+     ]
+    },
+    {
+     "number": "90",
+     "masters": [
+      "OB 1220",
+      "CO 56980"
+     ],
+     "title": "Now That You Are Gone",
+     "writers": [
+      "W. Walker"
+     ],
+     "singles": [
+      "Co 40867-4"
+     ],
+     "albums": [
+      "ROU SS 11",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/10"
+     ]
+    },
+    {
+     "number": "91",
+     "masters": [
+      "OB 1221",
+      "CO 56981"
+     ],
+     "title": "From An Angel To A Devil",
+     "writers": [
+      "R. Nail"
+     ],
+     "singles": [
+      "Co 40867-4"
+     ],
+     "albums": [
+      "HL 7386/HS 11186",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "March 13, 1957",
+   "details": "10:00-13:00",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "duet vocal"
+    },
+    {
+     "name": "Johnny Bond",
+     "role": "duet vocal/leader"
+    },
+    {
+     "name": "Joseph 'Joe' Maphis",
+     "role": "guitar"
+    },
+    {
+     "name": "Marian Hall",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "bass"
+    },
+    {
+     "name": "Marian Adams",
+     "role": "drums"
+    },
+    {
+     "name": "William A. Wardle",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "92",
+     "masters": [
+      "RHCO 40152"
+     ],
+     "title": "Lover By Appointment",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 4-40934"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/12"
+     ]
+    },
+    {
+     "number": "93",
+     "masters": [
+      "RHCO 40154"
+     ],
+     "title": "Sick, Sober And Sorry",
+     "writers": [
+      "Tex Atchison",
+      "Eddie Hazelwood"
+     ],
+     "singles": [
+      "Co 4-40934",
+      "B 2820"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/13"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This is a split-session with Freddie Hart who recorded masters RHCO 40151 & RHCO 40153."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "May 10, 1957",
+   "details": "18:00-21:00",
+   "place": "Bradley Film & Recording Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Shirley Caddell",
+     "role": "duet vocal*"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Walter 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "94",
+     "masters": [
+      "OB 1348",
+      "CO 58007"
+     ],
+     "title": "No One To Talk To (But The Blues)*",
+     "writers": [
+      "W. Walker",
+      "Cherry"
+     ],
+     "singles": [
+      "Co 40938-4"
+     ],
+     "albums": [
+      "HL 7419/HS 11219",
+      "FC 37466",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/14"
+     ]
+    },
+    {
+     "number": "95",
+     "masters": [
+      "OB 1349",
+      "CO 58008"
+     ],
+     "title": "Is It Only That You're Lonely",
+     "writers": [
+      "Schroeder",
+      "Weissman"
+     ],
+     "singles": [
+      "Co 40938-4",
+      "B 13423"
+     ],
+     "albums": [
+      "CL 1342",
+      "HL 7460/HS 11260",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/15"
+     ]
+    },
+    {
+     "number": "96",
+     "masters": [
+      "OB 1350",
+      "CO 58009"
+     ],
+     "title": "Mailman Bring Me No More Blues",
+     "writers": [
+      "Clayton",
+      "Roberts",
+      "Katz"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "October 25, 1957",
+   "details": "12:30-15:30",
+   "place": "Bradley Film & Recording Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Walter 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Eddie Hill",
+     "role": "guitar"
+    },
+    {
+     "name": "Floyd T. 'Lightnin'' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "97",
+     "masters": [
+      "OB 1438",
+      "CO 59154"
+     ],
+     "title": "You've Still Got It",
+     "writers": [
+      "Loy Clingman"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/17"
+     ]
+    },
+    {
+     "number": "98",
+     "masters": [
+      "OB 1439",
+      "CO 59155"
+     ],
+     "title": "Tell Me Dear",
+     "writers": [
+      "F. Hart"
+     ],
+     "singles": [
+      "Co 4-41080"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/18"
+     ]
+    },
+    {
+     "number": "99",
+     "masters": [
+      "OB 1440",
+      "CO 59156"
+     ],
+     "title": "To Stop Loving You (Means Cry)",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "October 25, 1957",
+   "details": "21:30-00:30",
+   "place": "Bradley Film & Recording Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Walter 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Floyd T. 'Lightnin'' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "100",
+     "masters": [
+      "OB 1441",
+      "CO 59157"
+     ],
+     "title": "The Torch Within My Heart",
+     "writers": [
+      "F. Hart"
+     ],
+     "singles": [
+      "Co 4-41161"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/20"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "OB 1442",
+      "CO 59158"
+     ],
+     "title": "Time Out For The Blues",
+     "writers": [
+      "D. Hart",
+      "B. Starcher"
+     ],
+     "singles": [
+      "Co 4-41080"
+     ],
+     "albums": [
+      "HL 7419/HS 11219",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "February 19, 1958",
+   "details": "20:00-23:30",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Bobby Bruce",
+     "role": "leader"
+    },
+    {
+     "name": "Kenneth R. Baker",
+     "role": "guitar"
+    },
+    {
+     "name": "Neil K. Levang",
+     "role": "guitar"
+    },
+    {
+     "name": "Wayne L. Burdick",
+     "role": "steel guitar"
+    },
+    {
+     "name": "John M. Kelleher",
+     "role": "bass"
+    },
+    {
+     "name": "M.C. 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Edwin R. Carver",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "102",
+     "masters": [
+      "RHCO 40672-5"
+     ],
+     "title": "I Love You A Thousand Ways",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "cds": [
+      "BCD 15550-4/22"
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "RHCO 40673-13"
+     ],
+     "title": "If You've Got The Money I've Got The Time",
+     "writers": [
+      "Lefty Frizzell",
+      "Jim Beck"
+     ],
+     "cds": [
+      "BCD 15550-4/23"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "RHCO 40674-5"
+     ],
+     "title": "I Want To Be With You Always",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "cds": [
+      "BCD 15550-4/24"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "RHCO 40675-7"
+     ],
+     "title": "Mom And Dad's Waltz",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "cds": [
+      "BCD 15550-4/25"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "February 24, 1958",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "with poss. Bobby Bruce",
+     "role": "leader"
+    },
+    {
+     "name": "Kenneth R. Baker",
+     "role": "guitar"
+    },
+    {
+     "name": "Neil K. Levang",
+     "role": "guitar"
+    },
+    {
+     "name": "Wayne L. Burdick",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Donald Paul Duffy",
+     "role": "bass"
+    },
+    {
+     "name": "M.C. 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Edwin R. Carver",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "106",
+     "masters": [
+      "RHCO 40662-9"
+     ],
+     "title": "(Darling) Let's Turn Back The Years",
+     "writers": [
+      "Williams"
+     ],
+     "cds": [
+      "BCD 15550-4/26"
+     ]
+    },
+    {
+     "number": "107",
+     "masters": [
+      "RHCO 40663-5"
+     ],
+     "title": "You Win Again",
+     "writers": [
+      "H. Williams"
+     ],
+     "cds": [
+      "BCD 15550-4/27"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "RHCO 40664-1"
+     ],
+     "title": "Why Should I Be Lonely",
+     "writers": [
+      "Lovell",
+      "Rodgers"
+     ],
+     "singles": [
+      "B 13422"
+     ],
+     "albums": [
+      "CL 1342",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/28"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "RHCO 40665-1"
+     ],
+     "title": "Signed, Sealed And Delivered",
+     "writers": [
+      "Cowboy Copas",
+      "Lois Mann"
+     ],
+     "singles": [
+      "B 13421"
+     ],
+     "albums": [
+      "CL 1342",
+      "P 15595",
+      "HL 7460/HS 11260",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/29"
+     ]
+    },
+    {
+     "number": "110",
+     "masters": [
+      "RHCO 40688-3"
+     ],
+     "title": "Nobody Knows But Me",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "B 13421"
+     ],
+     "albums": [
+      "CL 1342",
+      "HL 7460/HS 11260",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-4/30"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives February 24, 1958 for both this session and the next, and says no AFM contract was found for one of them. Praguefrank has February 20, 1958, 13:00–18:00, for nos. 106–110."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "February 24, 1958",
+   "details": "20:00-23:00",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Bobby Bruce",
+     "role": "leader"
+    },
+    {
+     "name": "Kenneth R. Baker",
+     "role": "guitar"
+    },
+    {
+     "name": "Neil K. Levang",
+     "role": "guitar"
+    },
+    {
+     "name": "Wayne L. Burdick",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Donald Paul Duffy",
+     "role": "bass"
+    },
+    {
+     "name": "M.C. 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Edwin R. Carver",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "111",
+     "masters": [
+      "RHCO 40691-3"
+     ],
+     "title": "If You're Ever Lonely Darling",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "cds": [
+      "BCD 15550-5/1"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "RHCO 40692-11"
+     ],
+     "title": "Silence",
+     "writers": [
+      "B. Barton",
+      "Wranack"
+     ],
+     "singles": [
+      "Co 4-41161"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/2"
+     ]
+    },
+    {
+     "number": "113",
+     "masters": [
+      "RHCO 40693-4"
+     ],
+     "title": "Release Me",
+     "writers": [
+      "Miller",
+      "Williams",
+      "Yount"
+     ],
+     "singles": [
+      "B 13422"
+     ],
+     "albums": [
+      "CL 1342",
+      "P 15595",
+      "CL 2488/CS 9288",
+      "HS 11296",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/3"
+     ]
+    },
+    {
+     "number": "114",
+     "masters": [
+      "RHCO 40694-14"
+     ],
+     "title": "Our Love's No Bluff",
+     "cds": [
+      "BCD 15550-5/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "September 12, 1958",
+   "details": "14:00-18:00",
+   "place": "Bradley Film & Recording Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Walter 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Charles Eugene O'Neal",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    },
+    {
+     "name": "Jack Gregory",
+     "role": "saxophone (14:00-17:00)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "115",
+     "masters": [
+      "OB 1674-6",
+      "CO 61588"
+     ],
+     "title": "You're Humbuggin' Me",
+     "writers": [
+      "J. Miller",
+      "R. Morgan"
+     ],
+     "singles": [
+      "Co 4-41268"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/5"
+     ]
+    },
+    {
+     "number": "116",
+     "masters": [
+      "OB 1675-5",
+      "CO 61589"
+     ],
+     "title": "She's Gone",
+     "writers": [
+      "Wayne Walker"
+     ],
+     "singles": [
+      "Co 4-41635"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/6"
+     ]
+    },
+    {
+     "number": "117",
+     "masters": [
+      "OB 1676-8",
+      "CO 61590"
+     ],
+     "title": "Cigarettes And Coffee Blues",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co 4-41268"
+     ],
+     "albums": [
+      "HL 7419/HS 11219",
+      "P 15595",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/7"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "OB 1677-5",
+      "CO 61591"
+     ],
+     "title": "I Need Your Love",
+     "writers": [
+      "Sonny Woods",
+      "Willie Jennings"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "December 2/3, 1958",
+   "details": "19:30-01:30",
+   "place": "Bradley Film & Recording Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "119",
+     "masters": [
+      "OB 1713-3",
+      "CO 61861"
+     ],
+     "title": "My Bucket's Got A Hole In It",
+     "writers": [
+      "Williams"
+     ],
+     "singles": [
+      "B 13422"
+     ],
+     "albums": [
+      "CL 1342",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/9"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "OB 1714-8",
+      "CO 61862"
+     ],
+     "title": "I Love You A Thousand Ways",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "B 13423"
+     ],
+     "albums": [
+      "CL 1342",
+      "P 15595",
+      "CL 2488/CS 9288",
+      "HL 7460/HS 11260",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/10"
+     ]
+    },
+    {
+     "number": "121",
+     "masters": [
+      "OB 1715-2",
+      "CO 61863"
+     ],
+     "title": "If You've Got The Money, I've Got The Time",
+     "writers": [
+      "Lefty Frizzell",
+      "Jim Beck"
+     ],
+     "singles": [
+      "B 13421"
+     ],
+     "albums": [
+      "CL 1342",
+      "CWM/CWS 1",
+      "CL 2488/CS 9288",
+      "P 15595",
+      "BFX 15100",
+      "GP 19"
+     ],
+     "cds": [
+      "BCD 15550-5/11"
+     ]
+    },
+    {
+     "number": "122",
+     "masters": [
+      "OB 1716-5",
+      "CO 61864"
+     ],
+     "title": "Mom And Dad's Waltz",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "B 13421"
+     ],
+     "albums": [
+      "CL 1342",
+      "KC 33882",
+      "CL 2488/CS 9288",
+      "P 15595",
+      "HL 7419/HS 11219",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/12"
+     ]
+    },
+    {
+     "number": "123",
+     "masters": [
+      "OB 1717-6",
+      "CO 61865"
+     ],
+     "title": "I Want To Be With You Always",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "B 13423"
+     ],
+     "albums": [
+      "CL 1342",
+      "P 15595",
+      "CL 2488/CS 9288",
+      "HL 7460/HS 11260",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/13"
+     ]
+    },
+    {
+     "number": "124",
+     "masters": [
+      "OB 1718-3",
+      "CO 61866"
+     ],
+     "title": "Always Late (With Your Kisses)",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "B 13422"
+     ],
+     "albums": [
+      "CL 1342",
+      "P 15595",
+      "CL 2488/CS 9288",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/14"
+     ]
+    },
+    {
+     "number": "125",
+     "masters": [
+      "OB 1719-5",
+      "CO 61867"
+     ],
+     "title": "If You're Ever Lonely Darling",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "B 13423"
+     ],
+     "albums": [
+      "CL 1342",
+      "HL 7460/HS 11260",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "March 3, 1959",
+   "details": "19:00-23:00",
+   "place": "Bradley Film & Recording Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Marijohn Wilkin",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "126",
+     "masters": [
+      "OB 1765-6",
+      "CO 62449"
+     ],
+     "title": "Sin Will Be The Chaser For The Wine",
+     "writers": [
+      "Lefty Frizzell",
+      "Eddie Miller"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/16"
+     ]
+    },
+    {
+     "number": "127",
+     "masters": [
+      "OB 1766-16",
+      "CO 62450"
+     ],
+     "title": "Knock Again, True Love",
+     "writers": [
+      "Walker"
+     ],
+     "singles": [
+      "Co 4-41384"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/17"
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "OB 1767-9",
+      "CO 62451"
+     ],
+     "title": "The Long Black Veil",
+     "writers": [
+      "Marijohn Wilkin",
+      "Danny Dill"
+     ],
+     "singles": [
+      "Co 4-41384",
+      "B 13531"
+     ],
+     "albums": [
+      "CL 2488/CS 9288",
+      "KC 33882",
+      "P 15595",
+      "CL 1353/CS 8161",
+      "CL 1408/CS 8777",
+      "CL 2231/CS 9031",
+      "HL 7362/HS 11162",
+      "HL 7414/HS 11214",
+      "BFX 15100"
+     ],
+     "cds": [
+      "CK 45067",
+      "R2 71005",
+      "BCD 15550-5/18"
+     ]
+    },
+    {
+     "number": "129",
+     "masters": [
+      "OB 1768-4",
+      "CO 62452"
+     ],
+     "title": "One Has-Been To Another",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "July 22, 1959",
+   "details": "14:30-18:00",
+   "place": "Bradley Film & Recording Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "130",
+     "masters": [
+      "OB 1888-7",
+      "CO 62828"
+     ],
+     "title": "Farther Than My Eyes Can See",
+     "writers": [
+      "Freddie Hart"
+     ],
+     "singles": [
+      "Co 4-41455"
+     ],
+     "albums": [
+      "CL 1408/CS 8777",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/20"
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "OB 1889-9",
+      "CO 62829"
+     ],
+     "title": "My Blues Will Pass",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 4-41635"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/21"
+     ]
+    },
+    {
+     "number": "132",
+     "masters": [
+      "OB 1890-6",
+      "CO 62830"
+     ],
+     "title": "Ballad Of The Blue And Grey",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Co 4-41455"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "May 26, 1960",
+   "details": "19:30-23:00",
+   "place": "Bradley Film & Recording Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "133",
+     "masters": [
+      "OB 2221-9",
+      "CO 64931"
+     ],
+     "title": "That's All I Can Remember",
+     "writers": [
+      "Marijohn Wilkin",
+      "Mel Tillis"
+     ],
+     "singles": [
+      "Co 4-41751"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/23"
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "OB 2222-9",
+      "CO 64932"
+     ],
+     "title": "So What! Let It Rain",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 4-42253"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/24"
+     ]
+    },
+    {
+     "number": "135",
+     "masters": [
+      "OB 2223-6",
+      "CO 64933"
+     ],
+     "title": "What You Gonna Do, Leroy?",
+     "writers": [
+      "Mel Tillis"
+     ],
+     "singles": [
+      "Co 4-41751"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/25"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "February 7, 1961",
+   "details": "19:30-23:30",
+   "place": "Bradley Film & Recording Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Walter 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "136",
+     "masters": [
+      "OB 2437-12",
+      "CO 66320"
+     ],
+     "title": "I Feel Sorry For Me",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 4-42253"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/26"
+     ]
+    },
+    {
+     "number": "137",
+     "masters": [
+      "OB 2438-8",
+      "CO 66321"
+     ],
+     "title": "Heaven's Plan",
+     "writers": [
+      "Wayne Walker"
+     ],
+     "singles": [
+      "Co 4-41984"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/27"
+     ]
+    },
+    {
+     "number": "138",
+     "masters": [
+      "OB 2439-5",
+      "CO 66322"
+     ],
+     "title": "Looking For You",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 4-41984"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-5/28"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "May 9, 1962",
+   "details": "14:00-17:30",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "139",
+     "masters": [
+      "CB 164-7",
+      "CO 75325"
+     ],
+     "title": "Stranger",
+     "writers": [
+      "I. Stanton",
+      "W. Walker"
+     ],
+     "singles": [
+      "Co 4-42521"
+     ],
+     "albums": [
+      "CL 2169/CS 8969",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/1"
+     ]
+    },
+    {
+     "number": "140",
+     "masters": [
+      "CB 165-2",
+      "CO 75326"
+     ],
+     "title": "A Few Steps Away",
+     "writers": [
+      "Eddie Miller"
+     ],
+     "singles": [
+      "Co 4-42676"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/2"
+     ]
+    },
+    {
+     "number": "141",
+     "masters": [
+      "CB 166-5",
+      "CO 75327"
+     ],
+     "title": "Forbidden Lovers",
+     "writers": [
+      "I. Stanton",
+      "W. Walker"
+     ],
+     "singles": [
+      "Co 4-42676"
+     ],
+     "albums": [
+      "KC 33882",
+      "RS 1/RSS 1",
+      "CL 2081/CS 8881",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/3"
+     ]
+    },
+    {
+     "number": "142",
+     "masters": [
+      "CB 167-5",
+      "CO 75328"
+     ],
+     "title": "Just Passing Through",
+     "writers": [
+      "Dan Wolf"
+     ],
+     "singles": [
+      "Co 4-42521"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "June 26, 1963",
+   "details": "14:00-18:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Wayne Moss",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "William Paul Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitney Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "143",
+     "masters": [
+      "CB 737-6",
+      "CO 79057"
+     ],
+     "title": "That Reminds Me Of Me",
+     "writers": [
+      "Mel Tillis"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/5"
+     ]
+    },
+    {
+     "number": "144",
+     "masters": [
+      "CB 738-3",
+      "CO 79058"
+     ],
+     "title": "Don't Let Her See Me Cry",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 4-42839"
+     ],
+     "albums": [
+      "CL 2169/CS 8969",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/6"
+     ]
+    },
+    {
+     "number": "145",
+     "masters": [
+      "CB 739-5",
+      "CO 79059"
+     ],
+     "title": "Through The Eyes Of A Fool",
+     "writers": [
+      "Williams",
+      "Bare"
+     ],
+     "albums": [
+      "CL 2169/CS 8969",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/7"
+     ]
+    },
+    {
+     "number": "146",
+     "masters": [
+      "CB 740-2",
+      "CO 79060"
+     ],
+     "title": "James River",
+     "writers": [
+      "Merle Kilgore",
+      "June Carter"
+     ],
+     "singles": [
+      "Co 4-42839"
+     ],
+     "albums": [
+      "CL 2169/CS 8969",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "October 1, 1963",
+   "details": "19:00-22:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "147",
+     "masters": [
+      "NCO 80058-5"
+     ],
+     "title": "Preview Of Coming Attractions",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/9"
+     ]
+    },
+    {
+     "number": "148",
+     "masters": [
+      "NCO 80059-4"
+     ],
+     "title": "Lonely Heart",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "CL 2169/CS 8969",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/10"
+     ]
+    },
+    {
+     "number": "149",
+     "masters": [
+      "NCO 80060-1"
+     ],
+     "title": "What Good Did You Get (Out Of Breaking My Heart)",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "CL 2169/CS 8969",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "October 21, 1963",
+   "details": "19:00-23:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "150",
+     "masters": [
+      "NCO 80061-5"
+     ],
+     "title": "When It Rains The Blues",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 4-42924",
+      "Co 4-45652"
+     ],
+     "albums": [
+      "CL 2169/CS 8969",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/12"
+     ]
+    },
+    {
+     "number": "151",
+     "masters": [
+      "NCO 80062-4"
+     ],
+     "title": "I'm Not The Man I'm Supposed To Be",
+     "writers": [
+      "Wayne Walker"
+     ],
+     "albums": [
+      "CL 2169/CS 8969",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/13"
+     ]
+    },
+    {
+     "number": "152",
+     "masters": [
+      "NCO 80063-13"
+     ],
+     "title": "Saginaw Michigan",
+     "writers": [
+      "Don Wayne",
+      "Bill Anderson"
+     ],
+     "singles": [
+      "Co 4-42924"
+     ],
+     "albums": [
+      "CL 2169/CS 8969",
+      "CL 2488/CS 9288",
+      "H 30346",
+      "P 15595",
+      "KC 33882",
+      "GP 9",
+      "BFX 15100"
+     ],
+     "cds": [
+      "CK 45067",
+      "R2 71005",
+      "BCD 15550-6/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "January 22, 1964",
+   "details": "18:00-21:00 & 21:30-00:30",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano (18:00-21:00)"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "153",
+     "masters": [
+      "NCO 80131-5"
+     ],
+     "title": "There's No Food In This House",
+     "writers": [
+      "Merle Kilgore"
+     ],
+     "albums": [
+      "CL 2169/CS 8969",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/15"
+     ]
+    },
+    {
+     "number": "154",
+     "masters": [
+      "NCO 80132-4"
+     ],
+     "title": "The Rider",
+     "writers": [
+      "W. Tubb"
+     ],
+     "singles": [
+      "Co 4-43051"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/16"
+     ]
+    },
+    {
+     "number": "155",
+     "masters": [
+      "NCO 80133-6"
+     ],
+     "title": "The Nester",
+     "writers": [
+      "D. Wayne"
+     ],
+     "singles": [
+      "Co 4-43051"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/17"
+     ]
+    },
+    {
+     "number": "156",
+     "masters": [
+      "NCO 80134-7"
+     ],
+     "title": "I Was Coming Home To You",
+     "writers": [
+      "Hayes",
+      "Rule"
+     ],
+     "albums": [
+      "CL 2169/CS 8969",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/18"
+     ]
+    },
+    {
+     "number": "157",
+     "masters": [
+      "NCO 80135-4"
+     ],
+     "title": "Hello To Him (Goodbye To Me)",
+     "writers": [
+      "Lefty Frizzell",
+      "Abe Mulkey"
+     ],
+     "albums": [
+      "CL 2169/CS 8969",
+      "ROU SS 16",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "October 16, 1964",
+   "details": "18:30-22:30",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Abe Mulkey",
+     "role": "harmony vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "158",
+     "masters": [
+      "NCO 80792-4"
+     ],
+     "title": "I Can Tell",
+     "writers": [
+      "Lefty Frizzell",
+      "Abe Mulkey"
+     ],
+     "albums": [
+      "CL 2386/CS 9186",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/20"
+     ]
+    },
+    {
+     "number": "159",
+     "masters": [
+      "NCO 80793-3"
+     ],
+     "title": "Make That One For The Road A Cup Of Coffee",
+     "writers": [
+      "F. Hart"
+     ],
+     "singles": [
+      "Co 4-43169"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/21"
+     ]
+    },
+    {
+     "number": "160",
+     "masters": [
+      "NCO 80794-9"
+     ],
+     "title": "'Gator Hollow",
+     "writers": [
+      "Mel Tillis"
+     ],
+     "singles": [
+      "Co 4-43169"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/22"
+     ]
+    },
+    {
+     "number": "161",
+     "masters": [
+      "NCO 80795-3"
+     ],
+     "title": "It Costs Too Much To Die",
+     "writers": [
+      "J.A. Balthrop"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "February 10, 1965",
+   "details": "14:00-17:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitney Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "Abe Mulkey",
+     "role": "harmony vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "162",
+     "masters": [
+      "NCO 82530-3"
+     ],
+     "title": "She's Gone, Gone, Gone",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Co 4-43256"
+     ],
+     "albums": [
+      "CL 2386/CS 9186",
+      "CL 2488/CS 9288",
+      "P 15595",
+      "BFX 15100"
+     ],
+     "cds": [
+      "CK 45067",
+      "R2 71005",
+      "BCD 15550-6/24"
+     ]
+    },
+    {
+     "number": "163",
+     "masters": [
+      "NCO 82531-2"
+     ],
+     "title": "Running Into Memories Of You",
+     "writers": [
+      "Mel Tillis",
+      "Wayne Walker",
+      "B. Joy"
+     ],
+     "albums": [
+      "CL 2386/CS 9186",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/25"
+     ]
+    },
+    {
+     "number": "164",
+     "masters": [
+      "NCO 82532-3"
+     ],
+     "title": "Confused",
+     "writers": [
+      "Abe Mulkey",
+      "Lefty Frizzell",
+      "Merle Kilgore"
+     ],
+     "singles": [
+      "Co 4-43256"
+     ],
+     "albums": [
+      "CL 2386/CS 9186",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/26"
+     ]
+    },
+    {
+     "number": "165",
+     "masters": [
+      "NCO 82533-4"
+     ],
+     "title": "How Far Down Can I Go",
+     "writers": [
+      "Harlan Howard",
+      "J.C. Barney"
+     ],
+     "albums": [
+      "CL 2386/CS 9186",
+      "ROU SS 16",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-6/27"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "February 11, 1965",
+   "details": "14:00-17:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitney Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "Abe Mulkey",
+     "role": "harmony vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "166",
+     "masters": [
+      "NCO 82534-1"
+     ],
+     "title": "It's Bad (When It's Thataway)",
+     "writers": [
+      "Lefty Frizzell",
+      "Abe Mulkey"
+     ],
+     "albums": [
+      "CL 2386/CS 9186",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/1"
+     ]
+    },
+    {
+     "number": "167",
+     "masters": [
+      "NCO 82535-3"
+     ],
+     "title": "I Don't Trust You Anymore",
+     "writers": [
+      "Lefty Frizzell",
+      "Abe Mulkey"
+     ],
+     "albums": [
+      "CL 2386/CS 9186",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/2"
+     ]
+    },
+    {
+     "number": "168",
+     "masters": [
+      "NCO 82536-2"
+     ],
+     "title": "A Little Unfair",
+     "writers": [
+      "Hank Cochran",
+      "C. Howard"
+     ],
+     "singles": [
+      "Co 4-43364"
+     ],
+     "albums": [
+      "CL 2386/CS 9186",
+      "CL 2488/CS 9288",
+      "BFX 15100"
+     ],
+     "cds": [
+      "CK 45067",
+      "BCD 15550-7/3"
+     ]
+    },
+    {
+     "number": "169",
+     "masters": [
+      "NCO 82537-1"
+     ],
+     "title": "Woman Let Me Sing You A Song",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "albums": [
+      "CL 2386/CS 9186",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "March 1, 1965",
+   "details": "14:00-17:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Wayne Moss",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitney Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "Abe Mulkey",
+     "role": "harmony vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "170",
+     "masters": [
+      "NCO 82595-9"
+     ],
+     "title": "Preparations To Be Blue",
+     "writers": [
+      "D. Reeves",
+      "E. Reeves"
+     ],
+     "albums": [
+      "CL 2386/CS 9186",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/5"
+     ]
+    },
+    {
+     "number": "171",
+     "masters": [
+      "NCO 82596-3"
+     ],
+     "title": "Stranger",
+     "writers": [
+      "I. Stanton",
+      "W. Walker"
+     ],
+     "albums": [
+      "CL 2386/CS 9186",
+      "KC 33882",
+      "ROU SS 16",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/6"
+     ]
+    },
+    {
+     "number": "172",
+     "masters": [
+      "NCO 82597-3"
+     ],
+     "title": "Love Looks Good On You",
+     "writers": [
+      "J. Shook"
+     ],
+     "singles": [
+      "Co 4-43364"
+     ],
+     "albums": [
+      "CL 2386/CS 9186",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "January 17, 1966",
+   "details": "14:00-17:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Abe Mulkey",
+     "role": "harmony vocal"
+    },
+    {
+     "name": "more details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "173",
+     "masters": [
+      "NCO 83088-4"
+     ],
+     "title": "Mama",
+     "writers": [
+      "Jesse Ashlock"
+     ],
+     "singles": [
+      "Co 4-43590"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/8"
+     ]
+    },
+    {
+     "number": "174",
+     "masters": [
+      "NCO 83089-5"
+     ],
+     "title": "It's Hard To Please You",
+     "writers": [
+      "Lefty Frizzell",
+      "Abe Mulkey"
+     ],
+     "cds": [
+      "BCD 15550-7/9"
+     ]
+    },
+    {
+     "number": "175",
+     "masters": [
+      "NCO 83090-3"
+     ],
+     "title": "You Don't Want Me To Get Well",
+     "writers": [
+      "Lefty Frizzell",
+      "Abe Mulkey",
+      "Jack Kirch"
+     ],
+     "cds": [
+      "BCD 15550-7/10"
+     ]
+    },
+    {
+     "number": "176",
+     "masters": [
+      "NCO 83229"
+     ],
+     "title": "Writing On The Wall",
+     "writers": [
+      "B. Delaney"
+     ],
+     "singles": [
+      "Co 4-43590"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "March 31, 1966",
+   "details": "18:00-21:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitney Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "Abe Mulkey",
+     "role": "harmony vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "177",
+     "masters": [
+      "NCO 83384-3"
+     ],
+     "title": "I Just Couldn't See The Forest (For The Trees)",
+     "writers": [
+      "Lefty Frizzell",
+      "B. Delaney"
+     ],
+     "singles": [
+      "Co 4-43747"
+     ],
+     "albums": [
+      "CL 2772/CS 9572",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/12"
+     ]
+    },
+    {
+     "number": "178",
+     "masters": [
+      "NCO 83385-4"
+     ],
+     "title": "I'm Not Guilty",
+     "writers": [
+      "Lefty Frizzell",
+      "Abe Mulkey"
+     ],
+     "cds": [
+      "BCD 15550-7/13"
+     ]
+    },
+    {
+     "number": "179",
+     "masters": [
+      "NCO 83386-2"
+     ],
+     "title": "It Couldn't Happen To A Nicer Guy",
+     "writers": [
+      "Hank Cochran"
+     ],
+     "cds": [
+      "BCD 15550-7/14"
+     ]
+    },
+    {
+     "number": "180",
+     "masters": [
+      "NCO 83387-2"
+     ],
+     "title": "Everything Keeps Coming Back (But You)",
+     "writers": [
+      "Lefty Frizzell",
+      "Abe Mulkey"
+     ],
+     "singles": [
+      "Co 4-43747"
+     ],
+     "albums": [
+      "CWS 2",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "November 11, 1966",
+   "details": "14:00-17:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "'Buddy' Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Unknown",
+     "role": "drums"
+    },
+    {
+     "name": "Hargus 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Abe Mulkey",
+     "role": "harmony vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "181",
+     "masters": [
+      "NCO 80474-4"
+     ],
+     "title": "Heart (Don't Love Her Anymore)",
+     "writers": [
+      "A.C. Solberg",
+      "B. Delaney",
+      "Abe Mulkey"
+     ],
+     "albums": [
+      "CL 2772/CS 9572",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/16"
+     ]
+    },
+    {
+     "number": "182",
+     "masters": [
+      "NCO 80475-2"
+     ],
+     "title": "You Don't Have To Be Present To Win",
+     "writers": [
+      "J. Alsup"
+     ],
+     "albums": [
+      "CL 2772/CS 9572",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/17"
+     ]
+    },
+    {
+     "number": "183",
+     "masters": [
+      "NCO 80476-2"
+     ],
+     "title": "My Feet Are Getting Cold",
+     "writers": [
+      "Barbara Cummings",
+      "Bob Cummings"
+     ],
+     "cds": [
+      "BCD 15550-7/18"
+     ]
+    },
+    {
+     "number": "184",
+     "masters": [
+      "NCO 80477-3"
+     ],
+     "title": "Is There Anything I Can Do",
+     "writers": [
+      "Abe Mulkey",
+      "Bruce Delaney"
+     ],
+     "cds": [
+      "BCD 15550-7/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "November 15, 1966",
+   "details": "18:00-21:00",
+   "place": "Bradley's Barn, Mount Juliet, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Bobby Cisco",
+     "role": "unknown"
+    },
+    {
+     "name": "Bill Edwards",
+     "role": "unknown"
+    },
+    {
+     "name": "Abe Mulkey",
+     "role": "harmony vocal"
+    },
+    {
+     "name": "more details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "185",
+     "masters": [
+      "NCO 80478-4"
+     ],
+     "title": "The Old Gang's Gone",
+     "writers": [
+      "Bobby Cisco",
+      "Bill Guess"
+     ],
+     "cds": [
+      "BCD 15550-7/20"
+     ]
+    },
+    {
+     "number": "186",
+     "masters": [
+      "NCO 80479-3"
+     ],
+     "title": "A Song From A Lonely Heart",
+     "writers": [
+      "E. Noack"
+     ],
+     "singles": [
+      "Co 4-44023"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/21"
+     ]
+    },
+    {
+     "number": "187",
+     "masters": [
+      "NCO 80480-4"
+     ],
+     "title": "You Gotta Me Puttin' Me On",
+     "writers": [
+      "M. Vickery"
+     ],
+     "singles": [
+      "Co 4-44023"
+     ],
+     "albums": [
+      "CL 2772/CS 9572",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/22"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Probably a misprint for “You Gotta Be Puttin' Me On”, as in the track list of CL 2772 at Both Sides Now. The book prints “Me” for no. 187A as well."
+      }
+     ]
+    },
+    {
+     "number": "188",
+     "masters": [
+      "NCO 80481-3"
+     ],
+     "title": "There In The Mirror",
+     "writers": [
+      "Abe Mulkey",
+      "Bruce Delaney"
+     ],
+     "cds": [
+      "BCD 15550-7/23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "March 8, 1967",
+   "details": "18:00-21:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "James L. Wilkerson",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "guitar/fiddle"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Leonard B. Miller",
+     "role": "drums"
+    },
+    {
+     "name": "William W. Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "Abe Mulkey",
+     "role": "harmony vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "189",
+     "masters": [
+      "NCO 120448-3"
+     ],
+     "title": "Get This Stranger Out Of Me",
+     "writers": [
+      "A.L. Owens"
+     ],
+     "singles": [
+      "Co 4-44205"
+     ],
+     "albums": [
+      "CL 2772/CS 9572",
+      "ROU SS 16",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/24"
+     ]
+    },
+    {
+     "number": "190",
+     "masters": [
+      "NCO 120449-4"
+     ],
+     "title": "Money Tree",
+     "writers": [
+      "Wayne P. Walker"
+     ],
+     "albums": [
+      "CL 2772/CS 9572",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/25"
+     ]
+    },
+    {
+     "number": "191",
+     "masters": [
+      "NCO 120450-3"
+     ],
+     "title": "Hobo's Pride",
+     "writers": [
+      "Lefty Frizzell",
+      "Abe Mulkey"
+     ],
+     "singles": [
+      "Co 4-44205"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-7/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "August 15, 1967",
+   "details": "14:00-17:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Charles R. 'Charlie' McCoy",
+     "role": "harmonica"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Hargus 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Abe Mulkey",
+     "role": "harmony vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "192",
+     "masters": [
+      "NCO 120258-4"
+     ],
+     "title": "When The Rooster Leaves The Yard",
+     "writers": [
+      "E. Pleasant",
+      "A. Solberg"
+     ],
+     "albums": [
+      "CL 2772/CS 9572",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/1"
+     ]
+    },
+    {
+     "number": "193",
+     "masters": [
+      "NCO 120259-4"
+     ],
+     "title": "Anything You Can Spare",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Co 4-44390"
+     ],
+     "albums": [
+      "CL 2772/CS 9572",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/2"
+     ]
+    },
+    {
+     "number": "194",
+     "masters": [
+      "NCO 120260-3"
+     ],
+     "title": "Only Way To Fly (without overdub)",
+     "writers": [
+      "E. Miller"
+     ],
+     "cds": [
+      "BCD 15550-8/3"
+     ]
+    },
+    {
+     "number": "194A",
+     "masters": [
+      "NCO 120260-3"
+     ],
+     "title": "Only Way To Fly*",
+     "writers": [
+      "E. Miller"
+     ],
+     "singles": [
+      "Co 4-44738"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/4"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: October 17, 1967; Columbia Studios, 804 16th Avenue South, Nashville, Tennessee; Producer: Frank Jones",
+     "personnel": [
+      {
+       "name": "Lefty Frizzell",
+       "role": "vocal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "November 3, 1967",
+   "details": "14:00-17:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "more details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "195",
+     "masters": [
+      "NCO 120871"
+     ],
+     "title": "A Prayer On Your Lips Is Like Freedom In Your Hands",
+     "writers": [
+      "A.L. Owens"
+     ],
+     "singles": [
+      "Co 4-44390"
+     ],
+     "albums": [
+      "CL 2772/CS 9572",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/5"
+     ]
+    },
+    {
+     "number": "196",
+     "masters": [
+      "NCO 120872"
+     ],
+     "title": "Little Old Winedrinker Me",
+     "writers": [
+      "H. Mills",
+      "D. Jennings"
+     ],
+     "albums": [
+      "CL 2772/CS 9572",
+      "ROU SS 16",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/6"
+     ]
+    },
+    {
+     "number": "197",
+     "masters": [
+      "NCO 120873"
+     ],
+     "title": "A Word Or Two To Mary",
+     "writers": [
+      "Vance Bulla",
+      "Peter Cotton"
+     ],
+     "cds": [
+      "BCD 15550-8/7"
+     ]
+    },
+    {
+     "number": "198",
+     "masters": [
+      "NCO 120874"
+     ],
+     "title": "Almost Persuaded",
+     "writers": [
+      "Billy Sherrill",
+      "Glenn Sutton"
+     ],
+     "albums": [
+      "CL 2772/CS 9572",
+      "ROU SS 16",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "December 5, 1967",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "duet vocal"
+    },
+    {
+     "name": "June Stearns",
+     "role": "duet vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "199",
+     "masters": [
+      "NCO 120911"
+     ],
+     "title": "Have You Ever Been Untrue",
+     "writers": [
+      "V. McAlpin",
+      "R. Drusky"
+     ],
+     "singles": [
+      "Co 4-44449"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/9"
+     ]
+    },
+    {
+     "number": "200",
+     "masters": [
+      "NCO 120912"
+     ],
+     "title": "If You've Got The Money, I've Got The Time",
+     "writers": [
+      "Lefty Frizzell",
+      "Jim Beck"
+     ],
+     "singles": [
+      "Co 4-44449"
+     ],
+     "albums": [
+      "C 30896",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/10"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The above two recordings were issued as Agnes & Orville."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "April 29, 1968",
+   "details": "14:00-17:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "more details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "201",
+     "masters": [
+      "NCO 98532"
+     ],
+     "title": "When The Grass Grows Green Again",
+     "writers": [
+      "C. Putman",
+      "J. Hartman",
+      "J. Barlow"
+     ],
+     "singles": [
+      "Co 4-44563"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/11"
+     ]
+    },
+    {
+     "number": "202",
+     "masters": [
+      "NCO 98533"
+     ],
+     "title": "The Marriage Bit",
+     "writers": [
+      "Don Wayne"
+     ],
+     "singles": [
+      "Co 4-44563"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/12"
+     ]
+    },
+    {
+     "number": "203",
+     "masters": [
+      "NCO 98534"
+     ],
+     "title": "I'll Remember You",
+     "writers": [
+      "A.L. Owens"
+     ],
+     "cds": [
+      "BCD 15550-8/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "September 18, 1968",
+   "details": "18:00-21:30",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "more details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "204",
+     "masters": [
+      "NCO 98623"
+     ],
+     "title": "Wasted Way Of Life",
+     "writers": [
+      "Vic McAlpin"
+     ],
+     "singles": [
+      "Co 4-44692",
+      "Co 4-44984"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/14"
+     ]
+    },
+    {
+     "number": "205",
+     "masters": [
+      "NCO 98624"
+     ],
+     "title": "Keep Them Flowers Watered While I'm Gone",
+     "writers": [
+      "Don Wayne"
+     ],
+     "singles": [
+      "Co 4-44692"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/15"
+     ]
+    },
+    {
+     "number": "206",
+     "masters": [
+      "NCO 98625"
+     ],
+     "title": "An Article From Life (without overdub)",
+     "writers": [
+      "J. Wilson"
+     ],
+     "cds": [
+      "BCD 15550-8/16"
+     ]
+    },
+    {
+     "number": "206A",
+     "masters": [
+      "NCO 98625"
+     ],
+     "title": "An Article From Life",
+     "writers": [
+      "J. Wilson"
+     ],
+     "singles": [
+      "Co 4-44738"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/27"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "May 15, 1969",
+   "details": "14:00-17:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Frank Jones",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "more details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "207",
+     "masters": [
+      "NCO 100826"
+     ],
+     "title": "Blind Street Singer",
+     "writers": [
+      "D. DeChillis"
+     ],
+     "cds": [
+      "BCD 15550-8/17"
+     ]
+    },
+    {
+     "number": "208",
+     "masters": [
+      "NCO 100827"
+     ],
+     "title": "Honky Tonk Hill (without overdub)",
+     "writers": [
+      "A.L. Owens",
+      "Sanger D. Shafer"
+     ],
+     "cds": [
+      "BCD 15550-8/18"
+     ]
+    },
+    {
+     "number": "208A",
+     "masters": [
+      "NCO 100827"
+     ],
+     "title": "Honky Tonk Hill",
+     "writers": [
+      "A.L. Owens",
+      "Sanger D. Shafer"
+     ],
+     "singles": [
+      "Co 4-44984"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/28"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "February 19, 1970",
+   "details": "18:00-21:30",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Davis",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Fred F. Carter, Jr",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "guitar/fiddle"
+    },
+    {
+     "name": "Weldon M. Myrick",
+     "role": "rhythm guitar/dobro"
+    },
+    {
+     "name": "Billy Linneman",
+     "role": "bass"
+    },
+    {
+     "name": "Karl T. Himmel",
+     "role": "drums"
+    },
+    {
+     "name": "Johnny Gimble",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jerry D. Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "209",
+     "masters": [
+      "NCO 101337"
+     ],
+     "title": "My Baby Is A Tramp",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Co 4-45145"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/19"
+     ]
+    },
+    {
+     "number": "210",
+     "masters": [
+      "NCO 101338"
+     ],
+     "title": "She Brought Love Sweet Love*",
+     "writers": [
+      "J. Crutchfield"
+     ],
+     "singles": [
+      "Co 4-45145"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/20"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: March 11, 1970; Columbia Studios, 804 16th Avenue South, Nashville, Tennessee; Producer: Frank Jones",
+     "personnel": [
+      {
+       "name": "Dolores D. Edgin, Robbie Hardin, Hurshel Wayne Wiginton",
+       "role": "vocal chorus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "May 26, 1970",
+   "details": "18:00-21:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Davis",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Fred F. Carter, Jr",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "guitar/fiddle"
+    },
+    {
+     "name": "Weldon M. Myrick",
+     "role": "rhythm guitar/dobro"
+    },
+    {
+     "name": "Billy Linneman",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry K. Carrigan",
+     "role": "drums"
+    },
+    {
+     "name": "Johnny Gimble",
+     "role": "fiddle/guitar"
+    },
+    {
+     "name": "Jerry D. Smith",
+     "role": "piano"
+    },
+    {
+     "name": "Jim Glaser, Robbie H. Bowen, Anita Carter",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "211",
+     "masters": [
+      "NCO 104539"
+     ],
+     "title": "Watermelon Time In Georgia",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Co 4-45197"
+     ],
+     "albums": [
+      "P 15595",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/21"
+     ]
+    },
+    {
+     "number": "212",
+     "masters": [
+      "NCO 104540"
+     ],
+     "title": "I Must Be Getting Over You",
+     "writers": [
+      "L. Reynolds"
+     ],
+     "singles": [
+      "Co 4-45310"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/22"
+     ]
+    },
+    {
+     "number": "213",
+     "masters": [
+      "NCO 104541"
+     ],
+     "title": "Out Of You",
+     "writers": [
+      "Dallas Frazier"
+     ],
+     "singles": [
+      "Co 4-45197"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "October 19, 1970",
+   "details": "18:00-21:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Davis",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Fred F. Carter, Jr",
+     "role": "electric guitar/leader"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "guitar/fiddle"
+    },
+    {
+     "name": "Weldon M. Myrick",
+     "role": "rhythm guitar/dobro"
+    },
+    {
+     "name": "Billy Linneman",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry K. Carrigan",
+     "role": "drums"
+    },
+    {
+     "name": "Johnny Gimble",
+     "role": "fiddle/guitar"
+    },
+    {
+     "name": "Jerry D. Smith",
+     "role": "piano"
+    },
+    {
+     "name": "Abe Mulkey",
+     "role": "harmony vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "214",
+     "masters": [
+      "NCO 108693"
+     ],
+     "title": "It's Raining All Over The World",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "cds": [
+      "BCD 15550-8/24"
+     ]
+    },
+    {
+     "number": "215",
+     "masters": [
+      "NCO 108694"
+     ],
+     "title": "There's Something Lonely In This House",
+     "writers": [
+      "L.J. Dillon"
+     ],
+     "cds": [
+      "BCD 15550-8/25"
+     ]
+    },
+    {
+     "number": "216",
+     "masters": [
+      "NCO 108695"
+     ],
+     "title": "Three Cheers For The Good Guys",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Co 4-45310"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-8/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "July 19, 1971",
+   "details": "18:00-21:00",
+   "place": "Columbia Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Larry Butler",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas D. 'Tommy' Alsup",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Jerry W. Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy R. Sanford",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "Stuart H. Basore",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Johnny Gimble",
+     "role": "fiddle"
+    },
+    {
+     "name": "James C. Isbell",
+     "role": "drums"
+    },
+    {
+     "name": "Larry Butler",
+     "role": "piano"
+    },
+    {
+     "name": "George Richey",
+     "role": "piano"
+    },
+    {
+     "name": "Sonja Montgomery, Hoyt H. Hawkins, Neal Matthews, Jr, Raymond C. Walker, Duane West",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "217",
+     "masters": [
+      "NCO 108204"
+     ],
+     "title": "Honky Tonk Stardust Cowboy",
+     "writers": [
+      "D. Statler"
+     ],
+     "singles": [
+      "Co 4-45347"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/1"
+     ]
+    },
+    {
+     "number": "218",
+     "masters": [
+      "NCO 108205"
+     ],
+     "title": "What Am I Gonna Do",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Co 4-45347"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "June 14, 1972",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Glenn Sutton",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "James 'Jimmy' Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Glenn Sutton",
+     "role": "guitar"
+    },
+    {
+     "name": "Robert Thompson",
+     "role": "banjo/bass"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Hargus 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Albert Bruneau",
+     "role": "unknown"
+    },
+    {
+     "name": "Hoyt H. Hawkins, Neal Matthews, Jr, Raymond C. Walker, Hugh Gordon Stoker",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "219",
+     "masters": [
+      "NCO 114371"
+     ],
+     "title": "Give Me More, More, More (Of Your Kisses)",
+     "writers": [
+      "Lefty Frizzell",
+      "Ray Price",
+      "Jim Beck"
+     ],
+     "cds": [
+      "BCD 15550-9/3"
+     ]
+    },
+    {
+     "number": "220",
+     "masters": [
+      "NCO 114372"
+     ],
+     "title": "You Babe",
+     "writers": [
+      "Sanger D. Shafer"
+     ],
+     "singles": [
+      "Co 4-45652"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/4"
+     ]
+    },
+    {
+     "number": "221",
+     "masters": [
+      "NCO 114373"
+     ],
+     "title": "This Just Ain't A Good Day For Leavin'",
+     "writers": [
+      "Dallas Frazier",
+      "Sanger D. Shafer"
+     ],
+     "cds": [
+      "BCD 15550-9/5"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "December 14, 1972",
+   "details": "18:00-21:30",
+   "place": "Woodland Sound Studio, 1011 Woodland Street, Nashville, Tennessee",
+   "producer": "Don Gant",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Hermann B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "James D. 'Jimmy' Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Robert C. 'Bobby' Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Harald 'Hal' Rugg",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bobby Dyson",
+     "role": "bass"
+    },
+    {
+     "name": "James C. Isbell",
+     "role": "drums/leader"
+    },
+    {
+     "name": "Gordon Terry",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ron Oates",
+     "role": "piano"
+    },
+    {
+     "name": "Hurshel Wayne Wiginton, June Evelyn Page, Dolores D. Edgin, Joseph T. Babcock, Ricky Page or Hoyt H. Hawkins, Neal Matthews, Jr, Hugh Gordon Stoker, Raymond C. Walker",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "222",
+     "title": "Down By The Railroad Track",
+     "writers": [
+      "Dallas Frazier"
+     ],
+     "albums": [
+      "ABCD 861",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/6"
+     ]
+    },
+    {
+     "number": "223",
+     "title": "Let Me Give Her The Flowers",
+     "writers": [
+      "G. Terry"
+     ],
+     "singles": [
+      "ABC 11350"
+     ],
+     "albums": [
+      "ABCX 799",
+      "AC 30025",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/7"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "AC 30025 is probably a misprint for AC 30035, the number the book gives everywhere else. Praguefrank's track list of AC 30035 includes this title."
+      }
+     ]
+    },
+    {
+     "number": "224",
+     "title": "If I Had Half The Sense (A Fool Was Born With)",
+     "writers": [
+      "D. Pearce"
+     ],
+     "singles": [
+      "ABC 11442"
+     ],
+     "albums": [
+      "ABCX 799",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "December 15, 1972",
+   "details": "18:00-21:30",
+   "place": "Woodland Sound Studio, 1011 Woodland Street, Nashville, Tennessee",
+   "producer": "Don Gant",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "James D. 'Jimmy' Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Robert C. 'Bobby' Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Harald 'Hal' Rugg",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bobby Dyson",
+     "role": "bass"
+    },
+    {
+     "name": "James C. Isbell",
+     "role": "drums/leader"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Gordon Terry",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ron Oates",
+     "role": "piano"
+    },
+    {
+     "name": "Hurshel Wayne Wiginton, June Evelyn Page, Dolores D. Edgin, Joseph T. Babcock, Ricky Page or Hoyt H. Hawkins, Neal Matthews, Jr, Hugh Gordon Stoker, Raymond C. Walker",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "225",
+     "title": "Somebody's Words",
+     "writers": [
+      "Eddy Raven"
+     ],
+     "singles": [
+      "ABC 11387"
+     ],
+     "albums": [
+      "ABCX 799",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/9"
+     ]
+    },
+    {
+     "number": "226",
+     "title": "Lucky Arms",
+     "writers": [
+      "Sanger D. Shafer",
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "ABC 12023"
+     ],
+     "albums": [
+      "ABCX 799",
+      "AC 30035",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/10"
+     ]
+    },
+    {
+     "number": "227",
+     "title": "True Love Needs To Be In Touch",
+     "writers": [
+      "Dallas Frazier",
+      "Sanger D. Shafer"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/11"
+     ]
+    },
+    {
+     "number": "228",
+     "title": "My House Is Your Honky Tonk",
+     "writers": [
+      "Sanger D. Shafer"
+     ],
+     "albums": [
+      "ABCD 861",
+      "AC 30035",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "December 19, 1972",
+   "details": "18:00-21:30",
+   "place": "Woodland Sound Studio, 1011 Woodland Street, Nashville, Tennessee",
+   "producer": "Don Gant",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "James D. 'Jimmy' Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "John Lee Christoper",
+     "role": "guitar"
+    },
+    {
+     "name": "Harald 'Hal' Rugg",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bobby Dyson",
+     "role": "bass"
+    },
+    {
+     "name": "James C. Isbell",
+     "role": "drums/leader"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Gordon Terry",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ron Oates",
+     "role": "piano"
+    },
+    {
+     "name": "Hoyt H. Hawkins, Neal Matthews, Jr, Hugh Gordon Stoker, Raymond C. Walker",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "229",
+     "title": "I Buy The Wine",
+     "writers": [
+      "R. Burke",
+      "G. Barnhill"
+     ],
+     "singles": [
+      "ABC 11350"
+     ],
+     "albums": [
+      "ABCX 799",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/13"
+     ]
+    },
+    {
+     "number": "230",
+     "title": "If She Just Helps Me To Get Over You",
+     "writers": [
+      "A. Reynolds",
+      "D. Williams"
+     ],
+     "singles": [
+      "ABC 12023"
+     ],
+     "albums": [
+      "ABCX 799",
+      "AC 30035",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/14"
+     ]
+    },
+    {
+     "number": "231",
+     "title": "Falling*",
+     "writers": [
+      "Sanger D. Shafer",
+      "A.L. Owens"
+     ],
+     "singles": [
+      "ABC 12103"
+     ],
+     "albums": [
+      "ABCD 861",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/15"
+     ]
+    },
+    {
+     "number": "232",
+     "title": "Railroad Lady",
+     "writers": [
+      "J. Buffett",
+      "J. Walker"
+     ],
+     "singles": [
+      "ABC 11442"
+     ],
+     "albums": [
+      "ABCX 799",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/16"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub session: November 26, 1974, 18:00-21:00; Woodland Sound Studio, 1011 Woodland Street, Nashville, Tennessee; Producer: Don Gant",
+     "personnel": [
+      {
+       "name": "Bergen D. White",
+       "role": "strings/leader"
+      },
+      {
+       "name": "Sheldon Kurland, Brenton Bolden Banks, Lennie Haight, George Binkley III, Martha McCrory, Gary Vanosdale, Marvin D. Chantry, Christian Teal, Steven M. Smith, Martin Kathan, Roy Christensen",
+       "role": "strings"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "July 17, 1973",
+   "details": "18:00-21:00",
+   "place": "Woodland Sound Studio, 1011 Woodland Street, Nashville, Tennessee",
+   "producer": "Don Gant",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Johnny Gimble",
+     "role": "fiddle"
+    },
+    {
+     "name": "Hargus 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Abe Mulkey",
+     "role": "harmony vocal"
+    },
+    {
+     "name": "Hoyt H. Hawkins, Neal Matthews, Jr, Hugh Gordon Stoker, Raymond C. Walker",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "233",
+     "title": "I Can't Get Over You To Save My Life",
+     "writers": [
+      "Sanger D. Shafer",
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "ABC 11387"
+     ],
+     "albums": [
+      "ABCX 799",
+      "AC 30035",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/17"
+     ]
+    },
+    {
+     "number": "234",
+     "title": "I Never Go Around Mirrors (I've Got A Heartache To Hide)",
+     "writers": [
+      "Sanger D. Shafer",
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "ABC 11416"
+     ],
+     "albums": [
+      "ABCX 799",
+      "AC 30035",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/18"
+     ]
+    },
+    {
+     "number": "235",
+     "title": "That's The Way Love Goes",
+     "writers": [
+      "Sanger D. Shafer",
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "ABC 11416"
+     ],
+     "albums": [
+      "ABCX 799",
+      "AC 30035",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "April 30, 1974",
+   "details": "14:00-17:00",
+   "place": "Woodland Sound Studio, 1011 Woodland Street, Nashville, Tennessee",
+   "producer": "Don Gant",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Jerry W. Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "James D. 'Jimmy' Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Jeffrey P. Newman",
+     "role": "guitar"
+    },
+    {
+     "name": "Weldon M. Myrick",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Linneman",
+     "role": "bass"
+    },
+    {
+     "name": "James C. Isbell",
+     "role": "drums/leader"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Hargus 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Abe Mulkey",
+     "role": "harmony vocal"
+    },
+    {
+     "name": "Hoyt H. Hawkins, Neal Matthews, Jr, Hugh Gordon Stoker, Raymond C. Walker",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "236",
+     "title": "She Found The Key",
+     "writers": [
+      "Sanger D. Shafer",
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "ABCD 861",
+      "AC 30035",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/20"
+     ]
+    },
+    {
+     "number": "237",
+     "title": "I Wonder Who's Building The Bridge",
+     "writers": [
+      "A.L. Owens",
+      "Roger Burch"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/21"
+     ]
+    },
+    {
+     "number": "238",
+     "title": "My Wishing Room",
+     "writers": [
+      "Sanger D. Shafer",
+      "Lefty Frizzell"
+     ],
+     "albums": [
+      "ABCD 861",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "August 14, 1974",
+   "details": "18:00-21:00",
+   "place": "Woodland Sound Studio, 1011 Woodland Street, Nashville, Tennessee",
+   "producer": "Don Gant",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Kelton 'Kelso' Herston",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "Reggie Young",
+     "role": "guitar"
+    },
+    {
+     "name": "Jeffrey P. Newman",
+     "role": "guitar"
+    },
+    {
+     "name": "Weldon M. Myrick",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "James C. Isbell",
+     "role": "drums/leader"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano"
+    },
+    {
+     "name": "Hoyt H. Hawkins, Neal Matthews, Jr, Hugh Gordon Stoker, Raymond C. Walker",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "239",
+     "title": "I'm Gonna Hang Out My Mind Today",
+     "writers": [
+      "Sanger D. Shafer",
+      "Dallas Frazier"
+     ],
+     "albums": [
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/23"
+     ]
+    },
+    {
+     "number": "240",
+     "title": "Sittin' And Thinkin'*",
+     "writers": [
+      "Charlie Rich"
+     ],
+     "singles": [
+      "ABC 12061"
+     ],
+     "albums": [
+      "ABCD 861",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/24"
+     ]
+    },
+    {
+     "number": "241",
+     "title": "I Love You A Thousand Ways",
+     "writers": [
+      "Lefty Frizzell",
+      "Jim Beck"
+     ],
+     "singles": [
+      "ABC 12103"
+     ],
+     "albums": [
+      "ABCD 861",
+      "AC 30035",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/25"
+     ]
+    },
+    {
+     "number": "242",
+     "title": "I'm Not That Good At Goodbye",
+     "writers": [
+      "Bob McDill",
+      "Don Williams"
+     ],
+     "albums": [
+      "ABCD 861",
+      "AC 30035",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/26"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub session: November 26, 1974, 18:00-21:00; Woodland Sound Studio, 1011 Woodland Street, Nashville, Tennessee; Producer: Don Gant",
+     "personnel": [
+      {
+       "name": "Bergen D. White",
+       "role": "strings/leader"
+      },
+      {
+       "name": "Sheldon Kurland, Brenton Bolden Banks, Lennie Haight, George Binkley III, Martha McCrory, Gary Vanosdale, Marvin D. Chantry, Christian Teal, Steven M. Smith, Martin Kathan, Roy Christensen",
+       "role": "strings"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia & ABC Recordings, 1950–1974",
+   "date": "October 22, 1974",
+   "details": "18:00-21:30",
+   "place": "Woodland Sound Studio, 1011 Woodland Street, Nashville, Tennessee",
+   "producer": "Don Gant",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Kelton 'Kelso' Herston",
+     "role": "guitar"
+    },
+    {
+     "name": "David C. Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry W. Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "John Lee Christoper, Jr",
+     "role": "guitar"
+    },
+    {
+     "name": "Jeffrey P. Newman",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Linneman",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry K. Carrigan",
+     "role": "drums"
+    },
+    {
+     "name": "Johnny Gimble",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ron Oates",
+     "role": "piano/leader"
+    },
+    {
+     "name": "Louis D. Nunley, Dorothy Ann Dillard, William Guilford Wright, D. Bergen White",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "243",
+     "title": "Yesterday Just Passed My Way Again*",
+     "writers": [
+      "Sanger D. Shafer",
+      "Darlene Shafer"
+     ],
+     "albums": [
+      "ABCD 861",
+      "AC 30035",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/27"
+     ]
+    },
+    {
+     "number": "244",
+     "title": "Life's Like Poetry",
+     "writers": [
+      "Merle Haggard"
+     ],
+     "singles": [
+      "ABC 12061"
+     ],
+     "albums": [
+      "ABCD 861",
+      "AC 30035",
+      "MCA2 4161",
+      "BFX 15100"
+     ],
+     "cds": [
+      "BCD 15550-9/28"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "BFX 15100 contains the song ‘Bridges To Burn’ from this session. This song was not recorded by Lefty, but by his songwriter companion Jay Oxley."
+      }
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub session: November 26, 1974, 18:00-21:00; Woodland Sound Studio, 1011 Woodland Street, Nashville, Tennessee; Producer: Don Gant",
+     "personnel": [
+      {
+       "name": "Bergen D. White",
+       "role": "strings/leader"
+      },
+      {
+       "name": "Sheldon Kurland, Brenton Bolden Banks, Lennie Haight, George Binkley III, Martha McCrory, Gary Vanosdale, Marvin D. Chantry, Christian Teal, Steven M. Smith, Martin Kathan, Roy Christensen",
+       "role": "strings"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The 1983 David Frizzell Overdub Productions",
+   "date": "June 8, 1983",
+   "details": "Overdub session, 14:00-17:00 & 18:00-21:00",
+   "place": "Young'un Sound Studio, Nashville, Tennessee",
+   "producer": "David Frizzell",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Michael Blasucci",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Billy J. Walker, Jr",
+     "role": "guitar"
+    },
+    {
+     "name": "Tom Brumley",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Emory L. Gordy",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Charles R. McCoy",
+     "role": "harmonica"
+    },
+    {
+     "name": "Hargus 'Pig' Robbins",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "165A",
+     "masters": [
+      "NCO 82533"
+     ],
+     "title": "How Far Down Can I Go",
+     "writers": [
+      "Harlan Howard",
+      "J.C. Barney"
+     ],
+     "albums": [
+      "FC 38938"
+     ]
+    },
+    {
+     "number": "166A",
+     "masters": [
+      "NCO 82534"
+     ],
+     "title": "It's Bad (When It's Thataway)",
+     "writers": [
+      "Lefty Frizzell",
+      "Abe Mulkey"
+     ],
+     "albums": [
+      "FC 38938"
+     ]
+    },
+    {
+     "number": "187A",
+     "masters": [
+      "NCO 80480"
+     ],
+     "title": "You Gotta Me Puttin' Me On",
+     "writers": [
+      "M. Vickery"
+     ],
+     "albums": [
+      "FC 38938"
+     ]
+    },
+    {
+     "number": "189A",
+     "masters": [
+      "NCO 120448"
+     ],
+     "title": "Get This Stranger Out Of Me",
+     "writers": [
+      "A.L. Owens"
+     ],
+     "albums": [
+      "FC 38938"
+     ]
+    },
+    {
+     "number": "202A",
+     "masters": [
+      "NCO 98533"
+     ],
+     "title": "The Marriage Bit",
+     "writers": [
+      "Don Wayne"
+     ],
+     "albums": [
+      "FC 38938"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The 1983 David Frizzell Overdub Productions",
+   "date": "June 9, 1983",
+   "details": "Overdub session, 14:00-17:00 & 18:00-21:00",
+   "place": "Young'un Sound Studio, Nashville, Tennessee",
+   "producer": "David Frizzell",
+   "personnel": [
+    {
+     "name": "Lefty Frizzell",
+     "role": "vocal"
+    },
+    {
+     "name": "Michael Blasucci",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Billy J. Walker, Jr",
+     "role": "guitar"
+    },
+    {
+     "name": "Tom Brumley",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Emory L. Gordy",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Hargus 'Pig' Robbins",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "180A",
+     "masters": [
+      "NCO 83387"
+     ],
+     "title": "Everything Keeps Coming Back (But You)",
+     "writers": [
+      "Lefty Frizzell",
+      "Abe Mulkey"
+     ],
+     "albums": [
+      "FC 38938"
+     ]
+    },
+    {
+     "number": "193A",
+     "masters": [
+      "NCO 120259"
+     ],
+     "title": "Anything You Can Spare",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "albums": [
+      "FC 38938"
+     ]
+    },
+    {
+     "number": "211A",
+     "masters": [
+      "NCO 104539"
+     ],
+     "title": "Watermelon Time In Georgia",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "albums": [
+      "FC 38938"
+     ]
+    },
+    {
+     "number": "212A",
+     "masters": [
+      "NCO 104540"
+     ],
+     "title": "I Must Be Getting Over You",
+     "writers": [
+      "L. Reynolds"
+     ],
+     "albums": [
+      "FC 38938"
+     ]
+    },
+    {
+     "number": "221A",
+     "masters": [
+      "NCO 114373"
+     ],
+     "title": "This Just Ain't A Good Day For Leavin'",
+     "writers": [
+      "Dallas Frazier",
+      "Sanger D. Shafer"
+     ],
+     "albums": [
+      "FC 38938"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Demo & Private Recordings",
+   "date": "1946",
+   "details": "The Ray Patterson demos",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "D1",
+     "title": "Darling I'm Missing You",
+     "cds": [
+      "BCD 15550-10/1"
+     ]
+    },
+    {
+     "number": "D2",
+     "title": "I'll Never Cry Over You",
+     "cds": [
+      "BCD 15550-10/2"
+     ]
+    },
+    {
+     "number": "D3",
+     "title": "My Confession",
+     "cds": [
+      "BCD 15550-10/3"
+     ]
+    },
+    {
+     "number": "D4",
+     "title": "I Hope You're Not Lonely When I'm Gone",
+     "cds": [
+      "BCD 15550-10/4"
+     ]
+    },
+    {
+     "number": "D5",
+     "title": "My Baby And My Wife",
+     "cds": [
+      "BCD 15550-10/5"
+     ]
+    },
+    {
+     "number": "D6",
+     "title": "It's All Over Now",
+     "cds": [
+      "BCD 15550-10/6"
+     ]
+    },
+    {
+     "number": "D7",
+     "title": "Worried Mind",
+     "cds": [
+      "BCD 15550-10/7"
+     ]
+    },
+    {
+     "number": "D8",
+     "title": "Maiden's Prayer",
+     "cds": [
+      "BCD 15550-10/8"
+     ]
+    },
+    {
+     "number": "D9",
+     "title": "I'm Wasting My Life Away",
+     "cds": [
+      "BCD 15550-10/9"
+     ]
+    },
+    {
+     "number": "D10",
+     "title": "You Nearly Lose Your Mind",
+     "cds": [
+      "BCD 15550-10/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Demo & Private Recordings",
+   "date": "Mid 1960s",
+   "details": "The Abe Mulkey demos",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "D11",
+     "title": "I'll Make It Up To You",
+     "cds": [
+      "BCD 15550-12/1"
+     ]
+    },
+    {
+     "number": "D12",
+     "title": "It's Hard To Please You",
+     "cds": [
+      "BCD 15550-12/2"
+     ]
+    },
+    {
+     "number": "D13",
+     "title": "Too Much Love",
+     "cds": [
+      "BCD 15550-12/3"
+     ]
+    },
+    {
+     "number": "D14",
+     "title": "My Abandoned Heart",
+     "cds": [
+      "BCD 15550-12/4"
+     ]
+    },
+    {
+     "number": "D15",
+     "title": "Wait Till I'm Asleep",
+     "cds": [
+      "BCD 15550-12/5"
+     ]
+    },
+    {
+     "number": "D16",
+     "title": "Not This Time (Lefty & Abe)",
+     "cds": [
+      "BCD 15550-12/6"
+     ]
+    },
+    {
+     "number": "D17",
+     "title": "Not This Time (Lefty)",
+     "cds": [
+      "BCD 15550-12/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Demo & Private Recordings",
+   "date": "1950s",
+   "details": "Other demos",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "D18",
+     "title": "If You've Got The Money",
+     "cds": [
+      "BCD 15550-10/11"
+     ]
+    },
+    {
+     "number": "D19",
+     "title": "Lost Love Blues",
+     "cds": [
+      "BCD 15550-10/12"
+     ]
+    },
+    {
+     "number": "D20",
+     "title": "Just Can't Live That Fast Anymore (1)",
+     "cds": [
+      "BCD 15550-10/13"
+     ]
+    },
+    {
+     "number": "D21",
+     "title": "Just Can't Live That Fast Anymore (2)",
+     "cds": [
+      "BCD 15550-10/14"
+     ]
+    },
+    {
+     "number": "D22",
+     "title": "Honey Baby",
+     "cds": [
+      "BCD 15550-10/15"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank notes this as probably by a different artist."
+      }
+     ]
+    },
+    {
+     "number": "D23",
+     "title": "Please Be Mine, Dear Blue Eyes",
+     "cds": [
+      "BCD 15550-10/16"
+     ]
+    },
+    {
+     "number": "D24",
+     "title": "I'm Yours If You Want Me",
+     "cds": [
+      "BCD 15550-10/17"
+     ]
+    },
+    {
+     "number": "D25",
+     "title": "I'll Be A Bachelor",
+     "cds": [
+      "BCD 15550-10/18"
+     ]
+    },
+    {
+     "number": "D26",
+     "title": "Yesterday's Mail",
+     "cds": [
+      "BCD 15550-10/19"
+     ]
+    },
+    {
+     "number": "D27",
+     "title": "Why Didn't You Tell Me Our Love Was Wrong",
+     "cds": [
+      "BCD 15550-12/8"
+     ]
+    },
+    {
+     "number": "D28",
+     "title": "Forever And Always",
+     "cds": [
+      "BCD 15550-12/9"
+     ]
+    },
+    {
+     "number": "D29",
+     "title": "Why Didn't You Tell Me Our Love Was Wrong",
+     "cds": [
+      "BCD 15550-12/10"
+     ]
+    },
+    {
+     "number": "D30",
+     "title": "Please Don't Stay Away So Long (1)",
+     "cds": [
+      "BCD 15550-12/11"
+     ]
+    },
+    {
+     "number": "D31",
+     "title": "Please Don't Stay Away So Long (2)",
+     "cds": [
+      "BCD 15550-12/12"
+     ]
+    },
+    {
+     "number": "D32",
+     "title": "You Have Never Been Known To Be Wrong",
+     "cds": [
+      "BCD 15550-12/13"
+     ]
+    },
+    {
+     "number": "D33",
+     "title": "The Reason Why My Heart's In Misery",
+     "cds": [
+      "BCD 15550-12/14"
+     ]
+    },
+    {
+     "number": "D34",
+     "title": "Blue Yodel, #6",
+     "cds": [
+      "BCD 15550-12/15"
+     ]
+    },
+    {
+     "number": "D35",
+     "title": "Just Little Things Like That",
+     "cds": [
+      "BCD 15550-12/16"
+     ]
+    },
+    {
+     "number": "D36",
+     "title": "I Love You So",
+     "cds": [
+      "BCD 15550-12/17"
+     ]
+    },
+    {
+     "number": "D37",
+     "title": "A Fool's Advice",
+     "cds": [
+      "BCD 15550-12/18"
+     ]
+    },
+    {
+     "number": "D38",
+     "title": "When Me And My Baby Go Steppin' Out (1)",
+     "cds": [
+      "BCD 15550-12/19"
+     ]
+    },
+    {
+     "number": "D39",
+     "title": "When Me And My Baby Go Steppin' Out (2)",
+     "cds": [
+      "BCD 15550-12/20"
+     ]
+    },
+    {
+     "number": "D40",
+     "title": "Lullaby Yodel",
+     "cds": [
+      "BCD 15550-12/21"
+     ]
+    },
+    {
+     "number": "D41",
+     "title": "Brakeman's Blues",
+     "cds": [
+      "BCD 15550-12/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Transcriptions",
+   "date": "Undated",
+   "details": "Country Music Time (Navy), 16\"/40cm, 33rpm",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "R1",
+     "title": "Look What Thoughts Will Do",
+     "albums": [
+      "Country Music Time (Navy) #5"
+     ],
+     "cds": [
+      "BCD 15550-11/2"
+     ]
+    },
+    {
+     "number": "R2",
+     "title": "Shine, Shave Shower (It's Saturday)",
+     "albums": [
+      "Country Music Time (Navy) #5"
+     ],
+     "cds": [
+      "BCD 15550-11/3"
+     ]
+    },
+    {
+     "number": "R3",
+     "title": "I Want To Be With You Always",
+     "albums": [
+      "Country Music Time (Navy) #5"
+     ],
+     "cds": [
+      "BCD 15550-11/4"
+     ]
+    },
+    {
+     "number": "R4",
+     "title": "My Baby's Just Like Money",
+     "albums": [
+      "Country Music Time (Navy) #5"
+     ],
+     "cds": [
+      "BCD 15550-11/5"
+     ]
+    },
+    {
+     "number": "R5",
+     "title": "If You've Got The Money",
+     "albums": [
+      "Country Music Time (Navy) #9"
+     ],
+     "cds": [
+      "BCD 15550-11/7"
+     ]
+    },
+    {
+     "number": "R6",
+     "title": "Why Should I Be Lonely",
+     "albums": [
+      "Country Music Time (Navy) #9"
+     ],
+     "cds": [
+      "BCD 15550-11/8"
+     ]
+    },
+    {
+     "number": "R7",
+     "title": "Ida Red Boogie",
+     "albums": [
+      "Country Music Time (Navy) #9"
+     ],
+     "cds": [
+      "BCD 15550-11/9"
+     ]
+    },
+    {
+     "number": "R8",
+     "title": "I Love You A Thousand Ways",
+     "albums": [
+      "Country Music Time (Navy) #9"
+     ],
+     "cds": [
+      "BCD 15550-11/10"
+     ]
+    },
+    {
+     "number": "R9",
+     "title": "Always Late",
+     "albums": [
+      "Country Music Time (Navy) #9"
+     ],
+     "cds": [
+      "BCD 15550-11/11"
+     ]
+    },
+    {
+     "number": "R10",
+     "title": "If You've Got The Money",
+     "albums": [
+      "Country Music Time (Navy) #9"
+     ],
+     "cds": [
+      "BCD 15550-11/12"
+     ]
+    },
+    {
+     "number": "R11",
+     "title": "If You've Got The Money",
+     "albums": [
+      "Country Music Time (Navy) #14"
+     ],
+     "cds": [
+      "BCD 15550-11/34"
+     ]
+    },
+    {
+     "number": "R12",
+     "title": "Sunday Down In Tennessee",
+     "albums": [
+      "Country Music Time (Navy) #14"
+     ],
+     "cds": [
+      "BCD 15550-11/35"
+     ]
+    },
+    {
+     "number": "R13",
+     "title": "King Without A Queen",
+     "albums": [
+      "Country Music Time (Navy) #14"
+     ],
+     "cds": [
+      "BCD 15550-11/36"
+     ]
+    },
+    {
+     "number": "R14",
+     "title": "Mom And Dad's Waltz",
+     "albums": [
+      "Country Music Time (Navy) #14"
+     ],
+     "cds": [
+      "BCD 15550-11/37"
+     ]
+    },
+    {
+     "number": "R15",
+     "title": "Travelin' Blues",
+     "albums": [
+      "Country Music Time (Navy) #14"
+     ],
+     "cds": [
+      "BCD 15550-11/38"
+     ]
+    },
+    {
+     "number": "R16",
+     "title": "If You've Got The Money",
+     "albums": [
+      "Country Music Time (Navy) #14"
+     ],
+     "cds": [
+      "BCD 15550-11/39"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Transcriptions",
+   "date": "Undated",
+   "details": "Country Music Time (Airforce), 12\"/30cm, 33rpm",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "R17",
+     "title": "Cigarettes And Coffee Blues",
+     "albums": [
+      "Country Music Time (Airforce) #144"
+     ],
+     "cds": [
+      "BCD 15550-11/13"
+     ]
+    },
+    {
+     "number": "R18",
+     "title": "The Long Black Veil",
+     "albums": [
+      "Country Music Time (Airforce) #144"
+     ],
+     "cds": [
+      "BCD 15550-11/14"
+     ]
+    },
+    {
+     "number": "R19",
+     "title": "Chain Gang (Freddie Hart)",
+     "albums": [
+      "Country Music Time (Airforce) #144"
+     ],
+     "cds": [
+      "BCD 15550-11/15"
+     ]
+    },
+    {
+     "number": "R20",
+     "title": "Desert Blues",
+     "albums": [
+      "Country Music Time (Airforce) #144"
+     ],
+     "cds": [
+      "BCD 15550-11/16"
+     ]
+    },
+    {
+     "number": "R21",
+     "title": "Stay All Night, Stay A Little Longer",
+     "albums": [
+      "Country Music Time (Airforce) #237"
+     ],
+     "cds": [
+      "BCD 15550-11/28"
+     ]
+    },
+    {
+     "number": "R22",
+     "title": "Somebody's Pushin'",
+     "albums": [
+      "Country Music Time (Airforce) #237"
+     ],
+     "cds": [
+      "BCD 15550-11/29"
+     ]
+    },
+    {
+     "number": "R23",
+     "title": "The Long Black Veil",
+     "albums": [
+      "Country Music Time (Airforce) #237"
+     ],
+     "cds": [
+      "BCD 15550-11/30"
+     ]
+    },
+    {
+     "number": "R24",
+     "title": "Mona Lisa (David Frizzell)",
+     "albums": [
+      "Country Music Time (Airforce) #237"
+     ],
+     "cds": [
+      "BCD 15550-11/31"
+     ]
+    },
+    {
+     "number": "R25",
+     "title": "Cigarettes And Coffee Blues",
+     "albums": [
+      "Country Music Time (Airforce) #296"
+     ],
+     "cds": [
+      "BCD 15550-11/23"
+     ]
+    },
+    {
+     "number": "R26",
+     "title": "(Darling) Let's Turn Back The Years",
+     "albums": [
+      "Country Music Time (Airforce) #296"
+     ],
+     "cds": [
+      "BCD 15550-11/24"
+     ]
+    },
+    {
+     "number": "R27",
+     "title": "Things",
+     "albums": [
+      "Country Music Time (Airforce) #296"
+     ],
+     "cds": [
+      "BCD 15550-11/25"
+     ]
+    },
+    {
+     "number": "R28",
+     "title": "Woodchopper's Ball",
+     "albums": [
+      "Country Music Time (Airforce) #296"
+     ],
+     "cds": [
+      "BCD 15550-11/26"
+     ]
+    },
+    {
+     "number": "R29",
+     "title": "I Want To Be With You Always",
+     "albums": [
+      "Country Music Time (Airforce) #296"
+     ],
+     "cds": [
+      "BCD 15550-11/27"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Transcriptions",
+   "date": "Undated",
+   "details": "Take Five (Marine Corps), 12\"/30cm, 33rpm",
+   "personnel": [],
+   "tracks": [
+    {
+     "number": "R30",
+     "title": "If You've Got The Money",
+     "albums": [
+      "Take Five (Marine Corps) #1"
+     ],
+     "cds": [
+      "BCD 15550-11/17"
+     ]
+    },
+    {
+     "number": "R31",
+     "title": "I Want Want To Be With You Always",
+     "albums": [
+      "Take Five (Marine Corps) #1"
+     ],
+     "cds": [
+      "BCD 15550-11/18"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“Want” is printed twice in the book."
+      }
+     ]
+    },
+    {
+     "number": "R32",
+     "title": "My Bucket's Got A Hole In It",
+     "albums": [
+      "Take Five (Marine Corps) #2"
+     ],
+     "cds": [
+      "BCD 15550-11/19"
+     ]
+    },
+    {
+     "number": "R33",
+     "title": "Always Late",
+     "albums": [
+      "Take Five (Marine Corps) #2"
+     ],
+     "cds": [
+      "BCD 15550-11/20"
+     ]
+    },
+    {
+     "number": "R34",
+     "title": "Make That One For The Road A Cup Of Coffee",
+     "albums": [
+      "Take Five (Marine Corps) #3"
+     ],
+     "cds": [
+      "BCD 15550-11/21"
+     ]
+    },
+    {
+     "number": "R35",
+     "title": "Mom And Dad's Waltz",
+     "albums": [
+      "Take Five (Marine Corps) #3"
+     ],
+     "cds": [
+      "BCD 15550-11/22"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "HL 9019": "Songs Of Jimmie Rodgers",
+  "HL 9020": "Current Country Hits, No. 4",
+  "HL 9021": "Listen To Lefty",
+  "CL 1257/CS 8776": "Greatest Western Hits, Vol. 1",
+  "CL 1342": "The One And Only Lefty Frizzell",
+  "CL 1353/CS 8161": "The Big Hits!",
+  "CL 1408/CS 8777": "Great Western Hits, No. 2",
+  "CL 2081/CS 8881": "Greatest Country And Western Hits, No. 4",
+  "CL 2169/CS 8969": "Saginaw, Michigan",
+  "CL 2231/CS 9031": "Kentucky Derby Day!",
+  "CL 2386/CS 9186": "The Sad Side Of Love",
+  "CL 2488/CS 9288": "Lefty Frizzell's Greatest Hits",
+  "CL 2544": "Carl, Lefty And Marty",
+  "CL 2772/CS 9572": "Puttin' On",
+  "CWM/CWS 1": "Country Music Festival With Carl Smith Your Host",
+  "CWS 2": "Welcome To Columbia Country",
+  "GP 9": "Country's Greatest Hits",
+  "GP 19": "Country's Greatest Hits, Vol. 2",
+  "HL 7241": "The Songs Of Jimmie Rodgers",
+  "HL 7362/HS 11162": "Golden Country Hits",
+  "HL 7386/HS 11186": "Lefty Frizzell's Country Favorites",
+  "HL 7414/HS 11214": "America's Greatest Country Stars Live And In Person",
+  "HL 7419/HS 11219": "Mom And Dad's Waltz",
+  "HL 7460/HS 11260": "Signed, Sealed And Delivered",
+  "HS 11296": "All Star Country",
+  "H 30346": "Country's Greatest",
+  "C 30896": "Great Country Duets",
+  "C 32249": "Lefty Frizzell Sings The Songs Of Jimmie Rodgers",
+  "KC 33882": "Remembering... The Greatest Hits Of Lefty Frizzell",
+  "P 15595": "Lefty's 20 Golden Hits",
+  "FC 37466": "Lefty Frizzell (Columbia Historic Edition)",
+  "FC 38938": "The Legend Lives On",
+  "ROU SS 11": "Treasures Untold: The Early Recordings Of Lefty Frizzell",
+  "ROU SS 16": "Lefty Goes To Nashville",
+  "FLY 596": "Honky Tonkin' With Lefty Frizzell",
+  "ABCX 799": "The Legendary Lefty Frizzell",
+  "ABCD 861": "The Classic Style Of Lefty Frizzell",
+  "AC 30035": "The ABC Collection",
+  "MCA2 4161": "His Last Sessions",
+  "BFX 15100": "Lefty Frizzell: His Life, His Music",
+  "CK 45067": "American Originals",
+  "R2 71005": "The Best Of Lefty Frizzell",
+  "BCD 15550": "Life's Like Poetry"
+ },
+ "parts": [
+  {
+   "heading": "The Columbia & ABC Recordings, 1950–1974",
+   "short": "1950"
+  },
+  {
+   "heading": "The 1983 David Frizzell Overdub Productions",
+   "short": "1983"
+  },
+  {
+   "heading": "Demo & Private Recordings",
+   "short": "demos"
+  },
+  {
+   "heading": "The Transcriptions",
+   "short": "transcriptions"
+  }
+ ]
+}

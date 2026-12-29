@@ -1,0 +1,4925 @@
+{
+ "title": "Red Foley",
+ "page": "https://pkeane.github.io/discographies/red_foley/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Old Shep: The Red Foley Recordings 1933–1950",
+   "number": "BCD 16759",
+   "period": "1933–1950",
+   "compilers": [
+    "Cary Ginell",
+    "Dave Sax",
+    "Richard Weize"
+   ]
+  }
+ ],
+ "labels": {
+  "Ba": "Banner",
+  "Cq": "Conqueror",
+  "De": "Decca",
+  "Me": "Melotone",
+  "MeC": "Melotone (Canada)",
+  "Min": "Minerva",
+  "Or": "Oriole",
+  "Pe": "Perfect",
+  "Ro": "Romeo",
+  "RZ Au": "Regal Zonophone (Australia)",
+  "Vo": "Vocalion",
+  "ARC": "American Record Corporation, numbers used on several of its labels",
+  "World": "World Broadcasting transcription disc",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "date": "Tuesday, April 11, 1933",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "The Cumberland Ridge Runners",
+     "role": "Hartford Taylor: guitar"
+    },
+    {
+     "name": "Karl Davis",
+     "role": "mandolin"
+    },
+    {
+     "name": "Homer 'Slim' Miller",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "C 535-1"
+     ],
+     "title": "The Lone Cowboy",
+     "writers": [
+      "John Lair"
+     ],
+     "singles": [
+      "Ba 32783",
+      "Me M 12718",
+      "MeC 91597",
+      "M 908",
+      "Or 8237",
+      "Pe 12918",
+      "Ro 5237",
+      "Vo 5501",
+      "Cq 8163",
+      "Min M-908",
+      "RZ Au G 22934"
+     ],
+     "cds": [
+      "BCD 16759-1/1"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "M 908 is printed without a label name, and Min M-908 is printed again in the same entry. It is probably the same record; no. 2, the other side, has only Min M-908."
+      }
+     ]
+    },
+    {
+     "number": "2",
+     "masters": [
+      "C 538-2"
+     ],
+     "title": "Single Life Is Good Enough For Me",
+     "singles": [
+      "Ba 32783",
+      "Me M 12718",
+      "MeC 91597",
+      "Or 8237",
+      "Pe 12918",
+      "Ro 5237",
+      "Vo 5501",
+      "Cq 8163",
+      "Min M-908",
+      "RZ Au G 22934"
+     ],
+     "cds": [
+      "BCD 16759-1/2"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Monday, November 20, 1933",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/bass"
+    },
+    {
+     "name": "The Cumberland Ridge Runners",
+     "role": "Hartford Taylor: guitar"
+    },
+    {
+     "name": "Karl Davis",
+     "role": "mandolin"
+    },
+    {
+     "name": "Homer 'Slim' Miller",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "3",
+     "masters": [
+      "C 666-1-2"
+     ],
+     "title": "Blonde Headed Girl",
+     "writers": [
+      "John Lair"
+     ],
+     "singles": [
+      "Ba 33021",
+      "Me M 12980",
+      "MeC 91762",
+      "Or 8323",
+      "Pe 12992",
+      "Ro 5323",
+      "Cq 8198"
+     ],
+     "cds": [
+      "BCD 16759-1/3"
+     ]
+    },
+    {
+     "number": "4",
+     "masters": [
+      "C 667-2"
+     ],
+     "title": "The Dying Rustler",
+     "writers": [
+      "John Lair",
+      "O'Malley"
+     ],
+     "singles": [
+      "Ba 33021",
+      "Me M 12980",
+      "MeC 91762",
+      "Or 8323",
+      "Pe 12992",
+      "Ro 5323",
+      "Cq 8198"
+     ],
+     "cds": [
+      "BCD 16759-1/4"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "c. March 21, 1934",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/bass"
+    },
+    {
+     "name": "The Cumberland Ridge Runners",
+     "role": "Hartford Taylor: guitar"
+    },
+    {
+     "name": "Karl Davis",
+     "role": "mandolin"
+    },
+    {
+     "name": "Homer 'Slim' Miller",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "5",
+     "masters": [
+      "CP 1008-"
+     ],
+     "title": "I Traced Her Little Footsteps In The Snow",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Cq 8304"
+     ],
+     "cds": [
+      "BCD 16759-1/5"
+     ]
+    },
+    {
+     "number": "6",
+     "masters": [
+      "CP 1009-"
+     ],
+     "title": "Seven Long Years",
+     "singles": [
+      "Ba 33134",
+      "Me M 13101",
+      "MeC 91881",
+      "Or 8368",
+      "Pe 13029",
+      "Ro 5368",
+      "Cq 8303",
+      "Min M 933"
+     ],
+     "cds": [
+      "BCD 16759-1/6"
+     ]
+    },
+    {
+     "number": "7",
+     "masters": [
+      "CP 1010-3"
+     ],
+     "title": "Just One Little Kiss",
+     "writers": [
+      "John Lair"
+     ],
+     "singles": [
+      "Ba 33134",
+      "Me M 13101",
+      "MeC 91881",
+      "Or 8368",
+      "Pe 13029",
+      "Ro 5368",
+      "Cq 8303",
+      "Min M 932"
+     ],
+     "cds": [
+      "BCD 16759-1/7"
+     ]
+    },
+    {
+     "number": "8",
+     "masters": [
+      "CP 1011-1"
+     ],
+     "title": "Echoes Of My Old Plantation Home",
+     "singles": [
+      "Ba 33035",
+      "Me M 12994",
+      "MeC 91804",
+      "Or 8328",
+      "Pe 12996",
+      "Ro 5328",
+      "Cq 8285"
+     ],
+     "cds": [
+      "BCD 16759-1/8"
+     ]
+    },
+    {
+     "number": "9",
+     "masters": [
+      "CP 1016-2"
+     ],
+     "title": "I Got The Freight Train Blues",
+     "writers": [
+      "Kid Caley",
+      "Cliff Hayes"
+     ],
+     "singles": [
+      "Ba 33035",
+      "Me M 12994",
+      "MeC 91804",
+      "Or 8328",
+      "Pe 12996",
+      "Ro 5328",
+      "Cq 8285",
+      "Min M 906"
+     ],
+     "cds": [
+      "BCD 16759-1/9"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "CP 1021-"
+     ],
+     "title": "In My Childhood Days",
+     "singles": [
+      "Cq 8304"
+     ],
+     "cds": [
+      "BCD 16759-1/10"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "c. March 24, 1934",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "duet vocal/guitar"
+    },
+    {
+     "name": "Myrtle 'Lulu Belle' Cooper",
+     "role": "duet vocal"
+    },
+    {
+     "name": "*Lulu Belle",
+     "role": "vocal"
+    },
+    {
+     "name": "Red Foley",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "11",
+     "masters": [
+      "CP 1050-1, 2"
+     ],
+     "title": "Hi Rinktum Inktum Doodle",
+     "writers": [
+      "John Lair"
+     ],
+     "singles": [
+      "Cq 8316"
+     ],
+     "cds": [
+      "BCD 16759-1/11"
+     ]
+    },
+    {
+     "number": "12",
+     "masters": [
+      "CP 1051-1"
+     ],
+     "title": "Going Out West This Fall",
+     "writers": [
+      "John Lair"
+     ],
+     "singles": [
+      "Cq 8316"
+     ],
+     "cds": [
+      "BCD 16759-1/12"
+     ]
+    },
+    {
+     "number": "13",
+     "masters": [
+      "CP 1051-3"
+     ],
+     "title": "Going Out West This Fall",
+     "writers": [
+      "John Lair"
+     ],
+     "singles": [
+      "Cq 8316"
+     ],
+     "cds": [
+      "BCD 16759-1/13"
+     ]
+    },
+    {
+     "number": "14",
+     "masters": [
+      "CP 1052-1"
+     ],
+     "title": "Daffy Over Taffy*",
+     "writers": [
+      "Fleming",
+      "Allan"
+     ],
+     "singles": [
+      "Cq 8315"
+     ],
+     "cds": [
+      "BCD 16759-1/14"
+     ]
+    },
+    {
+     "number": "15",
+     "masters": [
+      "CP 1053-1"
+     ],
+     "title": "Little Black Moustache*",
+     "singles": [
+      "Cq 8315"
+     ],
+     "cds": [
+      "BCD 16759-1/15"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Monday, December 9, 1935",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "16",
+     "masters": [
+      "C 1178-1"
+     ],
+     "title": "Old Shep",
+     "writers": [
+      "Clyde Foley"
+     ],
+     "singles": [
+      "ARC 6-03-53",
+      "Cq 8631"
+     ],
+     "cds": [
+      "BCD 16759-1/16"
+     ]
+    },
+    {
+     "number": "17",
+     "masters": [
+      "C 1179-2"
+     ],
+     "title": "Yodeling Radio Joe",
+     "writers": [
+      "Clyde Foley"
+     ],
+     "singles": [
+      "Cq 8659"
+     ],
+     "cds": [
+      "BCD 16759-1/17"
+     ]
+    },
+    {
+     "number": "18",
+     "masters": [
+      "C 1180-1"
+     ],
+     "title": "Headin' Back To Texas",
+     "writers": [
+      "Clyde Foley"
+     ],
+     "singles": [
+      "Cq 8659"
+     ],
+     "cds": [
+      "BCD 16759-1/18"
+     ]
+    },
+    {
+     "number": "19",
+     "masters": [
+      "C 1181-2"
+     ],
+     "title": "Sing Me A Hill-Billy Ballad",
+     "writers": [
+      "Clyde Foley"
+     ],
+     "singles": [
+      "ARC 6-03-53",
+      "Cq 8631"
+     ],
+     "cds": [
+      "BCD 16759-1/19"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Tuesday, March 31, 1936",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "20",
+     "masters": [
+      "C 1336-1"
+     ],
+     "title": "The 1936 Floods",
+     "writers": [
+      "Bob Miller"
+     ],
+     "singles": [
+      "ARC 6-06-59",
+      "Cq 8676"
+     ],
+     "cds": [
+      "BCD 16759-1/20"
+     ]
+    },
+    {
+     "number": "21",
+     "masters": [
+      "C 1337-1"
+     ],
+     "title": "My Renfro Valley Home",
+     "singles": [
+      "ARC unissued"
+     ],
+     "cds": [
+      "BCD 16759-1/21"
+     ]
+    },
+    {
+     "number": "22",
+     "masters": [
+      "C 1338-2"
+     ],
+     "title": "An Old Fashioned Shack",
+     "singles": [
+      "ARC unissued"
+     ],
+     "cds": [
+      "BCD 16759-1/22"
+     ]
+    },
+    {
+     "number": "23",
+     "masters": [
+      "C 1339-2"
+     ],
+     "title": "The Mailman's Warning",
+     "singles": [
+      "ARC 6-06-59",
+      "Cq 8676"
+     ],
+     "cds": [
+      "BCD 16759-1/23"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 4, 1941",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "The WLS Rangers",
+     "role": "Ozzie Westley: guitar"
+    },
+    {
+     "name": "Clyde Moffett",
+     "role": "bass"
+    },
+    {
+     "name": "August P. 'Augie' Klein",
+     "role": "accordion"
+    },
+    {
+     "name": "Harry 'Harry Sims' Simovitz",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "24",
+     "masters": [
+      "93538-A"
+     ],
+     "title": "Old Shep",
+     "writers": [
+      "Clyde Foley"
+     ],
+     "singles": [
+      "De 5944",
+      "MeC 45438"
+     ],
+     "cds": [
+      "BCD 16759-1/24"
+     ]
+    },
+    {
+     "number": "25",
+     "masters": [
+      "93539-A"
+     ],
+     "title": "A Rose And A Prayer",
+     "writers": [
+      "Dan E. Woodward",
+      "Remis Harris",
+      "Chester Conn"
+     ],
+     "singles": [
+      "De 5962",
+      "MeC 45452"
+     ],
+     "cds": [
+      "BCD 16759-1/25"
+     ]
+    },
+    {
+     "number": "26",
+     "masters": [
+      "93540-A"
+     ],
+     "title": "Ridin' On A Rainbow",
+     "writers": [
+      "Don George",
+      "Jean Herbert",
+      "Teddy Hall"
+     ],
+     "singles": [
+      "De 5936"
+     ],
+     "cds": [
+      "BCD 16759-2/1"
+     ]
+    },
+    {
+     "number": "27",
+     "masters": [
+      "93541-A"
+     ],
+     "title": "Montana Moon",
+     "writers": [
+      "Leslie Beacon"
+     ],
+     "singles": [
+      "De 5932",
+      "MeC 45428"
+     ],
+     "cds": [
+      "BCD 16759-2/2"
+     ]
+    },
+    {
+     "number": "27A",
+     "masters": [
+      "93541-B"
+     ],
+     "title": "Montana Moon",
+     "writers": [
+      "Leslie Beacon"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-6/16"
+     ]
+    },
+    {
+     "number": "28",
+     "masters": [
+      "93542-A"
+     ],
+     "title": "It Makes No Never Mind",
+     "writers": [
+      "Fred Kirby"
+     ],
+     "singles": [
+      "De 5932",
+      "MeC 45428"
+     ],
+     "cds": [
+      "BCD 16759-2/3"
+     ]
+    },
+    {
+     "number": "28A",
+     "masters": [
+      "93542-B"
+     ],
+     "title": "It Makes No Never Mind",
+     "writers": [
+      "Fred Kirby"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-6/17"
+     ]
+    },
+    {
+     "number": "29",
+     "masters": [
+      "93543-B"
+     ],
+     "title": "Nobody",
+     "writers": [
+      "Alex Rogers",
+      "Bert A. Williams"
+     ],
+     "singles": [
+      "De 5981",
+      "De 29494",
+      "MeC 45464"
+     ],
+     "cds": [
+      "BCD 16759-2/4"
+     ]
+    },
+    {
+     "number": "30",
+     "masters": [
+      "93544-A"
+     ],
+     "title": "I Don't Care Anymore",
+     "writers": [
+      "Lee Penny"
+     ],
+     "singles": [
+      "De 5944",
+      "MeC 45438"
+     ],
+     "cds": [
+      "BCD 16759-2/5"
+     ]
+    },
+    {
+     "number": "31",
+     "masters": [
+      "93545-A"
+     ],
+     "title": "Ridin' Home",
+     "writers": [
+      "Leslie",
+      "Smith",
+      "Carr"
+     ],
+     "singles": [
+      "De 5981",
+      "MeC 45464"
+     ],
+     "cds": [
+      "BCD 16759-2/6"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Wednesday, March 26, 1941",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "The WLS Rangers",
+     "role": "Ozzie Westley: guitar"
+    },
+    {
+     "name": "Clyde Moffett",
+     "role": "bass"
+    },
+    {
+     "name": "August P. 'Augie' Klein",
+     "role": "accordion"
+    },
+    {
+     "name": "Harry 'Harry Sims' Simovitz",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "32",
+     "masters": [
+      "93604-A"
+     ],
+     "title": "Be Honest With Me",
+     "writers": [
+      "Gene Autry"
+     ],
+     "singles": [
+      "De 5936"
+     ],
+     "cds": [
+      "BCD 16759-2/7"
+     ]
+    },
+    {
+     "number": "33",
+     "masters": [
+      "93605-A"
+     ],
+     "title": "I Ain't Lazy, I'm Just Dreamin'",
+     "writers": [
+      "Dave Franklin"
+     ],
+     "singles": [
+      "De 5962",
+      "MeC 45452"
+     ],
+     "cds": [
+      "BCD 16759-2/8"
+     ]
+    },
+    {
+     "number": "34",
+     "masters": [
+      "93606-A"
+     ],
+     "title": "I'll Be Back In A Year (Little Darlin')",
+     "writers": [
+      "Ben Shelhamer, Jr.",
+      "Russ Hull",
+      "Claude Heritier"
+     ],
+     "singles": [
+      "De 5937",
+      "MeC 45430"
+     ],
+     "cds": [
+      "BCD 16759-2/9"
+     ]
+    },
+    {
+     "number": "34A",
+     "masters": [
+      "93606-B"
+     ],
+     "title": "I'll Be Back In A Year (Little Darlin')",
+     "writers": [
+      "Ben Shelhamer, Jr.",
+      "Russ Hull",
+      "Claude Heritier"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-6/18"
+     ]
+    },
+    {
+     "number": "35",
+     "masters": [
+      "93607-A"
+     ],
+     "title": "Where The Mountains Meet The Moon",
+     "writers": [
+      "Remis Harris",
+      "Irving Melsher"
+     ],
+     "singles": [
+      "De 5937",
+      "MeC 45430"
+     ],
+     "cds": [
+      "BCD 16759-2/10"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Friday, November 14, 1941",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "The WLS Rangers",
+     "role": "Clyde Moffett: bass"
+    },
+    {
+     "name": "August P. 'Augie' Klein",
+     "role": "accordion"
+    },
+    {
+     "name": "Harry 'Harry Sims' Simovitz",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "36",
+     "masters": [
+      "93777-A"
+     ],
+     "title": "Chiquita",
+     "writers": [
+      "Sam H. Stept",
+      "Oliver Drake"
+     ],
+     "singles": [
+      "De 6010"
+     ],
+     "cds": [
+      "BCD 16759-2/11"
+     ]
+    },
+    {
+     "number": "37",
+     "masters": [
+      "93778-A"
+     ],
+     "title": "Pals Of The Saddle",
+     "writers": [
+      "Clyde Foley",
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "De 6069"
+     ],
+     "cds": [
+      "BCD 16759-2/12"
+     ]
+    },
+    {
+     "number": "38",
+     "masters": [
+      "93779-A"
+     ],
+     "title": "Is It True",
+     "writers": [
+      "Brad Browne"
+     ],
+     "singles": [
+      "De 6048"
+     ],
+     "cds": [
+      "BCD 16759-2/13"
+     ]
+    },
+    {
+     "number": "39",
+     "masters": [
+      "93780-A"
+     ],
+     "title": "I'm Looking For A Sweetheart",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "De 6048"
+     ],
+     "cds": [
+      "BCD 16759-2/14"
+     ]
+    },
+    {
+     "number": "40",
+     "masters": [
+      "93781-A"
+     ],
+     "title": "Someday Somewhere Sweetheart",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "De 6069"
+     ],
+     "cds": [
+      "BCD 16759-2/15"
+     ]
+    },
+    {
+     "number": "41",
+     "masters": [
+      "93782-A"
+     ],
+     "title": "Will You Wait For Me, Little Darlin' (Sequel to 'I'll Be Back In A Year')",
+     "writers": [
+      "Russ Hull",
+      "Ben Shelhamer, jr"
+     ],
+     "singles": [
+      "De 6010"
+     ],
+     "cds": [
+      "BCD 16759-2/16"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Tuesday, January 18, 1944",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "'Red Foley & his Range Riders'",
+     "role": "Red Foley: vocal/guitar"
+    },
+    {
+     "name": "Unidentified",
+     "role": "electric guitar*"
+    },
+    {
+     "name": "Otha Dale 'Smoky' Lohman",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Duane R. Swalley",
+     "role": "bass"
+    },
+    {
+     "name": "Harry 'Harry Sims' Simovitz",
+     "role": "fiddle"
+    },
+    {
+     "name": "August 'Augie' P. Klein",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "42",
+     "masters": [
+      "C 25102"
+     ],
+     "title": "Night Train to Memphis*",
+     "writers": [
+      "Beasley Smith",
+      "Marvin Hughes",
+      "Owen Bradley"
+     ],
+     "albums": [
+      "World 548"
+     ],
+     "cds": [
+      "BCD 16759-2/17"
+     ]
+    },
+    {
+     "number": "43",
+     "masters": [
+      "C 25103"
+     ],
+     "title": "I Walk Alone",
+     "writers": [
+      "Herbert Wilson"
+     ],
+     "albums": [
+      "World R 583"
+     ],
+     "cds": [
+      "BCD 16759-2/18"
+     ]
+    },
+    {
+     "number": "44",
+     "masters": [
+      "C 25104"
+     ],
+     "title": "When I Marry, I'll Marry For Love*",
+     "albums": [
+      "World 548"
+     ],
+     "cds": [
+      "BCD 16759-2/19"
+     ]
+    },
+    {
+     "number": "45",
+     "masters": [
+      "C 25105"
+     ],
+     "title": "Goodbye My Love",
+     "albums": [
+      "World unissued/lost"
+     ]
+    },
+    {
+     "number": "46",
+     "masters": [
+      "C 25106"
+     ],
+     "title": "Have I Stayed Away Too Long",
+     "writers": [
+      "Frank Loesser"
+     ],
+     "albums": [
+      "World R 651"
+     ],
+     "cds": [
+      "BCD 16759-2/20"
+     ]
+    },
+    {
+     "number": "47",
+     "masters": [
+      "C 25107"
+     ],
+     "title": "You Nearly Lose Your Mind*",
+     "writers": [
+      "Ernest Tubb"
+     ],
+     "albums": [
+      "World 548"
+     ],
+     "cds": [
+      "BCD 16759-2/21"
+     ]
+    },
+    {
+     "number": "48",
+     "masters": [
+      "C 25108"
+     ],
+     "title": "Don't Make Me Go To Bed And I'll Be Good",
+     "writers": [
+      "Hugh Cross"
+     ],
+     "albums": [
+      "World R 583"
+     ],
+     "cds": [
+      "BCD 16759-2/22"
+     ]
+    },
+    {
+     "number": "49",
+     "masters": [
+      "C 25109"
+     ],
+     "title": "The End Of The World",
+     "writers": [
+      "Fred Rose"
+     ],
+     "albums": [
+      "World R 583"
+     ],
+     "cds": [
+      "BCD 16759-2/23"
+     ]
+    },
+    {
+     "number": "50",
+     "masters": [
+      "C 25110"
+     ],
+     "title": "Rosalie",
+     "writers": [
+      "PD"
+     ],
+     "albums": [
+      "World R 583"
+     ],
+     "cds": [
+      "BCD 16759-2/24"
+     ]
+    },
+    {
+     "number": "51",
+     "masters": [
+      "C 25111"
+     ],
+     "title": "Old Shep",
+     "writers": [
+      "Clyde Foley"
+     ],
+     "albums": [
+      "World 548"
+     ],
+     "cds": [
+      "BCD 16759-2/25"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Thursday, May 4, 1944",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Otha Dale 'Smoky' Lohman",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Duane R. Swalley",
+     "role": "bass"
+    },
+    {
+     "name": "Frank Messina",
+     "role": "accordion"
+    },
+    {
+     "name": "Reuben D. Raymond",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "52",
+     "masters": [
+      "72135-A",
+      "C 25171"
+     ],
+     "title": "Smoke On The Water",
+     "writers": [
+      "Earl Nunn",
+      "Zeke Clements"
+     ],
+     "singles": [
+      "De 6102"
+     ],
+     "cds": [
+      "BCD 16759-2/26"
+     ]
+    },
+    {
+     "number": "53",
+     "masters": [
+      "72136-A",
+      "C 25172"
+     ],
+     "title": "There's A Blue Star Shining Bright (In A Window Tonight)",
+     "writers": [
+      "Jack Faye",
+      "Ira Bastow",
+      "John Ravenscroft",
+      "George Howard"
+     ],
+     "singles": [
+      "De 6102"
+     ],
+     "cds": [
+      "BCD 16759-2/27"
+     ]
+    },
+    {
+     "number": "54",
+     "masters": [
+      "72137-A",
+      "C 25173"
+     ],
+     "title": "Hang Your Head In Shame",
+     "writers": [
+      "Fred Rose",
+      "Ed. G. Nelson",
+      "Steve Nelson"
+     ],
+     "singles": [
+      "De 6108"
+     ],
+     "albums": [
+      "World R 651"
+     ],
+     "cds": [
+      "BCD 16759-2/28"
+     ]
+    },
+    {
+     "number": "55",
+     "masters": [
+      "72138",
+      "C 25174"
+     ],
+     "title": "You Sang My Love Song To Somebody Else",
+     "writers": [
+      "Alan Roberts",
+      "Doris Fisher"
+     ],
+     "albums": [
+      "World R 651"
+     ],
+     "cds": [
+      "BCD 16759-2/29"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Master numbers were assigned in New York City on May 16, 1944."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 5, 1944",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Unidentified",
+     "role": "electric guitar*"
+    },
+    {
+     "name": "Otha Dale 'Smoky' Lohman",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Duane R. Swalley",
+     "role": "bass"
+    },
+    {
+     "name": "Harry 'Harry Sims' Simovitz",
+     "role": "fiddle"
+    },
+    {
+     "name": "Frank Messina",
+     "role": "accordion"
+    },
+    {
+     "name": "Band",
+     "role": "vocal**"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "56",
+     "masters": [
+      "C 25180"
+     ],
+     "title": "That Silver Haired Daddy of Mine",
+     "writers": [
+      "Gene Autry",
+      "Jimmy Long"
+     ],
+     "albums": [
+      "World R 651"
+     ],
+     "cds": [
+      "BCD 16759-3/1"
+     ]
+    },
+    {
+     "number": "57",
+     "masters": [
+      "C 25181"
+     ],
+     "title": "Whoopee-Ti-Yi-Yo**",
+     "writers": [
+      "PD"
+     ],
+     "albums": [
+      "World 548"
+     ],
+     "cds": [
+      "BCD 16759-3/2"
+     ]
+    },
+    {
+     "number": "58",
+     "masters": [
+      "C 25182"
+     ],
+     "title": "Cowboy's Dream",
+     "writers": [
+      "PD"
+     ],
+     "albums": [
+      "World R 583"
+     ],
+     "cds": [
+      "BCD 16759-3/3"
+     ]
+    },
+    {
+     "number": "59",
+     "masters": [
+      "C 25183"
+     ],
+     "title": "They Cut Down the Old Pine Tree*",
+     "writers": [
+      "Raskin",
+      "Brown",
+      "Eliscu"
+     ],
+     "albums": [
+      "World R 651"
+     ],
+     "cds": [
+      "BCD 16759-3/4"
+     ]
+    },
+    {
+     "number": "60",
+     "masters": [
+      "C 25184"
+     ],
+     "title": "Little Rosewood Casket",
+     "writers": [
+      "PD"
+     ],
+     "albums": [
+      "World R 583"
+     ],
+     "cds": [
+      "BCD 16759-3/5"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "Wednesday, November 1, 1944",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Unidentified",
+     "role": "electric guitar*"
+    },
+    {
+     "name": "Otha Dale 'Smoky' Lohman",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Duane R. Swalley",
+     "role": "bass"
+    },
+    {
+     "name": "Harry Froliman",
+     "role": "piano"
+    },
+    {
+     "name": "Lawrence Gordon",
+     "role": "clarinet"
+    },
+    {
+     "name": "Harry 'Harry Sims' Simovitz",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "61",
+     "masters": [
+      "72703-A",
+      "C 25247"
+     ],
+     "title": "I'll Never Let You Worry My Mind Anymore",
+     "writers": [
+      "Clyde Foley",
+      "Earl Nunn"
+     ],
+     "singles": [
+      "De 6108"
+     ],
+     "albums": [
+      "World R 583"
+     ],
+     "cds": [
+      "BCD 16759-3/6"
+     ]
+    },
+    {
+     "number": "62",
+     "masters": [
+      "72704",
+      "C 25248"
+     ],
+     "title": "One Little Lie Too Many",
+     "writers": [
+      "Jerry Livingston",
+      "Al Hoffman",
+      "Al Sherman"
+     ],
+     "albums": [
+      "World R 691"
+     ],
+     "cds": [
+      "BCD 16759-3/7"
+     ]
+    },
+    {
+     "number": "63",
+     "masters": [
+      "72705",
+      "C 25249"
+     ],
+     "title": "Open Up That Door (And Let Me In)*",
+     "writers": [
+      "Sam H. Stept",
+      "Stanley Adams"
+     ],
+     "singles": [
+      "De 46068"
+     ],
+     "albums": [
+      "World R 691"
+     ],
+     "cds": [
+      "BCD 16759-3/8"
+     ]
+    },
+    {
+     "number": "64",
+     "masters": [
+      "72706",
+      "C 25250"
+     ],
+     "title": "A Pillow Of Sighs And Tears",
+     "writers": [
+      "Lew Porter"
+     ],
+     "singles": [
+      "De 46034"
+     ],
+     "albums": [
+      "World R 651"
+     ],
+     "cds": [
+      "BCD 16759-3/9"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Decca Master numbers were assigned in New York City on January 17, 1945."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 26, 1945",
+   "place": "New York City",
+   "personnel": [
+    {
+     "name": "Lawrence Welk And His Orchestra featuring Red Foley",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "65",
+     "masters": [
+      "72957-A"
+     ],
+     "title": "At Mail Call Today",
+     "writers": [
+      "Gene Autry",
+      "Fred Rose"
+     ],
+     "singles": [
+      "De 18698"
+     ],
+     "cds": [
+      "BCD 16759-3/10"
+     ]
+    },
+    {
+     "number": "66",
+     "masters": [
+      "72958-A"
+     ],
+     "title": "Shame On You",
+     "writers": [
+      "Spade Cooley"
+     ],
+     "singles": [
+      "De 18698"
+     ],
+     "cds": [
+      "BCD 16759-3/11"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 21, 1946",
+   "place": "New York City",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "with Roy Ross and his Ramblers",
+     "role": "Vaughn Horton: guitar"
+    },
+    {
+     "name": "poss. Eddie McMullen",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lester Braun",
+     "role": "bass"
+    },
+    {
+     "name": "Philip Kraus",
+     "role": "drums"
+    },
+    {
+     "name": "Irving 'Roy' Ross",
+     "role": "accordion/contractor"
+    },
+    {
+     "name": "Frank Froeba",
+     "role": "piano/organ"
+    },
+    {
+     "name": "Nathan Brown",
+     "role": "clarinet"
+    },
+    {
+     "name": "Marshall La Combe",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "67",
+     "masters": [
+      "W 73289-A"
+     ],
+     "title": "Harriet",
+     "writers": [
+      "Abel Baer",
+      "Paul Cunningham"
+     ],
+     "singles": [
+      "De 9003"
+     ],
+     "cds": [
+      "BCD 16759-3/12"
+     ]
+    },
+    {
+     "number": "68",
+     "masters": [
+      "W 73290"
+     ],
+     "title": "Love To You Is Just A Game",
+     "writers": [
+      "Earl Nunn",
+      "Clyde Foley"
+     ],
+     "singles": [
+      "De 46068"
+     ],
+     "cds": [
+      "BCD 16759-3/13"
+     ]
+    },
+    {
+     "number": "69",
+     "masters": [
+      "W 73291"
+     ],
+     "title": "Honey, Be My Honey Bee",
+     "writers": [
+      "Riley Shepard",
+      "Clyde Foley"
+     ],
+     "singles": [
+      "De 46052"
+     ],
+     "cds": [
+      "BCD 16759-3/14"
+     ]
+    },
+    {
+     "number": "70",
+     "masters": [
+      "W 73292"
+     ],
+     "title": "My Poor Little Heart Is Broken",
+     "writers": [
+      "Joan Whitney",
+      "Alex Kramer"
+     ],
+     "singles": [
+      "De 9003"
+     ],
+     "cds": [
+      "BCD 16759-3/15"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 31, 1946",
+   "place": "New York City",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/duet vocal*/guitar"
+    },
+    {
+     "name": "Eva Alene Foley (Judy Martin)",
+     "role": "duet vocal*"
+    },
+    {
+     "name": "with Roy Ross and his Ramblers",
+     "role": "Chester B. 'Chet' Atkins: guitar"
+    },
+    {
+     "name": "Eddie McMullen",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lester Braun",
+     "role": "bass"
+    },
+    {
+     "name": "Philip Kraus",
+     "role": "drums"
+    },
+    {
+     "name": "Irving 'Roy' Ross",
+     "role": "accordion/contractor"
+    },
+    {
+     "name": "Frank Froeba",
+     "role": "piano/organ***"
+    },
+    {
+     "name": "George Koch",
+     "role": "fiddle"
+    },
+    {
+     "name": "Tony Colella",
+     "role": "trumpet"
+    },
+    {
+     "name": "Vocal trio",
+     "role": "Red Foley, Eva Alene Foley, Chet Atkins**"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "71",
+     "masters": [
+      "W 73654"
+     ],
+     "title": "Till The End Of Time**",
+     "writers": [
+      "Ted Daffan",
+      "George Williamson"
+     ],
+     "singles": [
+      "De 46058"
+     ],
+     "cds": [
+      "BCD 16759-3/16"
+     ]
+    },
+    {
+     "number": "72",
+     "masters": [
+      "W 73655"
+     ],
+     "title": "Atomic Power",
+     "writers": [
+      "Fred Kirby"
+     ],
+     "singles": [
+      "De 46014"
+     ],
+     "cds": [
+      "BCD 16759-3/17"
+     ]
+    },
+    {
+     "number": "73",
+     "masters": [
+      "W 73656"
+     ],
+     "title": "Foggy River",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "De 46024"
+     ],
+     "cds": [
+      "BCD 16759-3/18"
+     ]
+    },
+    {
+     "number": "74",
+     "masters": [
+      "W 73657"
+     ],
+     "title": "Lay Down Your Soul**",
+     "writers": [
+      "George Ande"
+     ],
+     "singles": [
+      "De 46024"
+     ],
+     "cds": [
+      "BCD 16759-3/19"
+     ]
+    },
+    {
+     "number": "75",
+     "masters": [
+      "W 73658"
+     ],
+     "title": "Have I Told You Lately That I Love You***",
+     "writers": [
+      "Scott Wiseman"
+     ],
+     "singles": [
+      "De 46014"
+     ],
+     "cds": [
+      "BCD 16759-3/20"
+     ]
+    },
+    {
+     "number": "76",
+     "masters": [
+      "W 73659"
+     ],
+     "title": "Old Shep***",
+     "writers": [
+      "Clyde Foley"
+     ],
+     "singles": [
+      "De 46052"
+     ],
+     "cds": [
+      "BCD 16759-3/21"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 17, 1946",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "with The Cumberland Valley Boys",
+     "role": "William Edward 'Zeb Turner' Grisham: electric guitar"
+    },
+    {
+     "name": "James C. 'Zeke Turner' Grisham",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Otha Dale 'Smoky' Lohman",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Louis T. Innis",
+     "role": "bass"
+    },
+    {
+     "name": "Dolph Hewitt",
+     "role": "violin"
+    },
+    {
+     "name": "Jimmy Bennett",
+     "role": "accordion"
+    },
+    {
+     "name": "Salty Holmes",
+     "role": "harmonica"
+    },
+    {
+     "name": "Unidentified",
+     "role": "trumpet*"
+    },
+    {
+     "name": "Band",
+     "role": "vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "77",
+     "masters": [
+      "73761",
+      "C 25503"
+     ],
+     "title": "That's How Much I Love You",
+     "writers": [
+      "Eddy Arnold",
+      "Wally Fowler",
+      "J. Graydon Hall"
+     ],
+     "singles": [
+      "De 46028"
+     ],
+     "cds": [
+      "BCD 16759-3/22"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Zeb and Zeke Turner: “Grisham” is printed here and in the sessions of January 8 and August 12, 1947 and April 28, 1949, “Grishaw” in the others. Wikipedia gives Zeb Turner’s name as William Edward Grishaw, and Zeke as his brother James."
+      }
+     ]
+    },
+    {
+     "number": "78",
+     "masters": [
+      "73762",
+      "C 25504"
+     ],
+     "title": "Rye Whiskey*",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "De 46028"
+     ],
+     "cds": [
+      "BCD 16759-3/23"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 8, 1947",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/guitar/contractor"
+    },
+    {
+     "name": "with The Cumberland Valley Boys",
+     "role": "William Edward 'Zeb Turner' Grisham: electric guitar"
+    },
+    {
+     "name": "James C. 'Zeke Turner' Grisham",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Otha Dale 'Smoky' Lohman",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Louis T. Innis",
+     "role": "bass"
+    },
+    {
+     "name": "Dolph Hewitt",
+     "role": "violin*"
+    },
+    {
+     "name": "Jimmy Bennett",
+     "role": "accordion"
+    },
+    {
+     "name": "Salty Holmes",
+     "role": "harmonica"
+    },
+    {
+     "name": "Unidentified",
+     "role": "trumpet**"
+    },
+    {
+     "name": "Band",
+     "role": "vocal***"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "79",
+     "masters": [
+      "73778",
+      "C 25505"
+     ],
+     "title": "New Jolie Blonde (New Pretty Blonde)*",
+     "writers": [
+      "Sydney Nathan",
+      "Al Miller"
+     ],
+     "singles": [
+      "De 46034"
+     ],
+     "cds": [
+      "BCD 16759-3/24"
+     ]
+    },
+    {
+     "number": "80",
+     "masters": [
+      "73779",
+      "C 25506"
+     ],
+     "title": "Freight Train Boogie",
+     "writers": [
+      "Jim Scott",
+      "Bob Nobar"
+     ],
+     "singles": [
+      "De 46035"
+     ],
+     "cds": [
+      "BCD 16759-3/25"
+     ]
+    },
+    {
+     "number": "81",
+     "masters": [
+      "73780",
+      "C 25507"
+     ],
+     "title": "Rockin' Chair Money***",
+     "writers": [
+      "Bill Carlisle",
+      "Lonnie A. Glosson"
+     ],
+     "singles": [
+      "De 46035"
+     ],
+     "cds": [
+      "BCD 16759-3/26"
+     ]
+    },
+    {
+     "number": "82",
+     "masters": [
+      "73781",
+      "C 25508"
+     ],
+     "title": "Too Many Blues**",
+     "writers": [
+      "Bill Nettles"
+     ],
+     "singles": [
+      "De 46058"
+     ],
+     "cds": [
+      "BCD 16759-3/27"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 12, 1947",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "with The Cumberland Valley Boys",
+     "role": "James C. 'Zeke Turner' Grisham: electric guitar"
+    },
+    {
+     "name": "Louis T. Innis",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald 'Jerry' Byrd",
+     "role": "Hawaiian steel guitar"
+    },
+    {
+     "name": "Bronson Lee Reynolds",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee Jackson, Jr.",
+     "role": "violin"
+    },
+    {
+     "name": "J. Beasley Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "83",
+     "masters": [
+      "NT 112",
+      "W 74 050"
+     ],
+     "title": "Tennessee Saturday Night",
+     "writers": [
+      "Billy Hughes"
+     ],
+     "singles": [
+      "De 46136"
+     ],
+     "cds": [
+      "BCD 16759-4/1"
+     ]
+    },
+    {
+     "number": "84",
+     "masters": [
+      "NT 113-A",
+      "W 74 051"
+     ],
+     "title": "Blues In My Heart",
+     "writers": [
+      "Red Foley",
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "De 46136"
+     ],
+     "cds": [
+      "BCD 16759-4/2"
+     ]
+    },
+    {
+     "number": "84A",
+     "masters": [
+      "NT 113-B",
+      "W 74 051"
+     ],
+     "title": "Blues In My Heart",
+     "writers": [
+      "Red Foley",
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-6/19"
+     ]
+    },
+    {
+     "number": "85",
+     "masters": [
+      "NT 114",
+      "W 74 052"
+     ],
+     "title": "Never Trust A Woman",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "De 46074"
+     ],
+     "cds": [
+      "BCD 16759-4/3"
+     ]
+    },
+    {
+     "number": "86",
+     "masters": [
+      "NT 115",
+      "W 74 053"
+     ],
+     "title": "Easy To Please",
+     "writers": [
+      "Betty Wade",
+      "Red Foley"
+     ],
+     "singles": [
+      "De 46081"
+     ],
+     "cds": [
+      "BCD 16759-4/4"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 14, 1947",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/guitar/contractor"
+    },
+    {
+     "name": "with The Cumberland Valley Boys",
+     "role": "James C. 'Zeke Turner' Grishaw: tenor guitar"
+    },
+    {
+     "name": "Louis T. Innis",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald 'Jerry' Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bronson L. Reynolds",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas L. Jackson, Jr.",
+     "role": "violin"
+    },
+    {
+     "name": "Francis Craig",
+     "role": "piano"
+    },
+    {
+     "name": "Band",
+     "role": "vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "87",
+     "masters": [
+      "NT 124",
+      "W 74 062"
+     ],
+     "title": "Blue And Mighty Lonesome",
+     "writers": [
+      "Chuck Story",
+      "Chuck Palmer",
+      "Sam Martin"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-4/5"
+     ]
+    },
+    {
+     "number": "88",
+     "masters": [
+      "NT 125-A",
+      "W 74 063"
+     ],
+     "title": "Back To Tennessee",
+     "writers": [
+      "Red Foley",
+      "Lou Vickers"
+     ],
+     "singles": [
+      "De 46081"
+     ],
+     "cds": [
+      "BCD 16759-4/6"
+     ]
+    },
+    {
+     "number": "88A",
+     "masters": [
+      "NT 125-B",
+      "W 74 063"
+     ],
+     "title": "Back To Tennessee",
+     "writers": [
+      "Red Foley",
+      "Lou Vickers"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-6/20"
+     ]
+    },
+    {
+     "number": "89",
+     "masters": [
+      "NT 126",
+      "W 74 064"
+     ],
+     "title": "A Smile Will Chase Away A Tear*",
+     "writers": [
+      "Milton Leeds",
+      "Billy Hayes"
+     ],
+     "singles": [
+      "De 46074"
+     ],
+     "cds": [
+      "BCD 16759-4/7"
+     ]
+    },
+    {
+     "number": "89A",
+     "masters": [
+      "NT 126-alt",
+      "W 74 064"
+     ],
+     "title": "A Smile Will Chase Away A Tear*",
+     "writers": [
+      "Milton Leeds",
+      "Billy Hayes"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-6/21"
+     ]
+    },
+    {
+     "number": "90",
+     "masters": [
+      "NT 127",
+      "74 065"
+     ],
+     "title": "Tit For Tat",
+     "writers": [
+      "Red Foley",
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "De 46143"
+     ],
+     "cds": [
+      "BCD 16759-4/8"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 16, 1947",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/guitar/contractor"
+    },
+    {
+     "name": "with The Cumberland Valley Boys",
+     "role": "James C. 'Zeke Turner' Grishaw: tenor guitar"
+    },
+    {
+     "name": "Louis T. Innis",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald 'Jerry' Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bronson L. Reynolds",
+     "role": "bass/?harmonica*"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "J. Beasley Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "91",
+     "masters": [
+      "N 532",
+      "W 74341"
+     ],
+     "title": "Square Dance Tennessee*",
+     "writers": [
+      "Red Foley",
+      "Zeb Turner"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-4/9"
+     ]
+    },
+    {
+     "number": "92",
+     "masters": [
+      "N 533",
+      "W 74342"
+     ],
+     "title": "I'm Waltzing With A Broken Heart",
+     "writers": [
+      "Erwin King",
+      "Steve Nelson",
+      "Ed Nelson"
+     ],
+     "singles": [
+      "De 46126"
+     ],
+     "cds": [
+      "BCD 16759-4/10"
+     ]
+    },
+    {
+     "number": "93",
+     "masters": [
+      "N 534",
+      "W 74343"
+     ],
+     "title": "Stranded In Deep Water",
+     "writers": [
+      "Clyde Foley"
+     ],
+     "singles": [
+      "De 46126"
+     ],
+     "cds": [
+      "BCD 16759-4/11"
+     ]
+    },
+    {
+     "number": "94",
+     "masters": [
+      "N 535",
+      "W 74344"
+     ],
+     "title": "Rudy Red Lips",
+     "writers": [
+      "Julian Kay",
+      "Terry Shand"
+     ],
+     "singles": [
+      "De 46124"
+     ],
+     "cds": [
+      "BCD 16759-4/12"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“Rudy” is printed, and Bear Family’s track list has it too. Praguefrank has “Ruby Red Lips”."
+      }
+     ]
+    },
+    {
+     "number": "95",
+     "masters": [
+      "N 536",
+      "W 74345"
+     ],
+     "title": "Don't Make Me Go To Bed And I'll Be Good",
+     "writers": [
+      "Hugh Cross"
+     ],
+     "singles": [
+      "De 46126",
+      "De 46294"
+     ],
+     "cds": [
+      "BCD 16759-4/13"
+     ]
+    },
+    {
+     "number": "96",
+     "masters": [
+      "N 537",
+      "W 74346"
+     ],
+     "title": "Never Mind About Me",
+     "writers": [
+      "Lyle Moraine"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-4/14"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Decca 46126 was issued with two different couplings."
+      },
+      {
+       "from": "source",
+       "text": "Barefoot Brownie Reynolds may be Bronson L. Reynolds."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 16, 1947",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/contractor"
+    },
+    {
+     "name": "with The Cumberland Valley Boys",
+     "role": "James C. 'Zeke Turner' Grishaw: tenor guitar"
+    },
+    {
+     "name": "Louis T. Innis",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald 'Jerry' Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bronson L. Reynolds",
+     "role": "bass/vocal*"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "J. Beasley Smith",
+     "role": "piano"
+    },
+    {
+     "name": "Band",
+     "role": "vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "97",
+     "masters": [
+      "N 542",
+      "W 74351"
+     ],
+     "title": "You're Just In Time To Be Too Late",
+     "writers": [
+      "Clyde Foley",
+      "Louis Innis"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-4/15"
+     ]
+    },
+    {
+     "number": "98",
+     "masters": [
+      "N 543",
+      "W 74352"
+     ],
+     "title": "Through A Thousand Tears",
+     "writers": [
+      "Clyde Foley",
+      "Vic McAlpin"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-4/16"
+     ]
+    },
+    {
+     "number": "99",
+     "masters": [
+      "N 544",
+      "W 74353"
+     ],
+     "title": "Television*",
+     "writers": [
+      "Julian Kay"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-4/17"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 18, 1947",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/contractor"
+    },
+    {
+     "name": "with The Cumberland Valley Boys",
+     "role": "James C. 'Zeke Turner' Grishaw: tenor guitar"
+    },
+    {
+     "name": "Louis T. Innis",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald 'Jerry' Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bronson L. Reynolds",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "J. Beasley Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "100",
+     "masters": [
+      "N 557",
+      "W 74366"
+     ],
+     "title": "I Found A Brand New Sweetheart (In That Old Sweetheart Of Mine)",
+     "writers": [
+      "Guy Wood",
+      "Jules Loman"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-4/18"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "N 558",
+      "W 74367"
+     ],
+     "title": "I Won And I Lost",
+     "writers": [
+      "Clyde Foley",
+      "Louis Innis"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-4/19"
+     ]
+    },
+    {
+     "number": "102",
+     "masters": [
+      "N 559",
+      "W 74368"
+     ],
+     "title": "The Last Thing I Want Is Your Pity",
+     "writers": [
+      "Frank Loesser"
+     ],
+     "singles": [
+      "De 46123"
+     ],
+     "cds": [
+      "BCD 16759-4/20"
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "N 560",
+      "W 74369"
+     ],
+     "title": "My Broken Heart And I",
+     "writers": [
+      "Clyde Foley",
+      "Zeb Turner"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-4/21"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "N 561",
+      "W 74370"
+     ],
+     "title": "I'm Picking Up The Pieces Of A Broken Heart",
+     "writers": [
+      "Jack Fulton",
+      "Bob Orlando"
+     ],
+     "singles": [
+      "De 46123"
+     ],
+     "cds": [
+      "BCD 16759-4/22"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "N 562",
+      "W 74371"
+     ],
+     "title": "That Little Boy Of Mine",
+     "writers": [
+      "Benny Meroff",
+      "Wayne King",
+      "Walter Hirsch"
+     ],
+     "singles": [
+      "De 46294"
+     ],
+     "cds": [
+      "BCD 16759-4/23"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 18, 1947",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/guitar/contractor"
+    },
+    {
+     "name": "Barefoot Brownie*"
+    },
+    {
+     "name": "with The Cumberland Valley Boys",
+     "role": "James C. 'Zeke Turner' Grishaw: tenor guitar"
+    },
+    {
+     "name": "Louis T. Innis",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald 'Jerry' Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bronson L. Reynolds",
+     "role": "bass/vocal*"
+    },
+    {
+     "name": "Oral Rhodes",
+     "role": "bass/stutter*"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "J. Beasley Smith",
+     "role": "piano"
+    },
+    {
+     "name": "Band",
+     "role": "vocal**"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "106",
+     "masters": [
+      "N 563",
+      "W 74372"
+     ],
+     "title": "Television (stutter version)*/**",
+     "writers": [
+      "Julian Kay"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-4/24"
+     ]
+    },
+    {
+     "number": "107",
+     "masters": [
+      "N 565",
+      "W 74374"
+     ],
+     "title": "Just A Man And His Dog",
+     "writers": [
+      "Jack Rollins",
+      "Audrey Garnum"
+     ],
+     "singles": [
+      "De 46143"
+     ],
+     "cds": [
+      "BCD 16759-4/25"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "N 567",
+      "W 74373"
+     ],
+     "title": "Television (straight version)**",
+     "writers": [
+      "Julian Kay"
+     ],
+     "singles": [
+      "De 46124"
+     ],
+     "cds": [
+      "BCD 16759-4/26"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 24, 1947",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/guitar/contractor"
+    },
+    {
+     "name": "with his Log Cabin Quartet (Cumberland Valley Quartette)",
+     "role": "Gerald 'Jerry' Byrd, James C. 'Zeke Turner' Grishaw, William Edward 'Zeb Turner' Grishaw, Louis T. Innis, Bronson L. Reynolds: vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "109",
+     "masters": [
+      "W 74475"
+     ],
+     "title": "Everybody's Gonna Have A Wonderful Time Up There",
+     "writers": [
+      "Lee Roy Abernathy"
+     ],
+     "singles": [
+      "De 46115"
+     ],
+     "cds": [
+      "BCD 16759-4/27"
+     ]
+    },
+    {
+     "number": "110",
+     "masters": [
+      "W 74476"
+     ],
+     "title": "Ride On King Jesus",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "De 46115"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 25, 1949",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/contractor"
+    },
+    {
+     "name": "Eva Alene Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "William Edward 'Zeb Turner' Grishaw",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Robinson",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest F. 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "William Owen Bradley",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "111",
+     "masters": [
+      "NA 1008",
+      "74 714"
+     ],
+     "title": "Candy Kisses",
+     "writers": [
+      "George Morgan"
+     ],
+     "singles": [
+      "De unissued/lost"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "NA 1009",
+      "74 713"
+     ],
+     "title": "Tennessee Border",
+     "writers": [
+      "Jimmy Work"
+     ],
+     "singles": [
+      "De unissued/lost"
+     ]
+    },
+    {
+     "number": "113",
+     "masters": [
+      "NA 1010",
+      "74 719"
+     ],
+     "title": "Cleanse Me",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "De 46158"
+     ]
+    },
+    {
+     "number": "114",
+     "masters": [
+      "NA 1011",
+      "74 720"
+     ],
+     "title": "There's A Light Guiding Me",
+     "writers": [
+      "Ernie Newton"
+     ],
+     "singles": [
+      "De 46158"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 6, 1949",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/contractor"
+    },
+    {
+     "name": "William Edward 'Zeb Turner' Grishaw",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Robinson",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest F. 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "William Owen Bradley",
+     "role": "organ*"
+    },
+    {
+     "name": "Egbert McEwen",
+     "role": "accordion**"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "115",
+     "masters": [
+      "NA",
+      "74 713"
+     ],
+     "title": "Tennessee Border (remake)*",
+     "writers": [
+      "Jimmy Work"
+     ],
+     "singles": [
+      "De 46151"
+     ],
+     "cds": [
+      "BCD 16759-5/1"
+     ]
+    },
+    {
+     "number": "116",
+     "masters": [
+      "NA",
+      "74 714"
+     ],
+     "title": "Candy Kisses (remake)**",
+     "writers": [
+      "George Morgan"
+     ],
+     "singles": [
+      "De 46151"
+     ],
+     "cds": [
+      "BCD 16759-5/2"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 28, 1949",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/contractor"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "William Edward 'Zeb Turner' Grisham",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Robinson",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest F. 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "William Owen Bradley",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "117",
+     "masters": [
+      "NA 158",
+      "74 877"
+     ],
+     "title": "I'm Throwing Rice (At The Girl I Love)",
+     "writers": [
+      "Ed G. Nelson, Jr",
+      "Ed G. Nelson, Sr"
+     ],
+     "singles": [
+      "De 46170"
+     ],
+     "cds": [
+      "BCD 16759-5/3"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "NA 159",
+      "74 878"
+     ],
+     "title": "Tennessee Polka",
+     "writers": [
+      "Irwin King",
+      "Clyde Foley"
+     ],
+     "singles": [
+      "De 46170"
+     ],
+     "cds": [
+      "BCD 16759-5/4"
+     ]
+    },
+    {
+     "number": "119",
+     "masters": [
+      "NA 160",
+      "74 879"
+     ],
+     "title": "Two Cents, Three Eggs And A Post Card",
+     "writers": [
+      "Mickey Barner",
+      "Doris Barner",
+      "Larry Vincent"
+     ],
+     "singles": [
+      "De 46165"
+     ],
+     "cds": [
+      "BCD 16759-5/5"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "NA 161",
+      "74 880"
+     ],
+     "title": "I Wish I Had A Nickel",
+     "writers": [
+      "Tom Sutton",
+      "W. S. Barnhart"
+     ],
+     "singles": [
+      "De 46165"
+     ],
+     "cds": [
+      "BCD 16759-5/6"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 23, 1949",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/contractor"
+    },
+    {
+     "name": "Eva Alene Foley (Judy Martin)",
+     "role": "vocal*"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Robinson",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest F. 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "William Owen Bradley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "121",
+     "masters": [
+      "NA 2008",
+      "75 191"
+     ],
+     "title": "Sunday Down In Tennessee",
+     "writers": [
+      "Beasley Smith"
+     ],
+     "singles": [
+      "De 46197"
+     ],
+     "cds": [
+      "BCD 16759-5/7"
+     ]
+    },
+    {
+     "number": "122",
+     "masters": [
+      "NA 2009",
+      "75 192"
+     ],
+     "title": "Our Christmas Waltz*",
+     "writers": [
+      "Steve Nelson",
+      "Ed. Nelson, Jr"
+     ],
+     "singles": [
+      "De 46185"
+     ],
+     "cds": [
+      "BCD 16759-6/23"
+     ]
+    },
+    {
+     "number": "123",
+     "masters": [
+      "NA 2010",
+      "75 193"
+     ],
+     "title": "Here Comes Santa Claus",
+     "writers": [
+      "Gene Autry",
+      "Oakley Haldeman"
+     ],
+     "singles": [
+      "De 46185"
+     ],
+     "cds": [
+      "BCD 16759-6/24"
+     ]
+    },
+    {
+     "number": "124",
+     "masters": [
+      "NA 2015",
+      "75 194"
+     ],
+     "title": "Every Step Of The Way",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "De 46197"
+     ],
+     "cds": [
+      "BCD 16759-5/8"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 7, 1949",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Gregory",
+     "role": "bass"
+    },
+    {
+     "name": "Walter Summers",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "contractor/organ"
+    },
+    {
+     "name": "Cecil Bailey",
+     "role": "clarinet"
+    },
+    {
+     "name": "E. R. McMillin",
+     "role": "clarinet"
+    },
+    {
+     "name": "Jasper Newton Richardson",
+     "role": "clarinet/flute"
+    },
+    {
+     "name": "C. L. Gorton",
+     "role": "trombone/viola"
+    },
+    {
+     "name": "Harry Draper",
+     "role": "violin"
+    },
+    {
+     "name": "Harold Johnson",
+     "role": "violin"
+    },
+    {
+     "name": "Wilda Tinsley",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "125",
+     "masters": [
+      "75257"
+     ],
+     "title": "The Prettiest Song In The World, part 1",
+     "writers": [
+      "Joe Stein",
+      "Jonathan Lloyd"
+     ],
+     "singles": [
+      "De 88030"
+     ]
+    },
+    {
+     "number": "126",
+     "masters": [
+      "75258"
+     ],
+     "title": "The Prettiest Song In The World, part 2",
+     "writers": [
+      "Joe Stein",
+      "Jonathan Lloyd"
+     ],
+     "singles": [
+      "De 88030"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 7, 1949",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Robinson",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest F. 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "William Owen Bradley",
+     "role": "piano/organ*/contractor"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "127",
+     "masters": [
+      "NA 2030",
+      "75 494"
+     ],
+     "title": "I Gotta Have My Baby Back*",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "De 46201"
+     ],
+     "cds": [
+      "BCD 16759-5/9"
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "NA 2031",
+      "75 543"
+     ],
+     "title": "Chattanoogie Shoe Shine Boy",
+     "writers": [
+      "Harry Stone",
+      "Jack Stapp"
+     ],
+     "singles": [
+      "De 46205"
+     ],
+     "cds": [
+      "BCD 16759-5/10"
+     ]
+    },
+    {
+     "number": "128A",
+     "masters": [
+      "NA 2031-alt",
+      "75 543"
+     ],
+     "title": "Chattanoogie Shoe Shine Boy",
+     "writers": [
+      "Harry Stone",
+      "Jack Stapp"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-6/22"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 7, 1949",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "Eva Alene Foley (Judy Martin)",
+     "role": "vocal*"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Robinson",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest F. 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "William Owen Bradley",
+     "role": "organ/contractor"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "129",
+     "masters": [
+      "NA 2032",
+      "75 495"
+     ],
+     "title": "Careless Kisses",
+     "writers": [
+      "Tim Spencer"
+     ],
+     "singles": [
+      "De 46201"
+     ],
+     "cds": [
+      "BCD 16759-5/11"
+     ]
+    },
+    {
+     "number": "130",
+     "masters": [
+      "NA 2033",
+      "75 538"
+     ],
+     "title": "Church Music",
+     "writers": [
+      "Bob Russell"
+     ],
+     "singles": [
+      "De 46206"
+     ],
+     "cds": [
+      "BCD 16759-5/12"
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "NA 2034",
+      "75 539"
+     ],
+     "title": "Have I Told You Lately That I Love You*",
+     "writers": [
+      "Scott Wiseman"
+     ],
+     "singles": [
+      "De 46206"
+     ],
+     "cds": [
+      "BCD 16759-5/13"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 8, 1949",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "The Jordanaires (Hoyt H. Hawkins, Neal Matthews Jr., Hugh Gordon Stoker, Ray Walker)",
+     "role": "vocal quartet*"
+    },
+    {
+     "name": "with instrumental accompaniment"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "132",
+     "masters": [
+      "NA 2035",
+      "75 544"
+     ],
+     "title": "He'll Understand And Say Well Done*",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "De 14553"
+     ]
+    },
+    {
+     "number": "133",
+     "masters": [
+      "NA 2036",
+      "75 545"
+     ],
+     "title": "Just A Closer Walk With Jesus*",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "De 14505"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Printed “With Jesus”. Praguefrank has “Just A Closer Walk With Thee”."
+      }
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "NA 2037",
+      "75 546"
+     ],
+     "title": "Where Could I Go But To The Lord",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "De 14573"
+     ]
+    },
+    {
+     "number": "135",
+     "masters": [
+      "NA 2038",
+      "75 547"
+     ],
+     "title": "Will The Circle Be Unbroken",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "De 14522 (A 860)"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 8, 1949",
+   "details": "20:30-23:30",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ernest Tubb",
+     "role": "vocal*"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Robinson",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "organ/contractor"
+    },
+    {
+     "name": "Judy Martin",
+     "role": "vocal (in trio)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "136",
+     "masters": [
+      "NA 2039",
+      "75 548"
+     ],
+     "title": "When God Dips His Love In My Heart",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "De 14522 (A 860)"
+     ]
+    },
+    {
+     "number": "137",
+     "masters": [
+      "NA 2040",
+      "75 549"
+     ],
+     "title": "Steal Away",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "De 14505"
+     ]
+    },
+    {
+     "number": "138",
+     "masters": [
+      "NA 2041",
+      "75 497"
+     ],
+     "title": "Tennessee Border #2*",
+     "writers": [
+      "Jimmy Work"
+     ],
+     "singles": [
+      "De 46200"
+     ],
+     "cds": [
+      "BCD 16759-5/14"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 9, 1949",
+   "details": "16:45-20:15",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "Ernest Tubb",
+     "role": "vocal/contractor"
+    },
+    {
+     "name": "William L. 'Billy' Byrd",
+     "role": "electric lead guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Donald H. 'Don' Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clarence 'Mack' McGarr",
+     "role": "mandolin"
+    },
+    {
+     "name": "Jack Drake",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "139",
+     "masters": [
+      "NA 2045",
+      "75 496"
+     ],
+     "title": "Don't Be Ashamed Of Your Age",
+     "writers": [
+      "Bob Wills",
+      "Cindy Walker"
+     ],
+     "singles": [
+      "De 46200"
+     ],
+     "cds": [
+      "BCD 16759-5/15"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 10, 1949",
+   "details": "01:00-04:00",
+   "place": "Castle Studio, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Eva Alene Foley (Judy Martin)",
+     "role": "vocal"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar*"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Ernest F. 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Owen Bradley",
+     "role": "organ/contractor"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "140",
+     "masters": [
+      "NA 2056",
+      "75 517"
+     ],
+     "title": "Jesus Loves Me",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "De 88137",
+      "De 24823"
+     ]
+    },
+    {
+     "number": "141",
+     "masters": [
+      "NA 2057",
+      "75 518"
+     ],
+     "title": "I'll Be A Sunbeam (Jesus Wants Me For A Sunbeam)",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "De 88137",
+      "De 24823"
+     ]
+    },
+    {
+     "number": "142",
+     "masters": [
+      "NA 2058",
+      "75 519"
+     ],
+     "title": "Sugarfoot Rag*",
+     "writers": [
+      "Hank Garland",
+      "George Vaughn"
+     ],
+     "singles": [
+      "De 46205"
+     ],
+     "cds": [
+      "BCD 16759-5/16"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Eva Alene Foley and Owen Bradley are not on NA 2058."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 3, 1950",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "Dixie Dons",
+     "role": "vocal chorus*"
+    },
+    {
+     "name": "poss. Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Salty Holmes",
+     "role": "harmonica**"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "143",
+     "masters": [
+      "NA 2092",
+      "76 097"
+     ],
+     "title": "M-I-S-S-I-S-S-I-P-P-I*",
+     "writers": [
+      "Curley Williams",
+      "Billy Simmons"
+     ],
+     "singles": [
+      "De 46241"
+     ],
+     "cds": [
+      "BCD 16759-5/17"
+     ]
+    },
+    {
+     "number": "144",
+     "masters": [
+      "NA 2093",
+      "76 091"
+     ],
+     "title": "Choc'late Ice Cream Cone*/**",
+     "writers": [
+      "Famous Lashua"
+     ],
+     "singles": [
+      "De 46234"
+     ],
+     "cds": [
+      "BCD 16759-5/18"
+     ]
+    },
+    {
+     "number": "145",
+     "masters": [
+      "NA 2094",
+      "76 092"
+     ],
+     "title": "Birmingham Bounce",
+     "writers": [
+      "Hardrock Gunter"
+     ],
+     "singles": [
+      "De 46234"
+     ],
+     "cds": [
+      "BCD 16759-5/19"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 4, 1950",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "Eva Alene Foley (Judy Martin)",
+     "role": "vocal*"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "organ*"
+    },
+    {
+     "name": "Salty Holmes",
+     "role": "harmonica**"
+    },
+    {
+     "name": "with instrumental accompaniment"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "146",
+     "masters": [
+      "NA 2095",
+      "76 098"
+     ],
+     "title": "Let's Go To Church (Next Sunday Morning)*",
+     "writers": [
+      "Steve Allen"
+     ],
+     "singles": [
+      "De 46235"
+     ],
+     "cds": [
+      "BCD 16759-5/20"
+     ]
+    },
+    {
+     "number": "147",
+     "masters": [
+      "NA 2096",
+      "76 101"
+     ],
+     "title": "Old Kentucky Fox Chase**",
+     "writers": [
+      "Tex Atchison",
+      "Foy Willing"
+     ],
+     "singles": [
+      "De 46241"
+     ],
+     "cds": [
+      "BCD 16759-5/21"
+     ]
+    },
+    {
+     "number": "148",
+     "masters": [
+      "NA 2097",
+      "76 102"
+     ],
+     "title": "Remember Me (When The Candle Lights Are Gleaming)*",
+     "writers": [
+      "Scott Wiseman"
+     ],
+     "singles": [
+      "De 46235"
+     ],
+     "cds": [
+      "BCD 16759-5/22"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 22, 1950",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "with instrumental accompaniment"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "149",
+     "masters": [
+      "NA 2142",
+      "76 530"
+     ],
+     "title": "Cincinnati Dancing Pig",
+     "writers": [
+      "Al Lewis",
+      "Guy Wood"
+     ],
+     "singles": [
+      "De 46261"
+     ],
+     "cds": [
+      "BCD 16759-5/23"
+     ]
+    },
+    {
+     "number": "150",
+     "masters": [
+      "NA 2143",
+      "76 531"
+     ],
+     "title": "Hominy Grits",
+     "writers": [
+      "Smiley Burnette"
+     ],
+     "singles": [
+      "De 29494"
+     ],
+     "cds": [
+      "BCD 16759-5/24"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 23, 1950",
+   "details": "14:30-17:30",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "Ernest Tubb",
+     "role": "vocal"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "electric lead guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Billy Robinson",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unidentified",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "151",
+     "masters": [
+      "NA 2148",
+      "76 536"
+     ],
+     "title": "Hillbilly Fever #2",
+     "writers": [
+      "George Vaughn"
+     ],
+     "singles": [
+      "De 46255"
+     ],
+     "cds": [
+      "BCD 16759-5/25"
+     ]
+    },
+    {
+     "number": "152",
+     "masters": [
+      "NA 2149",
+      "76 537"
+     ],
+     "title": "Texas Vs. Kentucky",
+     "writers": [
+      "Cindy Walker"
+     ],
+     "singles": [
+      "De 46278"
+     ],
+     "cds": [
+      "BCD 16759-5/26"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 30, 1950",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "The Anita Kerr Singers",
+     "role": "vocal chorus*"
+    },
+    {
+     "name": "with instrumental accompaniment"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "153",
+     "masters": [
+      "NA 2165",
+      "76 565"
+     ],
+     "title": "Somebody's Cryin'",
+     "writers": [
+      "Andy Wilson"
+     ],
+     "singles": [
+      "De 46261"
+     ],
+     "cds": [
+      "BCD 16759-5/27"
+     ]
+    },
+    {
+     "number": "154",
+     "masters": [
+      "NA 2166",
+      "76 566"
+     ],
+     "title": "Hobo Boogie",
+     "writers": [
+      "Guy Wood",
+      "Al Lewis"
+     ],
+     "singles": [
+      "De 46304"
+     ],
+     "cds": [
+      "BCD 16759-5/28"
+     ]
+    },
+    {
+     "number": "155",
+     "masters": [
+      "NA 2167",
+      "76 567"
+     ],
+     "title": "Our Lady Of Fatima*",
+     "writers": [
+      "Gladys Gollahon"
+     ],
+     "singles": [
+      "De 14526"
+     ]
+    },
+    {
+     "number": "156",
+     "masters": [
+      "NA 2168",
+      "76 568"
+     ],
+     "title": "The Rosary*",
+     "writers": [
+      "Ethelbert W. Nevin"
+     ],
+     "singles": [
+      "De 14526"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 30, 1950",
+   "details": "23:30-01:30",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "Ernest Tubb",
+     "role": "vocal"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland or Thomas Grady Martin",
+     "role": "electric lead guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Dickie Harris",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Jack Drake",
+     "role": "bass"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "organ"
+    },
+    {
+     "name": "Sunshine Trio",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "157",
+     "masters": [
+      "NA 2169",
+      "76 569"
+     ],
+     "title": "Goodnight Irene",
+     "writers": [
+      "Huddie Ledbetter",
+      "John Lomax"
+     ],
+     "singles": [
+      "De 46255"
+     ],
+     "cds": [
+      "BCD 16759-6/1"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 4, 1950",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "Unidentified",
+     "role": "organ*"
+    },
+    {
+     "name": "with instrumental accompaniment"
+    },
+    {
+     "name": "The Sunshine Trio",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "158",
+     "masters": [
+      "NA 2186",
+      "76 609"
+     ],
+     "title": "Heska-Holka (Pretty Girl)",
+     "writers": [
+      "Cindy Walker"
+     ],
+     "singles": [
+      "De 46304"
+     ],
+     "cds": [
+      "BCD 16759-6/2"
+     ]
+    },
+    {
+     "number": "159",
+     "masters": [
+      "NA 2187",
+      "76 610"
+     ],
+     "title": "Someone Else Not Me*",
+     "writers": [
+      "Chet Atkins"
+     ],
+     "singles": [
+      "De 46285"
+     ],
+     "cds": [
+      "BCD 16759-6/3"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 23, 1950",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "The Jordanaires",
+     "role": "vocal chorus*"
+    },
+    {
+     "name": "The Little Foleys (Shirley, Julie & Jenny)",
+     "role": "vocal#"
+    },
+    {
+     "name": "instrumental accompaniment"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "160",
+     "masters": [
+      "NA 2190",
+      "76 771"
+     ],
+     "title": "Milky White Way*",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "De 14553"
+     ]
+    },
+    {
+     "number": "161",
+     "masters": [
+      "NA 2191",
+      "76 772"
+     ],
+     "title": "Two Pals (Melody Precious Memories)",
+     "writers": [
+      "Clyde Foley"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-6/4"
+     ]
+    },
+    {
+     "number": "162",
+     "masters": [
+      "NA 2196",
+      "76 777"
+     ],
+     "title": "Rudolph The Red-Nosed Reindeer#",
+     "writers": [
+      "Johnny Marks"
+     ],
+     "singles": [
+      "De 46267"
+     ],
+     "cds": [
+      "BCD 16759-6/25"
+     ]
+    },
+    {
+     "number": "163",
+     "masters": [
+      "NA 2197",
+      "76 778"
+     ],
+     "title": "Frosty The Snowman#",
+     "writers": [
+      "Steve Nelson",
+      "Jack Rollins"
+     ],
+     "singles": [
+      "De 46267"
+     ],
+     "cds": [
+      "BCD 16759-6/26"
+     ]
+    },
+    {
+     "number": "164",
+     "masters": [
+      "none"
+     ],
+     "title": "White Christmas",
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-6/27"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Red Foley recorded White Christmas at an unknown date. We have added it to this date, but it might have been recorded on another date."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 9, 1950",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "Anita Kerr Singers",
+     "role": "vocal chorus"
+    },
+    {
+     "name": "with instrumental accompaniment"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "165",
+     "masters": [
+      "NA 2231",
+      "80 000"
+     ],
+     "title": "I Won't Be Home This Christmas",
+     "writers": [
+      "Raymond Scrivner",
+      "Clyde Foley"
+     ],
+     "singles": [
+      "De 46277"
+     ],
+     "cds": [
+      "BCD 16759-6/28"
+     ]
+    },
+    {
+     "number": "166",
+     "masters": [
+      "NA 2232",
+      "80 001"
+     ],
+     "title": "Dear Little Girls",
+     "writers": [
+      "Peter De Rose",
+      "Bene Russell"
+     ],
+     "singles": [
+      "De 46277"
+     ],
+     "cds": [
+      "BCD 16759-6/5"
+     ]
+    },
+    {
+     "number": "167",
+     "masters": [
+      "NA 2233",
+      "80 002"
+     ],
+     "title": "The Place Were I Worship (Is The Wide Open Spaces)",
+     "writers": [
+      "Florence Tarr",
+      "Fae Foster",
+      "Al Goodhart"
+     ],
+     "singles": [
+      "De 14537"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“Were” is printed. Praguefrank has “The Place Where I Worship”."
+      }
+     ]
+    },
+    {
+     "number": "168",
+     "masters": [
+      "NA 2234",
+      "80 002"
+     ],
+     "title": "I Hear A Choir",
+     "writers": [
+      "David Franklin"
+     ],
+     "singles": [
+      "De 14537"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "80 002 is printed for both no. 167 and no. 168. Praguefrank has 80003 for no. 168, which follows the order of the NA numbers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 13, 1950",
+   "details": "21:30-00:30",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "Minnie Pearl",
+     "role": "vocal"
+    },
+    {
+     "name": "Ernest Tubb",
+     "role": "vocal"
+    },
+    {
+     "name": "William L. 'Billy' Byrd",
+     "role": "electric lead guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Ernest F. 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "piano/organ/vibraphone/contractor"
+    },
+    {
+     "name": "The Sunshine Trio (Alcyone Beasley, Dorothy Ann 'Dottie' Dillard, Evelyn Wilson)",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "169",
+     "masters": [
+      "NA 2252",
+      "80 035"
+     ],
+     "title": "Good Morning Irene",
+     "writers": [
+      "George Vaughn"
+     ],
+     "cds": [
+      "BCD 15498",
+      "BCD 16759-6/6"
+     ]
+    },
+    {
+     "number": "170",
+     "masters": [
+      "NA 2253",
+      "80 036"
+     ],
+     "title": "The Lovebug Itch",
+     "writers": [
+      "Jenny Lou Carson",
+      "Roy Botkin"
+     ],
+     "singles": [
+      "De 46278"
+     ],
+     "cds": [
+      "BCD 16759-6/7"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 30, 1950",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "poss. Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Unidentified",
+     "role": "twin fiddles"
+    },
+    {
+     "name": "with instrumental accompaniment"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "171",
+     "masters": [
+      "NA 2262",
+      "80 160"
+     ],
+     "title": "Sugarfoot Rag Square Dance",
+     "writers": [
+      "Hank Garland",
+      "Margaret Wellott",
+      "George Vaughn"
+     ],
+     "singles": [
+      "De 46349"
+     ],
+     "cds": [
+      "BCD 16759-6/8"
+     ]
+    },
+    {
+     "number": "172",
+     "masters": [
+      "NA 2263",
+      "80 161"
+     ],
+     "title": "Smoke On The Water #2",
+     "writers": [
+      "Zeke Clements",
+      "Earl Nunn",
+      "Clyde Foley"
+     ],
+     "singles": [
+      "De 46286"
+     ],
+     "cds": [
+      "BCD 16759-6/9"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 28, 1950",
+   "details": "14:30-17:30",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "Evelyn Knight",
+     "role": "vocal"
+    },
+    {
+     "name": "Roland L. Lane",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Otis Loren 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Ernest F. 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "organ*/contractor"
+    },
+    {
+     "name": "The Alcyone Beasley Singers (Alcyone Beasley, Cecil Bailey, Dorothy Ann 'Dottie' Dillard, Curley Holt, Monty Matthews, Evelyn Wilson)",
+     "role": "vocal chorus*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "173",
+     "masters": [
+      "NA 2272",
+      "80 215"
+     ],
+     "title": "Idle Rumors",
+     "writers": [
+      "Dave Franklin"
+     ],
+     "singles": [
+      "De 27599"
+     ],
+     "cds": [
+      "BCD 16759-6/10"
+     ]
+    },
+    {
+     "number": "174",
+     "masters": [
+      "NA 2273",
+      "80 216"
+     ],
+     "title": "My Heart Cries For You*",
+     "writers": [
+      "Carl Sigman",
+      "Percy Faith"
+     ],
+     "singles": [
+      "De 27378"
+     ],
+     "cds": [
+      "BCD 16759-6/11"
+     ]
+    },
+    {
+     "number": "175",
+     "masters": [
+      "NA 2274",
+      "80 213"
+     ],
+     "title": "Tater Pie",
+     "writers": [
+      "Cindy Walker"
+     ],
+     "singles": [
+      "De 27378"
+     ],
+     "cds": [
+      "BCD 16759-6/12"
+     ]
+    },
+    {
+     "number": "176",
+     "masters": [
+      "NA 2275",
+      "80 214"
+     ],
+     "title": "Crawdad Song",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "De 27599"
+     ],
+     "cds": [
+      "BCD 16759-6/13"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 29, 1950",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "Cecil Gant",
+     "role": "vocal*/piano"
+    },
+    {
+     "name": "with instrumental accompaniment"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "177",
+     "masters": [
+      "NA 2276",
+      "80 217"
+     ],
+     "title": "Paging Mister Jackson*",
+     "writers": [
+      "Tommy Edwards"
+     ],
+     "singles": [
+      "De unissued"
+     ],
+     "cds": [
+      "BCD 16759-6/14"
+     ]
+    },
+    {
+     "number": "178",
+     "masters": [
+      "NA 2277",
+      "80 218"
+     ],
+     "title": "Hot Rod Race",
+     "writers": [
+      "George Wilson"
+     ],
+     "singles": [
+      "De 46286"
+     ],
+     "cds": [
+      "BCD 16759-6/15"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 1, 1950",
+   "place": "Castle Studio at the Tulane Hotel, 206 8th Avenue, Nashville, Tennessee",
+   "producer": "Paul Cohen",
+   "personnel": [
+    {
+     "name": "Red Foley",
+     "role": "vocal"
+    },
+    {
+     "name": "with instrumental accompaniment"
+    },
+    {
+     "name": "The Anita Kerr Singers",
+     "role": "vocal chorus*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "179",
+     "masters": [
+      "NA 2284",
+      "80 235"
+     ],
+     "title": "Music By The Angels",
+     "writers": [
+      "Arthur Altman",
+      "Marty Symes"
+     ],
+     "singles": [
+      "De 46285"
+     ]
+    },
+    {
+     "number": "180",
+     "masters": [
+      "NA 2285",
+      "80 236"
+     ],
+     "title": "Beyond The Sunset (Should You Go First)*",
+     "writers": [
+      "Virgil P. Brock"
+     ],
+     "singles": [
+      "De ED 2207"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "BCD 16759": "Old Shep: The Red Foley Recordings 1933–1950",
+  "BCD 15498": "Ernest Tubb: Let's Say Goodbye Like We Said Hello"
+ }
+}

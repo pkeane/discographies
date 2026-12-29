@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Merle Haggard</h1>
 <p>Discography, 1962–1976: Tally and Capitol, with the recordings of the Strangers. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters.</p>
+<p><a href="merle_haggard.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -94,6 +95,7 @@ T|number|masters (;)|title|writers|singles (;)|LPs (;)|CDs (;)
 N|note printed in the book
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|The early recordings, 1962–June 1968: Tally and Capitol|1962–1968
@@ -1049,6 +1051,11 @@ A|CDP 793191-2|Collector's Series
 A|CD 8-33838-2|Vintage Collections
 A|CD P 35711|Down Every Road 1962-1994
 A|CD 7-46484-2|The Very Best Of Merle Haggard
+L|Cap|Capitol
+L|Tally|Tally
+L|ST, SKAO, SWBB, SWBO, SW|Capitol LP
+L|CD, CDP|Capitol CD
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -1103,6 +1110,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

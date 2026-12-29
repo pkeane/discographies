@@ -1,0 +1,4155 @@
+{
+ "title": "Tommy Collins",
+ "page": "https://pkeane.github.io/discographies/tommy_collins/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Leonard",
+   "number": "BCD 15577",
+   "period": "1951–1968",
+   "compilers": [
+    "Richard Weize",
+    "Patrick Milligan"
+   ]
+  }
+ ],
+ "labels": {
+  "Cap": "Capitol",
+  "F": "Capitol single",
+  "four digits": "Capitol single",
+  "Co": "Columbia",
+  "EAP": "Capitol EP",
+  "T": "Capitol LP",
+  "ST": "Capitol LP",
+  "DT": "Tower LP",
+  "T 5021": "Tower LP",
+  "T 5107": "Tower LP",
+  "CS": "Columbia LP",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "date": "1951",
+   "place": "Oklahoma City, Oklahoma",
+   "personnel": [
+    {
+     "name": "Leonard Sipes",
+     "role": "vocal/rhythm guitar"
+    },
+    {
+     "name": "with the Rhythm Okies"
+    },
+    {
+     "name": "Billy Porter",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Johnny Gilchrist",
+     "role": "steel guitar"
+    },
+    {
+     "name": "R.M. Bradshaw",
+     "role": "bass"
+    },
+    {
+     "name": "Russell O'Neill",
+     "role": "fiddle"
+    },
+    {
+     "name": "unknown",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "masters": [
+      "QB 6870"
+     ],
+     "title": "Campus Boogie",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Morgan 106"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "002",
+     "masters": [
+      "QB 6871"
+     ],
+     "title": "Too Beautiful To Cry",
+     "writers": [
+      "Floyd Spiva"
+     ],
+     "singles": [
+      "Morgan 106"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "003",
+     "masters": [
+      "E1KB 1122"
+     ],
+     "title": "Smooth Sailin'",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Morgan 109"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "004",
+     "masters": [
+      "E1KB 1123"
+     ],
+     "title": "Fool's Gold",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Morgan 109"
+     ],
+     "cds": [
+      "BCD 15577"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Morgan 106 was issued as Leonard Sipes & His Rythmn Okies; Morgan 109 was issued as The Rythmn Okies, vocal by Leonard Sipes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 25, 1953",
+   "details": "Session #2989; 14:00-17:00",
+   "place": "Capitol Recording Studios, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar/leader"
+    },
+    {
+     "name": "Ferlin Husky",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "005",
+     "masters": [
+      "11355-14"
+     ],
+     "title": "You Gotta Have A License",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 2584",
+      "EAP 1-607"
+     ],
+     "albums": [
+      "T 1196"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "006",
+     "masters": [
+      "11356-16"
+     ],
+     "title": "Let Me Love You",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 2806"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "007",
+     "masters": [
+      "11357-8"
+     ],
+     "title": "There'll Be No Other",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 2584"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "008",
+     "masters": [
+      "11358-10"
+     ],
+     "title": "I Love You More And More Each Day",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 3289"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 8, 1953",
+   "details": "Session #3129; 13:00-16:00",
+   "place": "Capitol Recording Studios, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar/leader"
+    },
+    {
+     "name": "Alvis E. 'Buck' Owens",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "009",
+     "masters": [
+      "11776-7"
+     ],
+     "title": "Boob-I-Lak",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 3017"
+     ],
+     "albums": [
+      "T 1196"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "010",
+     "masters": [
+      "11777-3"
+     ],
+     "title": "You Better Not Do That",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 2701",
+      "EAP 1-607"
+     ],
+     "albums": [
+      "T 1196"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "011",
+     "masters": [
+      "11778-7"
+     ],
+     "title": "I Always Get A Souvenir",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 2806"
+     ],
+     "albums": [
+      "T 1196"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "012",
+     "masters": [
+      "11779-9"
+     ],
+     "title": "High On A Hilltop",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 2701"
+     ],
+     "albums": [
+      "T 1196"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 13, 1954",
+   "details": "Session #3395; 10:30-14:00",
+   "place": "Capitol Recording Studios, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar/leader"
+    },
+    {
+     "name": "Alvis E. 'Buck' Owens",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "013",
+     "masters": [
+      "12548-9"
+     ],
+     "title": "Untied",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 3017",
+      "EAP 1-607"
+     ],
+     "albums": [
+      "T 1196"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "014",
+     "masters": [
+      "12549-10"
+     ],
+     "title": "Whatcha Gonna Do Now",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 2891",
+      "EAP 1-607"
+     ],
+     "albums": [
+      "T 1196"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "015",
+     "masters": [
+      "12550-11"
+     ],
+     "title": "Love-A-Me, S'il Vous Plait",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "EAP 1-776"
+     ],
+     "albums": [
+      "T 776",
+      "T 1196"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "016",
+     "masters": [
+      "12551-7"
+     ],
+     "title": "You're For Me",
+     "writers": [
+      "Tommy Collins",
+      "Buck Owens"
+     ],
+     "singles": [
+      "F 2891"
+     ],
+     "albums": [
+      "T 5021"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 12, 1954",
+   "details": "Session #3548; 10:30-14:00",
+   "place": "Capitol Recording Studios, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar/leader"
+    },
+    {
+     "name": "Wanda Collins",
+     "role": "vocal*"
+    },
+    {
+     "name": "Alvis E. 'Buck' Owens",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "017",
+     "masters": [
+      "13064-12"
+     ],
+     "title": "I'll Be Gone",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 3289"
+     ],
+     "albums": [
+      "T 1196"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "018",
+     "masters": [
+      "13065-9"
+     ],
+     "title": "Wait A Little Longer",
+     "writers": [
+      "Jack Rhodes",
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 3370"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "019",
+     "masters": [
+      "13066-19"
+     ],
+     "title": "Let Down*",
+     "writers": [
+      "Tommy Collins",
+      "Wanda Collins"
+     ],
+     "singles": [
+      "F 3082"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "020",
+     "masters": [
+      "13067-8"
+     ],
+     "title": "It Tickles*",
+     "writers": [
+      "Tommy Collins",
+      "Wanda Collins"
+     ],
+     "singles": [
+      "F 3082"
+     ],
+     "albums": [
+      "T 1196"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 17, 1955",
+   "details": "Session #3761; 12:00-15:00",
+   "place": "Capitol Recording Studios, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar/leader"
+    },
+    {
+     "name": "Alvis E. 'Buck' Owens",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    },
+    {
+     "name": "unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "021",
+     "masters": [
+      "13777-12"
+     ],
+     "title": "It's Nobody's Fault But Yours",
+     "writers": [
+      "Werly Fairburn"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "022",
+     "masters": [
+      "13778-6"
+     ],
+     "title": "I Guess I'm Crazy",
+     "writers": [
+      "Werly Fairburn"
+     ],
+     "singles": [
+      "F 3190"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "023",
+     "masters": [
+      "13779-14"
+     ],
+     "title": "You Oughta See Pickles Now",
+     "writers": [
+      "Dick Reynolds"
+     ],
+     "singles": [
+      "F 3190"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 29, 1955",
+   "details": "Session #4087; 10:30-13:30",
+   "place": "Capitol Recording Studios, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar/leader"
+    },
+    {
+     "name": "Alvis E. 'Buck' Owens",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "024",
+     "masters": [
+      "14737-8"
+     ],
+     "title": "Those Old Love Letters From You",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "EAP 1-776"
+     ],
+     "albums": [
+      "T 776"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "025",
+     "masters": [
+      "14738-17"
+     ],
+     "title": "I Wish I Had Died In My Cradle",
+     "writers": [
+      "Max Friedman",
+      "Lew Brown"
+     ],
+     "singles": [
+      "F 3591"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "026",
+     "masters": [
+      "14739-14"
+     ],
+     "title": "I'll Never, Never Let You Go",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 3591"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "027",
+     "masters": [
+      "14740-7"
+     ],
+     "title": "I'll Always Speak Well Of You",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "EAP 2-776"
+     ],
+     "albums": [
+      "T 776"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 30, 1955",
+   "details": "Session #4089; 10:30-13:30",
+   "place": "Capitol Recording Studios, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar/leader"
+    },
+    {
+     "name": "Alvis E. 'Buck' Owens",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "028",
+     "masters": [
+      "14741-21"
+     ],
+     "title": "What Kind Of Sweetheart Are You",
+     "writers": [
+      "Dick Reynolds",
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 3370"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "029",
+     "masters": [
+      "14742-5"
+     ],
+     "title": "No Love Have I",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 3466"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "030",
+     "masters": [
+      "14743-10"
+     ],
+     "title": "All Of The Monkeys Ain't In The Zoo",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "EAP 1-776"
+     ],
+     "albums": [
+      "T 776"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "031",
+     "masters": [
+      "14744-6"
+     ],
+     "title": "That's The Way Love Is",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 3466"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 4, 1956",
+   "details": "Session #4392; 13:30-14:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar/leader"
+    },
+    {
+     "name": "Alvis E. 'Buck' Owens",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "032",
+     "masters": [
+      "14513"
+     ],
+     "title": "Smooth Sailin'",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "EAP 2-776"
+     ],
+     "albums": [
+      "T 776",
+      "T 1196"
+     ],
+     "cds": [
+      "BCD 15577"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints masters 14513 to 14516 for nos. 032 to 035. They are lower than the masters of November 1955 (14737 to 14744). Praguefrank has 15513 to 15516, which fits between those and July 1956 (15722), so the printed numbers are probably misprints."
+      }
+     ]
+    },
+    {
+     "number": "033",
+     "masters": [
+      "14514"
+     ],
+     "title": "How Do I Say Goodbye",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "EAP 1-776"
+     ],
+     "albums": [
+      "T 776",
+      "T 1196"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "034",
+     "masters": [
+      "14515"
+     ],
+     "title": "A Man We All Ought To Know",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "EAP 3-776"
+     ],
+     "albums": [
+      "T 776"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "035",
+     "masters": [
+      "14516"
+     ],
+     "title": "Are You Ready To Go",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "EAP 3-776"
+     ],
+     "albums": [
+      "T 776"
+     ],
+     "cds": [
+      "BCD 15577"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The recording time filed with the union is obviously wrong"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 24, 1956",
+   "details": "Session #4475; 11:00-14:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar"
+    },
+    {
+     "name": "Wanda Collins",
+     "role": "vocal*"
+    },
+    {
+     "name": "Alvis E. 'Buck' Owens",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "036",
+     "masters": [
+      "15722"
+     ],
+     "title": "Think It Over Boys",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "EAP 2-776"
+     ],
+     "albums": [
+      "T 776"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "037",
+     "masters": [
+      "15723"
+     ],
+     "title": "I Think Of You Yet",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "EAP 2-776"
+     ],
+     "albums": [
+      "T 776"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "038",
+     "masters": [
+      "15724"
+     ],
+     "title": "Upon This Rock*",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "EAP 3-776"
+     ],
+     "albums": [
+      "T 776"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "039",
+     "masters": [
+      "15725"
+     ],
+     "title": "The Feet Of The Traveler*",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "EAP 3-776"
+     ],
+     "albums": [
+      "T 776"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 17, 1956",
+   "details": "Session #4704; 10:30-13:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar/leader"
+    },
+    {
+     "name": "Wanda Collins",
+     "role": "vocal*"
+    },
+    {
+     "name": "Alvis E. 'Buck' Owens",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "040",
+     "masters": [
+      "16284-8"
+     ],
+     "title": "Don't You Love Me Anymore",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 3665"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "041",
+     "masters": [
+      "16285-12"
+     ],
+     "title": "Retirement In Heaven*",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "042",
+     "masters": [
+      "16286-6"
+     ],
+     "title": "All Of The Monkeys Ain't In The Zoo",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 3665"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "043",
+     "masters": [
+      "16287-5"
+     ],
+     "title": "What Have You Done*",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 12, 1957",
+   "details": "Session #6138; 10:30-14:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar/leader"
+    },
+    {
+     "name": "Alvis E. 'Buck' Owens",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "Marion 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "Merrill Moore",
+     "role": "piano"
+    },
+    {
+     "name": "Wanda Collins",
+     "role": "vocal chorus*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "044",
+     "masters": [
+      "17307-21"
+     ],
+     "title": "A Love Is Born",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 3789"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "045",
+     "masters": [
+      "17308-18"
+     ],
+     "title": "I'm Nobody's Fool But Yours",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "F 3789"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "046",
+     "masters": [
+      "17309-15"
+     ],
+     "title": "O Mary Don't You Weep*",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "047",
+     "masters": [
+      "17310-10"
+     ],
+     "title": "Did You Let Your Light Shine*",
+     "writers": [
+      "Tommy Helm",
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 23, 1958",
+   "details": "Session #6979; 13:00-16:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar"
+    },
+    {
+     "name": "Otis 'Joe' Maphis",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Clifford Whitcomb",
+     "role": "piano"
+    },
+    {
+     "name": "Paul Sells",
+     "role": "organ/leader"
+    },
+    {
+     "name": "Wanda Collins",
+     "role": "harmony vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "048",
+     "masters": [
+      "19455"
+     ],
+     "title": "In The Shadow Of The Cross",
+     "writers": [
+      "W.H. Daniel",
+      "B.M. Bostrom"
+     ],
+     "albums": [
+      "T 1125"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "049",
+     "masters": [
+      "19456"
+     ],
+     "title": "When I Survey The Wondrous Cross*",
+     "writers": [
+      "Sankey",
+      "Watts",
+      "PD"
+     ],
+     "albums": [
+      "T 1125"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "050",
+     "masters": [
+      "19457"
+     ],
+     "title": "Who At My Door Is Standing",
+     "writers": [
+      "Slade",
+      "Everett",
+      "PD"
+     ],
+     "albums": [
+      "T 1125"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "051",
+     "masters": [
+      "19458"
+     ],
+     "title": "My Saviour's Love",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "albums": [
+      "T 1125"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 24, 1958",
+   "details": "Session #6990; 13:00-16:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar"
+    },
+    {
+     "name": "Otis 'Joe' Maphis",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Clifford Whitcomb",
+     "role": "piano"
+    },
+    {
+     "name": "Paul Sells",
+     "role": "organ/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "052",
+     "masters": [
+      "19474"
+     ],
+     "title": "Where Could I Go But To The Lord",
+     "writers": [
+      "J.B. Coats"
+     ],
+     "albums": [
+      "T 1125"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "053",
+     "masters": [
+      "19475"
+     ],
+     "title": "What A Friend We Have In Jesus",
+     "writers": [
+      "Converse",
+      "Scriven",
+      "PD"
+     ],
+     "albums": [
+      "T 1125"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "054",
+     "masters": [
+      "19476"
+     ],
+     "title": "Each Step Of The Way",
+     "writers": [
+      "Redd Harper"
+     ],
+     "albums": [
+      "T 1125"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "055",
+     "masters": [
+      "19477"
+     ],
+     "title": "Softly And Tenderly",
+     "writers": [
+      "Will L. Thompson",
+      "PD"
+     ],
+     "albums": [
+      "T 1125"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 25, 1958",
+   "details": "Session #6995; 15:00-18:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar"
+    },
+    {
+     "name": "Otis 'Joe' Maphis",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Clifford Whitcomb",
+     "role": "piano"
+    },
+    {
+     "name": "Paul Sells",
+     "role": "organ/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "056",
+     "masters": [
+      "19495"
+     ],
+     "title": "That's Why I Love Him",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "albums": [
+      "T 1125"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "057",
+     "masters": [
+      "19496"
+     ],
+     "title": "Jesus Keep Me Near The Cross",
+     "writers": [
+      "Doane",
+      "Crosby",
+      "PD"
+     ],
+     "albums": [
+      "T 1125"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "058",
+     "masters": [
+      "19497"
+     ],
+     "title": "Amazing Grace",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "T 1125"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "059",
+     "masters": [
+      "19498"
+     ],
+     "title": "The Old Rugged Cross",
+     "writers": [
+      "G. Bernard"
+     ],
+     "albums": [
+      "T 1125"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 9, 1959",
+   "details": "Session #7842; 10:00-13:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Wesley Buchanan",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Glen Wilds",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar/leader"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "Marion 'Pee Wee' Adams",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "060",
+     "masters": [
+      "32066-31"
+     ],
+     "title": "Heart's Don't Break",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints “HEART'S DON'T BREAK”."
+      }
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Overdub session: July 11, 1960 (Session #7842A); Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California; producer Ken Nelson",
+     "personnel": [
+      {
+       "name": "unknown",
+       "role": "vocal chorus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 10, 1959",
+   "details": "Session #7844",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Wesley Buchanan",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Glen Wilds",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "Marion 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "061",
+     "masters": [
+      "32067-26"
+     ],
+     "title": "You Belong In My Arms",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "4327"
+     ],
+     "albums": [
+      "T 5021"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "062",
+     "masters": [
+      "32068-6"
+     ],
+     "title": "A Hundred Years From Now",
+     "writers": [
+      "Dick Reynolds",
+      "Jack Rhodes",
+      "Tommy Collins"
+     ],
+     "singles": [
+      "4263"
+     ],
+     "albums": [
+      "T 5021"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "063",
+     "masters": [
+      "32069-12"
+     ],
+     "title": "Little June",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "4263"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "064",
+     "masters": [
+      "32082-15"
+     ],
+     "title": "My Last Chance With You",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "4495"
+     ],
+     "cds": [
+      "BCD 15577"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The AFM contract for this session could not be located. The personnel is presumably the same as the previous day."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 5, 1959",
+   "details": "Session #7877; 09:30-12:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Roy Nichols",
+     "role": "lead guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar/leader"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "Marion 'Pee Wee' Adams",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "065",
+     "masters": [
+      "32169"
+     ],
+     "title": "Sidewalks Of New York",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "ST 1436"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "066",
+     "masters": [
+      "32170"
+     ],
+     "title": "The Last Letter",
+     "writers": [
+      "Rex Griffin"
+     ],
+     "albums": [
+      "ST 1436"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "067",
+     "masters": [
+      "32171"
+     ],
+     "title": "Oklahoma Hills",
+     "writers": [
+      "Jack Guthrie",
+      "Woody Guthrie"
+     ],
+     "albums": [
+      "ST 1436",
+      "T 5107"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "068",
+     "masters": [
+      "32172"
+     ],
+     "title": "The Great Speckled Bird",
+     "writers": [
+      "G. Smith"
+     ],
+     "albums": [
+      "ST 1436"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "069",
+     "masters": [
+      "32181"
+     ],
+     "title": "Broken Engagement",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "ST 1436"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 6, 1959",
+   "details": "Session #7880; 09:30-12:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Roy Nichols",
+     "role": "lead guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar/leader"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "Marion 'Pee Wee' Adams",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "070",
+     "masters": [
+      "32183"
+     ],
+     "title": "Wreck Of The Old 97",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "4327"
+     ],
+     "albums": [
+      "T 5107"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "071",
+     "masters": [
+      "32184"
+     ],
+     "title": "I'm Just Here To Get My Baby Out Of Jail",
+     "writers": [
+      "Karl & Harty"
+     ],
+     "albums": [
+      "ST 1436"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "072",
+     "masters": [
+      "32185"
+     ],
+     "title": "Have I Told You Lately That I Love You",
+     "writers": [
+      "Scott Wiseman"
+     ],
+     "albums": [
+      "ST 1436",
+      "T 5021"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "073",
+     "masters": [
+      "32186"
+     ],
+     "title": "It Makes No Difference Now",
+     "writers": [
+      "Floyd Tillman",
+      "Jimmie Davis"
+     ],
+     "albums": [
+      "ST 1436",
+      "T 5021"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Overdub session (32183): October 8, 1959 (Session #7880A); producer Ken Nelson",
+     "personnel": [
+      {
+       "name": "unknown",
+       "role": "vocal chorus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 7, 1959",
+   "details": "Session #7884; 09:30-13:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Roy Nichols",
+     "role": "lead guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar/leader"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "Marion 'Pee Wee' Adams",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "074",
+     "masters": [
+      "32200"
+     ],
+     "title": "Let's Live A Little",
+     "writers": [
+      "Coletharp"
+     ],
+     "albums": [
+      "ST 1436",
+      "T 5021"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "075",
+     "masters": [
+      "32201"
+     ],
+     "title": "I'll Keep On Loving You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "ST 1436",
+      "T 5021"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "076",
+     "masters": [
+      "32202"
+     ],
+     "title": "I Overlooked An Orchid",
+     "writers": [
+      "Carl Story",
+      "Carl Smith",
+      "Shirly Lyn"
+     ],
+     "albums": [
+      "ST 1436"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "077",
+     "masters": [
+      "32203"
+     ],
+     "title": "I Wonder If You Feel The Way I Do",
+     "writers": [
+      "Bob Wills"
+     ],
+     "albums": [
+      "ST 1436"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 23, 1960",
+   "details": "Session #9370; 10:00-13:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Roy Nichols",
+     "role": "lead guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar/leader"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "Marion 'Pee Wee' Adams",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "078",
+     "masters": [
+      "33514-16"
+     ],
+     "title": "Juicy Fruit",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "079",
+     "masters": [
+      "33515-18"
+     ],
+     "title": "Black Cat",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "079A",
+     "masters": [
+      "33515-18"
+     ],
+     "title": "Black Cat*",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "4495"
+     ],
+     "cds": [
+      "BCD 15577",
+      "BCD 15624"
+     ]
+    },
+    {
+     "number": "080",
+     "masters": [
+      "33516-14"
+     ],
+     "title": "We Kissed Again With Tears*",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub session: July 11, 1960 (Session #9370A); producer Ken Nelson",
+     "personnel": [
+      {
+       "name": "unknown",
+       "role": "vocal chorus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 24, 1960",
+   "details": "Session #9374; 10:00-13:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Roy Nichols",
+     "role": "lead guitar"
+    },
+    {
+     "name": "William Everett 'Billy' Strange",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "rhythm guitar/leader"
+    },
+    {
+     "name": "Charles Lee 'Fuzzy' Owen",
+     "role": "bass"
+    },
+    {
+     "name": "Marion 'Pee Wee' Adams",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "081",
+     "masters": [
+      "33531-9"
+     ],
+     "title": "Keep Dreaming",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "4421"
+     ],
+     "albums": [
+      "T 5021"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "082",
+     "masters": [
+      "33532-12"
+     ],
+     "title": "Don't Let Me Stand In His Footsteps",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "083",
+     "masters": [
+      "33533-3"
+     ],
+     "title": "Summer's Almost Gone",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "4421"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Overdub session: July 11, 1960 (Session #9370A); producer Ken Nelson",
+     "personnel": [
+      {
+       "name": "unknown",
+       "role": "vocal chorus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 11, 1963",
+   "details": "Session #11043; 17:30-21:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar"
+    },
+    {
+     "name": "Alvis E. 'Buck' Owens",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Don Rich",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Otis 'Joe' Maphis",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Ken Presley",
+     "role": "drums"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "084",
+     "masters": [
+      "39186-12"
+     ],
+     "title": "Take Me Back Tom The Good Old Days (without chorus)",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "4962",
+      "Tower 213"
+     ],
+     "albums": [
+      "T 5021"
+     ],
+     "cds": [
+      "BCD 15577"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints “TOM THE” in the title of nos. 084 and 084A, probably a misprint for “To The”."
+      }
+     ]
+    },
+    {
+     "number": "084A",
+     "masters": [
+      "39186-12"
+     ],
+     "title": "Take Me Back Tom The Good Old Days (with chorus)",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "085",
+     "masters": [
+      "39187-7"
+     ],
+     "title": "Oh What A Dream",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "085A",
+     "masters": [
+      "39187-7"
+     ],
+     "title": "Oh What A Dream (different mix)",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Tower 213"
+     ],
+     "albums": [
+      "T 5021"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "086",
+     "masters": [
+      "39188-16"
+     ],
+     "title": "Let Her Go",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "albums": [
+      "T 5107"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "087",
+     "masters": [
+      "39189-12"
+     ],
+     "title": "When Did Right Become Wrong",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "4962"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Overdub session (39187): March 11, 1963 (Session #11043A); producer Ken Nelson",
+     "personnel": [
+      {
+       "name": "unknown",
+       "role": "vocal chorus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 20, 1963",
+   "details": "Session #11395; 13:00-16:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar"
+    },
+    {
+     "name": "Wynn Stewart",
+     "role": "rhythm guitar/leader"
+    },
+    {
+     "name": "Roy Nichols",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Ralph Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bobby Austin",
+     "role": "bass"
+    },
+    {
+     "name": "Helen 'Peaches' Price",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr.",
+     "role": "piano"
+    },
+    {
+     "name": "Wanda Collins",
+     "role": "duet vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "088",
+     "masters": [
+      "50320-4"
+     ],
+     "title": "If I Could Just Go Back",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "5117"
+     ],
+     "albums": [
+      "T 5107"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "089",
+     "masters": [
+      "50321-7"
+     ],
+     "title": "I Got Mine",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "5117"
+     ],
+     "albums": [
+      "T 5107"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "090",
+     "masters": [
+      "50322-10"
+     ],
+     "title": "You'd Better Be Nice",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "5051"
+     ],
+     "albums": [
+      "T 5107"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "091",
+     "masters": [
+      "50323-4"
+     ],
+     "title": "I Can Do That*",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "5051"
+     ],
+     "albums": [
+      "T 5107"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 12, 1963",
+   "details": "Session #11426",
+   "place": "Bakersfield Civic Auditorium, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar/leader"
+    },
+    {
+     "name": "with Herb Henson's Trading Post Band"
+    },
+    {
+     "name": "Roy Nichols",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Johnny Cuviello",
+     "role": "drums"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    },
+    {
+     "name": "Herb Henson",
+     "role": "piano"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "092",
+     "masters": [
+      "50753"
+     ],
+     "title": "I Got Mine (live)",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "albums": [
+      "ST 2009"
+     ],
+     "cds": [
+      "BCD 15577"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints two semicolons after “JOHNNY CUVIELLO: drums”, so a name may be missing from the personnel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 8, 1964",
+   "details": "Session #11766; 10:30-14:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar/leader"
+    },
+    {
+     "name": "Merle Haggard",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Glen Campbell",
+     "role": "lead guitar"
+    },
+    {
+     "name": "LeRoy Mack McNees",
+     "role": "dobro"
+    },
+    {
+     "name": "Billy Ray Lathum",
+     "role": "banjo"
+    },
+    {
+     "name": "Bert Dodson",
+     "role": "bass"
+    },
+    {
+     "name": "Bobby Gallardo",
+     "role": "drums"
+    },
+    {
+     "name": "Bob Morris",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "093",
+     "masters": [
+      "51780-10"
+     ],
+     "title": "Shindig In The Barn",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "albums": [
+      "DT 5107"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "094",
+     "masters": [
+      "51781-6"
+     ],
+     "title": "A Million Miles",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "095",
+     "masters": [
+      "51782-6"
+     ],
+     "title": "Goody Goody Gumdrop (Klippa Kloppa)",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "096",
+     "masters": [
+      "51783-5"
+     ],
+     "title": "The Clock On The Wall",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "097",
+     "masters": [
+      "51784-11"
+     ],
+     "title": "The Bee That Gets The Honey",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 6, 1964",
+   "details": "Session #12111; 13:00-16:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal/rhythm guitar"
+    },
+    {
+     "name": "Merle Haggard",
+     "role": "harmony vocal*/rhythm guitar"
+    },
+    {
+     "name": "Roy Nichols",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Bob Morris",
+     "role": "bass"
+    },
+    {
+     "name": "Gwynn Merle Nichols",
+     "role": "drums"
+    },
+    {
+     "name": "Wanda Collins",
+     "role": "vocal chorus**"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "098",
+     "masters": [
+      "52924-9"
+     ],
+     "title": "It's A Big Jump**",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "albums": [
+      "DT 5107"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "099",
+     "masters": [
+      "52925-9"
+     ],
+     "title": "It's A Pretty Good Ol' World After All**",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "100",
+     "masters": [
+      "52926-6"
+     ],
+     "title": "Don't Let Me Stand In His Footsteps*",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "5345"
+     ],
+     "albums": [
+      "DT 5107"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "52927-10"
+     ],
+     "title": "All Of The Monkeys Ain't In The Zoo",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "5345"
+     ],
+     "albums": [
+      "NPB 5"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 2, 1965",
+   "details": "18:00-21:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Charles R. 'Charlie' McCoy",
+     "role": "harmonica"
+    },
+    {
+     "name": "William Whitley Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "102",
+     "masters": [
+      "NCO 82971-9"
+     ],
+     "title": "Klippa Kloppa (Goody Goody Gumdrop)",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "NCO 82972-8"
+     ],
+     "title": "If You Can't Bite, Don't Growl",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co 4-43489"
+     ],
+     "albums": [
+      "CS 9310"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "NCO 82973-3"
+     ],
+     "title": "A Man Gotta Do What A Man Gotta Do",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co 4-43724"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "NCO 82974-8"
+     ],
+     "title": "Man Machine",
+     "writers": [
+      "Dallas Frazier",
+      "Billy Mize"
+     ],
+     "singles": [
+      "Co 4-43489"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 23, 1966",
+   "details": "18:00-21:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar/lead guitar*"
+    },
+    {
+     "name": "Lloyd L. Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitley Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "106",
+     "masters": [
+      "NCO 83330-3"
+     ],
+     "title": "The Girl On Sugar Pie Lane",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "albums": [
+      "CS 9310"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "107",
+     "masters": [
+      "NCO 83331-3"
+     ],
+     "title": "Poor, Broke, Mixed Up Mess Of A Heart",
+     "writers": [
+      "Tommy Collins",
+      "Merle Haggard"
+     ],
+     "albums": [
+      "CS 9310"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "NCO 83332-6"
+     ],
+     "title": "Be Serious Ann*",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co 4-43628"
+     ],
+     "albums": [
+      "CS 9310"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "NCO 83333-4"
+     ],
+     "title": "The Fool's Castle",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "albums": [
+      "CS 9310"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 24, 1966",
+   "details": "18:00-21:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Lloyd L. Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitley Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "110",
+     "masters": [
+      "NCO 83342-4"
+     ],
+     "title": "A Little Time For A Little Love",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "albums": [
+      "CS 9310"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "111",
+     "masters": [
+      "NCO 83343-2"
+     ],
+     "title": "I'm Not Gettin' Anywhere With You",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co unissued#*"
+     ],
+     "cds": [
+      "BCD 15577"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints an asterisk after “unissued#” and does not explain it."
+      }
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "NCO 83344-4"
+     ],
+     "title": "The Two Sides Of Life",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "albums": [
+      "CS 9310"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "113",
+     "masters": [
+      "NCO 83345-3"
+     ],
+     "title": "You're Everything To Me",
+     "writers": [
+      "Raymond Rush",
+      "Tommy Collins"
+     ],
+     "albums": [
+      "CS 9578"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "114",
+     "masters": [
+      "NCO 83346-5"
+     ],
+     "title": "A Million Miles",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co unissued#"
+     ],
+     "cds": [
+      "BCD 15577"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "# These masters are lost, but fortunately Tommy Collins kept safety copies, which we were able to use."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 25, 1966",
+   "details": "17:30-20:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Lloyd L. Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "violin"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitley Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "The Jordanaires",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "115",
+     "masters": [
+      "NCO 83354-7"
+     ],
+     "title": "Big Dummy",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co 4-44260"
+     ],
+     "albums": [
+      "CS 9310"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "116",
+     "masters": [
+      "NCO 83355-3"
+     ],
+     "title": "Shindig In The Barn",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co 4-43628"
+     ],
+     "albums": [
+      "CS 9310"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "117",
+     "masters": [
+      "NCO 83356-3"
+     ],
+     "title": "There's No Girl In My Life Anymore",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co 4-43724"
+     ],
+     "albums": [
+      "CS 9310"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "NCO 83357-4"
+     ],
+     "title": "Skinny",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "albums": [
+      "CS 9310"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 14, 1966",
+   "details": "14:00-17:30",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Lloyd Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitley Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "The Jordanaires",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "119",
+     "masters": [
+      "NCO 120320-8"
+     ],
+     "title": "I'm Not Looking For An Angel",
+     "writers": [
+      "Fuzzy Owen",
+      "Merle Haggard"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "NCO 120321-6"
+     ],
+     "title": "Don't Wipe The Tears That You Cry",
+     "writers": [
+      "Bob Morris"
+     ],
+     "singles": [
+      "Co 4-43972"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "121",
+     "masters": [
+      "NCO 120322-9"
+     ],
+     "title": "Birmingham",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co 4-43972"
+     ],
+     "albums": [
+      "CS 9578"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "122",
+     "masters": [
+      "NCO 120323-3"
+     ],
+     "title": "Put Me In Irons, Lock Me Up (And Throw Away The Key)",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 17, 1967",
+   "details": "18:00-21:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Lloyd L. Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitley Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "The Jordanaires",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "123",
+     "masters": [
+      "NCO 120357-5"
+     ],
+     "title": "You Better Not Do That##",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co unissued#"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "124",
+     "masters": [
+      "NCO 120358-4"
+     ],
+     "title": "Sam Hill",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "albums": [
+      "CS 9578"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "125",
+     "masters": [
+      "NCO 120359-3"
+     ],
+     "title": "I Got Mine",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co unissued#"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "126",
+     "masters": [
+      "NCO 120360-4"
+     ],
+     "title": "It's Too Much Like Lonesome",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co unissued#"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "127",
+     "masters": [
+      "NCO 120361-2"
+     ],
+     "title": "Whatcha Gonna Do Now",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co 4-44260"
+     ],
+     "albums": [
+      "CS 9578"
+     ],
+     "cds": [
+      "BCD 15577"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "# These masters are lost, but fortunately Tommy Collins kept safety copies, which we were able to use."
+      },
+      {
+       "from": "source",
+       "text": "## The first part of this master is missing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 18, 1967",
+   "details": "18:00-21:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Lloyd L. Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Grover C. Lavender",
+     "role": "fiddle"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitley Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "The Jordanaires",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "128",
+     "masters": [
+      "NCO 120362-5"
+     ],
+     "title": "No Love Have I",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co 4-44386"
+     ],
+     "albums": [
+      "CS 9578"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "129",
+     "masters": [
+      "NCO 120363-4"
+     ],
+     "title": "Wine Take Me Away",
+     "writers": [
+      "Tommy Collins",
+      "Merle Haggard"
+     ],
+     "singles": [
+      "Co 4-44113"
+     ],
+     "albums": [
+      "CS 9578"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "130",
+     "masters": [
+      "NCO 120364-5"
+     ],
+     "title": "High On A Hilltop",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co 4-44664"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "NCO 120365-3"
+     ],
+     "title": "When Did Right Become Wrong",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co unissued#"
+     ],
+     "cds": [
+      "BCD 15577"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "# This master is lost, but fortunately Tommy Collins kept safety copies, which we were able to use. Unfortunately some oxide was missing on the analog tape."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 19, 1967",
+   "details": "18:00-21:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "James L. Wilkerson",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Lloyd L. Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitley Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "The Jordanaires",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "132",
+     "masters": [
+      "NCO 120366-5"
+     ],
+     "title": "General Delivery U.S.A.",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co unissued#"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "133",
+     "masters": [
+      "NCO 120367-9"
+     ],
+     "title": "Roll Truck, Roll",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co 4-44113"
+     ],
+     "albums": [
+      "CS 9578"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "NCO 120368-2"
+     ],
+     "title": "If That's The Fashion",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co unissued#"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "135",
+     "masters": [
+      "NCO 120369-5"
+     ],
+     "title": "Piedras Negras",
+     "writers": [
+      "Tommy Collins",
+      "Merle Haggard"
+     ],
+     "singles": [
+      "Co unissued#"
+     ],
+     "cds": [
+      "BCD 15577"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "# These masters are lost, but fortunately Tommy Collins kept safety copies, which we were able to use."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 13, 1967",
+   "details": "14:00-17:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Frank Jones",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Fred Carter",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd L. Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Arlene Harden, Bobby Harden, Robbie Hardin",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "136",
+     "masters": [
+      "NCO 120284"
+     ],
+     "title": "Laura (What's He Got That I Ain't Got)",
+     "writers": [
+      "Leon Ashley",
+      "Margie Singleton"
+     ],
+     "albums": [
+      "CS 9578"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "137",
+     "masters": [
+      "NCO 120285"
+     ],
+     "title": "Branded Man",
+     "writers": [
+      "Merle Haggard"
+     ],
+     "albums": [
+      "CS 9578"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "138",
+     "masters": [
+      "NCO 120286"
+     ],
+     "title": "Cincinnati, Ohio",
+     "writers": [
+      "Bill Anderson"
+     ],
+     "albums": [
+      "CS 9578"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "139",
+     "masters": [
+      "NCO 120287"
+     ],
+     "title": "Break My Mind",
+     "writers": [
+      "John D. Loudermilk"
+     ],
+     "singles": [
+      "unfinished"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 14, 1967",
+   "details": "14:00-17:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Frank Jones",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Fred Carter",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd L. Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitley Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "Arlene Harden, Bobby Harden, Robbie Hardin",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "139A",
+     "masters": [
+      "NCO 120287"
+     ],
+     "title": "Break My Mind",
+     "writers": [
+      "John D. Loudermilk"
+     ],
+     "albums": [
+      "CS 9578"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "140",
+     "masters": [
+      "NCO 120288"
+     ],
+     "title": "I Made A Prison Band",
+     "writers": [
+      "Jimmy Bryant",
+      "E. Ball",
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co 4-44386"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "141",
+     "masters": [
+      "NCO 120289"
+     ],
+     "title": "The Best Thing I've Done In My Life",
+     "writers": [
+      "Jimmy Bryant",
+      "E. Ball",
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Co unissued#"
+     ],
+     "cds": [
+      "BCD 15577"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "# This master is lost, but fortunately Tommy Collins kept safety copies, which we were able to use."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 11, 1968",
+   "details": "14:00-17:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Frank Jones",
+   "personnel": [
+    {
+     "name": "Tommy Collins",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "lead guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Lloyd L. Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitley Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "142",
+     "masters": [
+      "NCO 98484"
+     ],
+     "title": "Woman You Have Been Told",
+     "writers": [
+      "J. Scoggins"
+     ],
+     "singles": [
+      "Co 4-44664"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "143",
+     "masters": [
+      "NCO 98485"
+     ],
+     "title": "Sunny Side Of Life",
+     "writers": [
+      "Merle Haggard"
+     ],
+     "singles": [
+      "Co 4-44498"
+     ],
+     "cds": [
+      "BCD 15577"
+     ]
+    },
+    {
+     "number": "144",
+     "masters": [
+      "NCO 98486"
+     ],
+     "title": "He's Gonna Have To Catch Me First",
+     "writers": [
+      "F. Hart",
+      "F. Duncan"
+     ],
+     "singles": [
+      "Co 4-44498"
+     ],
+     "cds": [
+      "BCD 15577"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Above personnel is based on Tommy Collins memory"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "T 776": "Words And Music Country Style",
+  "T 1125": "Light Of The Lord",
+  "T 1196": "This Is Tommy Collins",
+  "ST 1436": "Songs I Love To Sing",
+  "T 5021": "Let's Live A Little",
+  "T 5107": "Shindig In The Barn",
+  "DT 5107": "Shindig In The Barn",
+  "ST 2009": "Country Music Hootenanny",
+  "NPB 5": "The World Of Country Music",
+  "CS 9310": "The Dynamic Tommy Collins",
+  "CS 9578": "Tommy Collins On Tour",
+  "BCD 15577": "Leonard",
+  "BCD 15624": "That'll Flat Git It! Vol. 3"
+ }
+}

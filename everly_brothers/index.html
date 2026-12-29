@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>The Everly Brothers</h1>
 <p>Discography, 1955–1973: Columbia, Cadence, Warner Bros. and RCA Victor. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters.</p>
+<p><a href="everly_brothers.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -94,6 +95,7 @@ T|number|masters (;)|title|writers|singles (;)|LPs (;)|CDs (;)
 N|note printed in the book
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|Columbia and Cadence recordings, 1955–1960|Columbia/Cadence
@@ -1068,6 +1070,20 @@ A|WSM 75830|Sing Great Country Hits / Gone, Gone, Gone
 A|BCD 15618|Classic Everly Brothers
 A|BCD 16511|The Price Of Fame
 A|BCD 16791|Chained To A Memory
+L|Cad|Cadence
+L|CEP|Cadence EP
+L|CLP|Cadence LP
+L|Co|Columbia
+L|WB|Warner Bros.
+L|RCA|RCA Victor
+L|EA, EB|Warner Bros. EP
+L|WS, 2WS|Warner Bros. LP
+L|LSP|RCA Victor LP
+L|K, MFLP|British LP
+L|BFE|Bear Family 12-inch EP
+L|RNLP|Rhino LP
+L|BCD|Bear Family CD
+L|R2|Rhino CD
 </script>
 
 <script>
@@ -1121,6 +1137,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Buck Owens</h1>
 <p>Discography, 1953–1975: Pep, Chesterfield, La Brea and Capitol, with the recordings of the Buckaroos. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters.</p>
+<p><a href="buck_owens.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -94,6 +95,7 @@ T|number|masters (;)|title|writers|singles (;)|LPs (;)|CDs (;)
 N|note printed in the book
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|Act Naturally: The Buck Owens Recordings 1953–1964, nos. 1–148|1953–1964
@@ -1166,6 +1168,13 @@ A|BCD 16855|Open Up Your Heart: The Buck Owens & Buckaroos Recordings 1965–196
 A|BCD 16898|Tall Dark Stranger: The Buck Owens & The Buckaroos Recordings 1969–1975
 A|BCD 15743|The One Rose: The Capitol Years
 A|Audium 8124|Young Buck: The Complete Pre-Capitol Recordings
+L|Cap|Capitol
+L|Cap R|Capitol EP
+L|Pep|Pep
+L|MGM K|MGM single
+L|WB|Warner Bros.
+L|T, ST, SMAS|Capitol LP
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -1233,6 +1242,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

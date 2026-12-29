@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Chet Atkins</h1>
 <p>Bullet, RCA Victor and SESAC discography, mid-1940s to 1960. Recording sessions, personnel, master numbers, 78 rpm, 45 rpm and LP releases, and songwriters.</p>
+<p><a href="chet_atkins.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -93,6 +94,7 @@ T|number|masters (;)|title|writers|45s and EPs (;)|LPs (;)|CDs (;)     BCD 16539
 N|note printed in the books
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|Bullet and RCA Victor recordings, 1940s–1954|1940s–1954
@@ -706,6 +708,17 @@ A|BFX 15276|Country & Western Caravan 1954 (various artists)
 A|BCD 15714|Galloping Guitar: The Early Years
 A|BCD 16539|Mr. Guitar: The Complete Recordings 1955-1960
 A|BCD 15476|Hank Snow: The Singing Ranger, Vol. 2
+L|20-, 21-, 47-, 48-, 61-|RCA Victor single, 20 and 21 on 78 rpm, 47 and 48 on 45 rpm
+L|420-, 447-|RCA Victor single, reissue
+L|EPA, EPB|RCA Victor EP
+L|P/EPB|RCA Victor album set
+L|LPC|RCA Victor 33 rpm single with four titles
+L|AD|SESAC EP
+L|A|SESAC LP
+L|LPM, LSP, CPL, VPSX|RCA Victor LP
+L|CAL, CAS|RCA Camden LP
+L|BFX|Bear Family LP
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -747,6 +760,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

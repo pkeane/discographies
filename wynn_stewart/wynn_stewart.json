@@ -1,0 +1,8069 @@
+{
+ "title": "Wynn Stewart",
+ "page": "https://pkeane.github.io/discographies/wynn_stewart/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Wishful Thinking",
+   "number": "BCD 15886",
+   "period": "1954–1980s",
+   "compilers": [
+    "Richard Weize",
+    "Dave Sax",
+    "Russ Wapensky",
+    "Laurence Zwisohn"
+   ]
+  },
+  {
+   "title": "Wishful Thinking",
+   "number": "BCD 15886; demos",
+   "period": "undated",
+   "compilers": [
+    "Richard Weize"
+   ]
+  }
+ ],
+ "labels": {
+  "Cap": "Capitol",
+  "F": "Capitol single",
+  "four digits": "Capitol single",
+  "APBO": "RCA single",
+  "PB": "RCA single",
+  "ST": "Capitol LP",
+  "CHL": "Challenge LP",
+  "WR": "Wrangler LP",
+  "JM": "Hilltop LP",
+  "PB 416": "Playboy LP",
+  "BFD": "Bear Family LP",
+  "BFX": "Bear Family LP",
+  "BCD": "Bear Family CD",
+  "74-": "RCA single"
+ },
+ "sessions": [
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "February 1954",
+   "place": "Los Angeles, California",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "lead guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "masters": [
+      "JJ 2260-2",
+      "IM 4943"
+     ],
+     "title": "I've Waited A Lifetime",
+     "writers": [
+      "Don Wright",
+      "Bill Trivett",
+      "Lawrence Stovall"
+     ],
+     "singles": [
+      "Intro 6088"
+     ],
+     "cds": [
+      "BCD 15886-1/1"
+     ]
+    },
+    {
+     "number": "002",
+     "masters": [
+      "JJ 2261-2",
+      "IM 4946"
+     ],
+     "title": "After All",
+     "writers": [
+      "Joe Hulsey"
+     ],
+     "singles": [
+      "Intro 6088"
+     ],
+     "cds": [
+      "BCD 15886-1/2"
+     ]
+    },
+    {
+     "number": "003",
+     "masters": [
+      "JJ 2262-2",
+      "IM 4944"
+     ],
+     "title": "Throw A Little Wood On The Fire",
+     "singles": [
+      "Intro 6090"
+     ],
+     "cds": [
+      "BCD 15886-1/3"
+     ]
+    },
+    {
+     "number": "004",
+     "masters": [
+      "JJ 2263-2",
+      "IM 4945"
+     ],
+     "title": "Castaway Heart",
+     "singles": [
+      "Intro 6090"
+     ],
+     "cds": [
+      "BCD 15886-1/4"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Intro 6090 has possibly not been issued."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "January 30, 1956",
+   "details": "Session #4154; 10:30-13:30",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Lewis Augustus Talley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "005",
+     "masters": [
+      "14928-7"
+     ],
+     "title": "It's Not The Moon That Makes The Difference",
+     "writers": [
+      "Willie B. Carpenter",
+      "Leon F. Tassin"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15886-1/5"
+     ]
+    },
+    {
+     "number": "006",
+     "masters": [
+      "14929-12"
+     ],
+     "title": "You Took Her Off My Hands",
+     "writers": [
+      "Harlan Howard",
+      "Skeets McDonald",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "F 3596"
+     ],
+     "cds": [
+      "BCD 15886-1/6"
+     ]
+    },
+    {
+     "number": "007",
+     "masters": [
+      "14930-1"
+     ],
+     "title": "Why Do I Love You So",
+     "writers": [
+      "Dub Dickerson",
+      "Gene Ky",
+      "Mel Bolt"
+     ],
+     "singles": [
+      "F 3408"
+     ],
+     "cds": [
+      "BCD 15886-1/7"
+     ]
+    },
+    {
+     "number": "008",
+     "masters": [
+      "14931-4"
+     ],
+     "title": "That Just Kills Me",
+     "writers": [
+      "Dusty Rose",
+      "T. Texas Tyler"
+     ],
+     "singles": [
+      "F 3596"
+     ],
+     "cds": [
+      "BCD 15886-1/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "February 8, 1956",
+   "details": "Session #4195; 10:30-13:30/13:30-14:30",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Otis William 'Joe' Maphis",
+     "role": "guitar"
+    },
+    {
+     "name": "Lewis Augustus Talley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clarence F. 'Bud' Dooley",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "009",
+     "masters": [
+      "15021-15"
+     ],
+     "title": "The Waltz Of The Angels",
+     "writers": [
+      "Dick Reynolds",
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "F 3408"
+     ],
+     "cds": [
+      "BCD 15886-1/9"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This was a split-session with Skeets McDonald."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "May 9, 1956",
+   "details": "Session #4365; 10:30-13:30/13:30-14:00",
+   "place": "Capitol Recording Studio, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Edward Ray Cochran",
+     "role": "guitar"
+    },
+    {
+     "name": "Otis William 'Joe' Maphis",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clarence F. 'Bud' Dooley",
+     "role": "bass"
+    },
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "010",
+     "masters": [
+      "15461-19"
+     ],
+     "title": "Slowly But Surely",
+     "writers": [
+      "Harlan Howard",
+      "Wynn Stewart",
+      "Beverly Stewart"
+     ],
+     "singles": [
+      "F 3515"
+     ],
+     "cds": [
+      "BCD 15886-1/10"
+     ]
+    },
+    {
+     "number": "011",
+     "masters": [
+      "15462"
+     ],
+     "title": "The Keeper Of The Key",
+     "writers": [
+      "Lance Guynes",
+      "Beverly Stewart"
+     ],
+     "singles": [
+      "F 3515"
+     ],
+     "cds": [
+      "BCD 15886-1/11"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This was a split-session with Skeets McDonald."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "January 14, 1957",
+   "details": "Session #4739; 13:00-16:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Otis William 'Joe' Maphis",
+     "role": "guitar/fiddle"
+    },
+    {
+     "name": "Alvis E. 'Buck' Owens",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clarence F. 'Bud' Dooley",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "J.R. 'Jelly' Sanders",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "012",
+     "masters": [
+      "16401-7"
+     ],
+     "title": "A New Love",
+     "writers": [
+      "Jimmy Walton"
+     ],
+     "singles": [
+      "F 3651"
+     ],
+     "cds": [
+      "BCD 15886-1/12"
+     ]
+    },
+    {
+     "number": "013",
+     "masters": [
+      "16402-14"
+     ],
+     "title": "Hold Back Tomorrow",
+     "writers": [
+      "Eddy Pierce",
+      "James Watson",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "F 3651"
+     ],
+     "cds": [
+      "BCD 15886-1/13"
+     ]
+    },
+    {
+     "number": "014",
+     "masters": [
+      "16403-14"
+     ],
+     "title": "Sweethearts In Heaven",
+     "writers": [
+      "Buck Owens"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15886-1/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "July 26, 1957",
+   "details": "Session #6169; 10:00-13:00/13:00-14:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "Robert F. 'Bob' Bain",
+     "role": "leader/guitar"
+    },
+    {
+     "name": "Alvis E. 'Buck' Owens",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland E. 'Rollie' Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Merrill Moore",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "015",
+     "masters": [
+      "17376-7"
+     ],
+     "title": "I Wish I Could Say The Same",
+     "writers": [
+      "Bobby Bare",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "F 3803"
+     ],
+     "cds": [
+      "BCD 15886-1/15"
+     ]
+    },
+    {
+     "number": "016",
+     "masters": [
+      "17377"
+     ],
+     "title": "A Night To Remember",
+     "writers": [
+      "Buck Owens"
+     ],
+     "singles": [
+      "F 3803"
+     ],
+     "cds": [
+      "BCD 15886-1/16"
+     ]
+    },
+    {
+     "number": "017",
+     "masters": [
+      "17378"
+     ],
+     "title": "No Tomorrow",
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15886-1/17"
+     ]
+    },
+    {
+     "number": "018",
+     "masters": [
+      "17379"
+     ],
+     "title": "Is Love Out Of Style",
+     "writers": [
+      "Bobby Bare",
+      "Harlan Howard",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15886-1/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "c. April 1958",
+   "place": "Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "019",
+     "masters": [
+      "take 2"
+     ],
+     "title": "With This Ring",
+     "singles": [
+      "Jackpot unissued"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-1/19"
+     ]
+    },
+    {
+     "number": "020",
+     "masters": [
+      "take 6"
+     ],
+     "title": "She Just Tears Me Up",
+     "singles": [
+      "Jackpot unissued"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-1/20"
+     ]
+    },
+    {
+     "number": "021",
+     "masters": [
+      "take 2"
+     ],
+     "title": "Come On",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Jackpot unissued"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-1/21"
+     ]
+    },
+    {
+     "number": "021A",
+     "masters": [
+      "take 3"
+     ],
+     "title": "Come On",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Jackpot unissued"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-1/30"
+     ]
+    },
+    {
+     "number": "022",
+     "masters": [
+      "take 1"
+     ],
+     "title": "School Bus Love Affair",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Jackpot unissued"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-1/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "April 1958",
+   "place": "Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "023",
+     "masters": [
+      "213-2"
+     ],
+     "title": "Come On",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Jackpot 48005"
+     ],
+     "cds": [
+      "BCD 15886-1/23"
+     ]
+    },
+    {
+     "number": "024",
+     "masters": [
+      "214-6"
+     ],
+     "title": "School Bus Love Affair",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Jackpot 48005"
+     ],
+     "albums": [
+      "WR 1006",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-1/24"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives BFD 15261 for this version and for no. 022, and also for both 043 and 043B. Praguefrank’s track list of the LP has 42 tracks, with one “School Bus Love Affair” and one “If You See My Baby”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "c. mid 1958",
+   "place": "Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "025",
+     "masters": [
+      "none"
+     ],
+     "title": "The Long Black Limousine",
+     "writers": [
+      "Vern Stovall",
+      "Bobby George"
+     ],
+     "singles": [
+      "Jackpot unissued"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-1/25"
+     ]
+    },
+    {
+     "number": "026",
+     "masters": [
+      "none"
+     ],
+     "title": "Hungry Heart",
+     "singles": [
+      "Jackpot unissued"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-1/26"
+     ]
+    },
+    {
+     "number": "027",
+     "masters": [
+      "none"
+     ],
+     "title": "I Sold The Farm",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Jackpot unissued"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-1/27"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "These songs have no master numbers, they were found on the tape with masters 213 and 214."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "December 5, 1958",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jan Howard",
+     "role": "vocal"
+    },
+    {
+     "name": "Carl 'Carl West' Pouncey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "028",
+     "masters": [
+      "354"
+     ],
+     "title": "How The Other Half Lives*",
+     "writers": [
+      "Wynn Stewart",
+      "Beverly Stewart",
+      "Norm Owens"
+     ],
+     "singles": [
+      "Jackpot 48014"
+     ],
+     "albums": [
+      "CHL 611",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-1/28"
+     ]
+    },
+    {
+     "number": "029",
+     "masters": [
+      "355"
+     ],
+     "title": "Yankee Go Home*",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Jackpot 48014"
+     ],
+     "albums": [
+      "CHL 611",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-1/29"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "January 16, 1959",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "030",
+     "masters": [
+      "411-1"
+     ],
+     "title": "Never Out Of My Heart",
+     "singles": [
+      "Jackpot unissued"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/1"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The LP is printed as “BCD 15261”, the prefix for a CD. It is taken here as BFD 15261, the number printed for the other titles of this period."
+      }
+     ]
+    },
+    {
+     "number": "030A",
+     "masters": [
+      "411-11"
+     ],
+     "title": "Never Out Of My Heart",
+     "singles": [
+      "Jackpot unissued"
+     ],
+     "cds": [
+      "BCD 15886-2/3"
+     ]
+    },
+    {
+     "number": "031",
+     "masters": [
+      "412-7"
+     ],
+     "title": "Rain, Rain",
+     "writers": [
+      "Jones",
+      "Richardson",
+      "Miller"
+     ],
+     "singles": [
+      "Jackpot unissued"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/2"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "30A, this is definately another master, and most probably recorded at a later unknown date."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "April 20, 1959",
+   "place": "Gold Star Recording Studios, 6252 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Cecil R. Bays",
+     "role": "guitar"
+    },
+    {
+     "name": "Carl 'Carl West' Pouncey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clarence F. 'Bud' Dooley",
+     "role": "bass"
+    },
+    {
+     "name": "Anthony Amico",
+     "role": "drums"
+    },
+    {
+     "name": "Shirley Roy 'Pete' Ash",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "032",
+     "masters": [
+      "422-22/OD 4"
+     ],
+     "title": "Above And Beyond (The Call Of Love)",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Jackpot 48019"
+     ],
+     "albums": [
+      "CHL 611",
+      "WR 1006",
+      "JM 6050",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/4"
+     ]
+    },
+    {
+     "number": "033",
+     "masters": [
+      "423-13"
+     ],
+     "title": "Open Up My Heart (basic track)",
+     "writers": [
+      "Lance Guynes"
+     ],
+     "singles": [
+      "Jackpot unissued"
+     ],
+     "cds": [
+      "BCD 15886-2/5"
+     ]
+    },
+    {
+     "number": "033A",
+     "masters": [
+      "423-13/OD 10"
+     ],
+     "title": "Open Up My Heart",
+     "writers": [
+      "Lance Guynes"
+     ],
+     "singles": [
+      "Jackpot 48019"
+     ],
+     "albums": [
+      "WR 1006",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "c. mid 1959",
+   "place": "prob. Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Beverly Stewart",
+     "role": "backup soprano vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "034",
+     "masters": [
+      "485-4"
+     ],
+     "title": "Wishful Thinking",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Challenge 59061"
+     ],
+     "albums": [
+      "CHL 611",
+      "WR 1006",
+      "JM 6050",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "September 15, 1959",
+   "details": "14:00-17:00",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Allan Dale Norris",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert D. 'Bob' Morris",
+     "role": "bass/guitar"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "Gordon H. Terry",
+     "role": "fiddle/guitar"
+    },
+    {
+     "name": "Shirley Roy 'Pete' Ash",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "035",
+     "masters": [
+      "534-4"
+     ],
+     "title": "Wishful Thinking",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Challenge unissued"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/8"
+     ]
+    },
+    {
+     "number": "036",
+     "masters": [
+      "535-10"
+     ],
+     "title": "Uncle Tom Got Caught",
+     "writers": [
+      "Cliff Crofford"
+     ],
+     "singles": [
+      "Challenge 59061"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/9"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Remake of Wishful Thinking misidentified as issued version on BFD 15261."
+      },
+      {
+       "from": "source",
+       "text": "A few of the early singles used speeded up versions of some tracks but all appear at correct speed on all LP releases and on this set."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "February 24, 1960",
+   "place": "Radio Recorders, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Jan Howard",
+     "role": "vocal"
+    },
+    {
+     "name": "Allan Dale Norris",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert D. 'Bob' Morris",
+     "role": "bass/guitar"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "Gordon H. Terry",
+     "role": "fiddle/guitar"
+    },
+    {
+     "name": "Shirley Roy 'Pete' Ash",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "037",
+     "masters": [
+      "568-26"
+     ],
+     "title": "We'll Never Love Again",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Challenge 59071"
+     ],
+     "albums": [
+      "CHL 611",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/10"
+     ]
+    },
+    {
+     "number": "038",
+     "masters": [
+      "569-11"
+     ],
+     "title": "Wrong Company",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Challenge unissued"
+     ]
+    },
+    {
+     "number": "038A",
+     "masters": [
+      "569-11/OD2"
+     ],
+     "title": "Wrong Company",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Challenge 59071"
+     ],
+     "albums": [
+      "CHL 611",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "May 24, 1960",
+   "details": "20:00-23:30",
+   "place": "Radio Recorders, Studio B, 7000 Santa Monica Boulevard, Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Allan Dale Norris",
+     "role": "guitar"
+    },
+    {
+     "name": "Augustus Lewis Talley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert D. 'Bob' Morris",
+     "role": "bass/guitar"
+    },
+    {
+     "name": "Marion Z. 'Pee Wee' Adams",
+     "role": "drums"
+    },
+    {
+     "name": "Gordon H. Terry",
+     "role": "fiddle/guitar"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "039",
+     "masters": [
+      "609-10"
+     ],
+     "title": "Heartaches For A Dime",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Challenge 59084"
+     ],
+     "albums": [
+      "CHL 611",
+      "WR 1006",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/12"
+     ]
+    },
+    {
+     "number": "040",
+     "masters": [
+      "610-12"
+     ],
+     "title": "Playboy",
+     "writers": [
+      "Bob Morris",
+      "Eddie Miller"
+     ],
+     "singles": [
+      "Challenge unissued"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/30"
+     ]
+    },
+    {
+     "number": "040A",
+     "masters": [
+      "610-16"
+     ],
+     "title": "Playboy",
+     "writers": [
+      "Bob Morris",
+      "Eddie Miller"
+     ],
+     "singles": [
+      "Challenge 59084"
+     ],
+     "albums": [
+      "CHL 611",
+      "WR 1006",
+      "JM 6050"
+     ],
+     "cds": [
+      "BCD 15886-2/13"
+     ]
+    },
+    {
+     "number": "041",
+     "masters": [
+      "611-1"
+     ],
+     "title": "Searching For Another You",
+     "writers": [
+      "Wynn Stewart",
+      "L. Ross"
+     ],
+     "albums": [
+      "WR 1006",
+      "JM 6050",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "July 20, 1960",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "042",
+     "masters": [
+      "623-10/OD"
+     ],
+     "title": "Big City",
+     "writers": [
+      "Wynn Stewart",
+      "Beverly Stewart"
+     ],
+     "singles": [
+      "Challenge 59216"
+     ],
+     "albums": [
+      "JM 6050",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/15"
+     ]
+    },
+    {
+     "number": "043",
+     "masters": [
+      "624-10/OD"
+     ],
+     "title": "If You See My Baby",
+     "writers": [
+      "Bob Morris",
+      "Eddie Miller"
+     ],
+     "singles": [
+      "Challenge unissued"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/31"
+     ]
+    },
+    {
+     "number": "043A",
+     "masters": [
+      "624-10/OD14"
+     ],
+     "title": "If You See My Baby",
+     "writers": [
+      "Bob Morris",
+      "Eddie Miller"
+     ],
+     "singles": [
+      "Challenge 59095"
+     ],
+     "albums": [
+      "JM 6050"
+     ],
+     "cds": [
+      "BCD 15886-2/16"
+     ]
+    },
+    {
+     "number": "043B",
+     "masters": [
+      "624-12/OD"
+     ],
+     "title": "If You See My Baby",
+     "writers": [
+      "Bob Morris",
+      "Eddie Miller"
+     ],
+     "singles": [
+      "Challenge unissued"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/33"
+     ]
+    },
+    {
+     "number": "044",
+     "masters": [
+      "625-4/OD"
+     ],
+     "title": "I'd Rather Have America",
+     "writers": [
+      "Penny Jay"
+     ],
+     "singles": [
+      "Challenge 59095"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/17"
+     ]
+    },
+    {
+     "number": "044A",
+     "masters": [
+      "625-5/OD"
+     ],
+     "title": "I'd Rather Have America",
+     "writers": [
+      "Penny Jay"
+     ],
+     "albums": [
+      "WR 1006"
+     ],
+     "cds": [
+      "BCD 15886-2/32"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "August 28, 1961",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Robert Allen 'Bobby' Austin",
+     "role": "guitar/bass"
+    },
+    {
+     "name": "Allan Dale Norris",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Donald P. Duffy",
+     "role": "bass"
+    },
+    {
+     "name": "Helen 'Peaches' Price",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "045",
+     "masters": [
+      "737-10"
+     ],
+     "title": "Big, Big Love",
+     "writers": [
+      "Wynn Stewart",
+      "R. Carroll"
+     ],
+     "singles": [
+      "Challenge 9121"
+     ],
+     "albums": [
+      "WR 1006",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/18"
+     ]
+    },
+    {
+     "number": "046",
+     "masters": [
+      "738-10"
+     ],
+     "title": "One More Memory",
+     "writers": [
+      "Vern Stovall",
+      "B. George"
+     ],
+     "singles": [
+      "Challenge 9121"
+     ],
+     "albums": [
+      "WR 1006",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/19"
+     ]
+    },
+    {
+     "number": "047",
+     "masters": [
+      "739-11"
+     ],
+     "title": "Wall To Wall Heartaches",
+     "writers": [
+      "Eddie Miller"
+     ],
+     "albums": [
+      "WR 1006",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/20"
+     ]
+    },
+    {
+     "number": "048",
+     "masters": [
+      "740-8"
+     ],
+     "title": "Girl In White",
+     "writers": [
+      "Bobby Austin",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Challenge unissued"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/21"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Capitol Studios continued assigning their take numbers into the overdubs, whereas most of the preceeding sessions kept basic track numbers and assigned additional overdub take numbers. Basic take numbers for this session were 738-8 and 739-4 for the tracks to which the harmony vocal was added."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "February 6, 1962",
+   "details": "17:30-20:30",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Roy E. Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert Allen 'Bobby' Austin",
+     "role": "bass"
+    },
+    {
+     "name": "Helen 'Peaches' Price",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "049",
+     "masters": [
+      "800-3"
+     ],
+     "title": "Donna On My Mind",
+     "writers": [
+      "Billy Barton"
+     ],
+     "singles": [
+      "Challenge 9164"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/22"
+     ]
+    },
+    {
+     "number": "050",
+     "masters": [
+      "801-7"
+     ],
+     "title": "Falling For You",
+     "writers": [
+      "Ralph Mooney"
+     ],
+     "albums": [
+      "JM 6050",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/23"
+     ]
+    },
+    {
+     "number": "051",
+     "masters": [
+      "802-6"
+     ],
+     "title": "Judy (w/o overdub)",
+     "singles": [
+      "Challenge unissued"
+     ],
+     "cds": [
+      "BCD 15886-2/29"
+     ]
+    },
+    {
+     "number": "051A",
+     "masters": [
+      "802-9"
+     ],
+     "title": "Judy (with overdub)",
+     "singles": [
+      "Challenge unissued"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/24"
+     ]
+    },
+    {
+     "number": "052",
+     "masters": [
+      "803-4"
+     ],
+     "title": "I Don't Feel At Home",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Challenge 9142"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/25"
+     ]
+    },
+    {
+     "number": "053",
+     "masters": [
+      "804-6"
+     ],
+     "title": "I Done Done It",
+     "writers": [
+      "Billy Barton"
+     ],
+     "singles": [
+      "Challenge 9142"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "February 6, 1962",
+   "details": "21:00-24:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Roy E. Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert Allen 'Bobby' Austin",
+     "role": "bass"
+    },
+    {
+     "name": "Helen 'Peaches' Price",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "054",
+     "masters": [
+      "805"
+     ],
+     "title": "Loversville",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Challenge 9155"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/27"
+     ]
+    },
+    {
+     "number": "055",
+     "masters": [
+      "806-9"
+     ],
+     "title": "Three Cheers For The Loser",
+     "writers": [
+      "Carl Belew"
+     ],
+     "albums": [
+      "WR 1006",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-2/28"
+     ]
+    },
+    {
+     "number": "056",
+     "masters": [
+      "807-3"
+     ],
+     "title": "Couples Only",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "JM 6050",
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-3/1"
+     ]
+    },
+    {
+     "number": "057",
+     "masters": [
+      "808-4"
+     ],
+     "title": "Another Day, Another Dollar",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Challenge 9164"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-3/2"
+     ]
+    },
+    {
+     "number": "058",
+     "masters": [
+      "809-7"
+     ],
+     "title": "One Way To Go",
+     "writers": [
+      "Bobby Austin",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Challenge 59216"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-3/3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "May 24, 1962",
+   "place": "poss. Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "059",
+     "masters": [
+      "851"
+     ],
+     "title": "Don't Look Back",
+     "writers": [
+      "James Best",
+      "Dave Burgess"
+     ],
+     "singles": [
+      "Challenge 9155"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-3/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "April 1, 1963",
+   "details": "20:00-24:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Glen Campbell",
+     "role": "guitar"
+    },
+    {
+     "name": "Merle Haggard",
+     "role": "guitar"
+    },
+    {
+     "name": "Roy E. Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert Allen 'Bobby' Austin",
+     "role": "bass"
+    },
+    {
+     "name": "Helen 'Peaches' Price",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "060",
+     "masters": [
+      "952"
+     ],
+     "title": "I'm Not The Man I Used To Be",
+     "writers": [
+      "B. Morris"
+     ],
+     "singles": [
+      "Challenge 9192"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-3/5"
+     ]
+    },
+    {
+     "number": "061",
+     "masters": [
+      "953"
+     ],
+     "title": "Slightly Used",
+     "writers": [
+      "Curtis Leach",
+      "B. George",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Challenge 9192"
+     ],
+     "albums": [
+      "BFD 15261"
+     ],
+     "cds": [
+      "BCD 15886-3/6"
+     ]
+    },
+    {
+     "number": "062",
+     "masters": [
+      "954"
+     ],
+     "title": "I Walked A Hundred Miles",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Challenge unissued/lost"
+     ]
+    },
+    {
+     "number": "063",
+     "masters": [
+      "955"
+     ],
+     "title": "All At Once",
+     "singles": [
+      "Challenge unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "July 21, 1964",
+   "details": "Session #12001; 13:00-16:30",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Leonard R. 'Tommy Collins' Sipes",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert Allen 'Bobby' Austin",
+     "role": "bass"
+    },
+    {
+     "name": "Helen 'Peaches' Price",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "064",
+     "masters": [
+      "52483"
+     ],
+     "title": "The Happy Part Of Town",
+     "writers": [
+      "Danny Dill",
+      "Boozie"
+     ],
+     "singles": [
+      "5271"
+     ],
+     "albums": [
+      "ST 2332"
+     ],
+     "cds": [
+      "BCD 15886-3/7"
+     ]
+    },
+    {
+     "number": "065",
+     "masters": [
+      "52484-16"
+     ],
+     "title": "Half Of This, Half Of That",
+     "writers": [
+      "Wynn Stewart",
+      "Don Sessions"
+     ],
+     "singles": [
+      "5271"
+     ],
+     "albums": [
+      "ST 2332"
+     ],
+     "cds": [
+      "BCD 15886-3/8"
+     ]
+    },
+    {
+     "number": "066",
+     "masters": [
+      "52485-7"
+     ],
+     "title": "Don't Spook Me",
+     "writers": [
+      "Wynn Stewart",
+      "Tom Cross"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15886-3/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "February 8, 1965",
+   "details": "Session #12244; 16:00-19:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Charles Edward 'Eddie' Drake",
+     "role": "guitar"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Carl 'Carl West' Pouncey",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert Allen 'Bobby' Austin",
+     "role": "bass"
+    },
+    {
+     "name": "Helen 'Peaches' Price",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "067",
+     "masters": [
+      "53359-16"
+     ],
+     "title": "I Keep Forgettin' That I Forgot About You",
+     "writers": [
+      "Liz Anderson"
+     ],
+     "singles": [
+      "5485"
+     ],
+     "albums": [
+      "ST 2737"
+     ],
+     "cds": [
+      "BCD 15886-3/10"
+     ]
+    },
+    {
+     "number": "068",
+     "masters": [
+      "53360-3A"
+     ],
+     "title": "Do Die",
+     "writers": [
+      "Bobby Anderson",
+      "Roy Nichols",
+      "Bobby George"
+     ],
+     "albums": [
+      "ST 2332"
+     ],
+     "cds": [
+      "BCD 15886-3/11"
+     ]
+    },
+    {
+     "number": "069",
+     "masters": [
+      "53361-12"
+     ],
+     "title": "Does He Love You Like I Do",
+     "writers": [
+      "Charlie Williams",
+      "Scotty Turner"
+     ],
+     "singles": [
+      "5397"
+     ],
+     "albums": [
+      "ST 2332"
+     ],
+     "cds": [
+      "BCD 15886-3/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "February 9, 1965",
+   "details": "Session #12245; 15:30-19:30",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Charles Edward 'Eddie' Drake",
+     "role": "guitar"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Roy Jefferson Staggs",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert Allen 'Bobby' Austin",
+     "role": "bass"
+    },
+    {
+     "name": "Helen 'Peaches' Price",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "070",
+     "masters": [
+      "53363-11"
+     ],
+     "title": "Sha-Marie",
+     "writers": [
+      "Bozo Darnell"
+     ],
+     "singles": [
+      "5397"
+     ],
+     "albums": [
+      "ST 2332"
+     ],
+     "cds": [
+      "BCD 15886-3/13"
+     ]
+    },
+    {
+     "number": "071",
+     "masters": [
+      "53364-12"
+     ],
+     "title": "You Told Him",
+     "writers": [
+      "Bozo Darnell"
+     ],
+     "albums": [
+      "ST 2737"
+     ],
+     "cds": [
+      "BCD 15886-3/14"
+     ]
+    },
+    {
+     "number": "072",
+     "masters": [
+      "53365-9"
+     ],
+     "title": "Take It Or Leave It",
+     "writers": [
+      "Curtis Leach",
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "ST 2332"
+     ],
+     "cds": [
+      "BCD 15886-3/15"
+     ]
+    },
+    {
+     "number": "073",
+     "masters": [
+      "53366-9",
+      "53366-4A (OD)"
+     ],
+     "title": "'Cause I Have You*",
+     "writers": [
+      "Wynn Stewart",
+      "Don Sessions"
+     ],
+     "singles": [
+      "5937"
+     ],
+     "albums": [
+      "ST 2737"
+     ],
+     "cds": [
+      "BCD 15886-3/16"
+     ]
+    },
+    {
+     "number": "074",
+     "masters": [
+      "53375-6"
+     ],
+     "title": "Happy Crazy",
+     "writers": [
+      "Wynn Stewart",
+      "Vern Stovall"
+     ],
+     "albums": [
+      "ST 2332"
+     ],
+     "cds": [
+      "BCD 15886-3/17"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: May 8, 1965 (Session #12245A); Nashville, Tennessee",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "April 19, 1965",
+   "details": "Session #12343; 13:00-17:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Roy Jefferson Staggs",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lawrence B. 'Red' Wooten",
+     "role": "bass"
+    },
+    {
+     "name": "Helen 'Peaches' Price",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "075",
+     "masters": [
+      "53626-6A"
+     ],
+     "title": "Half Way In Love",
+     "writers": [
+      "Wynn Stewart",
+      "Curtis Leach"
+     ],
+     "albums": [
+      "ST 2737"
+     ],
+     "cds": [
+      "BCD 15886-3/18"
+     ]
+    },
+    {
+     "number": "076",
+     "masters": [
+      "53627-7A"
+     ],
+     "title": "Sing A Sad Song",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "ST 2332"
+     ],
+     "cds": [
+      "BCD 15886-3/19"
+     ]
+    },
+    {
+     "number": "077",
+     "masters": [
+      "53628-3A"
+     ],
+     "title": "My Rosalie",
+     "writers": [
+      "Hap E. Howell"
+     ],
+     "singles": [
+      "5485"
+     ],
+     "albums": [
+      "ST 2332"
+     ],
+     "cds": [
+      "BCD 15886-3/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "April 20, 1965",
+   "details": "Session #12345; 13:00-17:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Walter L. 'Buddy' Cagle, Jr",
+     "role": "guitar"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lawrence B. 'Red' Wooten",
+     "role": "bass"
+    },
+    {
+     "name": "Helen 'Peaches' Price",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "078",
+     "masters": [
+      "53629-6"
+     ],
+     "title": "You Took Her Off My Hands",
+     "writers": [
+      "Harlan Howard",
+      "Skeets McDonald",
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "ST 2332"
+     ],
+     "cds": [
+      "BCD 15886-3/21"
+     ]
+    },
+    {
+     "number": "079",
+     "masters": [
+      "53634-12"
+     ],
+     "title": "Money Talks",
+     "writers": [
+      "Curtis Leach",
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "ST 2332"
+     ],
+     "cds": [
+      "BCD 15886-3/22"
+     ]
+    },
+    {
+     "number": "080",
+     "masters": [
+      "53635-9"
+     ],
+     "title": "Angels Don't Lie",
+     "writers": [
+      "Dale Noe"
+     ],
+     "singles": [
+      "5993"
+     ],
+     "albums": [
+      "ST 2737"
+     ],
+     "cds": [
+      "BCD 15886-3/23"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Capitol 5993 is probably a misprint for 5593, the number given for no. 082. The label pictured on the same page shows 5593, and Praguefrank’s singles list pairs the two titles on 5593."
+      }
+     ]
+    },
+    {
+     "number": "081",
+     "masters": [
+      "53636-5"
+     ],
+     "title": "You Kiss Me Like You're Waving Goodbye",
+     "writers": [
+      "Wynn Stewart",
+      "Buddy Cagle"
+     ],
+     "albums": [
+      "ST 2332"
+     ],
+     "cds": [
+      "BCD 15886-3/24"
+     ]
+    },
+    {
+     "number": "082",
+     "masters": [
+      "53637-5"
+     ],
+     "title": "The Tourist",
+     "writers": [
+      "Wynn Stewart",
+      "Curtis Leach"
+     ],
+     "singles": [
+      "5593"
+     ],
+     "albums": [
+      "ST 2737"
+     ],
+     "cds": [
+      "BCD 15886-3/25"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "October 24, 1966",
+   "details": "Session #13114",
+   "place": "Nashville, Tennessee",
+   "producer": "Marvin H. Hughes",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Robert 'Bobby Wayne' Edrington",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Jimmie Collins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Dennis Dean Hromek",
+     "role": "bass"
+    },
+    {
+     "name": "David William Allen",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr Singers",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "083",
+     "masters": [
+      "54269-7"
+     ],
+     "title": "Ol' What's Her Name",
+     "writers": [
+      "Fuzzy Owen"
+     ],
+     "singles": [
+      "5831"
+     ],
+     "albums": [
+      "ST 2737"
+     ],
+     "cds": [
+      "BCD 15886-3/26"
+     ]
+    },
+    {
+     "number": "084",
+     "masters": [
+      "54270-22"
+     ],
+     "title": "It's Such A Pretty World Today",
+     "writers": [
+      "Dale Noe"
+     ],
+     "singles": [
+      "5831"
+     ],
+     "albums": [
+      "ST 2737"
+     ],
+     "cds": [
+      "BCD 15886-3/27"
+     ]
+    },
+    {
+     "number": "085",
+     "masters": [
+      "54271-12"
+     ],
+     "title": "Unfaithful Arms",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "ST 2737"
+     ],
+     "cds": [
+      "BCD 15886-3/28"
+     ]
+    },
+    {
+     "number": "086",
+     "masters": [
+      "54272-8"
+     ],
+     "title": "Let's Pretend We're Kids Again",
+     "writers": [
+      "Bobby Wayne",
+      "Dave Pittman"
+     ],
+     "albums": [
+      "ST 2737"
+     ],
+     "cds": [
+      "BCD 15886-3/29"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "March 15, 1967",
+   "details": "Session #14329; 13:00-16:30",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Robert 'Bobby Wayne' Edrington",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Jimmie Collins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert D. 'Bob' Morris",
+     "role": "guitar/bass"
+    },
+    {
+     "name": "Dennis Dean Hromek",
+     "role": "bass"
+    },
+    {
+     "name": "David William Allen",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "087",
+     "masters": [
+      "54324-6B"
+     ],
+     "title": "The World's Youngest Naughty Old Man",
+     "writers": [
+      "Joe Poovey"
+     ],
+     "albums": [
+      "ST 2849"
+     ],
+     "cds": [
+      "BCD 15886-3/30"
+     ]
+    },
+    {
+     "number": "088",
+     "masters": [
+      "54325-6"
+     ],
+     "title": "You Can Always Give Her Back To Me",
+     "writers": [
+      "Bobby Wayne",
+      "Sonny Ferguson"
+     ],
+     "albums": [
+      "ST 2737"
+     ],
+     "cds": [
+      "BCD 15886-3/31"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Masters 54324 and 54325 are probably misprints for 57324 and 57325: nos. 089 and 090, from the same session, are 57326 and 57327. Praguefrank has 57324 and 57325."
+      }
+     ]
+    },
+    {
+     "number": "089",
+     "masters": [
+      "57326-11"
+     ],
+     "title": "That's The Only Way To Cry",
+     "writers": [
+      "Wynn Stewart",
+      "Cliff Massey"
+     ],
+     "singles": [
+      "5937"
+     ],
+     "albums": [
+      "ST 2849"
+     ],
+     "cds": [
+      "BCD 15886-4/1"
+     ]
+    },
+    {
+     "number": "090",
+     "masters": [
+      "57327-4"
+     ],
+     "title": "Out There Is Your World",
+     "writers": [
+      "Jay Rogers",
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "ST 2737"
+     ],
+     "cds": [
+      "BCD 15886-4/2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "July 10, 1967",
+   "details": "Session #14505; 17:00-20:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Robert 'Bobby Wayne' Edrington",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Harold Glen Garrison",
+     "role": "guitar"
+    },
+    {
+     "name": "Leonard R. 'Tommy Collins' Sipes",
+     "role": "guitar"
+    },
+    {
+     "name": "Jimmie Collins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Dennis Dean Hromek",
+     "role": "bass"
+    },
+    {
+     "name": "David William Allen",
+     "role": "drums"
+    },
+    {
+     "name": "George French, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "091",
+     "masters": [
+      "57952",
+      "57952-5A"
+     ],
+     "title": "Love's Gonna Happen To Me*",
+     "writers": [
+      "Jim Stewart"
+     ],
+     "singles": [
+      "2012"
+     ],
+     "albums": [
+      "ST 2849"
+     ],
+     "cds": [
+      "BCD 15886-4/3"
+     ]
+    },
+    {
+     "number": "092",
+     "masters": [
+      "57953-10"
+     ],
+     "title": "I Won't Live That Long",
+     "writers": [
+      "Tommy Collins",
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "ST 2849"
+     ],
+     "cds": [
+      "BCD 15886-4/4"
+     ]
+    },
+    {
+     "number": "093",
+     "masters": [
+      "57954-4"
+     ],
+     "title": "Spittin' Guitar (instrumental)",
+     "writers": [
+      "Bobby Wayne"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15886-4/5"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: August 31, 1967 (Session #14505A); Nashville, Tennessee",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "August 28, 1967",
+   "details": "Session #14560; 13:00-16:30",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Robert 'Bobby Wayne' Edrington",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Leonard R. 'Tommy Collins' Sipes",
+     "role": "guitar"
+    },
+    {
+     "name": "Jimmie Collins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Dennis Dean Hromek",
+     "role": "bass"
+    },
+    {
+     "name": "David William Allen",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "094",
+     "masters": [
+      "58217-14"
+     ],
+     "title": "Down Came The World",
+     "writers": [
+      "Bozo Darnell",
+      "Waylon Jennings"
+     ],
+     "albums": [
+      "ST 2849"
+     ],
+     "cds": [
+      "BCD 15886-4/6"
+     ]
+    },
+    {
+     "number": "095",
+     "masters": [
+      "58218-13"
+     ],
+     "title": "Mama's Gone Home",
+     "writers": [
+      "Tommy Collins",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15886-4/7"
+     ]
+    },
+    {
+     "number": "096",
+     "masters": [
+      "58219-8B"
+     ],
+     "title": "In Love",
+     "writers": [
+      "Bobby George"
+     ],
+     "singles": [
+      "2240"
+     ],
+     "albums": [
+      "ST 113"
+     ],
+     "cds": [
+      "BCD 15886-4/8"
+     ]
+    },
+    {
+     "number": "097",
+     "masters": [
+      "58220-11"
+     ],
+     "title": "Above And Beyond",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "albums": [
+      "ST 2849"
+     ],
+     "cds": [
+      "BCD 15886-4/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "August 29, 1967",
+   "details": "Session #14562; 13:00-16:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Phil Baugh",
+     "role": "guitar"
+    },
+    {
+     "name": "Leonard R. 'Tommy Collins' Sipes",
+     "role": "guitar"
+    },
+    {
+     "name": "Jimmie Collins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Dennis Dean Hromek",
+     "role": "bass"
+    },
+    {
+     "name": "David William Allen",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "098",
+     "masters": [
+      "58225-15"
+     ],
+     "title": "Big, Big Love (Make Big Love)",
+     "writers": [
+      "Wynn Stewart",
+      "Ray Carroll"
+     ],
+     "albums": [
+      "ST 2849"
+     ],
+     "cds": [
+      "BCD 15886-4/10"
+     ]
+    },
+    {
+     "number": "099",
+     "masters": [
+      "58226-5A"
+     ],
+     "title": "Waltz Of The Angels*",
+     "writers": [
+      "Dick Reynolds",
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "2012"
+     ],
+     "albums": [
+      "ST 2849"
+     ],
+     "cds": [
+      "BCD 15886-4/11"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: August 31, 1967 (Session #14562A); Nashville, Tennessee",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "August 30, 1967",
+   "details": "Session #14566; 17:00-21:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Phil Baugh",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivy J. 'Jimmie' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Leonard R. 'Tommy Collins' Sipes",
+     "role": "guitar"
+    },
+    {
+     "name": "Jimmie Collins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert Allen 'Bobby' Austin",
+     "role": "bass"
+    },
+    {
+     "name": "Dennis Dean Hromek",
+     "role": "bass"
+    },
+    {
+     "name": "David William Allen",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "100",
+     "masters": [
+      "58241"
+     ],
+     "title": "Loversville",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "ST 2849"
+     ],
+     "cds": [
+      "BCD 15886-4/12"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "58242-19"
+     ],
+     "title": "It's So Cold In Your House And Lonesome In Mine",
+     "writers": [
+      "Cliff Massey"
+     ],
+     "albums": [
+      "ST 2849"
+     ],
+     "cds": [
+      "BCD 15886-4/13"
+     ]
+    },
+    {
+     "number": "102",
+     "masters": [
+      "58243-1"
+     ],
+     "title": "Orange Blossom Special (instr)",
+     "writers": [
+      "E.T. Rouse"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15886-4/14"
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "58244-11"
+     ],
+     "title": "Daddy's Girl",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "ST 2849"
+     ],
+     "cds": [
+      "BCD 15886-4/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "August 31, 1967",
+   "details": "Session #14568; 17:00-20:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Phil Baugh",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivy J. 'Jimmie' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Leonard R. 'Tommy Collins' Sipes",
+     "role": "guitar"
+    },
+    {
+     "name": "Jimmie Collins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Dennis Dean Hromek",
+     "role": "bass"
+    },
+    {
+     "name": "David William Allen",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "104",
+     "masters": [
+      "58249-9"
+     ],
+     "title": "Sing The Same Song",
+     "writers": [
+      "Wynn Stewart",
+      "Bobby George"
+     ],
+     "albums": [
+      "ST 2849"
+     ],
+     "cds": [
+      "BCD 15886-4/16"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "58250-16"
+     ],
+     "title": "You're That Someone Else (w/o chorus)",
+     "writers": [
+      "Wynn Stewart",
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/18"
+     ]
+    },
+    {
+     "number": "105A",
+     "masters": [
+      "58250-16"
+     ],
+     "title": "You're That Someone Else",
+     "writers": [
+      "Wynn Stewart",
+      "Tommy Collins"
+     ],
+     "albums": [
+      "ST 324"
+     ],
+     "cds": [
+      "BCD 15886-4/17"
+     ]
+    },
+    {
+     "number": "106",
+     "masters": [
+      "58251-4"
+     ],
+     "title": "Fresh Out Of Love",
+     "writers": [
+      "Bill Brown",
+      "Harry Cunningham"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15886-4/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "January 3, 1968",
+   "details": "Session #14793; 18:00-21:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Gene George",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Leonard R. 'Tommy Collins' Sipes",
+     "role": "guitar"
+    },
+    {
+     "name": "Clarence J. White",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert D. 'Bob' Morris",
+     "role": "bass"
+    },
+    {
+     "name": "Helen L. 'Peaches' Price-Johnson",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "107",
+     "masters": [
+      "58968-6A"
+     ],
+     "title": "Something Pretty*",
+     "writers": [
+      "Charlie Williams",
+      "Buddy Wayne"
+     ],
+     "singles": [
+      "2137"
+     ],
+     "albums": [
+      "ST 2921"
+     ],
+     "cds": [
+      "BCD 15886-4/19"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "58969-4"
+     ],
+     "title": "She Didn't Color Daddy*",
+     "writers": [
+      "Scotty Turner",
+      "Roy Warren"
+     ],
+     "albums": [
+      "ST 2921"
+     ],
+     "cds": [
+      "BCD 15886-4/20"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "58970-12"
+     ],
+     "title": "Good Old Fashioned Love",
+     "writers": [
+      "T.T. Tall"
+     ],
+     "albums": [
+      "ST 2921"
+     ],
+     "cds": [
+      "BCD 15886-4/21"
+     ]
+    },
+    {
+     "number": "110",
+     "masters": [
+      "58971-9"
+     ],
+     "title": "If Tomorrow Could Be Yesterday*",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "ST 2921"
+     ],
+     "cds": [
+      "BCD 15886-4/22"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: February 7, 1968 (Session #14793-A); Nashville, Tennessee",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "January 4, 1968",
+   "details": "Session #14792; 18:00-21:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Leonard R. 'Tommy Collins' Sipes",
+     "role": "guitar"
+    },
+    {
+     "name": "Clarence J. White",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert D. 'Bob' Morris",
+     "role": "bass"
+    },
+    {
+     "name": "Helen L. 'Peaches' Price-Johnson",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "111",
+     "masters": [
+      "58972-5A"
+     ],
+     "title": "One More Memory",
+     "writers": [
+      "Bobby George",
+      "Vern Stovall"
+     ],
+     "albums": [
+      "ST 2921"
+     ],
+     "cds": [
+      "BCD 15886-4/23"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "58973-6A"
+     ],
+     "title": "My Own Little World*",
+     "writers": [
+      "Larry Farmer",
+      "Bob Morris"
+     ],
+     "singles": [
+      "2240"
+     ],
+     "albums": [
+      "ST 113"
+     ],
+     "cds": [
+      "BCD 15886-4/24"
+     ]
+    },
+    {
+     "number": "113",
+     "masters": [
+      "58974-7"
+     ],
+     "title": "Built-In Love**",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "2137"
+     ],
+     "albums": [
+      "ST 2921"
+     ],
+     "cds": [
+      "BCD 15886-4/25"
+     ]
+    },
+    {
+     "number": "114",
+     "masters": [
+      "58975-4"
+     ],
+     "title": "This Cold War With You**",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "ST 2921"
+     ],
+     "cds": [
+      "BCD 15886-4/26"
+     ]
+    },
+    {
+     "number": "115",
+     "masters": [
+      "58996-3"
+     ],
+     "title": "It's Too Much Like Lonesome**",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "albums": [
+      "ST 2921"
+     ],
+     "cds": [
+      "BCD 15886-4/27"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank has master 58976, which follows no. 114 (58975). The book has 58996 and prints “break in master numbers” before it."
+      }
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: February 7, 1968 (Session #14792-A); Nashville, Tennessee",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    },
+    {
+     "heading": "**Overdub: February 10, 1968 (Session #14792-A); Nashville, Tennessee",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "January 5, 1968",
+   "details": "Session #14795; 18:00-21:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Leonard R. 'Tommy Collins' Sipes",
+     "role": "guitar"
+    },
+    {
+     "name": "Clarence J. White",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert Allen 'Bobby' Austin",
+     "role": "bass"
+    },
+    {
+     "name": "Helen L. 'Peaches' Price-Johnson",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "116",
+     "masters": [
+      "58988-4A"
+     ],
+     "title": "Your Stepping Stone",
+     "writers": [
+      "Bozo Darnell",
+      "Major Luper"
+     ],
+     "albums": [
+      "ST 2921"
+     ],
+     "cds": [
+      "BCD 15886-4/28"
+     ]
+    },
+    {
+     "number": "117",
+     "masters": [
+      "58989-3A"
+     ],
+     "title": "Man, Man, Mr. Sandman",
+     "writers": [
+      "Hal Bynum",
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "ST 2921"
+     ],
+     "cds": [
+      "BCD 15886-4/29"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "58990-7"
+     ],
+     "title": "An Arm's Length From You*",
+     "writers": [
+      "Wynn Stewart",
+      "Jim Stewart"
+     ],
+     "albums": [
+      "ST 2921"
+     ],
+     "cds": [
+      "BCD 15886-4/30"
+     ]
+    },
+    {
+     "number": "119",
+     "masters": [
+      "58991-7"
+     ],
+     "title": "Why Didn't I Write That Song?**",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "ST 2921"
+     ],
+     "cds": [
+      "BCD 15886-4/31"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: February 7, 1968 (Session #14795-A); Nashville, Tennessee",
+     "personnel": []
+    },
+    {
+     "heading": "**Overdub: February 10, 1968 (Session #14795-A); Nashville, Tennessee",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "June 25, 1968",
+   "details": "Session #17227; 13:00-16:30",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Gene George",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Dale Emerson Noe",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert D. 'Bob' Morris",
+     "role": "bass"
+    },
+    {
+     "name": "Helen L. 'Peaches' Price-Johnson",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "120",
+     "masters": [
+      "70058-7"
+     ],
+     "title": "A Thousand Wonders*",
+     "writers": [
+      "Dale Noe",
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "ST 113"
+     ],
+     "cds": [
+      "BCD 15886-5/1"
+     ]
+    },
+    {
+     "number": "121",
+     "masters": [
+      "70059-8"
+     ],
+     "title": "Don't Lay Your Head On My Shoulder",
+     "writers": [
+      "Dale Noe"
+     ],
+     "albums": [
+      "ST 113"
+     ],
+     "cds": [
+      "BCD 15886-5/2"
+     ]
+    },
+    {
+     "number": "122",
+     "masters": [
+      "70060-5"
+     ],
+     "title": "There's A Star Spangled Banner Waving Somewhere",
+     "writers": [
+      "Roberts",
+      "Darnell"
+     ],
+     "albums": [
+      "ST 113"
+     ],
+     "cds": [
+      "BCD 15886-5/3"
+     ]
+    },
+    {
+     "number": "123",
+     "masters": [
+      "70061-3"
+     ],
+     "title": "Happy Blues*",
+     "writers": [
+      "Dale Noe"
+     ],
+     "singles": [
+      "2341"
+     ],
+     "albums": [
+      "ST 113"
+     ],
+     "cds": [
+      "BCD 15886-5/4"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: August 13, 1968 (Session #17227-A)",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "June 26, 1968",
+   "details": "Session #17232; 10:00-13:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Gene George",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Dale Emerson Noe",
+     "role": "guitar"
+    },
+    {
+     "name": "Leonard R. 'Tommy Collins' Sipes",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert D. 'Bob' Morris",
+     "role": "bass"
+    },
+    {
+     "name": "Helen L. 'Peaches' Price-Johnson",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "124",
+     "masters": [
+      "70071-8"
+     ],
+     "title": "A Tough Row To Hoe",
+     "writers": [
+      "Bobby George"
+     ],
+     "albums": [
+      "ST 113"
+     ],
+     "cds": [
+      "BCD 15886-5/5"
+     ]
+    },
+    {
+     "number": "125",
+     "masters": [
+      "70072-10"
+     ],
+     "title": "Kiss-A Me, Love-A Me",
+     "writers": [
+      "Dale Noe"
+     ],
+     "albums": [
+      "ST 113"
+     ],
+     "cds": [
+      "BCD 15886-5/6"
+     ]
+    },
+    {
+     "number": "126",
+     "masters": [
+      "70073-15"
+     ],
+     "title": "Let The Whole World Sing It With Me*",
+     "writers": [
+      "Dale Noe"
+     ],
+     "singles": [
+      "2421"
+     ],
+     "albums": [
+      "ST 214"
+     ],
+     "cds": [
+      "BCD 15886-5/7"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: August 13, 1968 (Session #17232-A)",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "June 27, 1968",
+   "details": "Session #17236; 10:00-13:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Gene George",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Dale Emerson Noe",
+     "role": "guitar"
+    },
+    {
+     "name": "Leonard R. 'Tommy Collins' Sipes",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert D. 'Bob' Morris",
+     "role": "bass"
+    },
+    {
+     "name": "Helen L. 'Peaches' Price-Johnson",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby Bruce",
+     "role": "fiddle"
+    },
+    {
+     "name": "Darrell Terwilliger",
+     "role": "fiddle"
+    },
+    {
+     "name": "William W. 'Bill' Wright",
+     "role": "fiddle"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "127",
+     "masters": [
+      "70074-8"
+     ],
+     "title": "You're Everything To Me",
+     "writers": [
+      "Tommy Collins",
+      "Raymond Hush"
+     ],
+     "albums": [
+      "ST 214"
+     ],
+     "cds": [
+      "BCD 15886-5/8"
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "70083-10"
+     ],
+     "title": "Strings",
+     "writers": [
+      "Wynn Stewart",
+      "Bobby Bishop"
+     ],
+     "singles": [
+      "2341"
+     ],
+     "albums": [
+      "ST 214"
+     ],
+     "cds": [
+      "BCD 15886-5/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "June 28, 1968",
+   "details": "Session #17223; 10:00-13:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Gene George",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Dale Emerson Noe",
+     "role": "guitar"
+    },
+    {
+     "name": "Leonard R. 'Tommy Collins' Sipes",
+     "role": "guitar"
+    },
+    {
+     "name": "Carl Eugene Walden",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert D. 'Bob' Morris",
+     "role": "bass"
+    },
+    {
+     "name": "Helen L. 'Peaches' Price-Johnson",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "129",
+     "masters": [
+      "70008-3"
+     ],
+     "title": "I'll Die Tryin'",
+     "writers": [
+      "Dale Noe"
+     ],
+     "albums": [
+      "ST 113"
+     ],
+     "cds": [
+      "BCD 15886-5/10"
+     ]
+    },
+    {
+     "number": "130",
+     "masters": [
+      "70047-7"
+     ],
+     "title": "Living In Sunshine*",
+     "writers": [
+      "Joe Rogers"
+     ],
+     "albums": [
+      "ST 324"
+     ],
+     "cds": [
+      "BCD 15886-5/11"
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "70048-6"
+     ],
+     "title": "Lousiana Blues Harp Man",
+     "writers": [
+      "Carl Walden"
+     ],
+     "albums": [
+      "ST 113"
+     ],
+     "cds": [
+      "BCD 15886-5/12"
+     ]
+    },
+    {
+     "number": "132",
+     "masters": [
+      "70087-8"
+     ],
+     "title": "Missing You",
+     "writers": [
+      "Red Sovine",
+      "Dale Noe"
+     ],
+     "albums": [
+      "ST 113"
+     ],
+     "cds": [
+      "BCD 15886-5/13"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Session #17223 is lower than the numbers for June 25, 26 and 27 (17227, 17232 and 17236). Praguefrank has 17243."
+      }
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: August 13, 1968 (Session #17223-A)",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "October 9, 1968",
+   "details": "Session #17462; 10:00-13:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Gene George",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Dale Emerson Noe",
+     "role": "guitar"
+    },
+    {
+     "name": "Clarence J. White",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert D. 'Bob' Morris",
+     "role": "bass"
+    },
+    {
+     "name": "Lawrence B. 'Red' Wooten",
+     "role": "bass"
+    },
+    {
+     "name": "Helen L. 'Peaches' Price-Johnson",
+     "role": "drums"
+    },
+    {
+     "name": "Earl P. Ball, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "133",
+     "masters": [
+      "71254"
+     ],
+     "title": "Wishful Thinking",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "ST 214"
+     ],
+     "cds": [
+      "BCD 15886-5/14"
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "71255"
+     ],
+     "title": "The Keeper Of The Key",
+     "writers": [
+      "Lance Guynes",
+      "Beverly Stewart"
+     ],
+     "albums": [
+      "ST 214"
+     ],
+     "cds": [
+      "BCD 15886-5/15"
+     ]
+    },
+    {
+     "number": "135",
+     "masters": [
+      "71256"
+     ],
+     "title": "I Was Just Walking Out The Door",
+     "writers": [
+      "Cindy Walker"
+     ],
+     "albums": [
+      "ST 214"
+     ],
+     "cds": [
+      "BCD 15886-5/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "October 10, 1968",
+   "details": "Session #17463; 10:00-13:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Gene George",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Dale Emerson Noe",
+     "role": "guitar"
+    },
+    {
+     "name": "Clarence J. White",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert D. 'Bob' Morris",
+     "role": "bass"
+    },
+    {
+     "name": "Lawrence B. 'Red' Wooten",
+     "role": "bass"
+    },
+    {
+     "name": "Helen L. 'Peaches' Price-Johnson",
+     "role": "drums"
+    },
+    {
+     "name": "Earl P. Ball, Jr",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "136",
+     "masters": [
+      "71257"
+     ],
+     "title": "Back To The Blue Room",
+     "writers": [
+      "Dale Noe"
+     ],
+     "albums": [
+      "ST 324"
+     ],
+     "cds": [
+      "BCD 15886-5/17"
+     ]
+    },
+    {
+     "number": "137",
+     "masters": [
+      "71258"
+     ],
+     "title": "Run Away",
+     "writers": [
+      "Bobby George"
+     ],
+     "albums": [
+      "ST 214"
+     ],
+     "cds": [
+      "BCD 15886-5/18"
+     ]
+    },
+    {
+     "number": "138",
+     "masters": [
+      "71259"
+     ],
+     "title": "Who Are You",
+     "writers": [
+      "Bobby George",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "2421"
+     ],
+     "albums": [
+      "ST 214"
+     ],
+     "cds": [
+      "BCD 15886-5/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "December 10, 1968",
+   "details": "Session #17598; 13:00-16:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Bobby Gene George",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Glenn David Keener",
+     "role": "guitar"
+    },
+    {
+     "name": "Leonard R. 'Tommy Collins' Sipes",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Stanley P. Puls",
+     "role": "bass"
+    },
+    {
+     "name": "Helen L. 'Peaches' Price-Johnson",
+     "role": "drums"
+    },
+    {
+     "name": "Earl P. Ball, Jr",
+     "role": "percussion/piano"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "139",
+     "masters": [
+      "71600"
+     ],
+     "title": "World Wide Travelin' Man",
+     "writers": [
+      "Vern Stovall"
+     ],
+     "singles": [
+      "2549"
+     ],
+     "albums": [
+      "ST 214"
+     ],
+     "cds": [
+      "BCD 15886-5/20"
+     ]
+    },
+    {
+     "number": "140",
+     "masters": [
+      "71601-6"
+     ],
+     "title": "No Time Like The Present (w/o chorus)",
+     "writers": [
+      "Beverly Stewart",
+      "Don Pearce"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/19"
+     ]
+    },
+    {
+     "number": "140A",
+     "masters": [
+      "71601-6"
+     ],
+     "title": "No Time Like The Present",
+     "writers": [
+      "Beverly Stewart",
+      "Don Pearce"
+     ],
+     "albums": [
+      "ST 453"
+     ],
+     "cds": [
+      "BCD 15886-5/21"
+     ]
+    },
+    {
+     "number": "141",
+     "masters": [
+      "71602"
+     ],
+     "title": "I'm Beginning To Believe*",
+     "writers": [
+      "Dale Noe"
+     ],
+     "albums": [
+      "ST 453"
+     ],
+     "cds": [
+      "BCD 15886-5/22"
+     ]
+    },
+    {
+     "number": "142",
+     "masters": [
+      "71603-7"
+     ],
+     "title": "Since Baby's Gone (w/o chorus)",
+     "writers": [
+      "Dave Pittman",
+      "Buzz Rabin",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/20"
+     ]
+    },
+    {
+     "number": "142A",
+     "masters": [
+      "71603-7"
+     ],
+     "title": "Since Baby's Gone",
+     "writers": [
+      "Dave Pittman",
+      "Buzz Rabin",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15886-5/23"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: December 17, 1969 (Session #17598A); Nashville, Tennessee",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "December 12, 1968",
+   "details": "Session #17599; 13:00-16:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Glenn David Keener",
+     "role": "guitar"
+    },
+    {
+     "name": "Dale Emerson Noe",
+     "role": "guitar"
+    },
+    {
+     "name": "Clarence J. White",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lawrence B. 'Red' Wooten",
+     "role": "bass"
+    },
+    {
+     "name": "Helen L. 'Peaches' Price-Johnson",
+     "role": "drums"
+    },
+    {
+     "name": "Earl P. Ball, Jr",
+     "role": "percussion/piano"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "143",
+     "masters": [
+      "71604"
+     ],
+     "title": "All Of A Sudden*",
+     "writers": [
+      "Gene Price"
+     ],
+     "albums": [
+      "ST 214"
+     ],
+     "cds": [
+      "BCD 15886-5/24"
+     ]
+    },
+    {
+     "number": "144",
+     "masters": [
+      "71605"
+     ],
+     "title": "In Your Arms Of Love**",
+     "writers": [
+      "Gene Price"
+     ],
+     "albums": [
+      "ST 324"
+     ],
+     "cds": [
+      "BCD 15886-5/25"
+     ]
+    },
+    {
+     "number": "145",
+     "masters": [
+      "71606"
+     ],
+     "title": "Let's Invest In A Little Bit Of Love",
+     "writers": [
+      "Russell Steagall"
+     ],
+     "albums": [
+      "ST 214"
+     ],
+     "cds": [
+      "BCD 15886-5/26"
+     ]
+    },
+    {
+     "number": "146",
+     "masters": [
+      "71607"
+     ],
+     "title": "If Houses Had Hearts***",
+     "writers": [
+      "Charlie Williams",
+      "Joe Nixon"
+     ],
+     "albums": [
+      "ST 453"
+     ],
+     "cds": [
+      "BCD 15886-5/27"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: January 30, 1969 (Session #17599A); Nashville, Tennessee",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    },
+    {
+     "heading": "**Overdub: June 27, 1969 (Session #17599A); Nashville, Tennessee",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    },
+    {
+     "heading": "***Overdub: December 17, 1969 (Session #17599A); Nashville, Tennessee",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "April 29, 1969",
+   "details": "Session #17892; 13:00-16:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Earl P. Ball, Jr",
+     "role": "leader"
+    },
+    {
+     "name": "Al Bruneau",
+     "role": "guitar"
+    },
+    {
+     "name": "Glenn David Keener",
+     "role": "guitar"
+    },
+    {
+     "name": "Clarence J. White",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles 'Chuck' Berghofer",
+     "role": "bass"
+    },
+    {
+     "name": "Sam Goldstein",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    },
+    {
+     "name": "Jim Payne",
+     "role": "unknown"
+    },
+    {
+     "name": "Ken Smith",
+     "role": "unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "147",
+     "masters": [
+      "72325"
+     ],
+     "title": "But You Know I Love You",
+     "writers": [
+      "Mike Settle"
+     ],
+     "albums": [
+      "ST 324"
+     ],
+     "cds": [
+      "BCD 15886-5/28"
+     ]
+    },
+    {
+     "number": "148",
+     "masters": [
+      "72326-3"
+     ],
+     "title": "Happy Happy Birthday",
+     "writers": [
+      "Vern Stovall"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15886-5/29"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "April 30, 1969",
+   "details": "Session #17893; 13:00-16:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Al Bruneau",
+     "role": "guitar"
+    },
+    {
+     "name": "Glenn David Keener",
+     "role": "guitar"
+    },
+    {
+     "name": "Clarence J. White",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles 'Chuck' Berghofer",
+     "role": "bass"
+    },
+    {
+     "name": "Sam Goldstein",
+     "role": "drums"
+    },
+    {
+     "name": "Earl P. Ball, Jr",
+     "role": "percussion/piano/leader"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    },
+    {
+     "name": "Russ Arnold",
+     "role": "unknown"
+    },
+    {
+     "name": "Jim Payne",
+     "role": "unknown"
+    },
+    {
+     "name": "Ken Smith",
+     "role": "unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "149",
+     "masters": [
+      "72329"
+     ],
+     "title": "Games People Play",
+     "writers": [
+      "Joe South"
+     ],
+     "albums": [
+      "ST 324"
+     ],
+     "cds": [
+      "BCD 15886-5/30"
+     ]
+    },
+    {
+     "number": "150",
+     "masters": [
+      "72330"
+     ],
+     "title": "I Bought The Shoes (That Just Walked Out On Me)",
+     "writers": [
+      "Steve Stone",
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 453"
+     ],
+     "cds": [
+      "BCD 15886-5/31"
+     ]
+    },
+    {
+     "number": "151",
+     "masters": [
+      "72331"
+     ],
+     "title": "Young As Spring",
+     "writers": [
+      "Ken Nelson"
+     ],
+     "singles": [
+      "2751"
+     ],
+     "albums": [
+      "ST 453"
+     ],
+     "cds": [
+      "BCD 15886-6/1"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "May 1, 1969",
+   "details": "Session #17894; 13:00-16:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Earl P. Ball, Jr",
+     "role": "leader"
+    },
+    {
+     "name": "Al Bruneau",
+     "role": "guitar"
+    },
+    {
+     "name": "Glenn David Keener",
+     "role": "guitar"
+    },
+    {
+     "name": "Clarence J. White",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles 'Chuck' Berghofer",
+     "role": "bass"
+    },
+    {
+     "name": "Archie Francis",
+     "role": "drums"
+    },
+    {
+     "name": "Sam Goldstein",
+     "role": "drums/tambourine"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    },
+    {
+     "name": "Jim Payne",
+     "role": "unknown"
+    },
+    {
+     "name": "Ken Smith",
+     "role": "unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "152",
+     "masters": [
+      "72333"
+     ],
+     "title": "Come On Home And Sing The Blues To Daddy",
+     "writers": [
+      "Ray Corbin"
+     ],
+     "albums": [
+      "ST 324"
+     ],
+     "cds": [
+      "BCD 15886-6/2"
+     ]
+    },
+    {
+     "number": "153",
+     "masters": [
+      "72334"
+     ],
+     "title": "Goin' Steady*",
+     "writers": [
+      "Faron Young"
+     ],
+     "albums": [
+      "ST 324"
+     ],
+     "cds": [
+      "BCD 15886-6/3"
+     ]
+    },
+    {
+     "number": "154",
+     "masters": [
+      "72335"
+     ],
+     "title": "Yours Forever**",
+     "writers": [
+      "Red Simpson"
+     ],
+     "albums": [
+      "ST 324"
+     ],
+     "cds": [
+      "BCD 15886-6/4"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "No single is given for nos. 153 and 154. Praguefrank lists them as the two sides of Capitol 2657."
+      }
+     ]
+    },
+    {
+     "number": "155",
+     "masters": [
+      "72336"
+     ],
+     "title": "Cry Baby",
+     "writers": [
+      "Vern Stovall",
+      "Bobby George"
+     ],
+     "singles": [
+      "2549"
+     ],
+     "albums": [
+      "ST 324"
+     ],
+     "cds": [
+      "BCD 15886-6/5"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: June 27, 1969 (Session #17894A); Nashville, Tennessee",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    },
+    {
+     "heading": "**Overdub: June 27, 1969 (Session #17893A); Nashville, Tennessee",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "October 15, 1969",
+   "details": "Session #18231; 16:00-19:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Earl Ball",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Russ Hansen",
+     "role": "guitar"
+    },
+    {
+     "name": "Leonard R. 'Tommy Collins' Sipes",
+     "role": "guitar"
+    },
+    {
+     "name": "John Wakely",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert Allen 'Bob' Austin",
+     "role": "Fender bass"
+    },
+    {
+     "name": "Archie Francis",
+     "role": "drums"
+    },
+    {
+     "name": "Larry Muhoberac",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "156",
+     "masters": [
+      "73323"
+     ],
+     "title": "You Don't Care What Happens To Me",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "2751"
+     ],
+     "albums": [
+      "ST 453"
+     ],
+     "cds": [
+      "BCD 15886-6/6"
+     ]
+    },
+    {
+     "number": "157",
+     "masters": [
+      "73324"
+     ],
+     "title": "You Can't Wynn, Stewart",
+     "writers": [
+      "Will Miller",
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "ST 453"
+     ],
+     "cds": [
+      "BCD 15886-6/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "October 15, 1969",
+   "details": "Session #18233; 21:00-24:00",
+   "place": "Capitol Recording Studios, 1750 N. Vine Street, Hollywood, California",
+   "producer": "Earl Ball",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Russ Hansen",
+     "role": "guitar"
+    },
+    {
+     "name": "Leonard R. 'Tommy Collins' Sipes",
+     "role": "guitar"
+    },
+    {
+     "name": "John Wakely",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert Allen 'Bob' Austin",
+     "role": "Fender bass"
+    },
+    {
+     "name": "Archie Francis",
+     "role": "drums"
+    },
+    {
+     "name": "Larry Muhoberac",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "158",
+     "masters": [
+      "70555-10"
+     ],
+     "title": "Today I Started Loving You Again*",
+     "writers": [
+      "Merle Haggard"
+     ],
+     "albums": [
+      "ST 453"
+     ],
+     "cds": [
+      "BCD 15886-6/8"
+     ]
+    },
+    {
+     "number": "159",
+     "masters": [
+      "70556-12"
+     ],
+     "title": "I'd Do The Impossible",
+     "writers": [
+      "Bob Wesley",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15886-6/9"
+     ]
+    },
+    {
+     "number": "160",
+     "masters": [
+      "73325"
+     ],
+     "title": "Care*",
+     "writers": [
+      "Vern Stovall"
+     ],
+     "albums": [
+      "ST 453"
+     ],
+     "cds": [
+      "BCD 15886-6/10"
+     ]
+    },
+    {
+     "number": "161",
+     "masters": [
+      "73326"
+     ],
+     "title": "Bar Fly*",
+     "writers": [
+      "Bob Wesley"
+     ],
+     "albums": [
+      "ST 453"
+     ],
+     "cds": [
+      "BCD 15886-6/11"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: December 17, 1969 (Session #18233A); Nashville, Tennessee",
+     "personnel": [
+      {
+       "name": "Wynn Stewart",
+       "role": "vocal/guitar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "January 29, 1970",
+   "details": "Session #13375; 14:00-17:00",
+   "place": "Jack Clement Studio, 3100 Belmont Blvd., Nashville, Tennessee",
+   "producer": "George Richey",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Jack E. Eubanks",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "William Paul 'Willie' Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Larry L. Butler",
+     "role": "piano"
+    },
+    {
+     "name": "Carl Eugene Walden",
+     "role": "vibraphone"
+    },
+    {
+     "name": "Lucille Johnson",
+     "role": "unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "162",
+     "masters": [
+      "80083"
+     ],
+     "title": "It's A Beautiful Day",
+     "writers": [
+      "T. Pendarvis"
+     ],
+     "singles": [
+      "2888"
+     ],
+     "albums": [
+      "ST 561"
+     ],
+     "cds": [
+      "BCD 15886-6/12"
+     ]
+    },
+    {
+     "number": "163",
+     "masters": [
+      "80084"
+     ],
+     "title": "Let Me Be The First To Go",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Cap unissued"
+     ],
+     "cds": [
+      "BCD 15886-6/13"
+     ]
+    },
+    {
+     "number": "164",
+     "masters": [
+      "80085"
+     ],
+     "title": "When We Had Nothing",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "ST 561"
+     ],
+     "cds": [
+      "BCD 15886-6/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "January 29, 1970",
+   "details": "Session #13376; 18:00-21:00",
+   "place": "Jack Clement Studio, 3100 Belmont Blvd.",
+   "producer": "George Richey",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack E. Eubanks",
+     "role": "guitar"
+    },
+    {
+     "name": "Carl Eugene Walden",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "William Paul 'Willie' Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Johnny Gimble",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Larry L. Butler",
+     "role": "piano/leader"
+    },
+    {
+     "name": "Lucille Johnson",
+     "role": "unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "163A",
+     "masters": [
+      "80084"
+     ],
+     "title": "Let Me Be The First To Go",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "albums": [
+      "ST 561"
+     ],
+     "cds": [
+      "BCD 15886-6/15"
+     ]
+    },
+    {
+     "number": "165",
+     "masters": [
+      "80086"
+     ],
+     "title": "A Maiden's Prayer",
+     "writers": [
+      "Bob Wills"
+     ],
+     "albums": [
+      "ST 561"
+     ],
+     "cds": [
+      "BCD 15886-6/16"
+     ]
+    },
+    {
+     "number": "166",
+     "masters": [
+      "80087"
+     ],
+     "title": "Cheatin's In Style",
+     "writers": [
+      "T. Crelia",
+      "B. Weaver"
+     ],
+     "albums": [
+      "ST 687"
+     ],
+     "cds": [
+      "BCD 15886-6/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "June 17, 1970",
+   "details": "Session #13422; 18:00-21:00",
+   "place": "Jack Clement Studio, 3100 Belmont Blvd., Nashville, Tennessee",
+   "producer": "Earl Ball",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "James D. Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry W. Shook",
+     "role": "gut string guitar/string bass/electric bass"
+    },
+    {
+     "name": "Herman Bland 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry K. Carrigan",
+     "role": "drums"
+    },
+    {
+     "name": "Larry L. Butler",
+     "role": "piano/leader"
+    },
+    {
+     "name": "Anthony Joseph Moon",
+     "role": "organ/vibes"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "167",
+     "masters": [
+      "80245"
+     ],
+     "title": "It's All In The Game",
+     "writers": [
+      "Charles G. Dawes",
+      "Carl Sigman"
+     ],
+     "albums": [
+      "ST 561"
+     ],
+     "cds": [
+      "BCD 15886-6/18"
+     ]
+    },
+    {
+     "number": "168",
+     "masters": [
+      "80246"
+     ],
+     "title": "Rainy Night In Georgia",
+     "writers": [
+      "Tony Joe White"
+     ],
+     "albums": [
+      "ST 561"
+     ],
+     "cds": [
+      "BCD 15886-6/19"
+     ]
+    },
+    {
+     "number": "169",
+     "masters": [
+      "80247"
+     ],
+     "title": "Prisoner On The Run",
+     "writers": [
+      "Buddy Long"
+     ],
+     "singles": [
+      "2888"
+     ],
+     "albums": [
+      "ST 561"
+     ],
+     "cds": [
+      "BCD 15886-6/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "June 18, 1970",
+   "details": "Session #13427; 14:00-17:00",
+   "place": "Jack Clement Studio, 3100 Belmont Blvd., Nashville, Tennessee",
+   "producer": "Earl Ball",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "James D. Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry W. Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Herman Bland 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry K. Carrigan",
+     "role": "drums"
+    },
+    {
+     "name": "Larry L. Butler",
+     "role": "piano/leader"
+    },
+    {
+     "name": "Anthony Joseph Moon",
+     "role": "organ/vibes"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "170",
+     "masters": [
+      "80248"
+     ],
+     "title": "Wonder Could I Live There Anymore",
+     "writers": [
+      "Bill Rice"
+     ],
+     "albums": [
+      "ST 561"
+     ],
+     "cds": [
+      "BCD 15886-6/21"
+     ]
+    },
+    {
+     "number": "171",
+     "masters": [
+      "80249"
+     ],
+     "title": "It's A Small Thing",
+     "writers": [
+      "T. Moon",
+      "L. Butler"
+     ],
+     "albums": [
+      "ST 561"
+     ],
+     "cds": [
+      "BCD 15886-6/22"
+     ]
+    },
+    {
+     "number": "172",
+     "masters": [
+      "80250"
+     ],
+     "title": "You're No Secret Of Mine",
+     "writers": [
+      "L.D. Allen"
+     ],
+     "singles": [
+      "3000"
+     ],
+     "albums": [
+      "ST 687"
+     ],
+     "cds": [
+      "BCD 15886-6/23"
+     ]
+    },
+    {
+     "number": "173",
+     "masters": [
+      "80251"
+     ],
+     "title": "Heavenly",
+     "writers": [
+      "E. Ball",
+      "S. Stone",
+      "C. Roberts"
+     ],
+     "singles": [
+      "3000"
+     ],
+     "albums": [
+      "ST 561"
+     ],
+     "cds": [
+      "BCD 15886-6/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "December 9, 1970",
+   "details": "Session #13458; 18:00-21:00",
+   "place": "Jack Clement Studio, 3100 Belmont Blvd., Nashville, Tennessee",
+   "producer": "Earl Ball",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack L. Eubanks",
+     "role": "guitar"
+    },
+    {
+     "name": "Glenn David Keener",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy R. Sanford",
+     "role": "guitar"
+    },
+    {
+     "name": "James Lawrence Wilkerson",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Larry L. Butler",
+     "role": "piano/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "174",
+     "masters": [
+      "80365"
+     ],
+     "title": "(She Was Made) After Man",
+     "writers": [
+      "Buddy Long"
+     ],
+     "albums": [
+      "ST 687"
+     ],
+     "cds": [
+      "BCD 15886-6/25"
+     ]
+    },
+    {
+     "number": "175",
+     "masters": [
+      "80366"
+     ],
+     "title": "Do It To Someone You Love",
+     "writers": [
+      "Tom T. Hall"
+     ],
+     "albums": [
+      "ST 687"
+     ],
+     "cds": [
+      "BCD 15886-6/26"
+     ]
+    },
+    {
+     "number": "176",
+     "masters": [
+      "80367"
+     ],
+     "title": "Baby It's Yours",
+     "writers": [
+      "Cheryl Hickman"
+     ],
+     "singles": [
+      "3080"
+     ],
+     "albums": [
+      "ST 687"
+     ],
+     "cds": [
+      "BCD 15886-6/27"
+     ]
+    },
+    {
+     "number": "177",
+     "masters": [
+      "80368"
+     ],
+     "title": "I Was The First One To Know",
+     "writers": [
+      "B. Stewart",
+      "C. Massey"
+     ],
+     "singles": [
+      "3080"
+     ],
+     "albums": [
+      "ST 687"
+     ],
+     "cds": [
+      "BCD 15886-6/28"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "December 10, 1970",
+   "details": "Session #13459; 14:00-17:30",
+   "place": "Jack Clement Studio, 3100 Belmont Blvd., Nashville, Tennessee",
+   "producer": "Earl Ball",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack L. Eubanks",
+     "role": "guitar"
+    },
+    {
+     "name": "Glenn David Keener",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy R. Sanford",
+     "role": "guitar"
+    },
+    {
+     "name": "James Lawrence Wilkerson",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Larry L. Butler",
+     "role": "piano/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "178",
+     "masters": [
+      "80369"
+     ],
+     "title": "I Can See Sunshine",
+     "writers": [
+      "N. Merritt",
+      "S. Hall"
+     ],
+     "albums": [
+      "ST 687"
+     ],
+     "cds": [
+      "BCD 15886-6/29"
+     ]
+    },
+    {
+     "number": "179",
+     "masters": [
+      "80370"
+     ],
+     "title": "Unforgotten Man",
+     "writers": [
+      "T. Crelia",
+      "C. Massey"
+     ],
+     "albums": [
+      "ST 687"
+     ],
+     "cds": [
+      "BCD 15886-7/1"
+     ]
+    },
+    {
+     "number": "180",
+     "masters": [
+      "80371"
+     ],
+     "title": "High Heaven",
+     "writers": [
+      "Dale Noe"
+     ],
+     "albums": [
+      "ST 687"
+     ],
+     "cds": [
+      "BCD 15886-7/2"
+     ]
+    },
+    {
+     "number": "181",
+     "masters": [
+      "80372"
+     ],
+     "title": "For The Good Times",
+     "writers": [
+      "Kris Kristofferson"
+     ],
+     "albums": [
+      "ST 687"
+     ],
+     "cds": [
+      "BCD 15886-7/3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "June 1, 1971",
+   "details": "Session #19518",
+   "producer": "Earl Ball",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "182",
+     "masters": [
+      "76851"
+     ],
+     "title": "Hello Little Rock",
+     "writers": [
+      "Ronald Elmer McCown"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/21"
+     ]
+    },
+    {
+     "number": "182A",
+     "masters": [
+      "76851"
+     ],
+     "title": "Hello Little Rock (with 2nd vocal)",
+     "writers": [
+      "Ronald Elmer McCown"
+     ],
+     "singles": [
+      "3137"
+     ],
+     "cds": [
+      "BCD 15886-7/4"
+     ]
+    },
+    {
+     "number": "183",
+     "masters": [
+      "76852-11"
+     ],
+     "title": "You Can't Take It With You",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/22"
+     ]
+    },
+    {
+     "number": "183A",
+     "masters": [
+      "76852-11"
+     ],
+     "title": "You Can't Take It With You (with 2nd vocal)",
+     "singles": [
+      "3137"
+     ],
+     "cds": [
+      "BCD 15886-7/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Capitol 3137 is the printed number for nos. 182A and 183A. Praguefrank has 3157."
+      }
+     ]
+    },
+    {
+     "number": "184",
+     "masters": [
+      "76853-6"
+     ],
+     "title": "How Many Miles Am I Out Of My Mind",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/23"
+     ]
+    },
+    {
+     "number": "184A",
+     "masters": [
+      "76853-6/1 OD"
+     ],
+     "title": "How Many Miles Am I Out Of My Mind (with 2nd vocal)",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-7/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "June 5, 1972",
+   "place": "Jack Clement Studio, 3100 Belmont Blvd., Nashville, Tennessee",
+   "producer": "Robert C. 'Bobby' Bare",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "David Carroll Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Robert C. Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar/leader"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Ronald Elmer McCown",
+     "role": "unknown"
+    },
+    {
+     "name": "Lucille Johnson",
+     "role": "unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "185",
+     "masters": [
+      "BWA4-1709"
+     ],
+     "title": "Paint Me A Rainbow",
+     "writers": [
+      "Greg Stevens",
+      "Bill Brooks"
+     ],
+     "singles": [
+      "74-0819"
+     ],
+     "cds": [
+      "BCD 15886-7/7"
+     ]
+    },
+    {
+     "number": "186",
+     "masters": [
+      "BWA4-1713"
+     ],
+     "title": "Everything Needs A Little Woman's Touch*/**",
+     "writers": [
+      "Rod Culpepper"
+     ],
+     "cds": [
+      "BCD 15886-7/8"
+     ]
+    },
+    {
+     "number": "187",
+     "masters": [
+      "BWA4-1717"
+     ],
+     "title": "I Know They'll Make Room For You",
+     "writers": [
+      "Wynn Stewart",
+      "Doris Stewart"
+     ],
+     "singles": [
+      "74-0819"
+     ],
+     "cds": [
+      "BCD 15886-7/9"
+     ]
+    },
+    {
+     "number": "188",
+     "masters": [
+      "BWA4-1780"
+     ],
+     "title": "Search Through The Ashes*/**",
+     "writers": [
+      "Robert 'Bozo' Darnell"
+     ],
+     "cds": [
+      "BCD 15886-7/10"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "No single is given for nos. 186 and 188. Praguefrank lists them as the two sides of RCA 74-0891."
+      },
+      {
+       "from": "source",
+       "text": "This session was purchased by RCA Victor on September 25, 1972, and a AFM contract was made out for this date, to cover the session."
+      }
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub session: January 9, 1973 (10:00-13:00); RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; producer Robert C. 'Bobby' Bare",
+     "personnel": [
+      {
+       "name": "Henry P. Strzelecki",
+       "role": "bass/leader**"
+      },
+      {
+       "name": "Jeannie Bare, Dorothy Ann Dillard, Louis Dean Nunley, William Guilford Wright, Jr",
+       "role": "vocal chorus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "March 30, 1973",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Robert C. 'Bobby' Bare",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "Fred Carter, Jr",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "David Carroll Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larry London' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ron Oates",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "189",
+     "masters": [
+      "CWA4-1057"
+     ],
+     "title": "Poison Red Berries",
+     "writers": [
+      "Mickey Newbury"
+     ],
+     "cds": [
+      "BCD 15886-7/11"
+     ]
+    },
+    {
+     "number": "190",
+     "masters": [
+      "CWA4-1068"
+     ],
+     "title": "Me And My Jesus Would Know",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "APBO 0004"
+     ],
+     "cds": [
+      "BCD 15886-7/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "March 30, 1973",
+   "details": "22:00-01:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Robert C. 'Bobby' Bare",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "Fred Carter, Jr",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "David Carroll Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph Paul Allen",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larry London' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ron Oates",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "191",
+     "masters": [
+      "CWA4-1088"
+     ],
+     "title": "Love Ain't Worth A Dime Unless It's Free",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "cds": [
+      "BCD 15886-7/13"
+     ]
+    },
+    {
+     "number": "191A",
+     "masters": [
+      "CWA4-1338",
+      "CWA4-1088"
+     ],
+     "title": "Love Ain't Worth A Dime Unless It's Free",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "APBO 0004"
+     ],
+     "cds": [
+      "BCD 15886-9/24"
+     ]
+    },
+    {
+     "number": "192",
+     "masters": [
+      "CWA4-1259"
+     ],
+     "title": "It's Raining In Seattle",
+     "writers": [
+      "Roger Murrah"
+     ],
+     "singles": [
+      "APBO 0114"
+     ],
+     "cds": [
+      "BCD 15886-7/14"
+     ]
+    },
+    {
+     "number": "193",
+     "masters": [
+      "CWA4-1287"
+     ],
+     "title": "If I Were You (And I Wish I Was)",
+     "writers": [
+      "Harlan Howard",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "APBO 0114"
+     ],
+     "cds": [
+      "BCD 15886-7/15"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "CWA4-1088 was remixed and edited for single release. A new master number was assigned: CWA4-1338."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "1973-1974",
+   "place": "Livingston Studio, Phoenix, Arizona",
+   "producer": "Jack Gunter",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "194",
+     "title": "Knock On Wood",
+     "cds": [
+      "BCD 15886-7/16"
+     ]
+    },
+    {
+     "number": "195",
+     "title": "(Lord) Take Me With You",
+     "cds": [
+      "BCD 15886-7/17"
+     ]
+    },
+    {
+     "number": "196",
+     "title": "Riverside Of Memphis",
+     "cds": [
+      "BCD 15886-7/18"
+     ]
+    },
+    {
+     "number": "197",
+     "title": "It Always Rains On Me",
+     "cds": [
+      "BCD 15886-7/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "1973-1974",
+   "place": "prob. Phoenix, Arizona",
+   "producer": "Jack Gunter",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "198",
+     "title": "The Kid 'N Me",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Copre unissued"
+     ],
+     "cds": [
+      "BCD 15886-7/20"
+     ]
+    },
+    {
+     "number": "199",
+     "title": "To Make Things Better",
+     "writers": [
+      "Robert Bozo Darnell",
+      "Jack Gunter"
+     ],
+     "singles": [
+      "Copre unissued"
+     ],
+     "cds": [
+      "BCD 15886-7/21"
+     ]
+    },
+    {
+     "number": "200",
+     "title": "What A Good Time I Didn't Have Last Night",
+     "singles": [
+      "Copre unissued"
+     ],
+     "cds": [
+      "BCD 15886-7/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "February 21, 1974",
+   "details": "21:00-24:00",
+   "place": "Nuggett Studio, Goodlettsville, Tennessee",
+   "producer": "Bozo Darnell/Jack Gunter",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "Fred Carter, Jr",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "David Carroll Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph Paul Allen",
+     "role": "bass"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Hargus M. 'Pig' Robbins",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "201",
+     "title": "That's My Woman",
+     "singles": [
+      "Atlantic unissued"
+     ],
+     "cds": [
+      "BCD 15886-7/23"
+     ]
+    },
+    {
+     "number": "202",
+     "title": "Why Don't You Come To Me",
+     "writers": [
+      "Jack Gunter"
+     ],
+     "singles": [
+      "Atlantic 4025"
+     ],
+     "cds": [
+      "BCD 15886-7/24"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Printed without the letters CY. No. 204, the other side, is printed as Atlantic CY 4025. The label pictured on the same page has “CY-4025”."
+      }
+     ]
+    },
+    {
+     "number": "203",
+     "title": "Let Me Come Home",
+     "singles": [
+      "Atlantic unissued/lost"
+     ]
+    },
+    {
+     "number": "204",
+     "title": "When",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Atlantic CY 4025"
+     ],
+     "cds": [
+      "BCD 15886-7/25"
+     ]
+    },
+    {
+     "number": "204A",
+     "title": "When",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Atlantic unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/25"
+     ]
+    },
+    {
+     "number": "205",
+     "title": "Vin Rose",
+     "writers": [
+      "Billy Ray Palmer",
+      "Vern Stovall"
+     ],
+     "singles": [
+      "Atlantic unissued"
+     ],
+     "cds": [
+      "BCD 15886-7/28"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Jack Gunter produced the above session, we are not sure that Vin Rose was recorded at this session, though."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "April 29, 1974",
+   "details": "18:00-22:00",
+   "place": "Fred Carter, Jr. Studio, 400 Tinnin Road, Goodlettsville, Tennessee",
+   "producer": "Jack Gunter",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "Fred Carter, Jr",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Jack L. Eubanks",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Hargus M. 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Jimmy Thornsbury",
+     "role": "unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "206",
+     "title": "Ugg",
+     "singles": [
+      "Copre unissued"
+     ],
+     "cds": [
+      "BCD 15886-7/26"
+     ]
+    },
+    {
+     "number": "207",
+     "title": "Second Best",
+     "singles": [
+      "Copre unissued"
+     ],
+     "cds": [
+      "BCD 15886-7/27"
+     ]
+    },
+    {
+     "number": "208",
+     "title": "Don't Worry 'Bout That World",
+     "singles": [
+      "Copre unissued"
+     ],
+     "cds": [
+      "BCD 15886-8/1"
+     ]
+    },
+    {
+     "number": "209",
+     "title": "She's The Nearest Thing To Perfect",
+     "singles": [
+      "Copre unissued"
+     ],
+     "cds": [
+      "BCD 15886-8/2"
+     ]
+    },
+    {
+     "number": "210",
+     "title": "What A Good Time I Didn't Have Last Night",
+     "singles": [
+      "Copre unissued"
+     ],
+     "cds": [
+      "BCD 15886-8/3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "August 5, 1974",
+   "details": "Demo session",
+   "place": "Steve Irwin Productions, Arizona",
+   "producer": "Jack Gunter",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "211",
+     "title": "Guess I'll Never Find Another You",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Copre unissued"
+     ],
+     "cds": [
+      "BCD 15886-8/4"
+     ]
+    },
+    {
+     "number": "212",
+     "title": "Sing That Sad Song Again",
+     "writers": [
+      "Wynn Stewart",
+      "Jack Gunter"
+     ],
+     "singles": [
+      "Copre unissued"
+     ],
+     "cds": [
+      "BCD 15886-8/5"
+     ]
+    },
+    {
+     "number": "213",
+     "title": "Get All Your Love Together",
+     "writers": [
+      "A.L. 'Doodle' Owens"
+     ],
+     "singles": [
+      "Copre unissued"
+     ],
+     "cds": [
+      "BCD 15886-8/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "April 10, 1975",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Eddie Kilroy",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "Dale Sellers",
+     "role": "guitar"
+    },
+    {
+     "name": "Robert C. Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Stuart H. Basore",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bobby Dyson",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Ralph 'Larry London' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jerry Whitehurst",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "214",
+     "title": "It Always Rains On Me",
+     "writers": [
+      "Dave Kirby",
+      "Sonny Throckmorton"
+     ],
+     "albums": [
+      "PB 416/PZ 34750"
+     ],
+     "cds": [
+      "BCD 15886-8/7"
+     ]
+    },
+    {
+     "number": "215",
+     "title": "Lonely Rain*",
+     "writers": [
+      "Don Earl"
+     ],
+     "singles": [
+      "P 6035"
+     ],
+     "albums": [
+      "PB 416/PZ 34750"
+     ],
+     "cds": [
+      "BCD 15886-8/8"
+     ]
+    },
+    {
+     "number": "216",
+     "title": "Just Now Thought Of You",
+     "writers": [
+      "Bessie George"
+     ],
+     "singles": [
+      "P 6035"
+     ],
+     "cds": [
+      "BCD 15886-8/9"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Jack Gunter claims that he produced Just Now Thought Of You, and that Eddie Kilroy used that master for Playboy Records."
+      }
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub session: April 30, 1975 (14:00-17:00); RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; producer Eddie Kilroy",
+     "personnel": [
+      {
+       "name": "Bobby Dyson",
+       "role": "bass"
+      },
+      {
+       "name": "Jerry Whitehurst",
+       "role": "piano/leader"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "April 10, 1975",
+   "details": "18:00-21:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Eddie Kilroy",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "David Carroll Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Dale Sellers",
+     "role": "guitar"
+    },
+    {
+     "name": "Robert C. Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Stuart H. Basore",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bobby Dyson",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Ralph 'Larry London' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jerry Whitehurst",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "217",
+     "title": "After Loving You",
+     "singles": [
+      "unissued/lost"
+     ]
+    },
+    {
+     "number": "218",
+     "title": "For A Little Bit Of Heaven",
+     "writers": [
+      "Kenneth Morris Jones"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    },
+    {
+     "number": "219",
+     "title": "Seasons Of My Heart*",
+     "writers": [
+      "G. Jones",
+      "D. Edwards"
+     ],
+     "singles": [
+      "P 6060"
+     ],
+     "cds": [
+      "BCD 15886-8/10"
+     ]
+    },
+    {
+     "number": "220",
+     "title": "Don't Monkey With My Widow*",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "P 6080"
+     ],
+     "albums": [
+      "PB 416/PZ 34750"
+     ],
+     "cds": [
+      "BCD 15886-8/11"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub session: April 11, 1975 (14:00-17:00); RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; producer Eddie Kilroy",
+     "personnel": [
+      {
+       "name": "Bobby Dyson",
+       "role": "bass/leader"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "November 4, 1975",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Eddie Kilroy",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "Joe Bob Barnhill",
+     "role": "guitar"
+    },
+    {
+     "name": "James Colvard",
+     "role": "guitar"
+    },
+    {
+     "name": "David Carroll Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Stuart H. Basore",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bobby Dyson",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Ralph 'Larry London' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jerry Whitehurst",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "221",
+     "title": "Wishful Thinking",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "PB 416/PZ 34750"
+     ],
+     "cds": [
+      "BCD 15886-8/12"
+     ]
+    },
+    {
+     "number": "222",
+     "title": "I'm Gonna Kill You*",
+     "writers": [
+      "Wynn Stewart",
+      "Jimmy Velvet"
+     ],
+     "singles": [
+      "P 6060"
+     ],
+     "albums": [
+      "PB 416/PZ 34750"
+     ],
+     "cds": [
+      "BCD 15886-8/13"
+     ]
+    },
+    {
+     "number": "223",
+     "title": "After The Storm",
+     "writers": [
+      "Dale Noe"
+     ],
+     "singles": [
+      "P 6080"
+     ],
+     "albums": [
+      "PB 416/PZ 34750"
+     ],
+     "cds": [
+      "BCD 15886-8/14"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub session: November 12, 1975 (10:00-13:00); RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; producer Eddie Kilroy",
+     "personnel": [
+      {
+       "name": "Robert C. Thompson",
+       "role": "guitar/leader"
+      }
+     ]
+    },
+    {
+     "heading": "*Overdub session: December 17, 1975 (10:00-13:00); RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; producer Eddie Kilroy",
+     "personnel": [
+      {
+       "name": "Stuart H. Basore",
+       "role": "steel guitar/leader"
+      },
+      {
+       "name": "Bobby Dyson",
+       "role": "bass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "November 4, 1975",
+   "details": "18:00-21:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Eddie Kilroy",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "James Colvard",
+     "role": "guitar"
+    },
+    {
+     "name": "David Carroll Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Robert C. Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Stuart H. Basore",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bobby Dyson",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Mark B. Morris",
+     "role": "drums"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jerry Whitehurst",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "224",
+     "title": "Playboy",
+     "writers": [
+      "Bob Morris",
+      "Eddie Miller"
+     ],
+     "albums": [
+      "PB 416/PZ 34750"
+     ],
+     "cds": [
+      "BCD 15886-8/15"
+     ]
+    },
+    {
+     "number": "225",
+     "title": "Sing A Sad Song*/#",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "P 6091"
+     ],
+     "albums": [
+      "PB 416/PZ 34750"
+     ],
+     "cds": [
+      "BCD 15886-8/16"
+     ]
+    },
+    {
+     "number": "226",
+     "title": "Big, Big Love*",
+     "writers": [
+      "Wynn Stewart",
+      "Ray Carroll"
+     ],
+     "albums": [
+      "PB 416/PZ 34750"
+     ],
+     "cds": [
+      "BCD 15886-8/17"
+     ]
+    },
+    {
+     "number": "227",
+     "title": "It's Such A Pretty World Today*",
+     "writers": [
+      "Dale Noe"
+     ],
+     "singles": [
+      "P 6091"
+     ],
+     "albums": [
+      "PB 416/PZ 34750"
+     ],
+     "cds": [
+      "BCD 15886-8/18"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub session: November 12, 1975 (10:00-13:00); RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; producer Eddie Kilroy",
+     "personnel": [
+      {
+       "name": "Robert C. Thompson",
+       "role": "guitar/leader"
+      }
+     ]
+    },
+    {
+     "heading": "#Overdub session: September 7, 1976 (18:00-21:00); Woodland Sound Studio B, Nashville, Tennessee; producer Eddie Kilroy",
+     "personnel": [
+      {
+       "name": "James Colvard",
+       "role": "guitar"
+      },
+      {
+       "name": "Russell Hicks",
+       "role": "steel guitar"
+      },
+      {
+       "name": "Bobby Dyson",
+       "role": "bass/leader"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "December 12, 1977",
+   "details": "10:00-13:00",
+   "place": "Audio Media Studio, Nashville, Tennessee",
+   "producer": "Stan Schulman Productions",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "Sonny Garrish",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles E. Jackson",
+     "role": "bass"
+    },
+    {
+     "name": "Edward H. Bayers",
+     "role": "drums"
+    },
+    {
+     "name": "Paul Whitehead",
+     "role": "piano/leader"
+    },
+    {
+     "name": "Richard C. Patrick",
+     "role": "unknown"
+    },
+    {
+     "name": "Doug Yoder",
+     "role": "unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "228",
+     "title": "Wishful Thinking",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "K-Tel"
+     ],
+     "cds": [
+      "BCD 15886-8/19"
+     ]
+    },
+    {
+     "number": "229",
+     "title": "'Cause I Have You",
+     "writers": [
+      "Wynn Stewart",
+      "Don Sessions"
+     ],
+     "singles": [
+      "K-Tel"
+     ],
+     "cds": [
+      "BCD 15886-8/20"
+     ]
+    },
+    {
+     "number": "230",
+     "title": "It's Such A Pretty World Today",
+     "writers": [
+      "Dale Noe"
+     ],
+     "singles": [
+      "K-Tel"
+     ],
+     "cds": [
+      "BCD 15886-8/21"
+     ]
+    },
+    {
+     "number": "231",
+     "title": "It's A Beautiful Day",
+     "writers": [
+      "T. Pendarvis"
+     ],
+     "singles": [
+      "K-Tel"
+     ],
+     "cds": [
+      "BCD 15886-8/22"
+     ]
+    },
+    {
+     "number": "232",
+     "title": "Love's Gonna Happen To Me",
+     "writers": [
+      "Jim Stewart"
+     ],
+     "singles": [
+      "K-Tel"
+     ],
+     "cds": [
+      "BCD 15886-8/23"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives “K-Tel” in the column for singles, with no number. Praguefrank has “K-Tel unissued?” for these five titles."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "November 10, 1978",
+   "details": "14:00-17:00",
+   "place": "Richey House Studio, 49 Music Square West, Nashville, Tennessee",
+   "producer": "Bobby Bishop",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "Clifford L. Parker",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "James Millard Vest",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles L. Vaughn",
+     "role": "bass"
+    },
+    {
+     "name": "John A. Stacey",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas M. 'Tommy' Williams",
+     "role": "fiddle"
+    },
+    {
+     "name": "Ray Cobb",
+     "role": "unknown"
+    },
+    {
+     "name": "David Smith",
+     "role": "unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "233",
+     "title": "Eyes Big As Dallas",
+     "writers": [
+      "Gary McCray"
+     ],
+     "singles": [
+      "Win WI 126"
+     ],
+     "albums": [
+      "BFX 15020"
+     ],
+     "cds": [
+      "BCD 15886-8/24"
+     ]
+    },
+    {
+     "number": "234",
+     "title": "Could I Talk You Into Lovin' Me Again",
+     "writers": [
+      "Wynn Stewart",
+      "Lenny Green"
+     ],
+     "singles": [
+      "Win WI 127"
+     ],
+     "albums": [
+      "BFX 15020"
+     ],
+     "cds": [
+      "BCD 15886-8/25"
+     ]
+    },
+    {
+     "number": "235",
+     "title": "I Was Raised Down On The Farm",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Win WI 127"
+     ],
+     "albums": [
+      "BFX 15020"
+     ],
+     "cds": [
+      "BCD 15886-8/26"
+     ]
+    },
+    {
+     "number": "236",
+     "title": "Such A Perfect Day For Making Love",
+     "writers": [
+      "A.L. Doodle Owens",
+      "Glen Sutton"
+     ],
+     "singles": [
+      "Win WI 126"
+     ],
+     "cds": [
+      "BCD 15886-8/27"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "February 8, 1980",
+   "place": "Fireside Recording Studio, 813 18th Avenue South, Nashville, Tennessee",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "more details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "237",
+     "title": "Nobody's Fool But My Own",
+     "writers": [
+      "Roger Williams"
+     ],
+     "singles": [
+      "Four Star 8001"
+     ],
+     "cds": [
+      "BCD 15886-9/1"
+     ]
+    },
+    {
+     "number": "238",
+     "title": "Wait A Minute",
+     "singles": [
+      "Four Star unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/2"
+     ]
+    },
+    {
+     "number": "239",
+     "title": "Inflation Blues",
+     "writers": [
+      "Harlan Howard",
+      "Doris Schaaf"
+     ],
+     "singles": [
+      "Four Star 8001"
+     ],
+     "cds": [
+      "BCD 15886-9/3"
+     ]
+    },
+    {
+     "number": "240",
+     "title": "Heartbreak Mountain",
+     "singles": [
+      "Four Star unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "1980s",
+   "place": "Goodlettsville, Tennessee",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal"
+    },
+    {
+     "name": "more details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "241",
+     "title": "Wait Till I Get My Hands On You",
+     "writers": [
+      "Ronald Elmer McCown"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/5"
+     ]
+    },
+    {
+     "number": "242",
+     "title": "Wishful Drinkin'",
+     "writers": [
+      "Diane Pfeifer"
+     ],
+     "singles": [
+      "Phonorama 45-564"
+     ],
+     "cds": [
+      "BCD 15886-9/6"
+     ]
+    },
+    {
+     "number": "243",
+     "title": "The Wild Side Of Life",
+     "writers": [
+      "Arlie Carter",
+      "William Warren"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/7"
+     ]
+    },
+    {
+     "number": "244",
+     "title": "Searching For Another You",
+     "writers": [
+      "Wynn Stewart",
+      "L. Ross"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/8"
+     ]
+    },
+    {
+     "number": "245",
+     "title": "I Don't Feel Like Singin' Tonight",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/9"
+     ]
+    },
+    {
+     "number": "246",
+     "title": "California Time Again",
+     "writers": [
+      "Max D. Barnes",
+      "Robert John Jones"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/10"
+     ]
+    },
+    {
+     "number": "247",
+     "title": "I Told You So",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/11"
+     ]
+    },
+    {
+     "number": "248",
+     "title": "Lovin' Up A Storm",
+     "writers": [
+      "Allyson R. Khent",
+      "Luther Dixon"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/12"
+     ]
+    },
+    {
+     "number": "249",
+     "title": "Would You Want The World To End",
+     "writers": [
+      "Ronald Elmer McCown",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/13"
+     ]
+    },
+    {
+     "number": "250",
+     "title": "Breakin' Up Is Breakin' Up My Mind",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-9/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Discography, 1954–1980s",
+   "date": "1980s",
+   "place": "poss. Nashville, Tennessee",
+   "producer": "Charlie Ammerman",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/duet vocal*"
+    },
+    {
+     "name": "Johnny Paycheck",
+     "role": "duet vocal*"
+    },
+    {
+     "name": "more details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "251",
+     "title": "Wait Till I Get My Hands On You",
+     "writers": [
+      "Ronald Elmer McCown"
+     ],
+     "singles": [
+      "Pretty World PW 001"
+     ],
+     "cds": [
+      "BCD 15886-9/15"
+     ]
+    },
+    {
+     "number": "252",
+     "title": "Would You Want The World To End",
+     "writers": [
+      "Ronald Elmer McCown",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "Pretty World PW 001"
+     ],
+     "cds": [
+      "BCD 15886-9/16"
+     ]
+    },
+    {
+     "number": "253",
+     "title": "The Wild Side Of Life*",
+     "writers": [
+      "Arlie Carter",
+      "William Warren"
+     ],
+     "singles": [
+      "Pretty World PW 008"
+     ],
+     "cds": [
+      "BCD 15886-9/17"
+     ]
+    },
+    {
+     "number": "254",
+     "title": "unknown",
+     "singles": [
+      "Pretty World PW 008"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank gives the other side of PW 008 as “Love Up A Storm”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Demos",
+   "date": "1961",
+   "place": "United Recording Corporation of Nevada, 3143 Industrial Road, Las Vegas, Nevada",
+   "producer": "Jackie Burns & Wynn Stewart",
+   "personnel": [
+    {
+     "name": "Jackie Burns",
+     "role": "vocal/duet vocal*"
+    },
+    {
+     "name": "Wynn Stewart",
+     "role": "duet vocal*/guitar"
+    },
+    {
+     "name": "Roy Ernest Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Ralph Eugene Mooney",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Robert Allen 'Bobby' Austin",
+     "role": "bass"
+    },
+    {
+     "name": "Helen 'Peaches' Price",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    },
+    {
+     "name": "The Cut-Ups (Joe Grant, Eddie Seals, Sam White)",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "01",
+     "title": "Wild One",
+     "singles": [
+      "demo unissued"
+     ],
+     "cds": [
+      "BCD 15886-10/11"
+     ]
+    },
+    {
+     "number": "02",
+     "title": "Breakin' The Rules*",
+     "writers": [
+      "Hank Thompson",
+      "Billy Gray",
+      "Al Blasingame"
+     ],
+     "singles": [
+      "demo unissued"
+     ],
+     "cds": [
+      "BCD 15886-10/12"
+     ]
+    },
+    {
+     "number": "03",
+     "title": "Pennies From Heaven",
+     "writers": [
+      "Johnny Burke",
+      "Arthur Johnson"
+     ],
+     "singles": [
+      "demo unissued"
+     ],
+     "cds": [
+      "BCD 15886-10/13"
+     ]
+    },
+    {
+     "number": "05",
+     "title": "The End Of The World",
+     "writers": [
+      "Dee",
+      "Kent"
+     ],
+     "singles": [
+      "demo unissued"
+     ],
+     "cds": [
+      "BCD 15886-10/14"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book has no demo no. 04."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Demos",
+   "date": "Early 1960s",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "06",
+     "title": "With Or Without Your Love",
+     "writers": [
+      "Eddie Miller",
+      "Barbara Miller"
+     ],
+     "singles": [
+      "demo unissued"
+     ],
+     "cds": [
+      "BCD 15886-10/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Demos",
+   "date": "c. late April 1969",
+   "place": "Jewel Recording Company, 1594 Kinney Ave., Cincinnati, Ohio",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar/2nd vocal overdub*"
+    },
+    {
+     "name": "Jack Sanderson",
+     "role": "guitar"
+    },
+    {
+     "name": "Larry Wilson",
+     "role": "guitar"
+    },
+    {
+     "name": "Junior Boyer",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Hap Arnold",
+     "role": "bass"
+    },
+    {
+     "name": "Kenny Smith",
+     "role": "drums"
+    },
+    {
+     "name": "Robert Jim Pierce",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "07",
+     "masters": [
+      "take 1"
+     ],
+     "title": "But You Know I Love You",
+     "writers": [
+      "Mike Settle"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-10/1"
+     ]
+    },
+    {
+     "number": "07A",
+     "masters": [
+      "take 1 overdub"
+     ],
+     "title": "But You Know I Love You*",
+     "writers": [
+      "Mike Settle"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-10/8"
+     ]
+    },
+    {
+     "number": "08",
+     "masters": [
+      "take 1"
+     ],
+     "title": "Young As Spring",
+     "writers": [
+      "Ken Nelson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-10/2"
+     ]
+    },
+    {
+     "number": "08A",
+     "masters": [
+      "take 2"
+     ],
+     "title": "Young As Spring",
+     "writers": [
+      "Ken Nelson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-10/9"
+     ]
+    },
+    {
+     "number": "09",
+     "masters": [
+      "take 1"
+     ],
+     "title": "The Games People Play",
+     "writers": [
+      "Joe South"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-10/10"
+     ]
+    },
+    {
+     "number": "09A",
+     "masters": [
+      "take 2"
+     ],
+     "title": "The Games People Play",
+     "writers": [
+      "Joe South"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-10/3"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "take 1"
+     ],
+     "title": "It Is No Secret",
+     "writers": [
+      "Stuart Hamblen"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-10/4"
+     ]
+    },
+    {
+     "number": "11",
+     "masters": [
+      "take 1"
+     ],
+     "title": "(instrumental)",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-10/5"
+     ]
+    },
+    {
+     "number": "12",
+     "masters": [
+      "take 1"
+     ],
+     "title": "Turkey In The Straw (instrumental)",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-10/7"
+     ]
+    },
+    {
+     "number": "13",
+     "masters": [
+      "take 1"
+     ],
+     "title": "Let Me Talk To You",
+     "writers": [
+      "Danny Dill",
+      "Don Davis"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15886-10/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Demos",
+   "date": "1973-1974",
+   "personnel": [
+    {
+     "name": "Wynn Stewart",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "14",
+     "title": "The Kid 'N Me",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "demo unissued"
+     ],
+     "cds": [
+      "BCD 15886-10/15"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "CHL 611": "Sweethearts Of Country Music",
+  "WR 1006": "Wynn Stewart",
+  "JM 6050": "Above And Beyond The Call Of Love",
+  "BFD 15261": "Wishful Thinking: The Challenge Years, 1958–1963",
+  "ST 2332": "The Songs Of Wynn Stewart",
+  "ST 2737": "It's Such A Pretty World Today",
+  "ST 2849": "Love's Gonna Happen To Me",
+  "ST 2921": "Something Pretty",
+  "ST 113": "In Love",
+  "ST 214": "Let The Whole World Sing It With Me",
+  "ST 324": "Yours Forever",
+  "ST 453": "You Don't Care What Happens To Me",
+  "ST 561": "It's A Beautiful Day",
+  "ST 687": "Baby It's Yours",
+  "PB 416/PZ 34750": "After The Storm",
+  "BCD 15886": "Wishful Thinking",
+  "BFX 15020": "Das Ist Country Music – This Is Country Music"
+ },
+ "parts": [
+  {
+   "heading": "Discography, 1954–1980s",
+   "short": "1954–1980s"
+  },
+  {
+   "heading": "Demos",
+   "short": "Demos"
+  }
+ ]
+}

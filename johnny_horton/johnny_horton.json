@@ -1,0 +1,7087 @@
+{
+ "title": "Johnny Horton",
+ "page": "https://pkeane.github.io/discographies/johnny_horton/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "The Singing Fisherman",
+   "number": "BCD 16222; Cormac, Abbott and Mercury",
+   "period": "1950–1955",
+   "compilers": [
+    "Kevin Coffey",
+    "Richard Weize"
+   ],
+   "other_credits": [
+    "with: Russ Wapensky"
+   ]
+  },
+  {
+   "title": "The Singing Fisherman",
+   "number": "BCD 16222; Columbia",
+   "period": "1956–1960",
+   "compilers": [
+    "Richard Weize"
+   ]
+  },
+  {
+   "title": "The Singing Fisherman",
+   "number": "BCD 16222; demos",
+   "period": "1951–1960",
+   "compilers": [
+    "Kevin Coffey"
+   ]
+  }
+ ],
+ "labels": {
+  "Columbia EP": "Columbia EP",
+  "CL": "Columbia LP",
+  "CS": "Columbia LP",
+  "HS": "Harmony LP",
+  "MG": "Mercury LP",
+  "MGW": "Wing LP",
+  "SLP": "Starday LP",
+  "DLP": "Dot LP",
+  "JM/JS": "Hilltop LP",
+  "BR": "Briar LP",
+  "CMH": "CMH LP",
+  "BFX": "Bear Family LP",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "part": "The Cormac / Abbott Discography",
+   "date": "Spring 1950",
+   "place": "Santa Ana, California",
+   "producer": "Wes McWain",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal"
+    },
+    {
+     "name": "with Johnny Reeves and his Homesteaders"
+    },
+    {
+     "name": "John Thomas 'Johnny Reeves' Rives",
+     "role": "fiddle/leader"
+    },
+    {
+     "name": "Herman Carrington",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Earl B. Duron",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Truman J. 'Jess' McCann",
+     "role": "bass"
+    },
+    {
+     "name": "Glenn Willis",
+     "role": "piano"
+    },
+    {
+     "name": "others unidentified"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "M 145"
+     ],
+     "title": "Why In The Dickens Don't You Milk That Cow",
+     "writers": [
+      "Wise",
+      "Parkinson",
+      "Wiseman"
+     ],
+     "singles": [
+      "Cormac 1133"
+     ],
+     "cds": [
+      "BCD 16222-1/1"
+     ]
+    },
+    {
+     "number": "2",
+     "masters": [
+      "M 159"
+     ],
+     "title": "By My Side",
+     "writers": [
+      "George Bradshaw"
+     ],
+     "singles": [
+      "Cormac 1133"
+     ],
+     "cds": [
+      "BCD 16222-1/2"
+     ]
+    },
+    {
+     "number": "3",
+     "title": "Candy Jones",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Cormac unissued"
+     ],
+     "cds": [
+      "BCD 16354/3",
+      "BCD 16222-1/3"
+     ]
+    },
+    {
+     "number": "4",
+     "title": "Chiggers",
+     "singles": [
+      "Cormac unissued"
+     ],
+     "cds": [
+      "BCD 16222-1/4"
+     ]
+    },
+    {
+     "number": "5",
+     "title": "Empty Promises",
+     "writers": [
+      "Thomas E. White"
+     ],
+     "singles": [
+      "Cormac unissued"
+     ],
+     "cds": [
+      "BCD 16222-1/5"
+     ]
+    },
+    {
+     "number": "6",
+     "title": "I Wanna Know",
+     "writers": [
+      "John Senior"
+     ],
+     "singles": [
+      "Cormac unissued"
+     ],
+     "cds": [
+      "BCD 16222-1/6"
+     ]
+    },
+    {
+     "number": "7",
+     "title": "It's Easy As Sin",
+     "writers": [
+      "Vic Tennant",
+      "Fabor Robison"
+     ],
+     "singles": [
+      "Cormac unissued"
+     ],
+     "cds": [
+      "BCD 16222-1/7"
+     ]
+    },
+    {
+     "number": "8",
+     "title": "When My Baby Cries",
+     "writers": [
+      "Owen Flynn",
+      "Marilou Dawn"
+     ],
+     "singles": [
+      "Cormac unissued"
+     ],
+     "cds": [
+      "BCD 16222-1/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Cormac / Abbott Discography",
+   "date": "July 4, 1951",
+   "details": "20:30-23:30",
+   "place": "Argyle Recorders, 1653 North Argyle Avenue, Hollywood 28, California",
+   "producer": "prob. Wes McWain and/or Fabor Robison",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal"
+    },
+    {
+     "name": "Richard 'Dick' Martin",
+     "role": "leader"
+    },
+    {
+     "name": "Robert 'Bob' Simmers",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward L. 'Eddie Martin' Mitchell",
+     "role": "steel guitar"
+    },
+    {
+     "name": "George 'Jud' deNaut",
+     "role": "bass"
+    },
+    {
+     "name": "Fred Horton",
+     "role": "harmonica#"
+    },
+    {
+     "name": "Bill Thompson's Westernaires",
+     "role": "vocal chorus"
+    },
+    {
+     "name": "Alan Emig",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "9",
+     "masters": [
+      "CRM 318"
+     ],
+     "title": "Plaid And Calico",
+     "writers": [
+      "Bruce Blalock",
+      "Les McWain"
+     ],
+     "singles": [
+      "Cormac 1193",
+      "Abbott 102",
+      "Abbott 135"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/7",
+      "BCD 16222-1/9"
+     ]
+    },
+    {
+     "number": "9A",
+     "title": "Plaid And Calico",
+     "writers": [
+      "Bruce Blalock",
+      "Les McWain"
+     ],
+     "singles": [
+      "Dot 15966"
+     ],
+     "albums": [
+      "DLP 3221/25221",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/1",
+      "BCD 16222-2/1"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "CRM 319"
+     ],
+     "title": "Coal Smoke, Valve Oil And Steam",
+     "writers": [
+      "Fabor Robison",
+      "Dick Martin",
+      "Vic Tennent"
+     ],
+     "singles": [
+      "Cormac 1197",
+      "Abbott 103"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/5",
+      "BCD 16222-1/10"
+     ]
+    },
+    {
+     "number": "10A",
+     "title": "Coal Smoke, Valve Oil And Steam",
+     "writers": [
+      "Fabor Robison",
+      "Dick Martin",
+      "Vic Tennent"
+     ],
+     "albums": [
+      "DLP 3221/25221",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/2",
+      "BCD 16222-2/2"
+     ]
+    },
+    {
+     "number": "10B",
+     "title": "Coal Smoke, Valve Oil And Steam",
+     "writers": [
+      "Fabor Robison",
+      "Dick Martin",
+      "Vic Tennent"
+     ],
+     "albums": [
+      "BR 104",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/18",
+      "BCD 16222-2/18"
+     ]
+    },
+    {
+     "number": "11",
+     "masters": [
+      "CRM 320"
+     ],
+     "title": "Done Rovin' #",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Cormac 1193",
+      "Abbott 102"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/8",
+      "BCD 16222-1/11"
+     ]
+    },
+    {
+     "number": "11A",
+     "title": "Done Rovin' *",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "albums": [
+      "DLP 3221/25221",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/4",
+      "BCD 16222-2/4"
+     ]
+    },
+    {
+     "number": "11B",
+     "title": "Done Rovin' *",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Hilltop G 21"
+     ],
+     "albums": [
+      "BR 104",
+      "JM/JS 6012",
+      "SLP 325",
+      "SLP 390",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/13",
+      "BCD 16222-2/13"
+     ]
+    },
+    {
+     "number": "12",
+     "title": "Candy Jones *",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Abbott 100"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/9",
+      "BCD 16222-1/12"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The personnel line marks Fred Horton's harmonica with #, but nos. 11A, 11B and 12 are printed with an asterisk. The book's note to the next session says Candy Jones and Done Rovin' both feature harmonica."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Cormac / Abbott Discography",
+   "date": "August 1, 1951",
+   "details": "19:30-24:00",
+   "place": "Argyle Recorders, 1653 North Argyle Avenue, Hollywood 28, California",
+   "producer": "prob. Wes McWain and/or Fabor Robison",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal"
+    },
+    {
+     "name": "Richard Martin",
+     "role": "leader"
+    },
+    {
+     "name": "Robert 'Bob' Simmers",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward L. 'Eddie Martin' Mitchell",
+     "role": "steel guitar"
+    },
+    {
+     "name": "George 'Jud' deNaut",
+     "role": "bass"
+    },
+    {
+     "name": "Bill Thompson's Westernaires",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "13",
+     "masters": [
+      "CRM 332"
+     ],
+     "title": "Birds And Butterflies",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Cormac 1197",
+      "Abbott 103"
+     ],
+     "albums": [
+      "CMH 220",
+      "CCL 1121",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/14",
+      "BCD 16222-1/13"
+     ]
+    },
+    {
+     "number": "14",
+     "title": "Happy Millionaire",
+     "writers": [
+      "Wes McWain",
+      "'Tee Pee' Mitchell"
+     ],
+     "singles": [
+      "Abbott 101"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/15",
+      "BCD 16222-1/14"
+     ]
+    },
+    {
+     "number": "15",
+     "title": "Mean, Mean Son Of A Gun",
+     "writers": [
+      "Barry",
+      "Bentley",
+      "Davis"
+     ],
+     "singles": [
+      "Abbott 101"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/10",
+      "BCD 16222-1/15"
+     ]
+    },
+    {
+     "number": "15A",
+     "title": "Mean, Mean Son Of A Gun",
+     "writers": [
+      "Barry",
+      "Bentley",
+      "Davis"
+     ],
+     "albums": [
+      "DLP 3221/25221",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/5",
+      "BCD 16222-2/5"
+     ]
+    },
+    {
+     "number": "15B",
+     "title": "Mean, Mean Son Of A Gun",
+     "writers": [
+      "Barry",
+      "Bentley",
+      "Davis"
+     ],
+     "albums": [
+      "BR 104",
+      "DLP 619",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/16",
+      "BCD 16222-2/16"
+     ]
+    },
+    {
+     "number": "16",
+     "title": "Devilish Love Light",
+     "writers": [
+      "Johnny Horton",
+      "Fabor Robison"
+     ],
+     "singles": [
+      "Abbott 100"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/2",
+      "BCD 16222-1/16"
+     ]
+    },
+    {
+     "number": "16A",
+     "title": "Devilish Love Light",
+     "writers": [
+      "Johnny Horton",
+      "Fabor Robison"
+     ],
+     "albums": [
+      "DLP 3221/25221",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/3",
+      "BCD 16222-2/3"
+     ]
+    },
+    {
+     "number": "16B",
+     "title": "Devilish Love Light",
+     "writers": [
+      "Johnny Horton",
+      "Fabor Robison"
+     ],
+     "singles": [
+      "Hilltop G 21"
+     ],
+     "albums": [
+      "BR 104",
+      "JM/JS 6012",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/17",
+      "BCD 16222-2/17"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "It is possible that one of the last three tracks listed above was recorded at the session on July 4, and that Candy Jones was cut at this date; however, since the latter features harmonica, which is otherwise heard only on Done Rovin', the third song cut on July 4, we have assumed that it dates from July 4 as well. Birds And Butterflies was certainly recorded on the August 1 and the remaining three tracks above were probably its sessionmates."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Cormac / Abbott Discography",
+   "date": "November 7, 1951",
+   "details": "19:15-22:15",
+   "place": "Western Recorders, 6000 Sunset Blvd., Hollywood, California",
+   "producer": "Fabor Robison",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal"
+    },
+    {
+     "name": "Billy Raymond Carson",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Dick Stubbs, Jr",
+     "role": "steel guitar"
+    },
+    {
+     "name": "H.O. 'Jack' Loyd",
+     "role": "bass"
+    },
+    {
+     "name": "James Edward 'Jimmy' Belken",
+     "role": "fiddle"
+    },
+    {
+     "name": "John Manson",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "17",
+     "title": "In My Home In Shelby County",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton",
+      "'Squeakin' Deacon"
+     ],
+     "singles": [
+      "Abbott 104"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/4",
+      "BCD 16222-1/17"
+     ]
+    },
+    {
+     "number": "17A",
+     "title": "In My Home In Shelby County",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton",
+      "'Squeakin' Deacon"
+     ],
+     "albums": [
+      "DLP 3221/25221",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16354/25",
+      "BCD 16258-4/8",
+      "BCD 16222-2/8"
+     ]
+    },
+    {
+     "number": "17B",
+     "title": "In My Home In Shelby County",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton",
+      "'Squeakin' Deacon"
+     ],
+     "albums": [
+      "BR 104",
+      "JM/JS 6012",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/22",
+      "BCD 16222-2/22"
+     ]
+    },
+    {
+     "number": "18",
+     "title": "Go And Wash Your Dirty Feet (Barefoot Boy Blues)",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton"
+     ],
+     "singles": [
+      "Abbott 104"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/13",
+      "BCD 16222-1/18"
+     ]
+    },
+    {
+     "number": "18A",
+     "title": "Go And Wash Your Dirty Feet (Barefoot Boy Blues)",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton"
+     ],
+     "albums": [
+      "DLP 3221/25221",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/9",
+      "BCD 16222-2/9"
+     ]
+    },
+    {
+     "number": "18B",
+     "title": "Go And Wash Your Dirty Feet (Barefoot Boy Blues)",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton"
+     ],
+     "albums": [
+      "BR 104",
+      "JM/JS 6012",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/23",
+      "BCD 16222-2/23"
+     ]
+    },
+    {
+     "number": "19",
+     "title": "Shadows On The Old Bayou",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Abbott 105",
+      "Abbott 135"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/11",
+      "BCD 16354/8",
+      "BCD 16384/13",
+      "BCD 16222-1/19"
+     ]
+    },
+    {
+     "number": "19A",
+     "title": "Shadows On The Old Bayou",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Dot 15966"
+     ],
+     "albums": [
+      "DLP 3221/25221",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/7",
+      "BCD 16222-2/7"
+     ]
+    },
+    {
+     "number": "19B",
+     "title": "Shadows On The Old Bayou",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "albums": [
+      "BR 104",
+      "JM/JS 6012",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/20",
+      "BCD 16222-2/20"
+     ]
+    },
+    {
+     "number": "20",
+     "title": "Talk Gobbler Talk (Old Gobbler, The Hound Dog)",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton"
+     ],
+     "singles": [
+      "Abbott 105"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/12",
+      "BCD 16222-1/20"
+     ]
+    },
+    {
+     "number": "20A",
+     "title": "Talk Gobbler Talk (Old Gobbler, The Hound Dog)",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton"
+     ],
+     "albums": [
+      "DLP 3221/25221",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16354/24",
+      "BCD 16258-4/6",
+      "BCD 16222-2/6"
+     ]
+    },
+    {
+     "number": "20B",
+     "title": "Talk Gobbler Talk (Old Gobbler, The Hound Dog)",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton"
+     ],
+     "albums": [
+      "BR 104",
+      "JM/JS 6012",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/24",
+      "BCD 16222-2/24"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Hilltop G 21 lists Mean, Mean Son Of A Gun, but Devilish Love Light is on the record."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Cormac / Abbott Discography",
+   "date": "December 12, 1951",
+   "details": "14:00-17:00",
+   "place": "Western Recorders, 6000 Sunset Blvd., Hollywood, California",
+   "producer": "Fabor Robison",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal"
+    },
+    {
+     "name": "Billy Raymond Carson",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Dick Stubbs, Jr",
+     "role": "steel guitar"
+    },
+    {
+     "name": "H.O. 'Jack' Loyd",
+     "role": "bass"
+    },
+    {
+     "name": "James Edward 'Jimmy' Belken",
+     "role": "fiddle"
+    },
+    {
+     "name": "John Manson",
+     "role": "fiddle"
+    },
+    {
+     "name": "Claude 'Lucky' Word",
+     "role": "drums"
+    },
+    {
+     "name": "Fred Burkhalter",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "21",
+     "title": "Words",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Abbott 106"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/19",
+      "BCD 16384/4",
+      "BCD 16222-1/21"
+     ]
+    },
+    {
+     "number": "21A",
+     "title": "Words",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "albums": [
+      "DLP 3221/25221",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/12",
+      "BCD 16222-2/12"
+     ]
+    },
+    {
+     "number": "21B",
+     "title": "Words",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "albums": [
+      "BR 104",
+      "JM/JS 6012",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/19",
+      "BCD 16222-2/19"
+     ]
+    },
+    {
+     "number": "22",
+     "title": "Smokey Joe's Barbeque",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton"
+     ],
+     "singles": [
+      "Abbott 106"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/1",
+      "BCD 16354/4",
+      "BCD 16222-1/22"
+     ]
+    },
+    {
+     "number": "22A",
+     "title": "Smokey Joe's Barbeque",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton"
+     ],
+     "albums": [
+      "DLP 3221/25221",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/10",
+      "BCD 16222-2/10"
+     ]
+    },
+    {
+     "number": "22B",
+     "title": "Smokey Joe's Barbecue",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton"
+     ],
+     "albums": [
+      "BR 104",
+      "JM/JS 6012",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/15",
+      "BCD 16222-2/15"
+     ]
+    },
+    {
+     "number": "23",
+     "title": "On The Banks Of The Beautiful Nile",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Abbott 107"
+     ],
+     "albums": [
+      "CMH 220",
+      "CCL 1121",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/17",
+      "BCD 16354/20",
+      "BCD 16222-1/23"
+     ]
+    },
+    {
+     "number": "23B",
+     "title": "On The Banks Of The Beautiful Nile",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "albums": [
+      "BR 104",
+      "JM/JS 6012",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/21",
+      "BCD 16222-2/21"
+     ]
+    },
+    {
+     "number": "24",
+     "title": "It's A Long Rocky Road",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Abbott 107"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/16",
+      "BCD 16222-1/24"
+     ]
+    },
+    {
+     "number": "24A",
+     "title": "It's A Long Rocky Road",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "albums": [
+      "DLP 3221/25221",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/11",
+      "BCD 16222-2/11"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints DLP 3321/25221. The other eleven entries for this LP have DLP 3221/25221, which is shown here."
+      }
+     ]
+    },
+    {
+     "number": "24B",
+     "title": "It's A Long Rocky Road",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "albums": [
+      "BR 104",
+      "JM/JS 6012",
+      "SLP 325",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-4/14",
+      "BCD 16354/23",
+      "BCD 16222-2/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Cormac / Abbott Discography",
+   "date": "Ca. 1951",
+   "place": "Hollywood, California",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal"
+    },
+    {
+     "name": "unidentified lead guitar, rhythm guitar, steel guitar, bass, drums, piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "25",
+     "title": "Shotgun Boogie",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "Abbott unissued"
+     ],
+     "cds": [
+      "BCD 15936",
+      "BCD 16258-1/3",
+      "BCD 16222-1/25"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Bear Family's track list for BCD 16354 also has Shotgun Boogie, as track 11. The book does not list that CD for this title."
+      }
+     ]
+    },
+    {
+     "number": "26",
+     "title": "Devilish Love Light (excerpt)",
+     "writers": [
+      "Johnny Horton",
+      "Fabor Robison"
+     ],
+     "cds": [
+      "BCD 16258-1/24",
+      "BCD 16222-1/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Cormac / Abbott Discography",
+   "date": "February 13, 1952",
+   "details": "19:30-22:30",
+   "place": "Studio & Artists Recorders, 6087 Sunset Blvd., Hollywood, California",
+   "producer": "Fabor Robison",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/duet vocal*"
+    },
+    {
+     "name": "John 'Hillbilly Barton' Grimes",
+     "role": "guitar/duet vocal*"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Enos 'Skeets' McDonald",
+     "role": "bass"
+    },
+    {
+     "name": "Harold Glenn Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "John F. 'Freddy' Haynes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "27",
+     "title": "Bawlin' Baby*",
+     "writers": [
+      "Johnny Horton",
+      "J. Grimes"
+     ],
+     "singles": [
+      "Abbott 109"
+     ],
+     "albums": [
+      "CLP 5290/CST 290",
+      "CS 1018/CM 2018",
+      "CST 485",
+      "CMH 220",
+      "CCL 1121",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/21",
+      "BCD 16354/10",
+      "BCD 16222-1/27"
+     ]
+    },
+    {
+     "number": "28",
+     "title": "Somebody's Rockin' My Broken Heart*",
+     "writers": [
+      "Johnny Horton",
+      "J. Grimes"
+     ],
+     "singles": [
+      "Abbott 108"
+     ],
+     "albums": [
+      "CLP 5290/CST 290",
+      "CS 1018/CM 2018",
+      "CST 485",
+      "CMH 220",
+      "CCL 1121",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/22",
+      "BCD 16222-1/28"
+     ]
+    },
+    {
+     "number": "29",
+     "title": "Betty Lorraine (Betty Lou)",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Abbott 108"
+     ],
+     "albums": [
+      "CLP 5290/CST 290",
+      "CS 1018/CM 2018",
+      "CS 1072/CM 2072",
+      "CST 485",
+      "CMH 220",
+      "CCL 1121",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/23",
+      "BCD 16384/9",
+      "BCD 16222-1/29"
+     ]
+    },
+    {
+     "number": "30",
+     "title": "Rhythm In My Baby's Walk",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Abbott 109"
+     ],
+     "albums": [
+      "CLP 5290/CST 290",
+      "CS 1018/CM 2018",
+      "CST 485",
+      "CMH 220",
+      "CCL 1121",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-1/20",
+      "BCD 16354/32",
+      "BCD 16222-1/30"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Mercury Discography",
+   "date": "July 8, 1952",
+   "place": "Nashville, Tennessee",
+   "producer": "D. Kilpatrick",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "prob. Jack Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald 'Jerry' Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "prob. Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "prob. Owen Bradley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "31",
+     "masters": [
+      "YW 7408"
+     ],
+     "title": "First Train Headin' South",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Mercury 6412"
+     ],
+     "albums": [
+      "MG 20478",
+      "SLP 256",
+      "JM/JS 6060",
+      "SLP 325",
+      "BFX 15248",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/1",
+      "BCD 16354/26",
+      "BCD 16222-3/1"
+     ]
+    },
+    {
+     "number": "32",
+     "masters": [
+      "YW 7409-9"
+     ],
+     "title": "The Rest Of Your Life",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Mercury 6418"
+     ],
+     "albums": [
+      "CMH 220",
+      "CCL 1121",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/2",
+      "BCD 16222-3/2"
+     ]
+    },
+    {
+     "number": "33",
+     "masters": [
+      "YW 7410-3"
+     ],
+     "title": "(I Wished For An Angel) The Devil Sent Me You",
+     "writers": [
+      "Wayne Walker"
+     ],
+     "singles": [
+      "Mercury 6412"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/3",
+      "BCD 16222-3/3"
+     ]
+    },
+    {
+     "number": "34",
+     "masters": [
+      "YW 7411-9"
+     ],
+     "title": "This Won't Be The First Time",
+     "writers": [
+      "Vic McAlpin",
+      "Toombs"
+     ],
+     "singles": [
+      "Mercury 6418"
+     ],
+     "albums": [
+      "CMH 220",
+      "CCL 1121",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/4",
+      "BCD 16222-3/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Mercury Discography",
+   "date": "October 4, 1952",
+   "place": "Clifford Herring Studio, West Lancaster at Burnett, Fort Worth, Texas or Jim Beck Studio, 1101 Ross Avenue, Dallas, Texas",
+   "producer": "D. Kilpatrick",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal"
+    },
+    {
+     "name": "Jim Reeves",
+     "role": "guitar"
+    },
+    {
+     "name": "Robert Osborne 'Bobby' Stegall",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Vera 'Dido' Rowley",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rowley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Evelyn Rowley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "35",
+     "masters": [
+      "YW 7428"
+     ],
+     "title": "Child's Side Of Life",
+     "writers": [
+      "Joe Nixon",
+      "Tommy Thomas"
+     ],
+     "singles": [
+      "Mercury 70014"
+     ],
+     "albums": [
+      "MG 20478",
+      "JM/JS 6060",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/5",
+      "BCD 16222-3/5"
+     ]
+    },
+    {
+     "number": "36",
+     "masters": [
+      "YW 7429-3"
+     ],
+     "title": "I Won't Forget",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Mercury 70014"
+     ],
+     "albums": [
+      "CMH 220",
+      "CCL 1121",
+      "BFX 15248",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/6",
+      "BCD 16222-3/6"
+     ]
+    },
+    {
+     "number": "37",
+     "title": "Egg Money",
+     "singles": [
+      "Mercury unissued"
+     ],
+     "cds": [
+      "BCD 16222-3/7"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints this number as \"poss. 37\"."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Mercury Discography",
+   "date": "January 26, 1953",
+   "place": "Clifford Herring Studio, West Lancaster at Burnett, Ft. Worth, Texas",
+   "producer": "D. Kilpatrick",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Roy Lee Sneed",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Tom Bearden",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Bryan Ritter",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harry Liner",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rowley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Evelyn Rowley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "38",
+     "masters": [
+      "YW 7444-12"
+     ],
+     "title": "S.S. Lureline",
+     "writers": [
+      "Joe Nixon",
+      "Tommy Thomas"
+     ],
+     "singles": [
+      "Mercury 70156"
+     ],
+     "albums": [
+      "MG 20478",
+      "BFX 15248",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/7",
+      "BCD 16222-3/8"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Bear Family's track list for BCD 16354 also has S.S. Lureline, as track 7. The book does not list that CD for this title."
+      }
+     ]
+    },
+    {
+     "number": "39",
+     "masters": [
+      "YW 7445"
+     ],
+     "title": "The Mansion You Stole",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Mercury 70100"
+     ],
+     "albums": [
+      "MG 20478",
+      "JM/JS 6060",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/8",
+      "BCD 16384/17",
+      "BCD 16222-3/9"
+     ]
+    },
+    {
+     "number": "40",
+     "masters": [
+      "YW 7446-3"
+     ],
+     "title": "I Won't Get Dreamy Eyed",
+     "writers": [
+      "Joe Nixon",
+      "Tommy Thomas"
+     ],
+     "singles": [
+      "Mercury 70156"
+     ],
+     "albums": [
+      "CMH 220",
+      "CCL 1121",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/9",
+      "BCD 16222-3/10"
+     ]
+    },
+    {
+     "number": "41",
+     "masters": [
+      "YW 7447-18"
+     ],
+     "title": "Tennessee Jive",
+     "writers": [
+      "Buck Turner"
+     ],
+     "singles": [
+      "Mercury 70100"
+     ],
+     "albums": [
+      "CMH 220",
+      "CCL 1121",
+      "BFX 15248",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/10",
+      "BCD 16222-3/11"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Bear Family's track list for BCD 16354 also has Tennessee Jive, as track 2. The book does not list that CD for this title."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Mercury Discography",
+   "date": "April 29, 1953",
+   "place": "Clifford Herring Studio, West Lancaster at Burnett, Fort Worth, Texas",
+   "producer": "D. Kilpatrick",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Roy Lee Sneed",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Tom Bearden",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Bryan Ritter",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harry Liner",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rowley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Evelyn Rowley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "42",
+     "masters": [
+      "YW 7464-14"
+     ],
+     "title": "(Another Woman Wears) My Wedding Ring",
+     "writers": [
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "Mercury unissued"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/11",
+      "BCD 16384/12",
+      "BCD 16222-3/12"
+     ]
+    },
+    {
+     "number": "43",
+     "masters": [
+      "YW 7465"
+     ],
+     "title": "You, You, You",
+     "writers": [
+      "Johnny Horton",
+      "Jones"
+     ],
+     "singles": [
+      "Mercury 70198"
+     ],
+     "albums": [
+      "CMH 220",
+      "CCL 1121",
+      "BFX 15248",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/12",
+      "BCD 16354/15",
+      "BCD 16222-3/13"
+     ]
+    },
+    {
+     "number": "44",
+     "masters": [
+      "YW 7466-6"
+     ],
+     "title": "All For The Love Of A Girl",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Mercury 70227"
+     ],
+     "albums": [
+      "MG 20478",
+      "JM/JS 6060",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/13",
+      "BCD 16384/21",
+      "BCD 16222-3/14"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Both Sides Now's track list for SLP 325 also has All For The Love Of A Girl. The book does not list that LP for this title."
+      }
+     ]
+    },
+    {
+     "number": "45",
+     "masters": [
+      "YW 7467"
+     ],
+     "title": "Two Red Lips And Warm Red Wine",
+     "writers": [
+      "Tom Bearden"
+     ],
+     "singles": [
+      "Mercury 70198"
+     ],
+     "albums": [
+      "MG 20478",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/14",
+      "BCD 16354/5",
+      "BCD 16222-3/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Mercury Discography",
+   "date": "September 10, 1953",
+   "place": "possibly Nashville, Tennessee or Clifford Herring Studio, West Lancaster at Burnett, Fort Worth, Texas",
+   "producer": "D. Kilpatrick",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal"
+    },
+    {
+     "name": "unidentified",
+     "role": "electric guitar"
+    },
+    {
+     "name": "unidentified",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "unidentified",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unidentified",
+     "role": "bass"
+    },
+    {
+     "name": "unidentified",
+     "role": "fiddle"
+    },
+    {
+     "name": "unidentified",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "46",
+     "masters": [
+      "YW 7493"
+     ],
+     "title": "Back To My Back Street",
+     "writers": [
+      "Billy Wallace"
+     ],
+     "singles": [
+      "Mercury unissued"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/15",
+      "BCD 16222-3/16"
+     ]
+    },
+    {
+     "number": "47",
+     "masters": [
+      "YW 7494-7"
+     ],
+     "title": "Broken Hearted Gypsy",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Mercury 70227"
+     ],
+     "albums": [
+      "MG 20478",
+      "JM/JS 6060",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/16",
+      "BCD 16354/9",
+      "BCD 16222-3/17"
+     ]
+    },
+    {
+     "number": "48",
+     "masters": [
+      "YW 7495-8"
+     ],
+     "title": "Move Down The Line",
+     "writers": [
+      "Billy Wallace"
+     ],
+     "singles": [
+      "Mercury 70325"
+     ],
+     "albums": [
+      "MG 20478",
+      "JM/JS 6060",
+      "SLP 325",
+      "BFX 15248",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/17",
+      "BCD 16354/19",
+      "BCD 16222-3/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Mercury Discography",
+   "date": "December 13, 1953",
+   "place": "Nashville, Tennessee",
+   "producer": "D. Kilpatrick",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "prob. Jack Shook or Eddie Hill",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "prob. Ernie Newton or Floyd T. 'Lightnin' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "prob. Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "49",
+     "masters": [
+      "YW 7533"
+     ],
+     "title": "The Train With The Rhumba Beat",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Mercury 70325"
+     ],
+     "albums": [
+      "MG 20478",
+      "JM/JS 6060",
+      "BFX 15248",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/18",
+      "BCD 16354/16",
+      "BCD 16222-3/19"
+     ]
+    },
+    {
+     "number": "50",
+     "masters": [
+      "YW 7534"
+     ],
+     "title": "There'll Never Be Another Mary",
+     "writers": [
+      "Vic McAlpin"
+     ],
+     "singles": [
+      "Mercury 70462"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/19",
+      "BCD 16222-3/20"
+     ]
+    },
+    {
+     "number": "51",
+     "masters": [
+      "YW 7535"
+     ],
+     "title": "No True Love",
+     "writers": [
+      "Jimmy Logsdon"
+     ],
+     "singles": [
+      "Mercury 70462"
+     ],
+     "albums": [
+      "BFX 15248",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/20",
+      "BCD 16354/12",
+      "BCD 16222-3/21"
+     ]
+    },
+    {
+     "number": "52",
+     "masters": [
+      "YW 7536"
+     ],
+     "title": "The Devil Made A Masterpiece",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "albums": [
+      "MG 20478",
+      "JM/JS 6060",
+      "BFX 15248",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/21",
+      "BCD 16354/6",
+      "BCD 16222-3/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Mercury Discography",
+   "date": "May 21, 1954",
+   "place": "Nashville, Tennessee",
+   "producer": "D. Kilpatrick",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "prob. Jack Shook or Eddie Hill",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "prob. Ernie Newton or Floyd T. 'Lightnin' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "prob. Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Owen Bradley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "53",
+     "masters": [
+      "YW 7596"
+     ],
+     "title": "Ha Ha And Moonface",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Mercury 70399"
+     ],
+     "albums": [
+      "CMH 220",
+      "CCL 1121",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/22",
+      "BCD 16354/13",
+      "BCD 16222-3/23"
+     ]
+    },
+    {
+     "number": "54",
+     "masters": [
+      "YW 7597"
+     ],
+     "title": "You Cry In The Door Of Your Mansion",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Mercury 70399"
+     ],
+     "albums": [
+      "MGW 12297/SRW 16297",
+      "CMH 220",
+      "CCL 1121",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/23",
+      "BCD 16384/3",
+      "BCD 16222-3/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Mercury Discography",
+   "date": "September 23, 1954",
+   "details": "13:30-16:30",
+   "place": "KWKH Studio, Shreveport, Louisiana",
+   "producer": "D. Kilpatrick",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal"
+    },
+    {
+     "name": "Nathaniel J. 'Jack' Ford",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Joel 'Joe' Timothy Hunt",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles A. Wiginton",
+     "role": "bass"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "55",
+     "masters": [
+      "YW 7641"
+     ],
+     "title": "Where Are You",
+     "writers": [
+      "Johnny Mathis"
+     ],
+     "singles": [
+      "Mercury unissued"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/24",
+      "BCD 16222-3/25"
+     ]
+    },
+    {
+     "number": "56",
+     "masters": [
+      "YW 7642"
+     ],
+     "title": "Take My Word",
+     "writers": [
+      "Cross"
+     ],
+     "singles": [
+      "Mercury unissued/lost"
+     ]
+    },
+    {
+     "number": "57",
+     "masters": [
+      "YW 7643-3"
+     ],
+     "title": "Meant So Little To You",
+     "writers": [
+      "Joan Hager",
+      "Glasgow"
+     ],
+     "singles": [
+      "Mercury unissued"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/25",
+      "BCD 16384/23",
+      "BCD 16222-3/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Mercury Discography",
+   "date": "May 5, 1955",
+   "place": "Nashville, Tennessee",
+   "producer": "D. Kilpatrick",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal"
+    },
+    {
+     "name": "prob. Chester B. 'Chet' Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "poss. 'Eddie' Hill or Jack Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "prob. Donald 'Don' Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "possibly Ernie Newton or Floyd T. 'Lightnin' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "poss. Floyd Cramer or Owen Bradley",
+     "role": "piano"
+    },
+    {
+     "name": "poss. Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "prob. James 'Jimmy' Riddle",
+     "role": "harmonica"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "58",
+     "masters": [
+      "YW 7721-4"
+     ],
+     "title": "Ridin' The Sunshine Special",
+     "writers": [
+      "Chuck Murphy",
+      "Huel Murphy"
+     ],
+     "singles": [
+      "Mercury 70636"
+     ],
+     "albums": [
+      "MG 20478",
+      "JM/JS 6060",
+      "SLP 325",
+      "BFX 15248",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/26",
+      "BCD 16354/27",
+      "BCD 16222-3/27"
+     ]
+    },
+    {
+     "number": "59",
+     "masters": [
+      "YW 7722"
+     ],
+     "title": "Hey, Sweet Thing",
+     "writers": [
+      "Mac Odell"
+     ],
+     "singles": [
+      "Mercury 70707"
+     ],
+     "albums": [
+      "CMH 220",
+      "CCL 1121",
+      "BFX 15248",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/27",
+      "BCD 16354/18",
+      "BCD 16222-3/28"
+     ]
+    },
+    {
+     "number": "60",
+     "masters": [
+      "YW 7723-9"
+     ],
+     "title": "Journey With No End",
+     "writers": [
+      "Billy Worth (Ernest Ashworth)"
+     ],
+     "singles": [
+      "Mercury 70636"
+     ],
+     "albums": [
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/28",
+      "BCD 16384/7",
+      "BCD 16222-3/29"
+     ]
+    },
+    {
+     "number": "61",
+     "masters": [
+      "YW 7724"
+     ],
+     "title": "Big Wheels Rollin'",
+     "writers": [
+      "Orea",
+      "Wilson"
+     ],
+     "singles": [
+      "Mercury 70707"
+     ],
+     "albums": [
+      "MG 20478",
+      "JM/JS 6060",
+      "SLP 295",
+      "SLP 325",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/29",
+      "BCD 16354/33",
+      "BCD 16222-3/30"
+     ]
+    },
+    {
+     "number": "62",
+     "masters": [
+      "YW 7725"
+     ],
+     "title": "You Don't Move Me Baby Anymore",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "albums": [
+      "MG 20360",
+      "BFX 15248",
+      "MGW 12200/SRW 16200",
+      "CMH 220",
+      "CCL 1121",
+      "BFX 15289"
+     ],
+     "cds": [
+      "BCD 16258-2/30",
+      "BCD 16354/17",
+      "BCD 16222-3/31"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "January 11, 1956",
+   "details": "20:00-23:30",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "William Patton 'Bill' Black",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "63",
+     "masters": [
+      "OB 1078-9",
+      "CO 54468-9"
+     ],
+     "title": "I'm A One Woman Man",
+     "writers": [
+      "Johnny Horton",
+      "Tillman Franks"
+     ],
+     "singles": [
+      "Columbia 21538",
+      "Columbia 42653",
+      "Columbia EP B 2130"
+     ],
+     "albums": [
+      "CL 1721/CS 8779",
+      "HS 11291"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-1/1",
+      "BCD 16222-4/1"
+     ]
+    },
+    {
+     "number": "64",
+     "masters": [
+      "OB 1079-10",
+      "CO 54469-10"
+     ],
+     "title": "Honky Tonk Man",
+     "writers": [
+      "Johnny Horton",
+      "Tillman Franks",
+      "Howard Hausey"
+     ],
+     "singles": [
+      "Columbia 21504",
+      "Columbia 42302",
+      "Columbia EP B 2130"
+     ],
+     "albums": [
+      "CL 1721/CS 8779",
+      "BFX 15069",
+      "BAF 18008"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-1/2",
+      "BCD 16222-4/2"
+     ]
+    },
+    {
+     "number": "65",
+     "masters": [
+      "OB 1080-11",
+      "CO 54470-11"
+     ],
+     "title": "I'm Ready If You're Willing",
+     "writers": [
+      "V. Claud",
+      "J. Organ"
+     ],
+     "singles": [
+      "Columbia 21504"
+     ],
+     "albums": [
+      "BFX 15069",
+      "CCL 1140",
+      "BAF 18008"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-1/3",
+      "BCD 16222-4/3"
+     ]
+    },
+    {
+     "number": "66",
+     "masters": [
+      "OB 1081-12",
+      "CO 54471-12"
+     ],
+     "title": "I Got A Hole In My Pirogue",
+     "writers": [
+      "Johnny Horton",
+      "Tillman Franks"
+     ],
+     "singles": [
+      "Columbia 40813",
+      "Columbia EP B 2130"
+     ],
+     "albums": [
+      "CL 1721/CS 8779"
+     ],
+     "cds": [
+      "BCD 15470-1/4",
+      "BCD 16222-4/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "May 23, 1956",
+   "details": "19:00-22:00",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Floyd T. 'Lightnin' Chance",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "67",
+     "masters": [
+      "OB 1137",
+      "CO 56203"
+     ],
+     "title": "Take Me Like I Am",
+     "writers": [
+      "King"
+     ],
+     "singles": [
+      "Columbia unissued"
+     ],
+     "cds": [
+      "BCD 15470-1/5",
+      "BCD 16354/1",
+      "BCD 16222-4/5"
+     ]
+    },
+    {
+     "number": "68",
+     "masters": [
+      "OB 1138",
+      "CO 56204"
+     ],
+     "title": "Sugar-Coated Baby",
+     "writers": [
+      "Johnny Horton",
+      "Howard Hausey"
+     ],
+     "singles": [
+      "Columbia 42774"
+     ],
+     "albums": [
+      "HS 11291",
+      "BFX 15069",
+      "CCL 1140",
+      "BAF 18008"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-1/6",
+      "BCD 16222-4/6"
+     ]
+    },
+    {
+     "number": "69",
+     "masters": [
+      "OB 1139",
+      "CO 56205"
+     ],
+     "title": "I Don't Like I Did",
+     "writers": [
+      "Claude King"
+     ],
+     "singles": [
+      "Columbia 21538"
+     ],
+     "albums": [
+      "CCL 1140"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-1/7",
+      "BCD 16222-4/7"
+     ]
+    },
+    {
+     "number": "70",
+     "masters": [
+      "OB 1140",
+      "CO 56206"
+     ],
+     "title": "Hooray For That Little Difference",
+     "writers": [
+      "Autry Inman"
+     ],
+     "singles": [
+      "Columbia 42993"
+     ],
+     "albums": [
+      "HS 11291",
+      "CCL 1140"
+     ],
+     "cds": [
+      "BCD 15470-1/8",
+      "BCD 16222-4/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "November 12, 1956",
+   "details": "21:00-24:00",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "William Patton 'Bill' Black",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "71",
+     "masters": [
+      "OB 1226",
+      "CO 56982"
+     ],
+     "title": "I'm Coming Home",
+     "writers": [
+      "Johnny Horton",
+      "Tillman Franks"
+     ],
+     "singles": [
+      "Columbia 40813",
+      "Columbia EP B 2130"
+     ],
+     "albums": [
+      "CL 1721/CS 8779",
+      "HS 11291",
+      "BFX 15069",
+      "BAF 18008"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-1/9",
+      "BCD 16222-4/9"
+     ]
+    },
+    {
+     "number": "72",
+     "masters": [
+      "OB 1227",
+      "CO 56983"
+     ],
+     "title": "Over-Loving You",
+     "singles": [
+      "Columbia unissued"
+     ],
+     "cds": [
+      "BCD 15470-1/10",
+      "BCD 16222-4/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "April 11, 1957",
+   "details": "18:00-21:00",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Floyd T. 'Lightnin' Chance",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "73",
+     "masters": [
+      "OB 1338",
+      "CO 57820"
+     ],
+     "title": "She Knows Why",
+     "writers": [
+      "Claude King",
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Columbia 40919"
+     ],
+     "albums": [
+      "CL 1721/CS 8779"
+     ],
+     "cds": [
+      "BCD 15470-1/11",
+      "BCD 16354/14",
+      "BCD 16222-4/11"
+     ]
+    },
+    {
+     "number": "74",
+     "masters": [
+      "OB 1339",
+      "CO 57821"
+     ],
+     "title": "Honky Tonk Mind (The Woman I Need)",
+     "writers": [
+      "Tommy Blake",
+      "C. Adams"
+     ],
+     "singles": [
+      "Columbia 40919"
+     ],
+     "albums": [
+      "HS 11384",
+      "BFX 15069",
+      "BAF 18008"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-1/12",
+      "BCD 16222-4/12"
+     ]
+    },
+    {
+     "number": "75",
+     "masters": [
+      "OB 1340",
+      "CO 57822"
+     ],
+     "title": "Tell My Baby I Love Her",
+     "writers": [
+      "Tillman Franks",
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Columbia 42993"
+     ],
+     "albums": [
+      "BFX 15069",
+      "CCL 1140",
+      "BAF 18008"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-1/13",
+      "BCD 16222-4/13"
+     ]
+    },
+    {
+     "number": "76",
+     "masters": [
+      "OB 1341",
+      "CO 57823"
+     ],
+     "title": "Goodbye Lonesome, Hello Baby Doll",
+     "writers": [
+      "Lee Emerson"
+     ],
+     "albums": [
+      "CL 1721/CS 8779",
+      "HS 11291"
+     ],
+     "cds": [
+      "BCD 15470-1/14",
+      "BCD 16354/31",
+      "BCD 16222-4/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "July 9, 1957",
+   "details": "18:00-21:00",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Johnny Mathis",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Floyd T. 'Lightnin' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "77",
+     "masters": [
+      "OB 1395",
+      "CO 58489"
+     ],
+     "title": "I'll Do It Everytime",
+     "writers": [
+      "Johnny Horton",
+      "Mathis",
+      "Tillman Franks"
+     ],
+     "singles": [
+      "Columbia 40986"
+     ],
+     "albums": [
+      "HS 11384"
+     ],
+     "cds": [
+      "BCD 15470-1/15",
+      "BCD 16354/28",
+      "BCD 16222-4/15"
+     ]
+    },
+    {
+     "number": "78",
+     "masters": [
+      "OB 1396",
+      "CO 58490"
+     ],
+     "title": "You're My Baby",
+     "writers": [
+      "Tommy Tomlinson"
+     ],
+     "singles": [
+      "Columbia 41043"
+     ],
+     "albums": [
+      "CCL 1140"
+     ],
+     "cds": [
+      "BCD 15470-1/16",
+      "BCD 16354/30",
+      "BCD 16222-4/16"
+     ]
+    },
+    {
+     "number": "79",
+     "masters": [
+      "OB 1397",
+      "CO 58491"
+     ],
+     "title": "Let's Take The Long Way Home",
+     "writers": [
+      "Autry Inman"
+     ],
+     "singles": [
+      "Columbia 40986"
+     ],
+     "albums": [
+      "BFX 15069",
+      "CCL 1140",
+      "BAF 18008"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-1/17",
+      "BCD 16222-4/17"
+     ]
+    },
+    {
+     "number": "80",
+     "masters": [
+      "OB 1398",
+      "CO 58492"
+     ],
+     "title": "Lover's Rock",
+     "writers": [
+      "Burgess"
+     ],
+     "singles": [
+      "Columbia 41043"
+     ],
+     "albums": [
+      "BFX 15069",
+      "CCL 1140",
+      "BAF 18008"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-1/18",
+      "BCD 16222-4/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "December 13, 1957",
+   "details": "19:30-22:30",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/electric bass/leader"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Jesse Sparks",
+     "role": "bass"
+    },
+    {
+     "name": "Allen Harris",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "81",
+     "masters": [
+      "OB 1465",
+      "CO 60044"
+     ],
+     "title": "Honky-Tonk Hardwood Floor",
+     "writers": [
+      "Hazlewood",
+      "Harrell-Atchison"
+     ],
+     "singles": [
+      "Columbia 41110"
+     ],
+     "albums": [
+      "CL 1721/CS 8779",
+      "BFX 15069",
+      "BAF 18008"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-1/19",
+      "BCD 16222-4/19"
+     ]
+    },
+    {
+     "number": "82",
+     "masters": [
+      "OB 1466",
+      "CO 60045"
+     ],
+     "title": "The Wild One",
+     "writers": [
+      "Merle Kilgore",
+      "Tillman Franks"
+     ],
+     "singles": [
+      "Columbia 41110"
+     ],
+     "albums": [
+      "CL 1721/CS 8779",
+      "BFX 15069",
+      "BAF 18008"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-1/20",
+      "BCD 16222-4/20"
+     ]
+    },
+    {
+     "number": "83",
+     "masters": [
+      "OB 1467",
+      "CO 60046"
+     ],
+     "title": "Everytime I'm Kissing You",
+     "writers": [
+      "Johnny Horton",
+      "Carl Belew"
+     ],
+     "albums": [
+      "CL 1721/CS 8779",
+      "HS 11291"
+     ],
+     "cds": [
+      "BCD 15470-1/21",
+      "BCD 16384/2",
+      "BCD 16222-4/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "January 27, 1958",
+   "details": "13:15-21:00",
+   "place": "RCA Victor Studio, 1610 Hawkins Street, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Roy M. 'Junior' Huskey, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "The Four B's (Vernon Brad Ingles, Buddy Sepaug, Ben Nordine, Robert L. McGee)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "84",
+     "masters": [
+      "CO 84120"
+     ],
+     "title": "Hot In The Sugarcane Field",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "albums": [
+      "CL 2299/CS 9099",
+      "Sesac A 1201 (12\" & 16\")"
+     ],
+     "cds": [
+      "BCD 15470-1/22",
+      "BCD 16222-4/22"
+     ]
+    },
+    {
+     "number": "85",
+     "masters": [
+      "CO 84121"
+     ],
+     "title": "Lonesome And Heartbroken",
+     "writers": [
+      "Bobo"
+     ],
+     "albums": [
+      "CL 2299/CS 9099",
+      "Sesac A 1201 (12\" & 16\")"
+     ],
+     "cds": [
+      "BCD 15470-1/23",
+      "BCD 16222-4/23"
+     ]
+    },
+    {
+     "number": "86",
+     "masters": [
+      "CO 84122"
+     ],
+     "title": "Seven Come Eleven",
+     "writers": [
+      "Lucille Tholen",
+      "Amos 'Corky' Carpenter"
+     ],
+     "singles": [
+      "Sesac AD 26"
+     ],
+     "albums": [
+      "CL 2299/CS 9099",
+      "Sesac A 1201 (12\" & 16\")"
+     ],
+     "cds": [
+      "BCD 15470-1/24",
+      "BCD 16354/29",
+      "BCD 16222-4/24"
+     ]
+    },
+    {
+     "number": "87",
+     "masters": [
+      "CO 84123"
+     ],
+     "title": "I Can't Forget You",
+     "writers": [
+      "Bobo"
+     ],
+     "singles": [
+      "Sesac AD 26"
+     ],
+     "albums": [
+      "CL 2299/CS 9099",
+      "Sesac A 1201 (12\" & 16\")"
+     ],
+     "cds": [
+      "BCD 15470-1/25",
+      "BCD 16222-4/25"
+     ]
+    },
+    {
+     "number": "88",
+     "masters": [
+      "CO 84124"
+     ],
+     "title": "Wise To The Ways Of A Woman",
+     "writers": [
+      "Gilley-Lamb",
+      "Nash"
+     ],
+     "cds": [
+      "BCD 15470-1/32",
+      "BCD 16222-4/26"
+     ]
+    },
+    {
+     "number": "88A",
+     "masters": [
+      "CO 84124"
+     ],
+     "title": "Wise To The Ways Of A Woman",
+     "writers": [
+      "Gilley",
+      "Lamb",
+      "Nash"
+     ],
+     "albums": [
+      "CL 2299/CS 9099",
+      "Sesac A 1201 (12\" & 16\")"
+     ],
+     "cds": [
+      "BCD 15470-1/26",
+      "BCD 16222-4/32"
+     ]
+    },
+    {
+     "number": "89",
+     "masters": [
+      "CO 84125"
+     ],
+     "title": "Out In New Mexico",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Sesac AD 82"
+     ],
+     "albums": [
+      "CL 2299/CS 9099",
+      "Sesac A 1201 (12\" & 16\")"
+     ],
+     "cds": [
+      "BCD 15470-1/27",
+      "BCD 16354/22",
+      "BCD 16222-4/27"
+     ]
+    },
+    {
+     "number": "90",
+     "masters": [
+      "CO 84126"
+     ],
+     "title": "Tetched In The Head",
+     "writers": [
+      "Ray",
+      "Thomas-Bradley"
+     ],
+     "singles": [
+      "Sesac AD 26"
+     ],
+     "albums": [
+      "CL 2299/CS 9099",
+      "Sesac A 1201 (12\" & 16\")"
+     ],
+     "cds": [
+      "BCD 15470-1/28",
+      "BCD 16384/24",
+      "BCD 16222-4/28"
+     ]
+    },
+    {
+     "number": "91",
+     "masters": [
+      "CO 84127"
+     ],
+     "title": "Just Walk A Little Closer",
+     "writers": [
+      "Dallas",
+      "Warman"
+     ],
+     "albums": [
+      "CL 2299/CS 9099",
+      "Sesac A 1201 (12\" & 16\")"
+     ],
+     "cds": [
+      "BCD 15470-1/29",
+      "BCD 16222-4/29"
+     ]
+    },
+    {
+     "number": "92",
+     "masters": [
+      "CO 84128"
+     ],
+     "title": "Don't Use My Heart For A Stepping Stone",
+     "writers": [
+      "Mason",
+      "Jeschke"
+     ],
+     "singles": [
+      "Sesac AD 26"
+     ],
+     "albums": [
+      "CL 2299/CS 9099",
+      "Sesac A 1201 (12\" & 16\")"
+     ],
+     "cds": [
+      "BCD 15470-1/30",
+      "BCD 16222-4/30"
+     ]
+    },
+    {
+     "number": "93",
+     "masters": [
+      "CO 84129"
+     ],
+     "title": "I Love You, Baby",
+     "writers": [
+      "Bowshier"
+     ],
+     "albums": [
+      "CL 2299/CS 9099",
+      "Sesac A 1201 (12\" & 16\")"
+     ],
+     "cds": [
+      "BCD 15470-1/31",
+      "BCD 16222-4/31"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "These masters were leased from the SESAC organisation."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "June 2, 1958",
+   "details": "19:30-23:00",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Reggie G. Young",
+     "role": "guitar"
+    },
+    {
+     "name": "Floyd T. 'Lightnin' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "94",
+     "masters": [
+      "OB 1588-1",
+      "CO 61207-1"
+     ],
+     "title": "Counterfeit Love",
+     "writers": [
+      "Howard Hausey",
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Columbia 41210"
+     ],
+     "albums": [
+      "HS 11384"
+     ],
+     "cds": [
+      "BCD 15470-2/1",
+      "BCD 16384/15",
+      "BCD 16222-5/1"
+     ]
+    },
+    {
+     "number": "95",
+     "masters": [
+      "OB 1589-14",
+      "CO 61208-14"
+     ],
+     "title": "Mister Moonlight",
+     "writers": [
+      "Greff"
+     ],
+     "singles": [
+      "Columbia EP B 1362-3"
+     ],
+     "albums": [
+      "CL 1362/CS 8167"
+     ],
+     "cds": [
+      "BCD 15470-2/2",
+      "BCD 16354/21",
+      "BCD 16222-5/2"
+     ]
+    },
+    {
+     "number": "96",
+     "masters": [
+      "OB 1590-3",
+      "CO 61209-3"
+     ],
+     "title": "All Grown Up",
+     "writers": [
+      "Howard Hausey"
+     ],
+     "singles": [
+      "Columbia unissued"
+     ],
+     "cds": [
+      "BCD 15470-2/30",
+      "BCD 16222-5/3"
+     ]
+    },
+    {
+     "number": "96A",
+     "masters": [
+      "OB 1590-6",
+      "CO 61209-6"
+     ],
+     "title": "All Grown Up",
+     "writers": [
+      "Howard Hausey"
+     ],
+     "singles": [
+      "Columbia 41210",
+      "Columbia 42653"
+     ],
+     "albums": [
+      "HS 11384",
+      "BFX 15069",
+      "BAF 18008"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-2/3",
+      "BCD 16222-5/30"
+     ]
+    },
+    {
+     "number": "97",
+     "masters": [
+      "OB 1591-4",
+      "CO 61210-4"
+     ],
+     "title": "Got The Bull By The Horns",
+     "writers": [
+      "Boyd",
+      "B. Jones"
+     ],
+     "singles": [
+      "Columbia unissued"
+     ],
+     "cds": [
+      "BCD 15470-2/31",
+      "BCD 16222-5/4"
+     ]
+    },
+    {
+     "number": "97A",
+     "masters": [
+      "OB 1591-9",
+      "CO 61210-9"
+     ],
+     "title": "Got The Bull By The Horns",
+     "writers": [
+      "Boyd",
+      "B. Jones"
+     ],
+     "singles": [
+      "Columbia unissued"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-2/4",
+      "BCD 16222-5/31"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "November 10, 1958",
+   "details": "19:00-23:00",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar/banjo"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "98",
+     "masters": [
+      "OB 1700-15",
+      "CO 61842-15"
+     ],
+     "title": "When It's Springtime In Alaska (It's Forty Below)",
+     "writers": [
+      "Tillman Franks"
+     ],
+     "singles": [
+      "Columbia 41308",
+      "Columbia 42774",
+      "Columbia EP B 1362-2"
+     ],
+     "albums": [
+      "CL 1362/CS 8167",
+      "CL 1596/CS 8396"
+     ],
+     "cds": [
+      "BCD 15470-2/5",
+      "BCD 16384/14",
+      "BCD 16222-5/5"
+     ]
+    },
+    {
+     "number": "99",
+     "masters": [
+      "OB 1701",
+      "CO 61843"
+     ],
+     "title": "Whispering Pines",
+     "writers": [
+      "Howard Hausey"
+     ],
+     "singles": [
+      "Columbia 41308",
+      "Columbia EP B 1362-1"
+     ],
+     "albums": [
+      "CL 1362/CS 8167",
+      "CL 1596/CS 8396"
+     ],
+     "cds": [
+      "BCD 15470-2/6",
+      "BCD 16384/1",
+      "BCD 16222-5/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "January 27, 1959",
+   "details": "19:30-22:30",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar/banjo"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "100",
+     "masters": [
+      "OB 1747-6",
+      "CO 62213-6"
+     ],
+     "title": "The Battle Of New Orleans",
+     "writers": [
+      "Jimmie Driftwood"
+     ],
+     "singles": [
+      "Columbia 41339",
+      "Columbia EP B 1362-1",
+      "Columbia EP B 1478-2"
+     ],
+     "albums": [
+      "CL 1362/CS 8167",
+      "CL 1478/CS 8269",
+      "CL 1596/CS 8396"
+     ],
+     "cds": [
+      "BCD 15470-2/7",
+      "BCD 16222-5/7"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "OB 1748",
+      "CO 62214"
+     ],
+     "title": "All For The Love Of A Girl",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Columbia 41339",
+      "Columbia 43719",
+      "Columbia EP B 1362-3"
+     ],
+     "albums": [
+      "CL 1362/CS 8167",
+      "CL 1596/CS 8396",
+      "HS 11291"
+     ],
+     "cds": [
+      "BCD 15470-2/8",
+      "BCD 16384/5",
+      "BCD 16222-5/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "May 12, 1959",
+   "details": "18:45-00:15",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar/banjo"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "102",
+     "masters": [
+      "OB 1868-5",
+      "CO 63449-5"
+     ],
+     "title": "Lost Highway",
+     "writers": [
+      "Leon Payne"
+     ],
+     "singles": [
+      "Columbia 43143",
+      "Columbia EP B 1362-1"
+     ],
+     "albums": [
+      "CL 1362/CS 8167",
+      "CL 2299/CS 9099"
+     ],
+     "cds": [
+      "BCD 15470-2/9",
+      "BCD 16384/6",
+      "BCD 16222-5/9"
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "OB 1869-15",
+      "CO 63451-15"
+     ],
+     "title": "Sam Magee",
+     "writers": [
+      "Jimmie Driftwood"
+     ],
+     "singles": [
+      "Columbia 43719",
+      "Columbia EP B 1362-2"
+     ],
+     "albums": [
+      "CL 1362/CS 8167"
+     ],
+     "cds": [
+      "BCD 15470-2/10",
+      "BCD 16222-5/10"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The CO master number is probably a misprint for CO 63450-15. The book gives 63451 to nos. 103 and 104, the numbers before and after are 63449 and 63452, and Praguefrank's discography has 63450 for this title."
+      }
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "OB 1870-4",
+      "CO 63451-4"
+     ],
+     "title": "Cherokee Boogie",
+     "writers": [
+      "Mullican",
+      "Redbird"
+     ],
+     "singles": [
+      "Columbia EP B 1362-2"
+     ],
+     "albums": [
+      "CL 1362/CS 8167"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-2/11",
+      "BCD 16222-5/11"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "OB 1871-16",
+      "CO 63452-16"
+     ],
+     "title": "The Golden Rocket",
+     "writers": [
+      "Clarence E. Snow"
+     ],
+     "singles": [
+      "Columbia EP B 1362-3"
+     ],
+     "albums": [
+      "CL 1362/CS 8167"
+     ],
+     "cds": [
+      "BCD 15470-2/12",
+      "BCD 16222-5/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "May 13, 1959",
+   "details": "15:00-19:00",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar/banjo"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "106",
+     "masters": [
+      "OB 1872-17",
+      "CO 63453-17"
+     ],
+     "title": "The Battle Of New Orleans (special British version)",
+     "writers": [
+      "Jimmie Driftwood",
+      "Don Warden"
+     ],
+     "singles": [
+      "Columbia C4 2617 (CDN)",
+      "Philips PB 932 (GB)",
+      "Philips 429 672 BE (NL)"
+     ],
+     "albums": [
+      "CCL 1140"
+     ],
+     "cds": [
+      "BCD 15470-2/13",
+      "BCD 16222-5/13"
+     ]
+    },
+    {
+     "number": "107",
+     "masters": [
+      "OB 1873-12",
+      "CO 63454-12"
+     ],
+     "title": "Joe's Been A-Gittin' There",
+     "writers": [
+      "Wilkin",
+      "G. Martin"
+     ],
+     "singles": [
+      "Columbia EP B 1362-2"
+     ],
+     "albums": [
+      "CL 1362/CS 8167"
+     ],
+     "cds": [
+      "BCD 15470-2/14",
+      "BCD 16222-5/14"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "OB 1874-2",
+      "CO 63455-2"
+     ],
+     "title": "The First Train Headin' South",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Columbia EP B 1362-1"
+     ],
+     "albums": [
+      "CL 1362/CS 8167",
+      "BFX 15069",
+      "BAF 18008"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-2/15",
+      "BCD 16222-5/15"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "OB 1875-6",
+      "CO 63456-6"
+     ],
+     "title": "Got The Bull By The Horns",
+     "writers": [
+      "Boyd",
+      "B. Jones"
+     ],
+     "singles": [
+      "Columbia EP B 1362-3"
+     ],
+     "albums": [
+      "CL 1362/CS 8167"
+     ],
+     "cds": [
+      "BCD 15470-2/16",
+      "BCD 16222-5/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "July 1, 1959",
+   "details": "19:30-23:30",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "banjo"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "110",
+     "masters": [
+      "OB 1878-17",
+      "CO 62709-17"
+     ],
+     "title": "Sal's Got A Sugarlip (Rock & Roll version)",
+     "writers": [
+      "Jimmie Driftwood"
+     ],
+     "albums": [
+      "BFX 15069",
+      "BAF 18008"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-2/17",
+      "BCD 16222-5/17"
+     ]
+    },
+    {
+     "number": "111",
+     "masters": [
+      "OB 1879-4",
+      "CO 62710-4"
+     ],
+     "title": "Words",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Columbia 42302"
+     ],
+     "albums": [
+      "HS 11384"
+     ],
+     "cds": [
+      "BCD 15470-2/18",
+      "BCD 16384/11",
+      "BCD 16222-5/18"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "OB 1880-10",
+      "CO 62711-10"
+     ],
+     "title": "Johnny Reb",
+     "writers": [
+      "Merle Kilgore"
+     ],
+     "singles": [
+      "Columbia 41437",
+      "Columbia EP B 1478-2"
+     ],
+     "albums": [
+      "CL 1478/CS 8269",
+      "CL 1596/CS 8396"
+     ],
+     "cds": [
+      "BCD 15470-2/19",
+      "BCD 16384/22",
+      "BCD 16222-5/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "July 6, 1959",
+   "details": "19:00-22:00",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "113",
+     "masters": [
+      "OB 1881-9",
+      "CO 62712-9"
+     ],
+     "title": "Sal's Got A Sugarlip",
+     "writers": [
+      "Jimmie Driftwood"
+     ],
+     "singles": [
+      "Columbia 41437"
+     ],
+     "albums": [
+      "CCL 1140"
+     ],
+     "cds": [
+      "BCD 15470-2/20",
+      "BCD 16222-5/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "September 28, 1959",
+   "details": "20:00-23:00",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "114",
+     "masters": [
+      "OB 1953-27",
+      "CO 62947-27"
+     ],
+     "title": "Ole Slew-Foot",
+     "writers": [
+      "Howard Hausey",
+      "Eddie Manney"
+     ],
+     "singles": [
+      "Columbia unissued"
+     ],
+     "albums": [
+      "BAF 18008"
+     ],
+     "cds": [
+      "BCD 15470-2/21",
+      "BCD 15543",
+      "BCD 16222-5/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "September 29, 1959",
+   "details": "12:30-15:30",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "115",
+     "masters": [
+      "OB 1954-13",
+      "CO 62945-13"
+     ],
+     "title": "I'm Ready If You're Willing",
+     "writers": [
+      "V. Claud",
+      "J. Organ"
+     ],
+     "singles": [
+      "Columbia 41502"
+     ],
+     "albums": [
+      "CL 1596/CS 8396",
+      "CCL 1140"
+     ],
+     "cds": [
+      "BCD 15470-2/22",
+      "BCD 16222-5/22"
+     ]
+    },
+    {
+     "number": "116",
+     "masters": [
+      "OB 1955-14",
+      "CO 62946-14"
+     ],
+     "title": "Take Me Like I Am",
+     "writers": [
+      "King"
+     ],
+     "singles": [
+      "Columbia 41502"
+     ],
+     "albums": [
+      "HS 11384"
+     ],
+     "cds": [
+      "BCD 15470-2/23",
+      "BCD 16222-5/23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "October 1, 1959",
+   "details": "14:30-17:30",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/banjo/leader"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "tambourine"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "117",
+     "masters": [
+      "OB 1956-17",
+      "CO 62948-17"
+     ],
+     "title": "They Shined Up Rudolph's Nose",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Columbia 41522"
+     ],
+     "albums": [
+      "CCL 1140"
+     ],
+     "cds": [
+      "BCD 15470-2/24",
+      "BCD 16222-5/24"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "OB 1957-5",
+      "CO 63742-5"
+     ],
+     "title": "The Electrified Donkey",
+     "writers": [
+      "Ferlin Husky"
+     ],
+     "singles": [
+      "Columbia 41522"
+     ],
+     "albums": [
+      "BFX 15069",
+      "CCL 1140",
+      "BAF 18008"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-2/25",
+      "BCD 16222-5/25"
+     ]
+    },
+    {
+     "number": "119",
+     "masters": [
+      "OB 1958-6",
+      "CO 63743-6"
+     ],
+     "title": "The Same Old Tale The Crow Told Me",
+     "writers": [
+      "Bill Carlisle"
+     ],
+     "singles": [
+      "Columbia 43143"
+     ],
+     "albums": [
+      "CL 2299/CS 9099"
+     ],
+     "cds": [
+      "BCD 15470-2/26",
+      "BCD 16222-5/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "December 30, 1959",
+   "details": "19:30-23:30",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "120",
+     "masters": [
+      "OB 2034-18",
+      "CO 64011-18"
+     ],
+     "title": "Sink The Bismarck",
+     "writers": [
+      "Johnny Horton",
+      "Tillman Franks"
+     ],
+     "singles": [
+      "Columbia unissued"
+     ],
+     "cds": [
+      "BCD 15470-2/27",
+      "BCD 16222-5/27"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "January 7, 1960",
+   "details": "00:15-04:15",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/banjo/leader"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "121",
+     "masters": [
+      "OB 2035-25",
+      "CO 64012-25"
+     ],
+     "title": "Sink The Bismarck",
+     "writers": [
+      "Johnny Horton",
+      "Tillman Franks"
+     ],
+     "singles": [
+      "Columbia 41568",
+      "Columbia EP B 1478-2"
+     ],
+     "albums": [
+      "CL 1478/CS 8269",
+      "CL 1596/CS 8396"
+     ],
+     "cds": [
+      "BCD 15470-2/28",
+      "BCD 16222-5/28"
+     ]
+    },
+    {
+     "number": "122",
+     "masters": [
+      "OB 2036-5",
+      "CO 64013-5"
+     ],
+     "title": "The Same Old Tale The Crow Told Me",
+     "writers": [
+      "Bill Carlisle"
+     ],
+     "singles": [
+      "Columbia 41568"
+     ],
+     "albums": [
+      "HS 11291",
+      "CCL 1140"
+     ],
+     "cds": [
+      "BCD 15470-2/29",
+      "BCD 16222-5/29"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "March 7, 1960",
+   "details": "20:00-24:00",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/banjo/leader"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "unknown",
+     "role": "harmonica*/jews harp**"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "123",
+     "masters": [
+      "OB 2115-14",
+      "CO 64786-14"
+     ],
+     "title": "Ole Slew-Foot*",
+     "writers": [
+      "Howard Hausey",
+      "Eddie Manney"
+     ],
+     "singles": [
+      "Columbia 42063"
+     ],
+     "albums": [
+      "CL 1721/CS 8779",
+      "BFX 15069"
+     ],
+     "cds": [
+      "BCD 15470-3/1",
+      "BCD 16222-6/1"
+     ]
+    },
+    {
+     "number": "124",
+     "masters": [
+      "OB 2116-11",
+      "CO 64787-11"
+     ],
+     "title": "Miss Marcy (Billy Boy)",
+     "writers": [
+      "Leon Payne"
+     ],
+     "singles": [
+      "Columbia 42063"
+     ],
+     "albums": [
+      "HS 11384"
+     ],
+     "cds": [
+      "BCD 15470-3/2",
+      "BCD 16384/10",
+      "BCD 16222-6/2"
+     ]
+    },
+    {
+     "number": "125",
+     "masters": [
+      "OB 2117-9",
+      "CO 64788-9"
+     ],
+     "title": "Sleepy-Eyed John*/**",
+     "writers": [
+      "Tex Atchison"
+     ],
+     "singles": [
+      "Columbia 41963"
+     ],
+     "albums": [
+      "CL 1721/CS 8779",
+      "BFX 15069",
+      "BAF 18008"
+     ],
+     "cds": [
+      "BCD 15543",
+      "BCD 15470-3/3",
+      "BCD 16222-6/3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "March 9, 1960",
+   "details": "14:45-18:45",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/banjo/leader"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Brenton Bolden Banks",
+     "role": "violin"
+    },
+    {
+     "name": "Howard R. Carpenter",
+     "role": "violin"
+    },
+    {
+     "name": "Lillian Vann Hunt",
+     "role": "violin"
+    },
+    {
+     "name": "Vernal E. Richardson",
+     "role": "violin"
+    },
+    {
+     "name": "Wilda Tinsley",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "126",
+     "masters": [
+      "OB 2123-7",
+      "CO 64789-7"
+     ],
+     "title": "The Mansion You Stole",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Columbia 41782"
+     ],
+     "albums": [
+      "CL 1596/CS 8396",
+      "CCL 1140"
+     ],
+     "cds": [
+      "BCD 15470-3/4",
+      "BCD 16384/8",
+      "BCD 16222-6/4"
+     ]
+    },
+    {
+     "number": "127",
+     "masters": [
+      "OB 2124-12",
+      "CO 64790-12"
+     ],
+     "title": "They'll Never Take Her Love From Me",
+     "writers": [
+      "Leon Payne"
+     ],
+     "singles": [
+      "Columbia 41963"
+     ],
+     "albums": [
+      "CL 1721/CS 8779"
+     ],
+     "cds": [
+      "BCD 15470-3/5",
+      "BCD 16384/18",
+      "BCD 16222-6/5"
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "OB 2125-13",
+      "CO 64791-13"
+     ],
+     "title": "The Sinking Of The Reuben James",
+     "writers": [
+      "Almanac Singers"
+     ],
+     "singles": [
+      "Columbia EP B 1478-3"
+     ],
+     "albums": [
+      "CL 1478/CS 8269"
+     ],
+     "cds": [
+      "BCD 15470-3/6",
+      "BCD 16222-6/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "March 10, 1960",
+   "details": "13:30-17:00",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/banjo/leader"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "129",
+     "masters": [
+      "OB 2130-10",
+      "CO 64796-10"
+     ],
+     "title": "Jim Bridger",
+     "writers": [
+      "Leon Payne"
+     ],
+     "singles": [
+      "Columbia EP B 1478-1"
+     ],
+     "albums": [
+      "CL 1478/CS 8269",
+      "CL 1596/CS 8396"
+     ],
+     "cds": [
+      "BCD 15470-3/7",
+      "BCD 16384/19",
+      "BCD 16222-6/7"
+     ]
+    },
+    {
+     "number": "130",
+     "masters": [
+      "OB 2131-13",
+      "CO 64797-13"
+     ],
+     "title": "The Battle Of Bull Run",
+     "writers": [
+      "Leon Payne"
+     ],
+     "singles": [
+      "Columbia EP B 1478-3"
+     ],
+     "albums": [
+      "CL 1478/CS 8269"
+     ],
+     "cds": [
+      "BCD 15470-3/8",
+      "BCD 16222-6/8"
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "OB 2132-5",
+      "CO 64798-5"
+     ],
+     "title": "Snow-Shoe Thompson",
+     "writers": [
+      "P.M. Howard",
+      "Buddy Ebsen"
+     ],
+     "singles": [
+      "Columbia EP B 1478-1"
+     ],
+     "albums": [
+      "CL 1478/CS 8269"
+     ],
+     "cds": [
+      "BCD 15470-3/9",
+      "BCD 16222-6/9"
+     ]
+    },
+    {
+     "number": "132",
+     "masters": [
+      "OB 2133-5",
+      "CO 64799-5"
+     ],
+     "title": "John Paul Jones",
+     "writers": [
+      "Jimmie Driftwood"
+     ],
+     "singles": [
+      "Columbia EP B 1478-3"
+     ],
+     "albums": [
+      "CL 1478/CS 8269"
+     ],
+     "cds": [
+      "BCD 15470-3/10",
+      "BCD 16222-6/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "March 11, 1960",
+   "details": "14:30-17:30",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar/banjo"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "133",
+     "masters": [
+      "OB 2134-12",
+      "CO 64800-12"
+     ],
+     "title": "Comanche (The Brave Horse)",
+     "writers": [
+      "Francis Bandy",
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Columbia 41685",
+      "Columbia EP B 1478-1"
+     ],
+     "albums": [
+      "CL 1478/CS 8269",
+      "CL 1596/CS 8396"
+     ],
+     "cds": [
+      "BCD 15470-3/11",
+      "BCD 16384/16",
+      "BCD 16222-6/11"
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "OB 2135-9",
+      "CO 64801-9"
+     ],
+     "title": "Young Abe Lincoln",
+     "writers": [
+      "Ronald Huffstettner",
+      "Johnny Horton"
+     ],
+     "singles": [
+      "Columbia EP B 1478-3"
+     ],
+     "albums": [
+      "CL 1478/CS 8269"
+     ],
+     "cds": [
+      "BCD 15470-3/12",
+      "BCD 16222-6/12"
+     ]
+    },
+    {
+     "number": "135",
+     "masters": [
+      "OB 2136-9",
+      "CO 64802-9"
+     ],
+     "title": "O'Leary's Cow",
+     "writers": [
+      "Dave Stone",
+      "Ray Winkler",
+      "Leroy Morris"
+     ],
+     "singles": [
+      "Columbia EP B 1478-2"
+     ],
+     "albums": [
+      "CL 1478/CS 8269"
+     ],
+     "cds": [
+      "BCD 15470-3/13",
+      "BCD 16222-6/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "March 11, 1960",
+   "details": "21:30-23:30",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Hugh Gordon Stoker",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/banjo/leader"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "136",
+     "masters": [
+      "OB 2137-15",
+      "CO 64803-15"
+     ],
+     "title": "Johnny Freedom",
+     "writers": [
+      "George Weiss",
+      "Jule Styne"
+     ],
+     "singles": [
+      "Columbia 41685",
+      "Columbia EP B 1478-1"
+     ],
+     "albums": [
+      "CL 1478/CS 8269",
+      "CL 1596/CS 8396"
+     ],
+     "cds": [
+      "BCD 15470-3/14",
+      "BCD 16222-6/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "July 5, 1960",
+   "details": "23:30-02:30",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "William L. 'Billy' Byrd",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "137",
+     "masters": [
+      "OB 2234-15",
+      "CO 64992-15"
+     ],
+     "title": "Go North!",
+     "writers": [
+      "Johnny Horton",
+      "Tillman Franks"
+     ],
+     "singles": [
+      "Columbia unissued"
+     ],
+     "cds": [
+      "BCD 15470-3/15",
+      "BCD 16222-6/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "July 14, 1960",
+   "details": "10:30-13:30",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "William L. 'Billy' Byrd",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar/banjo"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Douglas G. Kirkham",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "138",
+     "masters": [
+      "OB 2249-21",
+      "CO 65217-21"
+     ],
+     "title": "North To Alaska",
+     "writers": [
+      "Johnny Horton",
+      "Tillman Franks"
+     ],
+     "singles": [
+      "Columbia unissued"
+     ],
+     "cds": [
+      "BCD 15470-3/16",
+      "BCD 16222-6/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "August 9, 1960",
+   "details": "15:30-17:30",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Gerald D. 'Tommy' Tomlinson",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "The Plainsmen",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "139",
+     "masters": [
+      "OB 2260",
+      "CO 65230"
+     ],
+     "title": "North To Alaska",
+     "writers": [
+      "Johnny Horton",
+      "Tillman Franks"
+     ],
+     "singles": [
+      "Columbia 41782"
+     ],
+     "albums": [
+      "CL 1596/CS 8396",
+      "HS 11384"
+     ],
+     "cds": [
+      "BCD 15470-3/17",
+      "BCD 16384/25",
+      "BCD 16222-6/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "Overdub session: October 5, 1964",
+   "details": "18:00-21:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Luther M. Perkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Johnny Cash",
+     "role": "guitar"
+    },
+    {
+     "name": "Marshall G. Grant",
+     "role": "bass"
+    },
+    {
+     "name": "W.S. Holland",
+     "role": "drums"
+    },
+    {
+     "name": "New Carter Family",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "140",
+     "masters": [
+      "NCO 80772"
+     ],
+     "title": "I Just Don't Like This Kind Of Livin'",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Columbia 43228"
+     ],
+     "albums": [
+      "HS 11384"
+     ],
+     "cds": [
+      "BCD 15470-3/18",
+      "BCD 16222-6/18"
+     ]
+    },
+    {
+     "number": "141",
+     "masters": [
+      "NCO 80773"
+     ],
+     "title": "Rock Island Line",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Columbia 43228"
+     ],
+     "albums": [
+      "HS 11291",
+      "CCL 1140"
+     ],
+     "cds": [
+      "BCD 15470-3/19",
+      "BCD 16222-6/19"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The original recordings were most probably recorded in early October 1960 at Bob Vittur's apartment at the Prescott Hotel, New York."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "Overdub session: July 16, 1969",
+   "details": "18:00-21:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "George Richey",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Hargus 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "George Richey",
+     "role": "unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "142",
+     "masters": [
+      "NCO 100 885"
+     ],
+     "title": "Hank And Joe And Me",
+     "writers": [
+      "Johnny Cash"
+     ],
+     "albums": [
+      "CS 9940"
+     ],
+     "cds": [
+      "BCD 15470-3/20",
+      "BCD 16222-2/25"
+     ]
+    },
+    {
+     "number": "143",
+     "masters": [
+      "NCO 100 886"
+     ],
+     "title": "The Golden Rocket",
+     "writers": [
+      "Clarence E. Snow"
+     ],
+     "albums": [
+      "CS 9940"
+     ],
+     "cds": [
+      "BCD 15470-3/21",
+      "BCD 16222-2/26"
+     ]
+    },
+    {
+     "number": "144",
+     "masters": [
+      "NCO 100 887"
+     ],
+     "title": "A-Sleeping At The Foot Of The Bed",
+     "writers": [
+      "H. Wilson",
+      "L. Patrick"
+     ],
+     "albums": [
+      "CS 9940"
+     ],
+     "cds": [
+      "BCD 15470-3/22",
+      "BCD 16222-2/27"
+     ]
+    },
+    {
+     "number": "145",
+     "masters": [
+      "NCO 100 888"
+     ],
+     "title": "I Just Don't Like This Kind Of Livin'",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CS 9940"
+     ],
+     "cds": [
+      "BCD 15470-3/23",
+      "BCD 16222-2/28"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "Overdub session: July 16 or 17, 1969",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "George Richey",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "poss. Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "poss. Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "poss. Hargus 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "poss. George Richey",
+     "role": "unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "146",
+     "masters": [
+      "NCO 100 889"
+     ],
+     "title": "Old Blind Barnabas",
+     "writers": [
+      "arr. Johnny Horton"
+     ],
+     "albums": [
+      "CS 9940"
+     ],
+     "cds": [
+      "BCD 15470-3/24",
+      "BCD 16222-2/29"
+     ]
+    },
+    {
+     "number": "147",
+     "masters": [
+      "NCO 100 890"
+     ],
+     "title": "Evil Hearted Me",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "albums": [
+      "CS 9940"
+     ],
+     "cds": [
+      "BCD 15470-3/25",
+      "BCD 16222-2/30"
+     ]
+    },
+    {
+     "number": "148",
+     "masters": [
+      "NCO 100 891"
+     ],
+     "title": "Hot In The Sugar Cane Field",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "albums": [
+      "CS 9940"
+     ],
+     "cds": [
+      "BCD 15470-3/26",
+      "BCD 16222-2/31"
+     ]
+    },
+    {
+     "number": "149",
+     "masters": [
+      "NCO 100 892"
+     ],
+     "title": "You Don't Move Me Baby Anymore",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "albums": [
+      "CS 9940"
+     ],
+     "cds": [
+      "BCD 15470-3/27",
+      "BCD 16222-2/32"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Columbia Discography",
+   "date": "Overdub session: July 17/18, 1969",
+   "details": "22:00-01:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "George Richey",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Hargus 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "George Richey",
+     "role": "unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "150",
+     "masters": [
+      "NCO 100 893"
+     ],
+     "title": "The Gosh Darn Wheel",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "albums": [
+      "CS 9940"
+     ],
+     "cds": [
+      "BCD 15470-3/28",
+      "BCD 16222-2/33"
+     ]
+    },
+    {
+     "number": "151",
+     "masters": [
+      "NCO 100 894"
+     ],
+     "title": "Broken Hearted Gypsy",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "albums": [
+      "CS 9940"
+     ],
+     "cds": [
+      "BCD 15470-3/29",
+      "BCD 16222-2/34"
+     ]
+    },
+    {
+     "number": "152",
+     "masters": [
+      "NCO 100 895"
+     ],
+     "title": "The Church By The Side Of The Road",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "albums": [
+      "CS 9940"
+     ],
+     "cds": [
+      "BCD 15470-3/30",
+      "BCD 16222-2/35"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Most of the original recordings were probably recorded in early October 1960 at Bob Vittur's appartment at the Prescott Hotel, New York."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Ca. 1951",
+   "place": "California",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    },
+    {
+     "name": "Fred Horton",
+     "role": "harmonica*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D1",
+     "title": "Devilish Love Light",
+     "writers": [
+      "Johnny Horton",
+      "Fabor Robison"
+     ],
+     "cds": [
+      "BCD 16222-7/1"
+     ]
+    },
+    {
+     "number": "D2",
+     "title": "Done Rovin' *",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/2"
+     ]
+    },
+    {
+     "number": "D3",
+     "title": "Talk Gobbler Talk (Old Gobbler)",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/3"
+     ]
+    },
+    {
+     "number": "D4",
+     "title": "Give Me Back My Picture And You Can Keep The Frame*",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/4"
+     ]
+    },
+    {
+     "number": "D5",
+     "title": "Two Eyed Sunday Pants",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/5"
+     ]
+    },
+    {
+     "number": "D5A",
+     "title": "Two-Eyed Sunday Pants",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/6"
+     ]
+    },
+    {
+     "number": "D6",
+     "title": "On The Banks Of The Beautiful Nile",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/7"
+     ]
+    },
+    {
+     "number": "D7",
+     "title": "My Home In Shelby County*",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/8"
+     ]
+    },
+    {
+     "number": "D8",
+     "title": "Confusion",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "1951",
+   "place": "Los Angeles/Hollywood, California",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    },
+    {
+     "name": "unidentified",
+     "role": "piano/guitar/bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D9",
+     "title": "Go And Wash You Dirty Feet",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/10"
+     ]
+    },
+    {
+     "number": "D10",
+     "title": "Talk Gobbler Talk (Old Gobbler)",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "1951",
+   "place": "Los Angeles/Hollywood, California",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    },
+    {
+     "name": "unidentified",
+     "role": "guitar"
+    },
+    {
+     "name": "unidentified",
+     "role": "bass"
+    },
+    {
+     "name": "unidentified",
+     "role": "drums#"
+    },
+    {
+     "name": "poss. Vic Davis or Freddie Hayes",
+     "role": "piano"
+    },
+    {
+     "name": "Fred Horton",
+     "role": "harmonica*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D11",
+     "title": "Go And Wash Your Dirty Feet#",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/12"
+     ]
+    },
+    {
+     "number": "D12",
+     "title": "Shadows On The Old Bayou",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/13"
+     ]
+    },
+    {
+     "number": "D13",
+     "title": "Talk Gobbler Talk (Old Gobbler)",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/14"
+     ]
+    },
+    {
+     "number": "D14",
+     "title": "Smokey Joe's Barbeque*#",
+     "writers": [
+      "Johnny Horton",
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/15"
+     ]
+    },
+    {
+     "number": "D15",
+     "title": "It's A Long Rocky Road*",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/16"
+     ]
+    },
+    {
+     "number": "D16",
+     "title": "My Gal Comes From Heaven",
+     "writers": [
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Early 1950s",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "unidentified",
+     "role": "piano"
+    },
+    {
+     "name": "Fred Horton",
+     "role": "harmonica*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D17",
+     "title": "Janie",
+     "writers": [
+      "Fred Horton",
+      "Wes Bryan?"
+     ],
+     "cds": [
+      "BCD 16222-7/18"
+     ]
+    },
+    {
+     "number": "D18",
+     "title": "My Pretty Little Gal From Dixie*",
+     "writers": [
+      "Fred Horton",
+      "Wes Bryan?"
+     ],
+     "cds": [
+      "BCD 16222-7/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Ca. 1952",
+   "place": "Los Angeles/Hollywood, California",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Johnny 'Hillbilly Barton' Grimes",
+     "role": "guitar/vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D19",
+     "title": "Somebody's Rockin' My Broken Heart",
+     "writers": [
+      "Johnny Horton",
+      "Johnny Grimes"
+     ],
+     "cds": [
+      "BCD 16222-7/20"
+     ]
+    },
+    {
+     "number": "D20",
+     "title": "Somebody's Rockin' My Broken Heart",
+     "writers": [
+      "Johnny Horton",
+      "Johnny Grimes"
+     ],
+     "cds": [
+      "BCD 16222-7/21"
+     ]
+    },
+    {
+     "number": "D20A",
+     "title": "Somebody's Rockin' My Broken Heart",
+     "writers": [
+      "Johnny Horton",
+      "Johnny Grimes"
+     ],
+     "cds": [
+      "BCD 16222-7/22"
+     ]
+    },
+    {
+     "number": "D20B",
+     "title": "Somebody's Rockin' My Broken Heart*",
+     "writers": [
+      "Johnny Horton",
+      "Johnny Grimes"
+     ],
+     "cds": [
+      "BCD 16222-7/23"
+     ]
+    },
+    {
+     "number": "D21",
+     "title": "I'll Fill A Drunkard's Grave",
+     "cds": [
+      "BCD 16222-7/24"
+     ]
+    },
+    {
+     "number": "D21A",
+     "title": "I'll Fill A Drunkard's Grave*",
+     "cds": [
+      "BCD 16222-7/25"
+     ]
+    },
+    {
+     "number": "D22",
+     "title": "Bawlin' Baby*",
+     "writers": [
+      "Johnny Grimes",
+      "Fabor Robison"
+     ],
+     "cds": [
+      "BCD 16222-7/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Ca. 1952",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar"
+    },
+    {
+     "name": "unidentified",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Fred Horton",
+     "role": "harmonica"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D23",
+     "title": "Betty Lorraine",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/27"
+     ]
+    },
+    {
+     "number": "D24",
+     "title": "First Train Headin' South",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/28"
+     ]
+    },
+    {
+     "number": "D25",
+     "title": "Down That River Road",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/29"
+     ]
+    },
+    {
+     "number": "D26",
+     "title": "Confusion",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/30"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Ca. 1952",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D27",
+     "title": "Ridin' Down The Rocky Trail",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/31"
+     ]
+    },
+    {
+     "number": "D28",
+     "title": "Down That River Road",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/32"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Ca. 1952",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    },
+    {
+     "name": "unidentified",
+     "role": "lead guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D29",
+     "title": "First Train Headin' South",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/33"
+     ]
+    },
+    {
+     "number": "D29A",
+     "title": "First Train Headin' South",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/34"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "???",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    },
+    {
+     "name": "unidentified",
+     "role": "guitar"
+    },
+    {
+     "name": "unidentified",
+     "role": "steel guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D30",
+     "title": "None of You But All Of Me",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-7/35"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Ca. late 1952/early 1953",
+   "place": "probably Shreveport, Louisiana",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    },
+    {
+     "name": "possibly Roy Sneed",
+     "role": "lead guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D31",
+     "title": "None Of You But All Of Me",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/1"
+     ]
+    },
+    {
+     "number": "D32",
+     "title": "Dark-Eyed Beauty From Cuba",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Ca. late 1952/early 1953",
+   "place": "probably Shreveport, Louisiana",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D33",
+     "title": "I Won't Get Dreamy Eyed (incomplete)",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/3"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The writer is printed as Johnny Horton here and as Joe Nixon - Tommy Thomas for the Mercury recording, no. 40."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Ca. late 1952/early 1953",
+   "place": "probably Shreveport, Louisiana",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal/spoken intros"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D34",
+     "title": "All For The Love Of A Girl",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/4"
+     ]
+    },
+    {
+     "number": "D35",
+     "title": "I Wish Heartaches Were Strangers",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/5"
+     ]
+    },
+    {
+     "number": "D36",
+     "title": "Love And Tell",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/6"
+     ]
+    },
+    {
+     "number": "D37",
+     "title": "Honky-Tonk Jelly Roll Blues",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Ca. late 1952/early 1953",
+   "place": "possibly Shreveport, Louisiana",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    },
+    {
+     "name": "poss. Bob Stegall or Jimmy Evans",
+     "role": "steel guitar"
+    },
+    {
+     "name": "poss. Vera 'Dido' Rowley",
+     "role": "bass"
+    },
+    {
+     "name": "poss. Evelyn Rowley",
+     "role": "piano"
+    },
+    {
+     "name": "poss. Jerry Rowley",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D38",
+     "title": "Honky-Tonk Jelly Roll Blues",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Ca. early 1953",
+   "place": "probably Shreveport, Louisiana",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    },
+    {
+     "name": "possibly Roy Sneed",
+     "role": "lead guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D39",
+     "title": "You, You, You",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/9"
+     ]
+    },
+    {
+     "number": "D40",
+     "title": "All For The Love Of A Girl",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/10"
+     ]
+    },
+    {
+     "number": "D41",
+     "title": "Because I'm A Jealous Man",
+     "cds": [
+      "BCD 16222-8/11"
+     ]
+    },
+    {
+     "number": "D42",
+     "title": "My Heart Stopped Trembled And Died",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/12"
+     ]
+    },
+    {
+     "number": "D43",
+     "title": "You're The One For Me",
+     "cds": [
+      "BCD 16222-8/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "1953",
+   "place": "probably Shreveport, Louisiana",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    },
+    {
+     "name": "unidentified",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D44",
+     "title": "Broken Hearted Gypsy",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "1953",
+   "place": "probably Shreveport, Louisiana",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    },
+    {
+     "name": "possibly Roy Sneed",
+     "role": "lead guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D45",
+     "title": "The Devil Made A Masterpiece",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/15"
+     ]
+    },
+    {
+     "number": "D46",
+     "title": "The Train With The Rumba Beat",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/16"
+     ]
+    },
+    {
+     "number": "D47",
+     "title": "Church By The Side Of The Road",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/17"
+     ]
+    },
+    {
+     "number": "D48",
+     "title": "I'm The One That Breaks In Two",
+     "cds": [
+      "BCD 16222-8/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Ca. 1953",
+   "place": "KWKH Studios, Shreveport, Louisiana",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D49",
+     "title": "Bob Sullivan Stomp",
+     "cds": [
+      "BCD 16222-8/19"
+     ]
+    },
+    {
+     "number": "D50",
+     "title": "Stomping At KWKH Studios",
+     "cds": [
+      "BCD 16222-8/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Ca. 1952-54",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    },
+    {
+     "name": "unidentified",
+     "role": "2nd guitar (where heard)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D51",
+     "title": "I'm A Fishin' Man",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/21"
+     ]
+    },
+    {
+     "number": "D52",
+     "title": "A Lifetime Ago",
+     "cds": [
+      "BCD 16222-8/22"
+     ]
+    },
+    {
+     "number": "D53",
+     "title": "Electricity",
+     "cds": [
+      "BCD 16222-8/23"
+     ]
+    },
+    {
+     "number": "D54",
+     "title": "My Heart Stopped, Trembled, And Died",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/24"
+     ]
+    },
+    {
+     "number": "D55",
+     "title": "Somebody's Been Beatin' My Time",
+     "cds": [
+      "BCD 16222-8/25"
+     ]
+    },
+    {
+     "number": "D56",
+     "title": "Blow Your Whistle",
+     "cds": [
+      "BCD 16222-8/26"
+     ]
+    },
+    {
+     "number": "D57",
+     "title": "Confusion",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/27"
+     ]
+    },
+    {
+     "number": "D58",
+     "title": "How You Gonna Make It",
+     "cds": [
+      "BCD 16222-8/28"
+     ]
+    },
+    {
+     "number": "D59",
+     "title": "I Got A Slow Leak",
+     "cds": [
+      "BCD 16222-8/29"
+     ]
+    },
+    {
+     "number": "D59A",
+     "title": "I Got A Slow Leak",
+     "cds": [
+      "BCD 16222-8/30"
+     ]
+    },
+    {
+     "number": "D60",
+     "title": "Baby Darling",
+     "cds": [
+      "BCD 16222-8/31"
+     ]
+    },
+    {
+     "number": "D61",
+     "title": "Where Do You Think You Would Stand",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/32"
+     ]
+    },
+    {
+     "number": "D62",
+     "title": "Why Did It Happen To Me",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/33"
+     ]
+    },
+    {
+     "number": "D63",
+     "title": "Won't You Love Me, Love Me, Love Me",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/34"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Ca. 1952-54",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    },
+    {
+     "name": "possibly Roy Sneed",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D64",
+     "title": "Upon My Heart",
+     "cds": [
+      "BCD 16222-8/35"
+     ]
+    },
+    {
+     "number": "D65",
+     "title": "John Henry",
+     "writers": [
+      "traditional"
+     ],
+     "cds": [
+      "BCD 16222-8/36"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Ca. 1954-55",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    },
+    {
+     "name": "poss. unidentified",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D66",
+     "title": "You Don't Move Me Baby Anymore",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-8/37"
+     ]
+    },
+    {
+     "number": "D67",
+     "title": "What Will I Do Without You (guitar)",
+     "cds": [
+      "BCD 16222-8/38"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Ca. mid-to-late 1950s?",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    },
+    {
+     "name": "unidentified",
+     "role": "2nd guitar (where heard)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D68",
+     "title": "Memphis To Mobile",
+     "writers": [
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-9/1"
+     ]
+    },
+    {
+     "number": "D69",
+     "title": "Schottische In Texas",
+     "writers": [
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-9/2"
+     ]
+    },
+    {
+     "number": "D70",
+     "title": "That Boy's Got The Habit",
+     "writers": [
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-9/3"
+     ]
+    },
+    {
+     "number": "D71",
+     "title": "Take It Like A Man (false start)",
+     "writers": [
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-9/4"
+     ]
+    },
+    {
+     "number": "D71A",
+     "title": "Take It Like A Man",
+     "writers": [
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-9/5"
+     ]
+    },
+    {
+     "number": "D72",
+     "title": "Witch Walkin' Baby",
+     "writers": [
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-9/6"
+     ]
+    },
+    {
+     "number": "D73",
+     "title": "Alley Girl Ways",
+     "writers": [
+      "Wes Bryan"
+     ],
+     "cds": [
+      "BCD 16222-9/7"
+     ]
+    },
+    {
+     "number": "D74",
+     "title": "Back Up Train",
+     "writers": [
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-9/8"
+     ]
+    },
+    {
+     "number": "D75",
+     "title": "Streets Of Dodge",
+     "writers": [
+      "Fred Horton",
+      "Wes Bryan"
+     ],
+     "cds": [
+      "BCD 16222-9/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Late 1950s",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    },
+    {
+     "name": "unidentified",
+     "role": "lead guitar*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D76",
+     "title": "Sal's Got A Sugar Lip (guitar)",
+     "writers": [
+      "Jimmie Driftwood"
+     ],
+     "cds": [
+      "BCD 16222-9/10"
+     ]
+    },
+    {
+     "number": "D76A",
+     "title": "Sal's Got A Sugar Lip*",
+     "writers": [
+      "Jimmie Driftwood"
+     ],
+     "cds": [
+      "BCD 16222-9/11"
+     ]
+    },
+    {
+     "number": "D77",
+     "title": "Johnny Reb",
+     "writers": [
+      "Merle Kilgore"
+     ],
+     "cds": [
+      "BCD 16222-9/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "1960",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D78",
+     "title": "North To Alaska",
+     "writers": [
+      "Johnny Horton",
+      "Tillman Franks"
+     ],
+     "cds": [
+      "BCD 16222-9/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Demo Discography",
+   "date": "Ca. early October 1960",
+   "place": "New York, New York",
+   "personnel": [
+    {
+     "name": "Johnny Horton",
+     "role": "guitar/vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "D79",
+     "title": "Why Did It Happen To Me?",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-9/14"
+     ]
+    },
+    {
+     "number": "D80",
+     "title": "Broken Hearted Gypsy",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-9/15"
+     ]
+    },
+    {
+     "number": "D81",
+     "title": "The Train With The Rumba Beat?",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-9/16"
+     ]
+    },
+    {
+     "number": "D82",
+     "title": "Lovely Gal",
+     "cds": [
+      "BCD 16222-9/17"
+     ]
+    },
+    {
+     "number": "D83",
+     "title": "That Boy's Got The Habit",
+     "writers": [
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-9/18"
+     ]
+    },
+    {
+     "number": "D84",
+     "title": "Hot In The Sugar Cane Field",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-9/19"
+     ]
+    },
+    {
+     "number": "D85",
+     "title": "You Don't Move Me Baby Anymore",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-9/20"
+     ]
+    },
+    {
+     "number": "D86",
+     "title": "Mean Witch Walk",
+     "cds": [
+      "BCD 16222-9/21"
+     ]
+    },
+    {
+     "number": "D87",
+     "title": "The Vanishing Race",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-9/22"
+     ]
+    },
+    {
+     "number": "D88",
+     "title": "Church By The Side Of The Road",
+     "writers": [
+      "Johnny Horton"
+     ],
+     "cds": [
+      "BCD 16222-9/23"
+     ]
+    },
+    {
+     "number": "D89",
+     "title": "I Just Don't Like This Kind Of Living",
+     "writers": [
+      "Hank Williams"
+     ],
+     "cds": [
+      "BCD 16222-9/24"
+     ]
+    },
+    {
+     "number": "D90",
+     "title": "Take It Like A Man",
+     "writers": [
+      "Fred Horton"
+     ],
+     "cds": [
+      "BCD 16222-9/25"
+     ]
+    },
+    {
+     "number": "D91",
+     "title": "Hank And Joe And Me",
+     "writers": [
+      "Johnny Cash"
+     ],
+     "cds": [
+      "BCD 16222-9/26"
+     ]
+    },
+    {
+     "number": "D92",
+     "title": "Ole Slewfoot",
+     "writers": [
+      "Howard Hausey",
+      "Eddie Manney"
+     ],
+     "cds": [
+      "BCD 16222-9/27"
+     ]
+    },
+    {
+     "number": "D93",
+     "title": "Electricity",
+     "cds": [
+      "BCD 16222-9/28"
+     ]
+    },
+    {
+     "number": "D94",
+     "title": "The Golden Rocket",
+     "writers": [
+      "Clarence Snow"
+     ],
+     "cds": [
+      "BCD 16222-9/29"
+     ]
+    },
+    {
+     "number": "D95",
+     "title": "Old Blind Barnabas",
+     "writers": [
+      "traditional"
+     ],
+     "cds": [
+      "BCD 16222-9/30"
+     ]
+    },
+    {
+     "number": "D96",
+     "title": "Evil Hearted Me",
+     "cds": [
+      "BCD 16222-9/31"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The writer is blank here. For the overdubbed version, no. 147, the book credits Johnny Horton."
+      }
+     ]
+    },
+    {
+     "number": "D97",
+     "title": "Rock Island Line",
+     "writers": [
+      "traditional"
+     ],
+     "cds": [
+      "BCD 16222-9/32"
+     ]
+    },
+    {
+     "number": "D98",
+     "title": "Shake Rattle And Roll",
+     "writers": [
+      "Charles Calhoun"
+     ],
+     "cds": [
+      "BCD 16222-9/33"
+     ]
+    },
+    {
+     "number": "D99",
+     "title": "I Gave My Love A Cherry",
+     "writers": [
+      "traditional"
+     ],
+     "cds": [
+      "BCD 16222-9/34"
+     ]
+    },
+    {
+     "number": "D100",
+     "title": "Whatcha Gonna Do",
+     "cds": [
+      "BCD 16222-9/35"
+     ]
+    },
+    {
+     "number": "D101",
+     "title": "Hooray For That Little Difference",
+     "writers": [
+      "Autry Inman"
+     ],
+     "cds": [
+      "BCD 16222-9/36"
+     ]
+    },
+    {
+     "number": "D102",
+     "title": "A-Sleeping At The Foot Of The Bed",
+     "writers": [
+      "Wilson",
+      "Patrick"
+     ],
+     "cds": [
+      "BCD 16222-9/37"
+     ]
+    },
+    {
+     "number": "D103",
+     "title": "Old Dan Tucker",
+     "writers": [
+      "traditional"
+     ],
+     "cds": [
+      "BCD 16222-9/38"
+     ]
+    },
+    {
+     "number": "D104",
+     "title": "The Gosh Darn Wheel",
+     "writers": [
+      "traditional"
+     ],
+     "cds": [
+      "BCD 16222-9/39"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The writer is printed \"traditional\" here and Johnny Horton for the overdubbed version, no. 150."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "DLP 3221/25221": "Johnny Horton",
+  "BR 104": "Done Rovin'",
+  "JM/JS 6012": "The Voice Of Johnny Horton",
+  "JM/JS 6060": "All For The Love Of A Girl",
+  "SLP 256": "The Country Music Hall Of Fame, Volume 3 (various artists)",
+  "SLP 295": "The Country Music Hall Of Fame, Volume 4 (various artists)",
+  "SLP 325": "Bummin' Around (Jimmy Dean and Johnny Horton)",
+  "SLP 390": "Country Music Hall Of Fame, Volume 6 (various artists)",
+  "DLP 619": "Country And Western Jamboree (various artists)",
+  "CMH 220": "The Early (Very Rare Tracks)",
+  "CCL 1121": "Early Rock & Country Styles",
+  "CCL 1140": "Rockin' Rollin' Horton",
+  "CLP 5290/CST 290": "Country Style With Billy Barton And Don Hughes",
+  "CST 485": "Johnny Horton Sings",
+  "CS 1018/CM 2018": "Favorites (Johnny Horton and Sonny James)",
+  "CS 1072/CM 2072": "Country & Western Jamboree (various artists)",
+  "MG 20478": "The Fantastic Johnny Horton",
+  "MG 20360": "A Night At The Louisiana Hayride (various artists)",
+  "MGW 12200/SRW 16200": "A Night At The Louisiana Hayride (various artists; Wing reissue)",
+  "MGW 12297/SRW 16297": "Honky Tonk Favorites (various artists)",
+  "CL 1721/CS 8779": "Honky-Tonk Man",
+  "CL 1362/CS 8167": "The Spectacular Johnny Horton",
+  "CL 1478/CS 8269": "Johnny Horton Makes History",
+  "CL 1596/CS 8396": "Johnny Horton's Greatest Hits",
+  "CL 2299/CS 9099": "I Can't Forget You",
+  "CS 9940": "On The Road",
+  "HS 11291": "The Unforgettable Johnny Horton",
+  "HS 11384": "The Legendary Johnny Horton",
+  "Sesac A 1201 (12\" & 16\")": "Johnny Horton Sings Free And Easy",
+  "BFX 15289": "The Early Years (7-LP box)",
+  "BFX 15069": "Rockin' Rollin' Johnny Horton",
+  "BFX 15248": "Rockin' Rollin' Horton, Vol. 2",
+  "BAF 18008": "The Fantastic Johnny Horton (Bear Family)",
+  "BCD 16222": "The Singing Fisherman: The Complete Recordings",
+  "BCD 16258": "The Early Years",
+  "BCD 15470": "1956-1960",
+  "BCD 15543": "Rockin' Rollin' Johnny Horton",
+  "BCD 15936": "That'll Flat Git It! Vol. 8 (various artists)",
+  "BCD 16354": "Take Me Like I Am: Gonna Shake This Shack Tonight",
+  "BCD 16384": "The Ballads Of Johnny Horton"
+ },
+ "parts": [
+  {
+   "heading": "The Cormac / Abbott Discography",
+   "short": "Cormac/Abbott"
+  },
+  {
+   "heading": "The Mercury Discography",
+   "short": "Mercury"
+  },
+  {
+   "heading": "The Columbia Discography",
+   "short": "Columbia"
+  },
+  {
+   "heading": "The Demo Discography",
+   "short": "Demos"
+  }
+ ]
+}

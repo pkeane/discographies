@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Jimmy Martin</h1>
 <p>Discography, 1954–1974: RCA Victor, Decca and MCA. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters.</p>
+<p><a href="jimmy_martin.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -94,6 +95,7 @@ T|number|masters (;)|title|writers|singles (;)|LPs (;)|CDs (;)
 N|note printed in the book
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|The RCA Victor / Decca Discography, 1954–1974|1954
@@ -336,6 +338,13 @@ A|DL7 5343|I'd Like To Be Sixteen Again
 A|CB 20010|Moonshine Hollow
 A|MCA 435|Fly Me To Frisco
 A|BCD 15705|Jimmy Martin And The Sunny Mountain Boys
+L|De|Decca
+L|ED|Decca EP
+L|MCA|MCA
+L|20/47-|RCA Victor single, on 78 and 45 rpm
+L|DL|Decca LP
+L|CB|Coral LP
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -376,6 +385,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

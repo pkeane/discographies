@@ -77,6 +77,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Carter Family</h1>
 <p>Discography, 1927–1941: Victor, ARC, Decca, OKeh and Bluebird. Recording sessions, personnel, master numbers, 78 rpm records, LP and CD releases, and songwriters. The session data is from a web list (see Notes).</p>
+<p><a href="carter_family.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -96,6 +97,7 @@ N|note taken from the list
 E|note added by the editor
 A|LP or CD number|album title                (end of file)
 Several values in one field: separated by "; ". Writers: separated by " - ".
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|The Carter Family: recordings of 1927–1941|1927–1941
@@ -557,6 +559,36 @@ A|OHS-90045|From 1936 Radio Transcription
 A|TLCW-06|Country & Western Classics
 A|MCAD-10088|Country Music Hall Of Fame
 A|KMCD-3811|Country Music Hall Of Fame 1970
+L|Vi|Victor
+L|Bb|Bluebird
+L|El|Electradisk
+L|Sr|Sunrise
+L|MW|Montgomery Ward
+L|Twin|Twin (India)
+L|ARC|American Record Corporation, numbers used on several of its labels
+L|Ba|Banner
+L|Me|Melotone
+L|Or|Oriole
+L|Pe|Perfect
+L|Ro|Romeo
+L|Cq|Conqueror
+L|Vo|Vocalion
+L|Co|Columbia
+L|De|Decca
+L|OK|OKeh
+L|RCA|RCA Victor
+L|CAL, CAS, ACL|RCA Camden LP
+L|LPM, CPM|RCA Victor LP
+L|RA|RCA Victor LP (Japan)
+L|HL|Harmony LP
+L|DL|Decca LP
+L|CMH|CMH LP
+L|ACM|Anthology Of Country Music LP
+L|VIM|MCA LP (Japan)
+L|OHS|Old Homestead LP
+L|TLCW|Time-Life LP
+L|BCD|Bear Family CD
+L|MCAD|MCA CD
 </script>
 
 <script>
@@ -591,6 +623,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), by:f[7], s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

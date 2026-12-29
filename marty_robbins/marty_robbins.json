@@ -1,0 +1,3459 @@
+{
+ "title": "Marty Robbins",
+ "page": "https://pkeane.github.io/discographies/marty_robbins/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Marty Robbins, 3rd version",
+   "number": "Praguefrank web list",
+   "period": "1958–1979",
+   "compilers": [
+    "Richard Weize",
+    "Michel Ruppli",
+    "Praguefrank",
+    "Carl G. Cederblad",
+    "Kittra Moore",
+    "Thieu Van deVorst",
+    "Jeremy Roberts",
+    "Wolf-Ruediger Sommer",
+    "Henk Scholts",
+    "Rick Ferron",
+    "Lennart Gustavsson"
+   ]
+  }
+ ],
+ "labels": {
+  "Co": "Columbia",
+  "B": "Columbia EP",
+  "MCA": "MCA",
+  "CL": "Columbia LP",
+  "CS": "Columbia LP",
+  "C": "Columbia LP",
+  "KC": "Columbia LP",
+  "KG": "Columbia LP",
+  "GP": "Columbia LP",
+  "JC": "Columbia LP",
+  "HS": "Harmony LP",
+  "H": "Harmony LP",
+  "KH": "Harmony LP",
+  "DS": "Columbia Record Club LP",
+  "BFX": "Bear Family LP",
+  "BCD": "Bear Family CD",
+  "C2K": "Columbia CD",
+  "CK": "Columbia CD"
+ },
+ "sessions": [
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "October 11, 1958",
+   "details": "00:00-03:30",
+   "place": "Radio Recorders Annex Studio, 1032 North Sycamore Street, Hollywood 38, California",
+   "producer": "Mitch Miller",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Ray Conniff",
+     "role": "leader"
+    },
+    {
+     "name": "Bill Pitman",
+     "role": "guitar"
+    },
+    {
+     "name": "Hilmer Timbrell",
+     "role": "guitar"
+    },
+    {
+     "name": "Trefoni Rizzi",
+     "role": "guitar"
+    },
+    {
+     "name": "Allan Reuss",
+     "role": "guitar"
+    },
+    {
+     "name": "Philip Stevens",
+     "role": "bass"
+    },
+    {
+     "name": "Ted Romersa",
+     "role": "drums"
+    },
+    {
+     "name": "Si Zentner",
+     "role": "trombone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "135",
+     "masters": [
+      "RHCO 40990-3",
+      "JRZSP 40990"
+     ],
+     "title": "The Hanging Tree",
+     "writers": [
+      "Jerry Livingston",
+      "Mack David"
+     ],
+     "singles": [
+      "Co 41325",
+      "Co 33231",
+      "B 2152"
+     ],
+     "albums": [
+      "CL 1325",
+      "KH 30136",
+      "GP 15",
+      "KH 32286",
+      "BFX 15105"
+     ],
+     "cds": [
+      "BCD 15646-1/23",
+      "BCD 15567"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list does not name BCD 15646 for this title, but it is on the CD case. KH 30136 is probably a misprint for H 30316 (El Paso), which has this title in Praguefrank’s list of albums."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "April 7, 1959",
+   "details": "13:00-21:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    },
+    {
+     "name": "Glaser Brothers",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "137",
+     "masters": [
+      "CO 63100-5",
+      "OB 1814"
+     ],
+     "title": "Cool Water",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 13493"
+     ],
+     "albums": [
+      "CS 8158",
+      "GP 15",
+      "KH 31561",
+      "KH 32286"
+     ],
+     "cds": [
+      "BCD 15646-1/2"
+     ]
+    },
+    {
+     "number": "138",
+     "masters": [
+      "CO 63101-11",
+      "OB 1815"
+     ],
+     "title": "In The Valley",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "B 13492"
+     ],
+     "albums": [
+      "CS 8158"
+     ],
+     "cds": [
+      "BCD 15646-1/3"
+     ]
+    },
+    {
+     "number": "139",
+     "masters": [
+      "CO 63102-2",
+      "OB 1816"
+     ],
+     "title": "Running Gun",
+     "writers": [
+      "Jim Glaser",
+      "Tompall Glaser"
+     ],
+     "singles": [
+      "Co 41511",
+      "B 13492"
+     ],
+     "albums": [
+      "CS 8158"
+     ],
+     "cds": [
+      "BCD 15646-1/4"
+     ]
+    },
+    {
+     "number": "140",
+     "masters": [
+      "CO 63103-6",
+      "OB 1817"
+     ],
+     "title": "El Paso (long version – mono)",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co 41511",
+      "Co 33013",
+      "B 13491"
+     ],
+     "albums": [
+      "CS 8435",
+      "CS 8487",
+      "GP 15"
+     ],
+     "cds": [
+      "BCD 15646-1/1",
+      "C2K 48537"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The version of the single, according to Praguefrank’s list of albums, which has “album version” for the LP. The CD case has “long version – mono” here and “short version – stereo” for no. 140A."
+      }
+     ]
+    },
+    {
+     "number": "140A",
+     "masters": [
+      "CO 63103-6",
+      "OB 1817"
+     ],
+     "title": "El Paso (short version – stereo)",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co S7-30511"
+     ],
+     "albums": [
+      "CS 8158"
+     ],
+     "cds": [
+      "BCD 15646-2/25"
+     ]
+    },
+    {
+     "number": "141",
+     "masters": [
+      "CO 63104",
+      "OB 1818",
+      "ZSP 48864"
+     ],
+     "title": "Big Iron",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co 41589",
+      "Co 33045",
+      "Co S7-30589",
+      "B 13492"
+     ],
+     "albums": [
+      "CS 8158",
+      "CS 8276",
+      "CS 8435",
+      "GP 15",
+      "KG 31361",
+      "KH 32286",
+      "C2 38870"
+     ],
+     "cds": [
+      "BCD 15646-1/5",
+      "CK 57695"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "CK 57695 has a version with an overdubbed vocal by Michael Martin Murphey."
+      }
+     ]
+    },
+    {
+     "number": "142",
+     "masters": [
+      "CO 63105-6",
+      "OB 1819"
+     ],
+     "title": "The Master's Call",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "B 13493"
+     ],
+     "albums": [
+      "CS 8158",
+      "HS 11338"
+     ],
+     "cds": [
+      "BCD 15646-1/6"
+     ]
+    },
+    {
+     "number": "143",
+     "masters": [
+      "CO 63106-3",
+      "OB 1820"
+     ],
+     "title": "The Little Green Valley",
+     "writers": [
+      "Carson Robison"
+     ],
+     "singles": [
+      "B 13493"
+     ],
+     "albums": [
+      "CS 8158"
+     ],
+     "cds": [
+      "BCD 15646-1/7"
+     ]
+    },
+    {
+     "number": "144",
+     "masters": [
+      "CO 63107",
+      "OB 1821"
+     ],
+     "title": "A Hundred And Sixty Acres",
+     "writers": [
+      "Dave Kapp"
+     ],
+     "singles": [
+      "B 13491"
+     ],
+     "albums": [
+      "CS 8158",
+      "KH 32286"
+     ],
+     "cds": [
+      "BCD 15646-1/8"
+     ]
+    },
+    {
+     "number": "145",
+     "masters": [
+      "CO 63108-9",
+      "OB 1822"
+     ],
+     "title": "Billy The Kid",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 13493"
+     ],
+     "albums": [
+      "CS 8158"
+     ],
+     "cds": [
+      "BCD 15646-1/9"
+     ]
+    },
+    {
+     "number": "146",
+     "masters": [
+      "CO 63109-3",
+      "OB 1823"
+     ],
+     "title": "The Strawberry Roan",
+     "writers": [
+      "Curley Fletcher"
+     ],
+     "singles": [
+      "B 13491"
+     ],
+     "albums": [
+      "CS 8158",
+      "GP 15",
+      "BFX 15146"
+     ],
+     "cds": [
+      "BCD 15646-1/10"
+     ]
+    },
+    {
+     "number": "147",
+     "masters": [
+      "CO 63110-2",
+      "OB 1824"
+     ],
+     "title": "They're Hanging Me Tonight",
+     "writers": [
+      "James N. Low",
+      "Art Wolpert"
+     ],
+     "singles": [
+      "B 13491"
+     ],
+     "albums": [
+      "CS 8158"
+     ],
+     "cds": [
+      "BCD 15646-1/11"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Deaddisc has Lowe and Wolfe as the writers. Wikipedia agrees with MusicBrainz, apart from first names."
+      }
+     ]
+    },
+    {
+     "number": "148",
+     "masters": [
+      "CO 63111",
+      "OB 1825"
+     ],
+     "title": "Utah Carol",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 13492"
+     ],
+     "albums": [
+      "CS 8158"
+     ],
+     "cds": [
+      "BCD 15646-1/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "February 4, 1960",
+   "details": "23:00-02:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "James Glaser",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "157",
+     "masters": [
+      "CO 64389",
+      "OB 2073"
+     ],
+     "title": "Saddle Tramp",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co 41589",
+      "Co S7-30589"
+     ],
+     "albums": [
+      "CS 8435",
+      "DS 237",
+      "BFX 15146"
+     ],
+     "cds": [
+      "BCD 15646-1/13"
+     ]
+    },
+    {
+     "number": "158",
+     "masters": [
+      "CO 64390",
+      "OB 2074"
+     ],
+     "title": "She Was Young And She Was Pretty",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "B 14183"
+     ],
+     "albums": [
+      "CS 8272",
+      "BFX 15146"
+     ],
+     "cds": [
+      "BCD 15646-1/14"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "B 14183 is as printed in the list of sessions. Praguefrank’s list of EPs has this title on B 14813."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "March 1, 1960",
+   "details": "19:00-22:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "James Glaser",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "159",
+     "masters": [
+      "CO 64739",
+      "OB 2105"
+     ],
+     "title": "Streets Of Laredo",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "B 14811"
+     ],
+     "albums": [
+      "CS 8272",
+      "CS 8435",
+      "GP 15",
+      "KG 31361",
+      "BFX 15146"
+     ],
+     "cds": [
+      "BCD 15646-1/15"
+     ]
+    },
+    {
+     "number": "160",
+     "masters": [
+      "CO 64740",
+      "OB 2106"
+     ],
+     "title": "Little Joe, The Wrangler",
+     "writers": [
+      "Jack Thorp"
+     ],
+     "singles": [
+      "B 14812"
+     ],
+     "albums": [
+      "CS 8272",
+      "GP 15",
+      "BFX 15146"
+     ],
+     "cds": [
+      "BCD 15646-1/16"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Deaddisc has “traditional”, also for nos. 146, 161, 197, 218 and 393. The writers shown for these are from MusicBrainz."
+      }
+     ]
+    },
+    {
+     "number": "161",
+     "masters": [
+      "CO 64741",
+      "OB 2107"
+     ],
+     "title": "I've Got No Use For The Women",
+     "writers": [
+      "Prescott Brown",
+      "Dean Fitzer",
+      "Travis B. Hale"
+     ],
+     "singles": [
+      "B 14812"
+     ],
+     "albums": [
+      "CS 8272",
+      "BFX 15146"
+     ],
+     "cds": [
+      "BCD 15646-1/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "March 2, 1960",
+   "details": "19:30-22:30",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "162",
+     "masters": [
+      "CO 64742",
+      "OB 2108"
+     ],
+     "title": "Billy Venero",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "DS 237",
+      "BFX 15146"
+     ],
+     "cds": [
+      "BCD 15646-1/18"
+     ]
+    },
+    {
+     "number": "163",
+     "masters": [
+      "CO 64743",
+      "OB 2109"
+     ],
+     "title": "This Peaceful Sod",
+     "writers": [
+      "Jim Glaser"
+     ],
+     "singles": [
+      "B 14813"
+     ],
+     "albums": [
+      "CS 8272",
+      "BFX 15146"
+     ],
+     "cds": [
+      "BCD 15646-1/19"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has The Peaceful Sod; the CD case and the album list have This. The writer’s name is as in Wikipedia; MusicBrainz has James Glaser."
+      }
+     ]
+    },
+    {
+     "number": "164",
+     "masters": [
+      "CO 64744",
+      "OB 2110"
+     ],
+     "title": "Five Brothers",
+     "writers": [
+      "Tompall Glaser"
+     ],
+     "singles": [
+      "Co 41771",
+      "B 14812"
+     ],
+     "albums": [
+      "CS 8272",
+      "KH 32286",
+      "BFX 15146"
+     ],
+     "cds": [
+      "BCD 15646-1/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "March 8, 1960",
+   "details": "14:30-18:30",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    },
+    {
+     "name": "Karl Garvin",
+     "role": "trumpet"
+    },
+    {
+     "name": "Bill McElhiney",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "165",
+     "masters": [
+      "CO 64745",
+      "OB 2118"
+     ],
+     "title": "San Angelo",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "B 14811"
+     ],
+     "albums": [
+      "CS 8272",
+      "BFX 15146"
+     ],
+     "cds": [
+      "BCD 15646-1/21"
+     ]
+    },
+    {
+     "number": "166",
+     "masters": [
+      "CO 64746",
+      "OB 2119"
+     ],
+     "title": "Song Of The Bandit",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "singles": [
+      "B 14812"
+     ],
+     "albums": [
+      "CS 8272",
+      "BFX 15146"
+     ],
+     "cds": [
+      "BCD 15646-2/3"
+     ]
+    },
+    {
+     "number": "167",
+     "masters": [
+      "CO 64747",
+      "OB 2120"
+     ],
+     "title": "Wind",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "albums": [
+      "KC2 39575",
+      "BFX 15146"
+     ],
+     "cds": [
+      "BCD 15646-2/4"
+     ]
+    },
+    {
+     "number": "168",
+     "masters": [
+      "CO 64748",
+      "OB 2121"
+     ],
+     "title": "Prairie Fire",
+     "writers": [
+      "Joe Babcock"
+     ],
+     "singles": [
+      "B 14811"
+     ],
+     "albums": [
+      "CS 8272",
+      "BFX 15146"
+     ],
+     "cds": [
+      "BCD 15646-2/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "MusicBrainz names Marty Robbins as the writer. Deaddisc and Wikipedia have Joe Babcock."
+      }
+     ]
+    },
+    {
+     "number": "169",
+     "masters": [
+      "CO 64749",
+      "OB 2122"
+     ],
+     "title": "My Love",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "B 14811"
+     ],
+     "albums": [
+      "CS 8272",
+      "BFX 15146"
+     ],
+     "cds": [
+      "BCD 15646-2/6"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank’s list of EPs has this title on B 14813, not B 14811."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "March 25, 1960",
+   "details": "19:45-22:45",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Hank Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "172",
+     "masters": [
+      "CO 64848-3",
+      "OB 2180"
+     ],
+     "title": "Ride Cowboy Ride",
+     "writers": [
+      "Lee Emerson"
+     ],
+     "singles": [
+      "Co 41771",
+      "B 14813"
+     ],
+     "albums": [
+      "CS 8272",
+      "CS 8435",
+      "KG 30881",
+      "KH 32286",
+      "BFX 15146"
+     ],
+     "cds": [
+      "BCD 15646-2/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "May 25, 1960",
+   "details": "19:45-22:45",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Hank Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "173",
+     "masters": [
+      "CO 64929",
+      "OB 2219"
+     ],
+     "title": "Red River Valley",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "CS 8435",
+      "GP 15",
+      "KG 33361",
+      "KH 32286",
+      "BFX 15146"
+     ],
+     "cds": [
+      "BCD 15646-2/8"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "KG 33361 is probably a misprint for KG 31361, which has this title in Praguefrank’s list of albums, and the two are put together in the Albums view."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "July 13, 1960",
+   "details": "14:30-18:30",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "177",
+     "masters": [
+      "CO 65397",
+      "OB 2311",
+      "JZSP 51733"
+     ],
+     "title": "Ballad Of The Alamo (Thirteen Days Of Glory)",
+     "writers": [
+      "Dimitri Tiomkin",
+      "Paul Francis Webster"
+     ],
+     "singles": [
+      "Co 41809"
+     ],
+     "albums": [
+      "CS 8435",
+      "CS 8358",
+      "CS 8417",
+      "BFX 15147"
+     ],
+     "cds": [
+      "BCD 15646-1/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "April 19, 1961",
+   "details": "18:30-22:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Hank Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "180",
+     "masters": [
+      "CO 66894",
+      "OB 2474",
+      "JZSP 53699"
+     ],
+     "title": "Jimmy Martinez",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co 42008"
+     ],
+     "albums": [
+      "DS 237",
+      "BFX 15147"
+     ],
+     "cds": [
+      "BCD 15646-2/1"
+     ]
+    },
+    {
+     "number": "181",
+     "masters": [
+      "CO 66895",
+      "OB 2475",
+      "JZSP 53700"
+     ],
+     "title": "Ghost Train",
+     "writers": [
+      "Joe Babcock"
+     ],
+     "singles": [
+      "Co 42008"
+     ],
+     "albums": [
+      "BFX 15147"
+     ],
+     "cds": [
+      "BCD 15646-2/2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "November 9, 1961",
+   "details": "14:00-17:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry Byrd",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    },
+    {
+     "name": "William Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "196",
+     "masters": [
+      "CO 68855",
+      "OB 2713"
+     ],
+     "title": "The Bend In The River",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "CS 8655",
+      "CS 8872",
+      "BFX 15147"
+     ],
+     "cds": [
+      "BCD 15646-2/9"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has “on” the river; the CD case and the album lists have “in”."
+      }
+     ]
+    },
+    {
+     "number": "197",
+     "masters": [
+      "CO 68856",
+      "OB 2714"
+     ],
+     "title": "When The Work's All Done This Fall",
+     "writers": [
+      "Dominick John O'Malley"
+     ],
+     "albums": [
+      "KC2 39575",
+      "BFX 15183"
+     ],
+     "cds": [
+      "BCD 15646-2/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "February 8, 1962",
+   "details": "19:00-23:00",
+   "place": "Columbia Recording Studio B, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry Byrd",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    },
+    {
+     "name": "William Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "205",
+     "masters": [
+      "CO 69799",
+      "CB 23"
+     ],
+     "title": "Abilene Rose",
+     "writers": [
+      "James B. Hosale"
+     ],
+     "albums": [
+      "CS 8655",
+      "CS 8872",
+      "BFX 15147"
+     ],
+     "cds": [
+      "BCD 15646-2/11"
+     ]
+    },
+    {
+     "number": "206",
+     "masters": [
+      "CO 69800",
+      "CB 24"
+     ],
+     "title": "Dusty Winds",
+     "writers": [
+      "Joe Babcock"
+     ],
+     "albums": [
+      "CS 8655",
+      "CS 8872"
+     ],
+     "cds": [
+      "BCD 15646-2/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "March 7, 1962",
+   "details": "19:00-22:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry Byrd",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    },
+    {
+     "name": "William Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "216",
+     "masters": [
+      "CO 69896",
+      "CB 62"
+     ],
+     "title": "Old Red",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "albums": [
+      "BFX 15183"
+     ],
+     "cds": [
+      "BCD 15646-2/13"
+     ]
+    },
+    {
+     "number": "217",
+     "masters": [
+      "CO 69897",
+      "CB 63"
+     ],
+     "title": "Doggone Cowboy",
+     "writers": [
+      "Joe Babcock"
+     ],
+     "albums": [
+      "CS 8872",
+      "BFX 15147"
+     ],
+     "cds": [
+      "BCD 15646-2/14"
+     ]
+    },
+    {
+     "number": "218",
+     "masters": [
+      "CO 69898",
+      "CB 64"
+     ],
+     "title": "When The Work's All Done This Fall",
+     "writers": [
+      "Dominick John O'Malley"
+     ],
+     "albums": [
+      "DS 237",
+      "BFX 15183"
+     ],
+     "cds": [
+      "BCD 15646-2/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "June 25, 1962",
+   "details": "19:00-21:45 and 22:00-24:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    },
+    {
+     "name": "William Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "E.R. McMillin",
+     "role": "saxophone"
+    },
+    {
+     "name": "Boots Randolph",
+     "role": "saxophone"
+    },
+    {
+     "name": "Clarence Gordon",
+     "role": "trombone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "239",
+     "masters": [
+      "CO 75929-7",
+      "CB 223"
+     ],
+     "title": "Small Man",
+     "writers": [
+      "Perry",
+      "Perry"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15646-2/16"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The writers are from Deaddisc, without first names."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "June 27, 1962",
+   "details": "19:00-23:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    },
+    {
+     "name": "William Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "241",
+     "masters": [
+      "CO 75931",
+      "CB 235"
+     ],
+     "title": "The Red Hills Of Utah",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "CS 8872",
+      "BFX 15147"
+     ],
+     "cds": [
+      "BCD 15646-2/17"
+     ]
+    },
+    {
+     "number": "242",
+     "masters": [
+      "CO 75932",
+      "CB 236"
+     ],
+     "title": "Tall Handsome Stranger",
+     "writers": [
+      "Henry Dorrough"
+     ],
+     "singles": [
+      "Co 43870"
+     ],
+     "albums": [
+      "CS 8872",
+      "KG 30881",
+      "BFX 15147"
+     ],
+     "cds": [
+      "BCD 15646-2/18"
+     ]
+    },
+    {
+     "number": "243",
+     "masters": [
+      "CO 75933",
+      "CB 237"
+     ],
+     "title": "The Fastest Gun Around",
+     "writers": [
+      "Jim Glaser",
+      "Jeanne Pruett"
+     ],
+     "albums": [
+      "CS 8872",
+      "KH 32286",
+      "BFX 15147"
+     ],
+     "cds": [
+      "BCD 15646-2/19"
+     ]
+    },
+    {
+     "number": "244",
+     "masters": [
+      "CO 75934",
+      "CB 238"
+     ],
+     "title": "San Angelo",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "CS 8872",
+      "KC 31341",
+      "BFX 15147"
+     ],
+     "cds": [
+      "BCD 15646-2/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "February 27, 1963",
+   "details": "19:00-22:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    },
+    {
+     "name": "William Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "273",
+     "masters": [
+      "CO 78119",
+      "CB 563"
+     ],
+     "title": "Old Red",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co 43377"
+     ],
+     "albums": [
+      "CS 8872",
+      "BFX 15147"
+     ],
+     "cds": [
+      "BCD 15646-2/21"
+     ]
+    },
+    {
+     "number": "274",
+     "masters": [
+      "CO 78120",
+      "CB 564"
+     ],
+     "title": "Man Walks Among Us",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co 43049"
+     ],
+     "albums": [
+      "CS 8872",
+      "BFX 15147"
+     ],
+     "cds": [
+      "BCD 15646-2/22"
+     ]
+    },
+    {
+     "number": "276",
+     "masters": [
+      "CO 78122",
+      "CB 566"
+     ],
+     "title": "Johnny Fedavo",
+     "writers": [
+      "Joe Babcock"
+     ],
+     "albums": [
+      "CS 8872",
+      "BFX 15147"
+     ],
+     "cds": [
+      "BCD 15646-2/23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "June 19, 1963",
+   "details": "19:00-22:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    },
+    {
+     "name": "William Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "285",
+     "masters": [
+      "CO 78917",
+      "CB 708"
+     ],
+     "title": "The Master's Call",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "CS 8872"
+     ],
+     "cds": [
+      "BCD 15646-2/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "Date unknown, by May 1964",
+   "place": "Place unknown",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "305?",
+     "title": "The Cowboy In The Continental Suit",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co 43049"
+     ],
+     "albums": [
+      "DS 237",
+      "KH 32286"
+     ],
+     "cds": [
+      "BCD 15646-3/1"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "No session is known for this recording. The only one in Praguefrank’s list is on December 17, 1963, no. 305, master NCO 80091, marked “unissued – lost”. The CD case has ℗ 1963. The single was issued on May 19, 1964, according to Praguefrank."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "April 27, 1964",
+   "details": "18:00-21:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry Kennedy",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    },
+    {
+     "name": "William Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "334",
+     "masters": [
+      "NCO 80551"
+     ],
+     "title": "I'm Gonna Be A Cowboy",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "DS 237",
+      "KC2 39575"
+     ],
+     "cds": [
+      "BCD 15646-3/2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "April 14, 1965",
+   "details": "18:00-21:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "361",
+     "masters": [
+      "NCO 82706"
+     ],
+     "title": "Cry Stampede",
+     "writers": [
+      "Bill D. Johnson"
+     ],
+     "albums": [
+      "CS 9327"
+     ],
+     "cds": [
+      "BCD 15646-3/3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "July 20, 1965",
+   "details": "18:00-22:00",
+   "place": "Columbia Recording Studio B, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "365",
+     "masters": [
+      "NCO 82807"
+     ],
+     "title": "Oh, Virginia",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "CS 9327",
+      "BFX 15213"
+     ],
+     "cds": [
+      "BCD 15646-3/4"
+     ]
+    },
+    {
+     "number": "366",
+     "masters": [
+      "NCO 82808"
+     ],
+     "title": "Meet Me Tonight In Laredo",
+     "writers": [
+      "Mabel Cordle",
+      "Ronny Robbins"
+     ],
+     "albums": [
+      "CS 9327",
+      "HS 11409",
+      "BFX 15213"
+     ],
+     "cds": [
+      "BCD 15646-3/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "MusicBrainz names Ronny Robbins as the second writer. Wikipedia has Ronnie Robinson, and Deaddisc has Robinson."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "March 4, 1966",
+   "details": "18:00-21:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "374",
+     "masters": [
+      "NCO 83254"
+     ],
+     "title": "Take Me Back To The Prairie",
+     "writers": [
+      "Bobby Sykes"
+     ],
+     "albums": [
+      "CS 9327",
+      "BFX 15213"
+     ],
+     "cds": [
+      "BCD 15646-3/6"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "MusicBrainz names Marty Robbins as the writer. Deaddisc and Wikipedia have (Bobby) Sykes."
+      }
+     ]
+    },
+    {
+     "number": "375",
+     "masters": [
+      "NCO 83255"
+     ],
+     "title": "The Wind Goes",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "CS 9327",
+      "BFX 15213"
+     ],
+     "cds": [
+      "BCD 15646-3/7"
+     ]
+    },
+    {
+     "number": "376",
+     "masters": [
+      "NCO 83256"
+     ],
+     "title": "An Old Pal, A Real Pal",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15646-3/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "March 15, 1966",
+   "details": "14:00-17:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Joseph Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "377",
+     "masters": [
+      "NCO 83302"
+     ],
+     "title": "Feleena (From El Paso)",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "CS 9327",
+      "BFX 15145"
+     ],
+     "cds": [
+      "BCD 15646-3/9"
+     ]
+    },
+    {
+     "number": "378",
+     "masters": [
+      "NCO 83303"
+     ],
+     "title": "Never Tie Me Down",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "CS 9327",
+      "BFX 15213"
+     ],
+     "cds": [
+      "BCD 15646-3/10"
+     ]
+    },
+    {
+     "number": "379",
+     "masters": [
+      "NCO 83304"
+     ],
+     "title": "Lonely Old Bunkhouse",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "KC2 39575",
+      "BFX 15183"
+     ],
+     "cds": [
+      "BCD 15646-3/11"
+     ]
+    },
+    {
+     "number": "380",
+     "masters": [
+      "NCO 83305"
+     ],
+     "title": "Night Time On The Desert",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "KC2 39575",
+      "BFX 15183"
+     ],
+     "cds": [
+      "BCD 15646-3/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "April 6, 1966",
+   "details": "10:00-13:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "381",
+     "masters": [
+      "NCO 83373"
+     ],
+     "title": "Cottonwood Tree",
+     "writers": [
+      "Bobby Sykes"
+     ],
+     "albums": [
+      "CS 9327"
+     ],
+     "cds": [
+      "BCD 15646-3/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "April 7, 1966",
+   "details": "10:00-13:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "384",
+     "masters": [
+      "NCO 83392"
+     ],
+     "title": "Mister Shorty",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co 43870"
+     ],
+     "albums": [
+      "CS 9327",
+      "BFX 15213"
+     ],
+     "cds": [
+      "BCD 15646-3/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "September 2, 1966",
+   "details": "18:00-21:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "392",
+     "masters": [
+      "NCO 80410"
+     ],
+     "title": "That Silver Haired Daddy Of Mine",
+     "writers": [
+      "Gene Autry",
+      "Jimmy Long"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15646-4/1"
+     ]
+    },
+    {
+     "number": "393",
+     "masters": [
+      "NCO 80411"
+     ],
+     "title": "When It's Lamplighting Time In The Valley",
+     "writers": [
+      "Herald Goodman",
+      "Sam C. Hart",
+      "Joe Lyons",
+      "Curt Poulton",
+      "Dean Upson"
+     ],
+     "singles": [
+      "Co unissued"
+     ],
+     "cds": [
+      "BCD 15646-3/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "April 12, 1967",
+   "details": "18:00-22:00",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "404",
+     "masters": [
+      "NCO 120053"
+     ],
+     "title": "Is There Anything Left I Can Say",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "CS 9525",
+      "KC 31341"
+     ],
+     "cds": [
+      "BCD 15646-3/16"
+     ]
+    },
+    {
+     "number": "405",
+     "masters": [
+      "NCO 120054"
+     ],
+     "title": "Tonight Carmen",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co 44128",
+      "Co 33122"
+     ],
+     "albums": [
+      "CS 9525",
+      "C 30571",
+      "KG 31361"
+     ],
+     "cds": [
+      "BCD 15646-3/17"
+     ]
+    },
+    {
+     "number": "406",
+     "masters": [
+      "NCO 120055"
+     ],
+     "title": "Waiting In Reno",
+     "writers": [
+      "Jeanne Pruett"
+     ],
+     "singles": [
+      "Co 44128"
+     ],
+     "albums": [
+      "CS 9525"
+     ],
+     "cds": [
+      "BCD 15646-3/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "May 16, 1967",
+   "details": "18:00-22:45",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "407",
+     "masters": [
+      "NCO 120080"
+     ],
+     "title": "The Mission In Guadalajara",
+     "writers": [
+      "Lee Emerson"
+     ],
+     "albums": [
+      "CS 9525",
+      "KG 30881"
+     ],
+     "cds": [
+      "BCD 15646-3/19"
+     ]
+    },
+    {
+     "number": "408",
+     "masters": [
+      "NCO 120081"
+     ],
+     "title": "Love's Gone Away",
+     "writers": [
+      "Bob Binkley",
+      "Phoebe Binkley"
+     ],
+     "albums": [
+      "CS 9525",
+      "KC 32586",
+      "H 30756"
+     ],
+     "cds": [
+      "BCD 15646-3/20"
+     ]
+    },
+    {
+     "number": "409",
+     "masters": [
+      "NCO 120082"
+     ],
+     "title": "Bound For Old Mexico",
+     "writers": [
+      "Jack Lebsock"
+     ],
+     "albums": [
+      "CS 9525",
+      "KC 31341"
+     ],
+     "cds": [
+      "BCD 15646-3/21"
+     ]
+    },
+    {
+     "number": "410",
+     "masters": [
+      "NCO 120083"
+     ],
+     "title": "Chapel Bell Chime",
+     "writers": [
+      "Bob Binkley",
+      "Phoebe Binkley"
+     ],
+     "albums": [
+      "CS 9525"
+     ],
+     "cds": [
+      "BCD 15646-3/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "May 22, 1967",
+   "details": "18:00-22:30",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "411",
+     "masters": [
+      "NCO 120091"
+     ],
+     "title": "Don't Go Away Senor",
+     "writers": [
+      "Sweeney"
+     ],
+     "albums": [
+      "CS 9525"
+     ],
+     "cds": [
+      "BCD 15646-3/23"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The writer is from Deaddisc, without a first name."
+      }
+     ]
+    },
+    {
+     "number": "412",
+     "masters": [
+      "NCO 120092"
+     ],
+     "title": "In The Valley Of The Rio Grande",
+     "writers": [
+      "Ann Russell"
+     ],
+     "singles": [
+      "Co 44271"
+     ],
+     "albums": [
+      "CS 9525",
+      "KG 30881"
+     ],
+     "cds": [
+      "BCD 15646-3/24"
+     ]
+    },
+    {
+     "number": "413",
+     "masters": [
+      "NCO 120093"
+     ],
+     "title": "(The Girl With) Gardenias In Her Hair",
+     "writers": [
+      "Joy Byers",
+      "Bob Tubert"
+     ],
+     "singles": [
+      "Co 44271",
+      "Co 33122"
+     ],
+     "albums": [
+      "CS 9525",
+      "C 30571"
+     ],
+     "cds": [
+      "BCD 15646-3/25"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Deaddisc has a third writer, Johnson."
+      }
+     ]
+    },
+    {
+     "number": "414",
+     "masters": [
+      "NCO 120094"
+     ],
+     "title": "Spanish Lullaby",
+     "writers": [
+      "Bob Johnston"
+     ],
+     "albums": [
+      "CS 9525"
+     ],
+     "cds": [
+      "BCD 15646-3/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "July 1, 1968",
+   "details": "22:00-02:30",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Bill Pursell",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "441",
+     "masters": [
+      "NCO 98300"
+     ],
+     "title": "Chant Of The Wanderer",
+     "writers": [
+      "Nolan"
+     ],
+     "albums": [
+      "KC2 39575"
+     ],
+     "cds": [
+      "BCD 15646-4/2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The writer is from Deaddisc, without a first name."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "April 2, 1969",
+   "details": "18:00-22:45",
+   "place": "Columbia Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Bob Johnston",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "464",
+     "masters": [
+      "NCO 99024"
+     ],
+     "title": "(Ghost) Riders In The Sky",
+     "writers": [
+      "Stan Jones"
+     ],
+     "albums": [
+      "KC2 39575",
+      "BFX 15213"
+     ],
+     "cds": [
+      "BCD 15646-4/3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "February 5, 1973",
+   "details": "14:00-17:00",
+   "place": "Bradley's Barn, 722 Bender's Ferry Road, Mount Juliet, Tennessee",
+   "producer": "Marty Robbins",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "523",
+     "masters": [
+      "MC 1248",
+      "NA 17045"
+     ],
+     "title": "South Of The Border",
+     "writers": [
+      "Carr",
+      "Kennedy"
+     ],
+     "singles": [
+      "MCA unissued"
+     ],
+     "cds": [
+      "BCD 15646-4/4"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The writers are from Deaddisc, without first names."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "December 6, 1973",
+   "details": "18:00-21:00",
+   "place": "Bradley's Barn, 722 Bender's Ferry Road, Mount Juliet, Tennessee",
+   "producer": "Marty Robbins",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Robert Eggers",
+     "role": "guitar"
+    },
+    {
+     "name": "James Wilson",
+     "role": "guitar"
+    },
+    {
+     "name": "William Johnson",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Billy Linneman",
+     "role": "bass"
+    },
+    {
+     "name": "Tom Wilkerson",
+     "role": "drums"
+    },
+    {
+     "name": "Jerry Whitehurst",
+     "role": "piano"
+    },
+    {
+     "name": "Jordanaires",
+     "role": "vocal group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "553",
+     "masters": [
+      "MC 2503",
+      "NA 17332",
+      "NCO 120788"
+     ],
+     "title": "Sundown (Ballad Of Bill Thaxton)",
+     "writers": [
+      "Bobby Sykes"
+     ],
+     "albums": [
+      "KC 34303"
+     ],
+     "cds": [
+      "BCD 15646-4/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has “aka The Ballad Of Bil Thaxton”, the title on the LP. It gives the same number, NA 17332, to the title before (Love Needs, no. 552)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "July 22, 1974",
+   "details": "18:00-21:00",
+   "place": "Bradley's Barn, 722 Bender's Ferry Road, Mount Juliet, Tennessee",
+   "producer": "Marty Robbins",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "musician"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "musician"
+    },
+    {
+     "name": "Claude Headrick",
+     "role": "musician"
+    },
+    {
+     "name": "Larry Hunt",
+     "role": "musician"
+    },
+    {
+     "name": "Earl Ball",
+     "role": "musician"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "564",
+     "masters": [
+      "MC 3307",
+      "NA 17486",
+      "NCO 120787"
+     ],
+     "title": "Ava Maria Morales",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "KC 34303"
+     ],
+     "cds": [
+      "BCD 15646-4/7",
+      "BCD 15646-4/22"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "One recording, on the CDs twice: with overdubs (disc 4, track 7) and undubbed (track 22)."
+      }
+     ]
+    },
+    {
+     "number": "565",
+     "masters": [
+      "MC 3308",
+      "NA 17487"
+     ],
+     "title": "Queen Of The Big Rodeo",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "MCA 40296"
+     ],
+     "cds": [
+      "BCD 15646-4/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "November 13, 1974",
+   "details": "22:00-24:00",
+   "place": "Bradley's Barn, 722 Bender's Ferry Road, Mount Juliet, Tennessee",
+   "producer": "Marty Robbins",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Jimmy Capps",
+     "role": "musician"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "musician"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "musician"
+    },
+    {
+     "name": "Haskel McCormick",
+     "role": "musician"
+    },
+    {
+     "name": "Weldon Myrick",
+     "role": "musician"
+    },
+    {
+     "name": "Claude Headsrick",
+     "role": "musician"
+    },
+    {
+     "name": "Henry Strezelcki",
+     "role": "musician"
+    },
+    {
+     "name": "William Pursell",
+     "role": "musician"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "568",
+     "masters": [
+      "MC 3622",
+      "NA 17559"
+     ],
+     "title": "The Outlaws",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "MCA unissued"
+     ],
+     "cds": [
+      "BCD 15646-4/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "April 1, 1975",
+   "details": "18:00-21:00",
+   "place": "Bradley's Barn, 722 Bender's Ferry Road, Mount Juliet, Tennessee",
+   "producer": "Marty Robbins",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "David Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Pete Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "Leroy Winters",
+     "role": "guitar"
+    },
+    {
+     "name": "Kobayashi Katsuhiko",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Claude Headrick",
+     "role": "bass"
+    },
+    {
+     "name": "William Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "569",
+     "masters": [
+      "MC 4005",
+      "NA 17655"
+     ],
+     "title": "Shotgun Rider",
+     "writers": [
+      "Dennis Winters",
+      "Donnie Winters"
+     ],
+     "singles": [
+      "MCA 40425"
+     ],
+     "cds": [
+      "BCD 15646-4/23",
+      "D2 77425"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "January 26, 1976",
+   "details": "10:00-13:00",
+   "place": "Columbia Recording Studio B, 34 Music Square East, Nashville, Tennessee",
+   "producer": "Billy Sherrill",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Glenn Keener",
+     "role": "musician"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "musician"
+    },
+    {
+     "name": "Samuel Pruett",
+     "role": "musician"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "musician"
+    },
+    {
+     "name": "Henry Strzelecki",
+     "role": "musician"
+    },
+    {
+     "name": "Claude Headrick",
+     "role": "musician"
+    },
+    {
+     "name": "George Richey",
+     "role": "musician"
+    },
+    {
+     "name": "Bill McElhiney",
+     "role": "musician"
+    },
+    {
+     "name": "Billy Sherrill",
+     "role": "musician"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "579",
+     "masters": [
+      "NCO 120448"
+     ],
+     "title": "El Paso City",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co 3-10305"
+     ],
+     "albums": [
+      "KC 34303"
+     ],
+     "cds": [
+      "BCD 15646-4/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "May 20, 1976",
+   "details": "14:00-17:00",
+   "place": "Columbia Recording Studio, 34 Music Square East, Nashville, Tennessee",
+   "producer": "Billy Sherrill",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Tommy Allsup",
+     "role": "guitar"
+    },
+    {
+     "name": "Glenn Keener",
+     "role": "guitar"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Sanford",
+     "role": "guitar"
+    },
+    {
+     "name": "Pete Drake or Buddy Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Norbert Putman",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jerry Carrigan",
+     "role": "drums"
+    },
+    {
+     "name": "Charlie McCoy",
+     "role": "harmonica"
+    },
+    {
+     "name": "Shaune Keister",
+     "role": "musician"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "580",
+     "masters": [
+      "NCO 120735"
+     ],
+     "title": "I'm Kin To The Wind",
+     "writers": [
+      "Ronny Robbins"
+     ],
+     "albums": [
+      "KC 34303"
+     ],
+     "cds": [
+      "BCD 15646-4/10"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Writer from MusicBrainz. Deaddisc has “Robbins”."
+      }
+     ]
+    },
+    {
+     "number": "581",
+     "masters": [
+      "NCO 120736"
+     ],
+     "title": "Trail Dreamin'",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "albums": [
+      "KC 34303"
+     ],
+     "cds": [
+      "BCD 15646-4/11"
+     ]
+    },
+    {
+     "number": "582",
+     "masters": [
+      "NCO 120737"
+     ],
+     "title": "She's Just A Drifter",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co 3-10396"
+     ],
+     "albums": [
+      "KC 34303"
+     ],
+     "cds": [
+      "BCD 15646-4/12"
+     ]
+    },
+    {
+     "number": "583",
+     "masters": [
+      "NCO 120738"
+     ],
+     "title": "Way Out There",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "albums": [
+      "KC 34303"
+     ],
+     "cds": [
+      "BCD 15646-4/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "July 13, 1977",
+   "details": "14:00-17:00",
+   "place": "Columbia Recording Studio B, 34 Music Square East, Nashville, Tennessee",
+   "producer": "Billy Sherrill",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Tommy Allsup",
+     "role": "musician"
+    },
+    {
+     "name": "Glenn Keenes",
+     "role": "musician"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "musician"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "musician"
+    },
+    {
+     "name": "Thomas Cogbill",
+     "role": "musician"
+    },
+    {
+     "name": "William Ackerman",
+     "role": "musician"
+    },
+    {
+     "name": "George Richey",
+     "role": "musician"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "598",
+     "masters": [
+      "NCO 126442"
+     ],
+     "title": "The Ballad Of The Small Man",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "JC 36085"
+     ],
+     "cds": [
+      "BCD 15646-4/14"
+     ]
+    },
+    {
+     "number": "599",
+     "masters": [
+      "NCO 126443"
+     ],
+     "title": "Tumbling Tumbleweeds",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "albums": [
+      "JC 36085"
+     ],
+     "cds": [
+      "BCD 15646-4/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "February 3, 1979",
+   "details": "14:00-17:00",
+   "place": "Columbia Recording Studio B, 34 Music Square East, Nashville, Tennessee",
+   "producer": "Billy Sherrill",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "Fred Newell",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Solomon",
+     "role": "guitar"
+    },
+    {
+     "name": "Katsuhiko Kobayashi",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Bill Martinez",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby Wood",
+     "role": "piano"
+    },
+    {
+     "name": "Wayne Jackson",
+     "role": "horns"
+    },
+    {
+     "name": "Conrad Noddin",
+     "role": "horns"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "621",
+     "masters": [
+      "NCO 130237"
+     ],
+     "title": "San Angelo",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "JC 36085"
+     ],
+     "cds": [
+      "BCD 15646-4/16"
+     ]
+    },
+    {
+     "number": "622",
+     "masters": [
+      "NCO 130238"
+     ],
+     "title": "Pride And The Badge",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "JC 36085"
+     ],
+     "cds": [
+      "BCD 15646-4/17"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Overdub session, May 1, 1979 (no. 621)",
+     "personnel": [
+      {
+       "name": "Farrell Morris",
+       "role": "percussion"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "March 2, 1979",
+   "details": "14:00-17:00",
+   "place": "Columbia Recording Studio B, 34 Music Square East, Nashville, Tennessee",
+   "producer": "Billy Sherrill",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "James Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Solomon",
+     "role": "guitar"
+    },
+    {
+     "name": "Katsuhiko Kobayashi",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Bill Martinez",
+     "role": "drums"
+    },
+    {
+     "name": "Farrell Morris",
+     "role": "percussion"
+    },
+    {
+     "name": "Hargus Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Wayne Jackson",
+     "role": "horns"
+    },
+    {
+     "name": "Conrad Noddin",
+     "role": "horns"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "623",
+     "masters": [
+      "NCO 130240"
+     ],
+     "title": "All Around Cowboy",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co 3-11016"
+     ],
+     "albums": [
+      "JC 36085"
+     ],
+     "cds": [
+      "BCD 15646-4/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Under Western Skies: recordings of 1958–1979",
+   "date": "April 3, 1979",
+   "details": "14:00-17:00",
+   "place": "Columbia Recording Studio B, 34 Music Square East, Nashville, Tennessee",
+   "producer": "Billy Sherrill",
+   "personnel": [
+    {
+     "name": "Marty Robbins",
+     "role": "vocal"
+    },
+    {
+     "name": "James Capps",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Solomon",
+     "role": "guitar"
+    },
+    {
+     "name": "Katsuhiko Kobayashi",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Bill Martinez",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "625",
+     "masters": [
+      "NCO 130243"
+     ],
+     "title": "Lonely Old Bunkhouse",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "JC 36085"
+     ],
+     "cds": [
+      "BCD 15646-4/21"
+     ]
+    },
+    {
+     "number": "626",
+     "masters": [
+      "NCO 130244"
+     ],
+     "title": "Restless Cattle",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "JC 36085"
+     ],
+     "cds": [
+      "BCD 15646-4/19"
+     ]
+    },
+    {
+     "number": "627",
+     "masters": [
+      "NCO 130245"
+     ],
+     "title": "The Dreamer",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "singles": [
+      "Co 3-11016"
+     ],
+     "albums": [
+      "JC 36085"
+     ],
+     "cds": [
+      "BCD 15646-4/20"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Overdub session, May 1, 1979 (nos. 625 and 627)",
+     "personnel": [
+      {
+       "name": "Farrell Morris",
+       "role": "percussion"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "BCD 15646": "Under Western Skies",
+  "BCD 15567": "Marty Robbins: Story Of My Life",
+  "C2K 48537": "The Essential Marty Robbins, 1951–82",
+  "CK 57695": "Lost And Found",
+  "D2 77425": "All-Time Greatest Hits",
+  "CL 1325": "Marty's Greatest Hits",
+  "CS 8158": "Gunfighter Ballads And Trail Songs",
+  "CS 8272": "More Gunfighter Ballads And Trail Songs",
+  "CS 8358": "The Alamo (soundtrack, various artists)",
+  "CS 8417": "Twelve Big Hits! (various artists)",
+  "CS 8435": "More Greatest Hits",
+  "CS 8655": "Portrait Of Marty",
+  "CS 8872": "Return Of The Gunfighter",
+  "CS 9327": "The Drifter",
+  "CS 9525": "Tonight Carmen",
+  "DS 237": "Saddle Tramp",
+  "GP 15": "Marty's Country",
+  "HS 11338": "Singing The Blues",
+  "HS 11409": "The Story Of My Life",
+  "H 30316": "El Paso",
+  "H 30756": "From The Heart",
+  "C 30571": "Marty Robbins' Greatest Hits, Vol. 3",
+  "KG 30881": "The World Of Marty Robbins",
+  "KC 31341": "Bound For Old Mexico",
+  "KG 31361": "Marty Robbins' All Time Greatest Hits",
+  "KH 32286": "Streets Of Laredo And Other Ballads Of The Old West",
+  "KC 32586": "Have I Told You Lately That I Love You",
+  "KC 34303": "El Paso City",
+  "JC 36085": "All Around Cowboy",
+  "C2 38870": "A Lifetime Of Song, 1951–1982",
+  "KC2 39575": "Long, Long Ago",
+  "BFX 15105": "Rockin' Rollin' Robbins, Vol. 2",
+  "BFX 15145": "In The Wild West, Vol. 1",
+  "BFX 15146": "In The Wild West, Vol. 2",
+  "BFX 15147": "In The Wild West, Vol. 3",
+  "BFX 15183": "In The Wild West, Vol. 4",
+  "BFX 15213": "In The Wild West, Vol. 5"
+ },
+ "parts": [
+  {
+   "heading": "Under Western Skies: recordings of 1958–1979",
+   "short": "1958–1979"
+  }
+ ]
+}

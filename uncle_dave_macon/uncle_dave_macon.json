@@ -1,0 +1,6086 @@
+{
+ "title": "Uncle Dave Macon",
+ "page": "https://pkeane.github.io/discographies/uncle_dave_macon/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Keep My Skillet Good And Greasy",
+   "number": "BCD 15978",
+   "period": "1924–1950",
+   "compilers": [
+    "Ralph Rinzler",
+    "Norm Cohen",
+    "Tony Russell"
+   ]
+  }
+ ],
+ "labels": {
+  "Vo": "Vocalion",
+  "Br": "Brunswick",
+  "Spt": "Supertone",
+  "Ok": "Okeh",
+  "Ch": "Champion",
+  "De": "Decca",
+  "Bb": "Bluebird",
+  "Mw": "Montgomery Ward",
+  "MW": "Montgomery Ward",
+  "Vi": "Victor",
+  "RCX": "RCA EP",
+  "CAL": "RCA Camden LP",
+  "LPV": "RCA Victor LP",
+  "MR": "Radiola LP",
+  "Cty": "County LP",
+  "Rou": "Rounder LP",
+  "BFX": "Bear Family LP",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "July 8, 1924",
+   "place": "Aeolian Vocalion Record Co., New York, New York",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "13330-_1_-2"
+     ],
+     "title": "Keep My Skillet Good And Greasy",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 14848",
+      "Vo 5041"
+     ],
+     "cds": [
+      "BCD 15978-1/1"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "2",
+     "masters": [
+      "13333-_4_-5"
+     ],
+     "title": "Hill Billie Blues",
+     "writers": [
+      "Handy",
+      "Macon"
+     ],
+     "singles": [
+      "Vo 14904",
+      "Vo 5051"
+     ],
+     "cds": [
+      "BCD 15978-1/2"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "3",
+     "masters": [
+      "13336-7-8"
+     ],
+     "title": "Old Maid's Last Hope (A Burglar Song)",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 14850",
+      "Vo 5043"
+     ],
+     "cds": [
+      "BCD 15978-1/3"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "4",
+     "masters": [
+      "13339-_40_"
+     ],
+     "title": "All I've Got's Gone",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 14904",
+      "Vo 5051"
+     ],
+     "cds": [
+      "BCD 15978-1/4"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "5",
+     "masters": [
+      "13341-_2_"
+     ],
+     "title": "The Fox Chase",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 14850",
+      "Vo 5043"
+     ],
+     "cds": [
+      "BCD 15978-1/5"
+     ],
+     "artist_credit": "UDM",
+     "notes": [
+      {
+       "from": "source",
+       "text": "mx 13336-38 titled in the ledgers 'The Unfortunate Burglar.'"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "July 9, 1924",
+   "place": "Aeolian Vocalion Record Co., New York, New York",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "6",
+     "masters": [
+      "133_43_-4"
+     ],
+     "title": "Papa's Billie Goat",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 14848",
+      "Vo 5041"
+     ],
+     "cds": [
+      "BCD 15978-1/6"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "7",
+     "masters": [
+      "13345-6"
+     ],
+     "title": "Muskrat Medley; Intro: Rye Strawfields",
+     "singles": [
+      "rejected"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "8",
+     "masters": [
+      "13347-8"
+     ],
+     "title": "Old Ship Of Zion",
+     "singles": [
+      "rejected"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "9",
+     "masters": [
+      "13349-50"
+     ],
+     "title": "Just From Tennessee",
+     "singles": [
+      "rejected"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "10",
+     "masters": [
+      "13351-2"
+     ],
+     "title": "That High Born Gal Of Mine",
+     "singles": [
+      "rejected"
+     ],
+     "artist_credit": "UDM"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "July 10, 1924",
+   "place": "Aeolian Vocalion Record Co., New York, New York",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Sid Harkreader",
+     "role": "fiddle"
+    },
+    {
+     "name": "except no vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "11",
+     "masters": [
+      "13353-_4_"
+     ],
+     "title": "The Little Old Log Cabin In The Lane",
+     "writers": [
+      "Will S. Hays"
+     ],
+     "singles": [
+      "Vo 14864",
+      "Vo 5046"
+     ],
+     "cds": [
+      "BCD 15978-1/7"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "12",
+     "masters": [
+      "13355-_6_-7"
+     ],
+     "title": "(She Was Always) Chewing Gum",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 14847",
+      "Vo 5040"
+     ],
+     "albums": [
+      "RBF RF-51"
+     ],
+     "cds": [
+      "BCD 15978-1/8"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "13",
+     "masters": [
+      "13358-_9_"
+     ],
+     "title": "Jonah And The Whale",
+     "writers": [
+      "arr. I. F. Ingle"
+     ],
+     "singles": [
+      "Vo 14864",
+      "Vo 5046"
+     ],
+     "cds": [
+      "BCD 15978-1/9"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "14",
+     "masters": [
+      "13360-_1_"
+     ],
+     "title": "I'm Going Away To Leave You, Love",
+     "writers": [
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 14847",
+      "Vo 5040"
+     ],
+     "cds": [
+      "BCD 15978-1/10"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "15",
+     "masters": [
+      "133_62_-3"
+     ],
+     "title": "Love Somebody*",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 14887",
+      "Vo 5047"
+     ],
+     "cds": [
+      "BCD 15978-1/11"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "16",
+     "masters": [
+      "133_64_-5"
+     ],
+     "title": "Soldier's Joy*",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 14887",
+      "Vo 5047"
+     ],
+     "cds": [
+      "BCD 15978-1/12"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "13366-13374"
+     ],
+     "title": "(Not UDM)"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "July 11, 1924",
+   "place": "Aeolian Vocalion Record Co., New York, New York",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "17",
+     "masters": [
+      "133_75_-6"
+     ],
+     "title": "Bile Them Cabbage Down",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 14849",
+      "Vo 5042"
+     ],
+     "cds": [
+      "BCD 15978-1/13"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "18",
+     "masters": [
+      "13377-8"
+     ],
+     "title": "Down By The River",
+     "singles": [
+      "Vo 14849",
+      "Vo 5042"
+     ],
+     "cds": [
+      "BCD 15978-1/14"
+     ],
+     "artist_credit": "UDM"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "April 13, 1925",
+   "place": "Vocalion Division, B.B.C. Co., New York, New York",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "19",
+     "masters": [
+      "667-_68_"
+     ],
+     "title": "Run, Nigger, Run",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 15032",
+      "Vo 5060"
+     ],
+     "cds": [
+      "BCD 15978-1/15"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "20",
+     "masters": [
+      "669-70"
+     ],
+     "title": "Old Dan Tucker",
+     "writers": [
+      "Dan Emmett"
+     ],
+     "singles": [
+      "Vo 15033",
+      "Vo 5061"
+     ],
+     "cds": [
+      "BCD 15978-1/16"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "21",
+     "masters": [
+      "671-72"
+     ],
+     "title": "Station Will Be Changed After A While",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 15341",
+      "Vo 5109"
+     ],
+     "cds": [
+      "BCD 15978-1/17"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "22",
+     "masters": [
+      "673-74"
+     ],
+     "title": "Rooster Crow Medley",
+     "writers": [
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 15101",
+      "Vo 5071"
+     ],
+     "cds": [
+      "BCD 15978-1/18"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "23",
+     "masters": [
+      "675-76"
+     ],
+     "title": "Going Across The Sea",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 15192",
+      "Vo 5081"
+     ],
+     "cds": [
+      "BCD 15978-1/19"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "677-78"
+     ],
+     "title": "(No title given)",
+     "artist_credit": "SH"
+    },
+    {
+     "number": "24",
+     "masters": [
+      "679-80"
+     ],
+     "title": "Just From Tennessee",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 15143",
+      "Vo 5075"
+     ],
+     "cds": [
+      "BCD 15978-1/20"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "681-82"
+     ],
+     "title": "Dark Eyes",
+     "singles": [
+      "Vo 15366",
+      "Vo 5114"
+     ],
+     "artist_credit": "SH"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "April 14, 1925",
+   "place": "Vocalion Division, B.B.C. Co., New York, New York",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "25",
+     "masters": [
+      "683-84"
+     ],
+     "title": "Watermelon Smilin' On The Vine",
+     "writers": [
+      "Thomas P. Westendorf"
+     ],
+     "singles": [
+      "Vo 15063",
+      "Vo 5065"
+     ],
+     "cds": [
+      "BCD 15978-1/21"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "26",
+     "masters": [
+      "685-86"
+     ],
+     "title": "All-Go-Hungry Hash House",
+     "writers": [
+      "traditional",
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 15076",
+      "Vo 5067"
+     ],
+     "cds": [
+      "BCD 15978-1/22"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "687-88"
+     ],
+     "title": "New River Train",
+     "singles": [
+      "Vo 15035",
+      "Vo 5063"
+     ],
+     "artist_credit": "SH"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "689-90"
+     ],
+     "title": "Oh, Where Is My Boy Tonight",
+     "singles": [
+      "Vo 15075",
+      "Vo 5066"
+     ],
+     "artist_credit": "SH"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "691-92"
+     ],
+     "title": "I Wish I Was A Single Girl Again",
+     "singles": [
+      "Vo 15035",
+      "Vo 5063"
+     ],
+     "artist_credit": "SH"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "693-94"
+     ],
+     "title": "Many Times With You I've Wandered",
+     "singles": [
+      "Vo 15100",
+      "Vo 5070"
+     ],
+     "artist_credit": "SH"
+    },
+    {
+     "number": "27",
+     "masters": [
+      "695-96"
+     ],
+     "title": "From Jerusalem To Jericho",
+     "writers": [
+      "W. M. Robison"
+     ],
+     "singles": [
+      "Vo 15076",
+      "Vo 5067"
+     ],
+     "cds": [
+      "BCD 15978-1/23"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "697-98"
+     ],
+     "title": "Southern Whistling Coon",
+     "singles": [
+      "Vo 15063",
+      "Vo 5065"
+     ],
+     "artist_credit": "SH"
+    },
+    {
+     "number": "28",
+     "masters": [
+      "699-700"
+     ],
+     "title": "I Tickled Nancy",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 15341",
+      "Vo 5109"
+     ],
+     "cds": [
+      "BCD 15978-1/24"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "701-02"
+     ],
+     "title": "Struttin' Round",
+     "singles": [
+      "Vo 15193",
+      "Vo 5082"
+     ],
+     "artist_credit": "SH"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "April 15, 1925",
+   "place": "Vocalion Division, B.B.C. Co., New York, New York",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo/guitar*"
+    },
+    {
+     "name": "Sid Harkreader",
+     "role": "vocal/guitar/fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "29",
+     "masters": [
+      "703-04"
+     ],
+     "title": "Arkansas Traveler",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 15192",
+      "Vo 5081"
+     ],
+     "cds": [
+      "BCD 15978-1/25"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "30",
+     "masters": [
+      "705-06"
+     ],
+     "title": "The Girl I Left Behind Me*",
+     "writers": [
+      "Samuel Lover et. Al."
+     ],
+     "singles": [
+      "Vo 15034",
+      "Vo 5062"
+     ],
+     "cds": [
+      "BCD 15978-1/26"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "31",
+     "masters": [
+      "707-08"
+     ],
+     "title": "Muskrat Medley",
+     "writers": [
+      "Winner",
+      "Eastburn"
+     ],
+     "singles": [
+      "Vo 15101",
+      "Vo 5071"
+     ],
+     "cds": [
+      "BCD 15978-2/1"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "32",
+     "masters": [
+      "709-10"
+     ],
+     "title": "Old Ship Of Zion",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 15033",
+      "Vo 5061"
+     ],
+     "cds": [
+      "BCD 15978-2/2"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "33",
+     "masters": [
+      "711-12"
+     ],
+     "title": "Down In Arkansaw",
+     "writers": [
+      "George Honeyboy Evans"
+     ],
+     "singles": [
+      "Vo 15034",
+      "Vo 5062"
+     ],
+     "cds": [
+      "BCD 15978-2/3"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "34",
+     "masters": [
+      "713-14"
+     ],
+     "title": "Down By The Old Mill Stream",
+     "writers": [
+      "Tell Taylor"
+     ],
+     "singles": [
+      "Vo 15143",
+      "Vo 5075"
+     ],
+     "cds": [
+      "BCD 15978-2/4"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "715-16"
+     ],
+     "title": "Blue Ridge Mountain Blues",
+     "singles": [
+      "Vo 15193",
+      "Vo 5082"
+     ],
+     "artist_credit": "SH"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "717-18"
+     ],
+     "title": "Little Sweetheart",
+     "singles": [
+      "Vo unissued"
+     ],
+     "artist_credit": "SH"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "April 16, 1925",
+   "place": "Vocalion Division, B.B.C. Co., New York, New York",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "35",
+     "masters": [
+      "719-20"
+     ],
+     "title": "I Don't Reckon It'll Happen Again",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 15032",
+      "Vo 5060"
+     ],
+     "cds": [
+      "BCD 15978-2/5"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "36",
+     "masters": [
+      "721-22"
+     ],
+     "title": "Save My Mother's Picture From The Sale",
+     "writers": [
+      "George Vickers"
+     ],
+     "singles": [
+      "Vo 15100",
+      "Vo 5070"
+     ],
+     "cds": [
+      "BCD 15978-2/6"
+     ],
+     "artist_credit": "UDM"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "April 14, 1926",
+   "place": "Vocalion Division, B.B.C. Co., New York, New York",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo/speaking & handclapping -2"
+    },
+    {
+     "name": "Sam McGee",
+     "role": "guitar solo -1"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "37",
+     "masters": [
+      "E 27_51_-_52_"
+     ],
+     "title": "Rise When The Rooster Crows",
+     "singles": [
+      "Vo 15321",
+      "Vo 5097"
+     ],
+     "albums": [
+      "RBF RF-51",
+      "VE 101"
+     ],
+     "cds": [
+      "BCD 15978-2/7"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "38",
+     "masters": [
+      "E 27_53_-54"
+     ],
+     "title": "Way Down The Old Plank Road",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 15321",
+      "Vo 5097"
+     ],
+     "albums": [
+      "Fw FA-2953",
+      "Cty 521"
+     ],
+     "cds": [
+      "BCD 15978-2/8"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "39",
+     "masters": [
+      "E 2755-56"
+     ],
+     "title": "The Bible's True",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 15322",
+      "Vo 5098"
+     ],
+     "cds": [
+      "BCD 15978-2/9"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "40",
+     "masters": [
+      "E 2757-58"
+     ],
+     "title": "He Won The Heart Of My Sarah Jane",
+     "singles": [
+      "Vo 15322",
+      "Vo 5098"
+     ],
+     "cds": [
+      "BCD 15978-2/10"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "41",
+     "masters": [
+      "E 27_59_-60"
+     ],
+     "title": "Late Last Night When My Willie Came Home",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 15319",
+      "Vo 5095"
+     ],
+     "albums": [
+      "De DL 4760"
+     ],
+     "cds": [
+      "BCD 15978-2/11"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "42",
+     "masters": [
+      "E 2761-62"
+     ],
+     "title": "I've Got The Mourning Blues",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 15319",
+      "Vo 5095"
+     ],
+     "albums": [
+      "RBF RF-51"
+     ],
+     "cds": [
+      "BCD 15978-2/12"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "43",
+     "masters": [
+      "E 2763-64"
+     ],
+     "title": "Death Of John Henry (Steel Driving Man)",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 15320",
+      "Vo 5096",
+      "Br 112",
+      "Br 80091"
+     ],
+     "albums": [
+      "Br BL-59001",
+      "Cor MH-174",
+      "Cty 502"
+     ],
+     "cds": [
+      "BCD 15978-2/13"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "44",
+     "masters": [
+      "E 2765-66"
+     ],
+     "title": "On The Dixie Bee Line (In That Henry Ford Of Mine)",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 15320",
+      "Vo 5096",
+      "Br 112"
+     ],
+     "albums": [
+      "VE 101"
+     ],
+     "cds": [
+      "BCD 15978-2/14"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "45",
+     "masters": [
+      "E 2767-68"
+     ],
+     "title": "Buck Dancer's Choice -1/2",
+     "writers": [
+      "McGee"
+     ],
+     "singles": [
+      "Vo 15318",
+      "Vo 5094"
+     ],
+     "albums": [
+      "Yaz L-1024"
+     ],
+     "cds": [
+      "BCD 15978-2/15"
+     ],
+     "artist_credit": "SM with UDM"
+    },
+    {
+     "number": "46",
+     "masters": [
+      "E 2769-70"
+     ],
+     "title": "The Franklin Blues -1/2",
+     "writers": [
+      "McGee"
+     ],
+     "singles": [
+      "Vo 15318",
+      "Vo 5094"
+     ],
+     "albums": [
+      "Yaz L-1024"
+     ],
+     "cds": [
+      "BCD 15978-2/16"
+     ],
+     "artist_credit": "SM with UDM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 2771-73"
+     ],
+     "title": "(Untraced–Presumably not UDM)",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Banjo not audible on masters E2759-62"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "April 16, 1926",
+   "place": "Vocalion Division, B.B.C. Co., New York, New York",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Sam McGee",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "47",
+     "masters": [
+      "E 27_74_-75"
+     ],
+     "title": "Whoop' Em Up Cindy",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 15323",
+      "Vo 5099"
+     ],
+     "cds": [
+      "BCD 15978-2/17"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "48",
+     "masters": [
+      "E 27_76_-_77_"
+     ],
+     "title": "Only As Far As The Gate, Dear Ma",
+     "writers": [
+      "Gus Williams",
+      "Plummer",
+      "Skelly"
+     ],
+     "singles": [
+      "Vo 15323",
+      "Vo 5099"
+     ],
+     "cds": [
+      "BCD 15978-2/18"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "49",
+     "masters": [
+      "E 2778-79"
+     ],
+     "title": "Just Tell Them That You Saw Me",
+     "writers": [
+      "Paul Dressler"
+     ],
+     "singles": [
+      "Vo 15324",
+      "Vo 5100"
+     ],
+     "cds": [
+      "BCD 15978-2/19"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "50",
+     "masters": [
+      "E 2780-81"
+     ],
+     "title": "Poor Sinners, Fare You Well",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 15324",
+      "Vo 5100"
+     ],
+     "cds": [
+      "BCD 15978-2/20"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 2782-91"
+     ],
+     "title": "(Untraced–Presumably not UDM)"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "April 17, 1926",
+   "place": "Vocalion Division, B.B.C. Co., New York, New York",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Sam McGee",
+     "role": "guitar, vocal -1/guitar solo -2"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "51",
+     "masters": [
+      "E 2792-93"
+     ],
+     "title": "Old Ties",
+     "singles": [
+      "Vo 15325",
+      "Vo 5104"
+     ],
+     "cds": [
+      "BCD 15978-2/21"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 2794-95"
+     ],
+     "title": "In A Cool Shady Nook -1",
+     "singles": [
+      "Vo 15325",
+      "Vo 5104"
+     ],
+     "artist_credit": "SM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 2796-97"
+     ],
+     "title": "If I Could Only Blot Out The Past -1",
+     "singles": [
+      "Vo 15326",
+      "Vo 5101"
+     ],
+     "artist_credit": "SM"
+    },
+    {
+     "number": "52",
+     "masters": [
+      "E 2798-99"
+     ],
+     "title": "Knoxville Blues -2",
+     "writers": [
+      "McGee"
+     ],
+     "singles": [
+      "Vo 15326",
+      "Vo 5101"
+     ],
+     "cds": [
+      "BCD 15978-2/22"
+     ],
+     "artist_credit": "SM",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Record labels give artist credit as follows: Uncle Dave Macon: voice and banjo; Sam McGee: guitar. The parenthetical second line is not always given. Brunswick releases used the Brunswick transferred master numbers, as shown below under Sept. 9, 1926."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "September 8, 1926",
+   "place": "Vocalion Division, B.B.C. Co., New York, New York",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "except no vocal on -1"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "53",
+     "masters": [
+      "E 36_86_-87"
+     ],
+     "title": "We Are Up Against It Now",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 15447",
+      "Vo 5009"
+     ],
+     "cds": [
+      "BCD 15978-2/23"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "54",
+     "masters": [
+      "E 3688-_89_"
+     ],
+     "title": "Uncle Dave's Beloved Solo -1",
+     "writers": [
+      "Toplady",
+      "Hastings"
+     ],
+     "singles": [
+      "Vo 15439",
+      "Vo 5001"
+     ],
+     "cds": [
+      "BCD 15978-2/24"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "55",
+     "masters": [
+      "E 36_90_-91"
+     ],
+     "title": "The Old Man's Drunk Again",
+     "writers": [
+      "Will S. Hays"
+     ],
+     "singles": [
+      "Vo 15441",
+      "Vo 5003"
+     ],
+     "albums": [
+      "RBF RF-51"
+     ],
+     "cds": [
+      "BCD 15978-2/25"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "56",
+     "masters": [
+      "E 3692-_93_"
+     ],
+     "title": "I Ain't Got Long To Stay",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 15447",
+      "Vo 5009"
+     ],
+     "cds": [
+      "BCD 15978-2/26"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "57",
+     "masters": [
+      "E 36_94_-95"
+     ],
+     "title": "Ain't It A Shame To Keep Your Honey Out In The Rain",
+     "writers": [
+      "John Queen",
+      "Walter Wilson"
+     ],
+     "singles": [
+      "Vo 15448",
+      "Vo 5010"
+     ],
+     "cds": [
+      "BCD 15978-3/1"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "58",
+     "masters": [
+      "E 36_96_-97"
+     ],
+     "title": "Stop That Knocking At My Door",
+     "writers": [
+      "A. F. Winnemore",
+      "Charles T. White"
+     ],
+     "singles": [
+      "Vo 15444",
+      "Vo 5006"
+     ],
+     "cds": [
+      "BCD 15978-3/2"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "59",
+     "masters": [
+      "E 3698-_99_"
+     ],
+     "title": "Sassy Sam",
+     "singles": [
+      "Vo 15444",
+      "Vo 5006"
+     ],
+     "cds": [
+      "BCD 15978-3/3"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "60",
+     "masters": [
+      "E 37_00_-01"
+     ],
+     "title": "Shout, Mourner, You Shall Be Free",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 15445",
+      "Vo 5007"
+     ],
+     "albums": [
+      "VE 101"
+     ],
+     "cds": [
+      "BCD 15978-3/4"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "61",
+     "masters": [
+      "E 3702-03"
+     ],
+     "title": "I Don't Care If I Never Wake Up",
+     "writers": [
+      "Paul Knox"
+     ],
+     "singles": [
+      "Vo 15446",
+      "Vo 5008"
+     ],
+     "cds": [
+      "BCD 15978-3/5"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "62",
+     "masters": [
+      "E 3704-_05_"
+     ],
+     "title": "In The Good Old Summer Time",
+     "writers": [
+      "Ren Shields",
+      "George Honeyboy Evans"
+     ],
+     "singles": [
+      "Vo 15441",
+      "Vo 5003"
+     ],
+     "cds": [
+      "BCD 15978-3/6"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "63",
+     "masters": [
+      "E 37_06_-07"
+     ],
+     "title": "Something's Always Sure To Tickle Me",
+     "writers": [
+      "Cal Stewart"
+     ],
+     "singles": [
+      "Vo 15442",
+      "Vo 5004"
+     ],
+     "cds": [
+      "BCD 15978-3/7"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "64",
+     "masters": [
+      "E 37_08_-09"
+     ],
+     "title": "Sourwood Mountain Medley",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 15443",
+      "Vo 5005"
+     ],
+     "albums": [
+      "De DL 4760"
+     ],
+     "cds": [
+      "BCD 15978-3/8"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "65",
+     "masters": [
+      "E 3710-_11_"
+     ],
+     "title": "Deliverance Will Come",
+     "writers": [
+      "John B. Matthias"
+     ],
+     "singles": [
+      "Vo 15439",
+      "Vo 5001"
+     ],
+     "cds": [
+      "BCD 15978-3/9"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "66",
+     "masters": [
+      "E 3712-_13_"
+     ],
+     "title": "Wouldn't Give Me Sugar In My Coffee",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 15440",
+      "Vo 5002"
+     ],
+     "cds": [
+      "BCD 15978-3/10"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 3714-17"
+     ],
+     "title": "(Untraced–Apparently not UDM)",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Mx E3700-01 titled 'Shout Mona You Shall Be Free' in ledgers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "September 9, 1926",
+   "place": "Vocalion Division, B.B.C. Co., New York, New York",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "67",
+     "masters": [
+      "E 37_18_-19"
+     ],
+     "title": "Kissin' On The Sly",
+     "writers": [
+      "Billy Carter"
+     ],
+     "singles": [
+      "Vo 15452",
+      "Vo 5013"
+     ],
+     "albums": [
+      "De DL 4760"
+     ],
+     "cds": [
+      "BCD 15978-3/11"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "68",
+     "masters": [
+      "E 37_20_-2_1_"
+     ],
+     "title": "Hold On To The Sleigh",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 15451",
+      "Vo 5012",
+      "Br 114",
+      "Spt S 2042"
+     ],
+     "albums": [
+      "VE 101"
+     ],
+     "cds": [
+      "BCD 15978-3/12"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "69",
+     "masters": [
+      "E 37_22_-23"
+     ],
+     "title": "In The Good Old Days Of Long Ago",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 15442",
+      "Vo 5004"
+     ],
+     "cds": [
+      "BCD 15978-3/13"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "70",
+     "masters": [
+      "E 3724-_25_"
+     ],
+     "title": "My Girl's A High Born Lady",
+     "writers": [
+      "Barney Fagan"
+     ],
+     "singles": [
+      "Vo 15445",
+      "Vo 5007"
+     ],
+     "cds": [
+      "BCD 15978-3/14"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "71",
+     "masters": [
+      "E 3726-_27_"
+     ],
+     "title": "The Cross Eyed Butcher And The Cackling Hen",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 15453",
+      "Vo 5014",
+      "Br 114",
+      "Spt S 2041"
+     ],
+     "albums": [
+      "De DL 4760"
+     ],
+     "cds": [
+      "BCD 15978-3/15"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "72",
+     "masters": [
+      "E 3728-_29_"
+     ],
+     "title": "In The Old Carolina State (Where The Sweet Magnolias Bloom)",
+     "writers": [
+      "S. A. Mitchell",
+      "W. A. Huntley"
+     ],
+     "singles": [
+      "Vo 15443",
+      "Vo 5005"
+     ],
+     "cds": [
+      "BCD 15978-3/16"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "73",
+     "masters": [
+      "E 37_30_-31"
+     ],
+     "title": "Never Make Love No More",
+     "writers": [
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 15453",
+      "Vo 5014",
+      "Br 113"
+     ],
+     "cds": [
+      "BCD 15978-3/17"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "74",
+     "masters": [
+      "E 3732-_33_"
+     ],
+     "title": "Arcade Blues",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 15440",
+      "Vo 5002"
+     ],
+     "cds": [
+      "BCD 15978-3/18"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "75",
+     "masters": [
+      "E 3734-_35_"
+     ],
+     "title": "Them Two Gals Of Mine",
+     "writers": [
+      "Dan Reed",
+      "Charles Ward"
+     ],
+     "singles": [
+      "Vo 15446",
+      "Vo 5008"
+     ],
+     "cds": [
+      "BCD 15978-3/19"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "76",
+     "masters": [
+      "E 3736-_37_"
+     ],
+     "title": "Diamond In The Rough",
+     "writers": [
+      "C. W. Byron",
+      "L. L. Pickett"
+     ],
+     "singles": [
+      "Vo 15451",
+      "Vo 5012",
+      "Br 113"
+     ],
+     "cds": [
+      "BCD 15978-3/20"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "77",
+     "masters": [
+      "E 37_38_-39"
+     ],
+     "title": "Tossing The Baby So High",
+     "writers": [
+      "Jule Keen"
+     ],
+     "singles": [
+      "Vo 15452",
+      "Vo 5013"
+     ],
+     "cds": [
+      "BCD 15978-3/21"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "78",
+     "masters": [
+      "E 3740-_41_"
+     ],
+     "title": "Sho' Fly, Don't Bother Me",
+     "writers": [
+      "traditional",
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 15448",
+      "Vo 5010"
+     ],
+     "cds": [
+      "BCD 15978-3/22"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "79",
+     "masters": [
+      "E 3742-_43_"
+     ],
+     "title": "Uncle Ned",
+     "writers": [
+      "Stephen Foster"
+     ],
+     "singles": [
+      "Vo 15450",
+      "Vo 5011"
+     ],
+     "cds": [
+      "BCD 15978-3/23"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "80",
+     "masters": [
+      "E 37_44_-45"
+     ],
+     "title": "Braying Mule",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 15450",
+      "Vo 5011"
+     ],
+     "cds": [
+      "BCD 15978-3/24"
+     ],
+     "artist_credit": "UDM",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Master E3720 (21926) is used on Br; E3721 (21927) on Supertone. Supertone records released in June 1931."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "May 7, 1927",
+   "place": "Vocalion Division, B.B.C. Co., New York, New York",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon and His Fruit Jar Drinkers",
+     "role": "Uncle Dave Macon: vocal/banjo"
+    },
+    {
+     "name": "Sam McGee",
+     "role": "guitar/vocal -2"
+    },
+    {
+     "name": "Kirk McGee",
+     "role": "fiddle/vocal -1"
+    },
+    {
+     "name": "Mazy Todd",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "81",
+     "masters": [
+      "E 49_23_-24"
+     ],
+     "title": "Bake That Chicken Pie -1/2",
+     "writers": [
+      "Frank DuMont"
+     ],
+     "singles": [
+      "Vo 5148"
+     ],
+     "cds": [
+      "BCD 15978-3/25"
+     ],
+     "artist_credit": "UDM & FJD"
+    },
+    {
+     "number": "82",
+     "masters": [
+      "E 49_25_-26"
+     ],
+     "title": "Rock About My Sara Jane -1/2",
+     "writers": [
+      "traditional",
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 5152",
+      "Br 80091"
+     ],
+     "albums": [
+      "Br Bl-59001",
+      "Cor MH-174",
+      "Cty 521"
+     ],
+     "cds": [
+      "BCD 15978-3/26"
+     ],
+     "artist_credit": "UDM & FJD"
+    },
+    {
+     "number": "83",
+     "masters": [
+      "E 49_27_-28"
+     ],
+     "title": "Tell Her To Come Back Home",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 5153"
+     ],
+     "albums": [
+      "De DL-4760"
+     ],
+     "cds": [
+      "BCD 15978-4/1"
+     ],
+     "artist_credit": "UDM & FJD"
+    },
+    {
+     "number": "84",
+     "masters": [
+      "E 4929-30"
+     ],
+     "title": "Hold That Wood-Pile Down -1/2",
+     "writers": [
+      "Eddie Harrigan",
+      "Tony Hart"
+     ],
+     "singles": [
+      "Vo 5151"
+     ],
+     "albums": [
+      "RBF RF-51",
+      "VE 101"
+     ],
+     "cds": [
+      "BCD 15978-4/2"
+     ],
+     "artist_credit": "UDM & FJD"
+    },
+    {
+     "number": "85",
+     "masters": [
+      "E 4931-_32_"
+     ],
+     "title": "Carve That Possum -1/2",
+     "writers": [
+      "Sam Lucas"
+     ],
+     "singles": [
+      "Vo 5151"
+     ],
+     "albums": [
+      "De DL-4760"
+     ],
+     "cds": [
+      "BCD 15978-4/3"
+     ],
+     "artist_credit": "UDM & FJD"
+    },
+    {
+     "number": "86",
+     "masters": [
+      "E 4933-34"
+     ],
+     "title": "Hop High Ladies, The Cake's All Dough",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 5154"
+     ],
+     "cds": [
+      "BCD 15978-4/4"
+     ],
+     "artist_credit": "UDM & FJD"
+    },
+    {
+     "number": "87",
+     "masters": [
+      "E 4935-_36_"
+     ],
+     "title": "Sail Away Ladies -1/2",
+     "writers": [
+      "Handy",
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 5155",
+      "Br 80094"
+     ],
+     "albums": [
+      "Br BL-59000",
+      "Cor MH-174",
+      "Cty 521"
+     ],
+     "cds": [
+      "BCD 15978-4/5"
+     ],
+     "artist_credit": "UDM & FJD"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 4937-43"
+     ],
+     "title": "(Untraced–presumably not UDM)",
+     "notes": [
+      {
+       "from": "source",
+       "text": "Br 80091 and 80094 released in June and September 1947, respectively."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "May 9, 1927",
+   "place": "Vocalion Division, B.B.C. Co., New York, New York",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon and His Fruit Jar Drinkers",
+     "role": "Uncle Dave Macon: vocal/banjo"
+    },
+    {
+     "name": "Sam McGee",
+     "role": "guitar/vocal -3"
+    },
+    {
+     "name": "Kirk McGee",
+     "role": "fiddle/mandolin -1/vocal -2"
+    },
+    {
+     "name": "Mazy Todd",
+     "role": "fiddle (except *)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "88",
+     "masters": [
+      "E 4944-_45_"
+     ],
+     "title": "I'm A-Goin' Away In The Morn -2/3",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 5148"
+     ],
+     "albums": [
+      "De DL-4760"
+     ],
+     "cds": [
+      "BCD 15978-4/6"
+     ],
+     "artist_credit": "UDM & FJD"
+    },
+    {
+     "number": "89",
+     "masters": [
+      "E 49_46_-47"
+     ],
+     "title": "Sleepy Lou",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 5156"
+     ],
+     "albums": [
+      "De DL-4760"
+     ],
+     "cds": [
+      "BCD 15978-4/7"
+     ],
+     "artist_credit": "UDM & FJD"
+    },
+    {
+     "number": "90",
+     "masters": [
+      "E 4948-49"
+     ],
+     "title": "The Gray Cat On The Tennessee Farm",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Vo 5152"
+     ],
+     "albums": [
+      "Cty 521"
+     ],
+     "cds": [
+      "BCD 15978-4/8"
+     ],
+     "artist_credit": "UDM & FJD"
+    },
+    {
+     "number": "91",
+     "masters": [
+      "E 4950-51"
+     ],
+     "title": "Walk, Tom Wilson, Walk (no fiddles)",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 5154"
+     ],
+     "cds": [
+      "BCD 15978-4/9"
+     ],
+     "artist_credit": "UDM & FJD"
+    },
+    {
+     "number": "92",
+     "masters": [
+      "E 4952-53"
+     ],
+     "title": "I's Gwine Back To Dixie -1*",
+     "writers": [
+      "C. A. White"
+     ],
+     "singles": [
+      "Vo 5157"
+     ],
+     "albums": [
+      "Cty 521"
+     ],
+     "cds": [
+      "BCD 15978-4/10"
+     ],
+     "artist_credit": "UDM & FJD"
+    },
+    {
+     "number": "93",
+     "masters": [
+      "E 4954-55"
+     ],
+     "title": "Take Me Home, Poor Julia -1",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 5157"
+     ],
+     "albums": [
+      "Cty 521"
+     ],
+     "cds": [
+      "BCD 15978-4/11"
+     ],
+     "artist_credit": "UDM & FJD"
+    },
+    {
+     "number": "94",
+     "masters": [
+      "E 4956-57"
+     ],
+     "title": "Go Along Mule -2/3",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 5165"
+     ],
+     "albums": [
+      "RBF RF-51",
+      "Cty 521"
+     ],
+     "cds": [
+      "BCD 15978-4/12"
+     ],
+     "artist_credit": "UDM & FJD",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The LP numbers may belong to other titles. Smithsonian Folkways and Praguefrank list Tom And Jerry (no. 95) on RBF RF-51, not this title, and the track lists of Cty 521 do not have this title."
+      }
+     ]
+    },
+    {
+     "number": "95",
+     "masters": [
+      "E 4958-_59_"
+     ],
+     "title": "Tom And Jerry",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 5165"
+     ],
+     "albums": [
+      "De DL-4760"
+     ],
+     "cds": [
+      "BCD 15978-4/13"
+     ],
+     "artist_credit": "UDM & FJD"
+    },
+    {
+     "number": "96",
+     "masters": [
+      "E 4960-61"
+     ],
+     "title": "Rabbit In The Pea Patch",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 5156"
+     ],
+     "albums": [
+      "Cty 521"
+     ],
+     "cds": [
+      "BCD 15978-4/14"
+     ],
+     "artist_credit": "UDM & FJD"
+    },
+    {
+     "number": "97",
+     "masters": [
+      "E 4962-63"
+     ],
+     "title": "Jordan Is A Hard Road To Travel",
+     "writers": [
+      "E. P. Christy, et. al."
+     ],
+     "singles": [
+      "Vo 5153"
+     ],
+     "albums": [
+      "RBF RF-51"
+     ],
+     "cds": [
+      "BCD 15978-4/15"
+     ],
+     "artist_credit": "UDM & FJD"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 4964-66"
+     ],
+     "title": "(Untraced)"
+    },
+    {
+     "number": "98",
+     "masters": [
+      "E 4967-68"
+     ],
+     "title": "Pickaninny Lullaby Song*",
+     "writers": [
+      "Edward Harrigan"
+     ],
+     "singles": [
+      "Vo 5155"
+     ],
+     "cds": [
+      "BCD 15978-4/16"
+     ],
+     "artist_credit": "UDM & FJD"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "May 10, 1927",
+   "place": "Vocalion Division, B.B.C. Co., New York, New York",
+   "personnel": [
+    {
+     "name": "The Dixie Sacred Singers",
+     "role": "Uncle Dave Macon: vocal/banjo"
+    },
+    {
+     "name": "Sam McGee",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Kirk McGee",
+     "role": "vocal/fiddle/mandolin"
+    },
+    {
+     "name": "Mazy Todd",
+     "role": "fiddle (except*)"
+    },
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo (only**)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "99",
+     "masters": [
+      "E 4969-_70_"
+     ],
+     "title": "Are You Washed In The Blood Of The Lamb",
+     "writers": [
+      "Elisha Hoffman"
+     ],
+     "singles": [
+      "Vo 5158"
+     ],
+     "cds": [
+      "BCD 15978-4/17"
+     ],
+     "artist_credit": "DSS"
+    },
+    {
+     "number": "100",
+     "masters": [
+      "E 4971-_72_"
+     ],
+     "title": "The Maple On The Hill",
+     "writers": [
+      "Gussie Davis"
+     ],
+     "singles": [
+      "Vo 5158"
+     ],
+     "cds": [
+      "BCD 15978-4/18"
+     ],
+     "artist_credit": "DSS"
+    },
+    {
+     "number": "101",
+     "masters": [
+      "E 4973-_74_"
+     ],
+     "title": "Poor Old Dad",
+     "writers": [
+      "Harry York"
+     ],
+     "singles": [
+      "Vo 5159"
+     ],
+     "cds": [
+      "BCD 15978-4/19"
+     ],
+     "artist_credit": "UDM & MB"
+    },
+    {
+     "number": "102",
+     "masters": [
+      "E 4975-_76_"
+     ],
+     "title": "Walking In The Sunlight",
+     "writers": [
+      "Rev. H.J. Zelley",
+      "G.H. Cook"
+     ],
+     "singles": [
+      "Vo 5160"
+     ],
+     "cds": [
+      "BCD 15978-4/20"
+     ],
+     "artist_credit": "DSS"
+    },
+    {
+     "number": "103",
+     "masters": [
+      "E 49_77_-78"
+     ],
+     "title": "Bear Me Away On Your Snowy Wings",
+     "writers": [
+      "John B. Vaughn"
+     ],
+     "singles": [
+      "Vo 5160"
+     ],
+     "cds": [
+      "BCD 15978-4/21"
+     ],
+     "artist_credit": "DSS"
+    },
+    {
+     "number": "104",
+     "masters": [
+      "E 4979-_80_"
+     ],
+     "title": "The Mockingbird Song Medley*",
+     "writers": [
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 5161"
+     ],
+     "cds": [
+      "BCD 15978-4/22"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "105",
+     "masters": [
+      "E 4981-_82_"
+     ],
+     "title": "Shall We Gather At The River*",
+     "writers": [
+      "Robert Lowry"
+     ],
+     "singles": [
+      "Vo 5162"
+     ],
+     "albums": [
+      "De DL-4760",
+      "Cty 521"
+     ],
+     "cds": [
+      "BCD 15978-4/23"
+     ],
+     "artist_credit": "DSS"
+    },
+    {
+     "number": "106",
+     "masters": [
+      "E 4983-84"
+     ],
+     "title": "When The Roll Is Called Up Yonder",
+     "writers": [
+      "J.M. Black"
+     ],
+     "singles": [
+      "Vo unissued"
+     ],
+     "artist_credit": "DSS"
+    },
+    {
+     "number": "107",
+     "masters": [
+      "E 49_85_-86"
+     ],
+     "title": "In The Sweet Bye And Bye",
+     "writers": [
+      "Fillmore Bennett",
+      "J. P. Webster"
+     ],
+     "singles": [
+      "Vo 5162"
+     ],
+     "cds": [
+      "BCD 15978-4/24"
+     ],
+     "artist_credit": "DSS"
+    },
+    {
+     "number": "108",
+     "masters": [
+      "E 4987-88"
+     ],
+     "title": "God Be With You 'Till We Meet Again*",
+     "writers": [
+      "J.E. Rankin"
+     ],
+     "singles": [
+      "Vo unissued"
+     ],
+     "artist_credit": "DSS"
+    },
+    {
+     "number": "109",
+     "masters": [
+      "E 4989-_90_"
+     ],
+     "title": "In The Shade Of The Old Apple Tree**",
+     "singles": [
+      "Vo 5149"
+     ],
+     "albums": [
+      "Cty 521"
+     ],
+     "cds": [
+      "BCD 15978-4/25"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "110",
+     "masters": [
+      "E 4991-_92_"
+     ],
+     "title": "Molly Married A Travelling Man**",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 5159"
+     ],
+     "cds": [
+      "BCD 15978-5/1"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "111",
+     "masters": [
+      "E 4993-_93_"
+     ],
+     "title": "When Reuben Comes To Town**",
+     "writers": [
+      "John T. Hall"
+     ],
+     "singles": [
+      "Vo 5163"
+     ],
+     "cds": [
+      "BCD 15978-5/2"
+     ],
+     "artist_credit": "UDM",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The second number is printed 93, the same as the first. The titles before and after leave only one master number here; Praguefrank gives E 4993 alone."
+      }
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "E 4994-_95_"
+     ],
+     "title": "Got No Silver Nor Gold Blues**",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 5164"
+     ],
+     "cds": [
+      "BCD 15978-5/3"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "113",
+     "masters": [
+      "E 4996-_97_"
+     ],
+     "title": "Heartaching Blues**",
+     "singles": [
+      "Vo 5161"
+     ],
+     "albums": [
+      "Cty 521"
+     ],
+     "cds": [
+      "BCD 15978-5/4"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "114",
+     "masters": [
+      "E 4998-_99_"
+     ],
+     "title": "Roe Rire Poor Gal**",
+     "writers": [
+      "Frank Stokes",
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 5163"
+     ],
+     "cds": [
+      "BCD 15978-5/5"
+     ],
+     "artist_credit": "UDM"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "May 11, 1927",
+   "place": "Vocalion Division, B.B.C. Co., New York, New York",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Sam McGee",
+     "role": "vocal/guitar/banjo-guitar"
+    },
+    {
+     "name": "Kirk McGee",
+     "role": "vocal/fiddle/mandolin/banjo"
+    },
+    {
+     "name": "Mazy Todd",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "0",
+     "masters": [
+      "E 5014-15"
+     ],
+     "title": "Old Master's Runaway",
+     "singles": [
+      "Vo 5167"
+     ],
+     "artist_credit": "MB"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 5016-17"
+     ],
+     "title": "Charming Bill",
+     "singles": [
+      "Vo 5166"
+     ],
+     "artist_credit": "MB"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 5018-19"
+     ],
+     "title": "A Flower From My Angel Mother's Grave",
+     "singles": [
+      "Vo 5166"
+     ],
+     "artist_credit": "MB"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 5020-21"
+     ],
+     "title": "C-h-i-c-k-e-n Spells Chicken",
+     "singles": [
+      "Vo 5150"
+     ],
+     "artist_credit": "MB"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 5022-23"
+     ],
+     "title": "Salty Dog Blues",
+     "singles": [
+      "Vo 5150"
+     ],
+     "artist_credit": "MB"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 5024-25"
+     ],
+     "title": "Salt Lake City Blues",
+     "singles": [
+      "Vo 5169"
+     ],
+     "artist_credit": "MB"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 5026-27"
+     ],
+     "title": "Rufus Blossom",
+     "singles": [
+      "Vo 5170"
+     ],
+     "albums": [
+      "Cty 521"
+     ],
+     "artist_credit": "MBT"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 5028-29"
+     ],
+     "title": "Ragged Jim",
+     "singles": [
+      "Vo 5170"
+     ],
+     "artist_credit": "MB"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 5030-31"
+     ],
+     "title": "Someone Else May Be There While I'm Gone",
+     "singles": [
+      "Vo 5167"
+     ],
+     "artist_credit": "MB"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 5032-33"
+     ],
+     "title": "Hannah, Won't You Open The Door?",
+     "writers": [
+      "A. Sterling",
+      "H. von Tilzer"
+     ],
+     "singles": [
+      "Vo 5169"
+     ],
+     "artist_credit": "MB"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 5034-35"
+     ],
+     "title": "My Family Has Been A Crooked Set",
+     "singles": [
+      "Vo 5171"
+     ],
+     "albums": [
+      "Cty 521"
+     ],
+     "artist_credit": "MB"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "E 5036-37"
+     ],
+     "title": "The Tramp",
+     "singles": [
+      "Vo 5171"
+     ],
+     "artist_credit": "MB"
+    },
+    {
+     "number": "115",
+     "masters": [
+      "E 50_38_-39"
+     ],
+     "title": "You've Been A Friend To Me",
+     "writers": [
+      "Will S. Hays"
+     ],
+     "singles": [
+      "Vo 5172"
+     ],
+     "cds": [
+      "BCD 15978-5/6"
+     ],
+     "artist_credit": "UDM & MB"
+    },
+    {
+     "number": "116",
+     "masters": [
+      "E 5040-_41_"
+     ],
+     "title": "Backwater Blues",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Vo 5164"
+     ],
+     "cds": [
+      "BCD 15978-5/7"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "117",
+     "masters": [
+      "E 50_42_-43"
+     ],
+     "title": "More Like Your Dad Every Day",
+     "singles": [
+      "Vo 5172"
+     ],
+     "cds": [
+      "BCD 15978-5/8"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "118",
+     "masters": [
+      "E 5044-_45_"
+     ],
+     "title": "I'll Never Go There Any More (The Bowery)",
+     "writers": [
+      "Charles Gaunt",
+      "Percy Gaunt"
+     ],
+     "singles": [
+      "Vo 5149"
+     ],
+     "cds": [
+      "BCD 15978-5/9"
+     ],
+     "artist_credit": "UDM"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "c. June 23, 1928",
+   "place": "Brunswick Division, B.B.C. Co., Indianapolis, Indiana",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "119",
+     "masters": [
+      "IND 666"
+     ],
+     "title": "Jesus, Lover Of My Soul",
+     "writers": [
+      "Charles Wesley",
+      "S. B. Marsh"
+     ],
+     "singles": [
+      "Vo 5316"
+     ],
+     "cds": [
+      "BCD 15978-5/10"
+     ],
+     "artist_credit": "UDM"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "July 25, 1928",
+   "place": "Brunswick Division, B.B.C. Co., 623-633, Wabash Avenue, Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Sam McGee",
+     "role": "vocal/banjo-guitar/guitar/banjo"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "120",
+     "masters": [
+      "C 2125, A, B"
+     ],
+     "title": "From Earth To Heaven",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Br 329"
+     ],
+     "albums": [
+      "RBF RF-51"
+     ],
+     "cds": [
+      "BCD 15978-5/11"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "121",
+     "masters": [
+      "C 2126, A, B"
+     ],
+     "title": "The Coon That Had The Razor",
+     "writers": [
+      "Sam Lucas"
+     ],
+     "singles": [
+      "Vo 5261"
+     ],
+     "cds": [
+      "BCD 15978-5/12"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "122",
+     "masters": [
+      "C 2127, A, B"
+     ],
+     "title": "Buddy Won't You Roll Down The Line",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Br 292"
+     ],
+     "albums": [
+      "Fw FA-2953"
+     ],
+     "cds": [
+      "BCD 15978-5/13"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "123",
+     "masters": [
+      "C 2128, A, B"
+     ],
+     "title": "Worthy Of Estimation",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Br 266"
+     ],
+     "albums": [
+      "Cty 521"
+     ],
+     "cds": [
+      "BCD 15978-5/14"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "124",
+     "masters": [
+      "C 2129, A, B"
+     ],
+     "title": "I'm The Child To Fight",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Br 292"
+     ],
+     "albums": [
+      "De DL-4760"
+     ],
+     "cds": [
+      "BCD 15978-5/15"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "125",
+     "masters": [
+      "C 2130, A, B"
+     ],
+     "title": "Over The Road I'm Bound To Go",
+     "writers": [
+      "Cannon",
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Br 329"
+     ],
+     "albums": [
+      "RBF RF-51"
+     ],
+     "cds": [
+      "BCD 15978-5/16"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "126",
+     "masters": [
+      "C 2131, A, B"
+     ],
+     "title": "Uncle Dave's Banjo Medley (She's The Only Girl I Love/Don't Love Nobody/Sweet Violets/Devil's Dream)",
+     "singles": [
+      "rejected"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "C 2132, A, B"
+     ],
+     "title": "Easy Rider",
+     "singles": [
+      "Vo 5254"
+     ],
+     "artist_credit": "SM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "C 2133, A, B"
+     ],
+     "title": "Chevrolet Car",
+     "singles": [
+      "Vo 5254"
+     ],
+     "artist_credit": "SM"
+    },
+    {
+     "number": "127",
+     "masters": [
+      "C 2134, A, B"
+     ],
+     "title": "The Dying Thief",
+     "singles": [
+      "rejected"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "128",
+     "masters": [
+      "C 2135, A, B"
+     ],
+     "title": "Uncle Dave's Favorite Religious Melodies (Near My God To Thee/Sweet Hour Of Prayer/Sweet Bye And Bye)",
+     "singles": [
+      "rejected"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "C 2136, A, B"
+     ],
+     "title": "As Willie And Mary Strolled By The Seashore",
+     "singles": [
+      "Vo 5310"
+     ],
+     "artist_credit": "SM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "C 2137, A, B"
+     ],
+     "title": "The Ship Without A Sail",
+     "singles": [
+      "Vo 5310"
+     ],
+     "artist_credit": "SM"
+    },
+    {
+     "number": "129",
+     "masters": [
+      "C 2138, A, B"
+     ],
+     "title": "The New Ford Car",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 5261"
+     ],
+     "cds": [
+      "BCD 15978-5/17"
+     ],
+     "artist_credit": "UDM"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "July 26, 1928",
+   "place": "Brunswick Division, B.B.C. Co., 623-633, Wabash Avenue, Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Sam McGee",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "130",
+     "masters": [
+      "C 2139, A, B"
+     ],
+     "title": "The Gal That Got Stuck On Everything She Said",
+     "singles": [
+      "Br 266"
+     ],
+     "albums": [
+      "RBF RF-51"
+     ],
+     "cds": [
+      "BCD 15978-5/18"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "131",
+     "masters": [
+      "C 2140, A, B"
+     ],
+     "title": "Comin' Round The Mountain",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Br 263",
+      "Br 425"
+     ],
+     "cds": [
+      "BCD 15978-5/19"
+     ],
+     "artist_credit": "UDM & SM"
+    },
+    {
+     "number": "132",
+     "masters": [
+      "C 2141, A, B"
+     ],
+     "title": "Governor Al Smith",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Br 263"
+     ],
+     "albums": [
+      "Cty 521"
+     ],
+     "cds": [
+      "BCD 15978-5/20"
+     ],
+     "artist_credit": "UDM"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "June 20, 1929",
+   "place": "Brunswick Division, B.B.C. Co., 623-633, Wabash Avenue, Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Sid Harkreader",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "133",
+     "masters": [
+      "C 3657, A, B"
+     ],
+     "title": "Darling Zelma Lee",
+     "writers": [
+      "George St. Clair",
+      "H. M. Estabrooke"
+     ],
+     "singles": [
+      "Vo 5380"
+     ],
+     "cds": [
+      "BCD 15978-5/21"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "134",
+     "masters": [
+      "C 3658, A, B"
+     ],
+     "title": "Put Me In My Little Bed",
+     "writers": [
+      "C. A. White",
+      "Dexter-Smith"
+     ],
+     "singles": [
+      "Vo 5397"
+     ],
+     "cds": [
+      "BCD 15978-5/22"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "135",
+     "masters": [
+      "C 3659, A, B"
+     ],
+     "title": "Life And Death Of Jesse James",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 5356"
+     ],
+     "cds": [
+      "BCD 15978-5/23"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "136",
+     "masters": [
+      "C 3660, A, B"
+     ],
+     "title": "Man That Rode The Mule Around The World",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 5356"
+     ],
+     "cds": [
+      "BCD 15978-5/24"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "137",
+     "masters": [
+      "C 3661, A, B"
+     ],
+     "title": "Tennessee Jubilee",
+     "writers": [
+      "traditional",
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Br 355"
+     ],
+     "albums": [
+      "De DL-4760"
+     ],
+     "cds": [
+      "BCD 15978-5/25"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "138",
+     "masters": [
+      "C 3662, A, B"
+     ],
+     "title": "New Coon In Town",
+     "writers": [
+      "Paul Allen"
+     ],
+     "singles": [
+      "Br 340"
+     ],
+     "cds": [
+      "BCD 15978-5/26"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "C 3663, A, B"
+     ],
+     "title": "(Not UDM) (Mexican)"
+    },
+    {
+     "number": "139",
+     "masters": [
+      "C 3664, A, B"
+     ],
+     "title": "For Goodness Sakes Don't Say I Told You",
+     "writers": [
+      "G. Jackson",
+      "Russell Lloyd"
+     ],
+     "singles": [
+      "Vo 5374"
+     ],
+     "cds": [
+      "BCD 15978-6/1"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "140",
+     "masters": [
+      "C 3665, A, B"
+     ],
+     "title": "We Need A Change In Business All Around",
+     "singles": [
+      "Vo 5374"
+     ],
+     "cds": [
+      "BCD 15978-6/2"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "141",
+     "masters": [
+      "C 3666, A, B"
+     ],
+     "title": "Susie Lee",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 5380"
+     ],
+     "cds": [
+      "BCD 15978-6/3"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "142",
+     "masters": [
+      "C 3667, A, B"
+     ],
+     "title": "Mister Johnson",
+     "writers": [
+      "Ben Harney"
+     ],
+     "singles": [
+      "Vo 5341"
+     ],
+     "cds": [
+      "BCD 15978-6/4"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "143",
+     "masters": [
+      "C 3668, A, B"
+     ],
+     "title": "Farm Relief",
+     "writers": [
+      "traditional",
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Vo 5341"
+     ],
+     "albums": [
+      "De DL-4760"
+     ],
+     "cds": [
+      "BCD 15978-6/5"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "144",
+     "masters": [
+      "C 3669, A, B"
+     ],
+     "title": "Uncle Dave's Travels, Part 3 (In And Around Nashville)",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Br 355"
+     ],
+     "cds": [
+      "BCD 15978-6/6"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "145",
+     "masters": [
+      "C 3670"
+     ],
+     "title": "Uncle Dave And Sid On A Cut-Up",
+     "singles": [
+      "Vo unissued"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "146",
+     "masters": [
+      "C 3671"
+     ],
+     "title": "Select Banjo Waltz",
+     "singles": [
+      "Vo unissued"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "C 3672-74"
+     ],
+     "title": "(Apparently not UDM)"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "June 21, 1929",
+   "place": "Brunswick Division, B.B.C. Co., 623-633, Wabash Avenue, Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Sid Harkreader",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "147",
+     "masters": [
+      "C 3675, A, B"
+     ],
+     "title": "Since Baby's Learned To Talk",
+     "writers": [
+      "Barney Fagan"
+     ],
+     "singles": [
+      "Br 362",
+      "Spt S 2041"
+     ],
+     "cds": [
+      "BCD 15978-6/7"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "148",
+     "masters": [
+      "C 3676, A, B"
+     ],
+     "title": "Uncle Dave's Travels, Part 4 (Visit At The Old Maid's)",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Br 362",
+      "Spt S 2042"
+     ],
+     "cds": [
+      "BCD 15978-6/8"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "149",
+     "masters": [
+      "C 3677, A, B"
+     ],
+     "title": "Cumberland Mountain Deer Race",
+     "singles": [
+      "rejected"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "150",
+     "masters": [
+      "C 3678, A, B"
+     ],
+     "title": "Nobody's Darling On Earth",
+     "singles": [
+      "rejected"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "151",
+     "masters": [
+      "C 3679, A, B"
+     ],
+     "title": "Over The Mountain",
+     "writers": [
+      "William Scanlon"
+     ],
+     "singles": [
+      "Br 349"
+     ],
+     "cds": [
+      "BCD 15978-6/9"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "152",
+     "masters": [
+      "C 3680, A, B"
+     ],
+     "title": "Hush Little Baby Don't You Cry",
+     "writers": [
+      "F. Belasco"
+     ],
+     "singles": [
+      "Vo 5397"
+     ],
+     "cds": [
+      "BCD 15978-6/10"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "153",
+     "masters": [
+      "C 3681, A, B"
+     ],
+     "title": "Darby Ram",
+     "singles": [
+      "Br unissued"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "154",
+     "masters": [
+      "C 3682, A, B"
+     ],
+     "title": "Eli Green's Cake Walk",
+     "singles": [
+      "Br unissued"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "C 3683-86"
+     ],
+     "title": "(Not UDM) (Various 'race' artists)"
+    },
+    {
+     "number": "155",
+     "masters": [
+      "C 3687, A, B"
+     ],
+     "title": "Uncle Dave's Travels, Part 1 (Misery In Arkansas)",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Br 340"
+     ],
+     "albums": [
+      "De DL-4760"
+     ],
+     "cds": [
+      "BCD 15978-6/11"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "156",
+     "masters": [
+      "C 3688, A, B"
+     ],
+     "title": "Flitting Away",
+     "singles": [
+      "Br unissued"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "157",
+     "masters": [
+      "C 3689, A, B"
+     ],
+     "title": "Traveling Down The Road",
+     "singles": [
+      "Br unissued"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "158",
+     "masters": [
+      "C 3690, A, B"
+     ],
+     "title": "Uncle Dave's Travels, Part 2 (Around Louisville, Ky.)",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Br 349"
+     ],
+     "cds": [
+      "BCD 15978-6/12"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "159",
+     "masters": [
+      "C 3691"
+     ],
+     "title": "Children I Must Go",
+     "singles": [
+      "Br unissued"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "160",
+     "masters": [
+      "C 3692"
+     ],
+     "title": "When First I Fell In Love",
+     "singles": [
+      "Br unissued"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "161",
+     "masters": [
+      "C 3693, A, B"
+     ],
+     "title": "Railroadin' And Gamblin'",
+     "singles": [
+      "Br unissued"
+     ],
+     "artist_credit": "UDM & SH"
+    },
+    {
+     "number": "162",
+     "masters": [
+      "C 3694, A, B"
+     ],
+     "title": "That's Where My Money Goes",
+     "singles": [
+      "Br unissued"
+     ],
+     "artist_credit": "UDM & SH"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "March 31, 1930",
+   "place": "Brunswick Division, B.B.C. Co.: St. James Hotel, Knoxville, Tennessee",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Dorris Macon (UDM's son)",
+     "role": "guitar"
+    },
+    {
+     "name": "Sid Harkreader",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "163",
+     "masters": [
+      "K 8048"
+     ],
+     "title": "Little Sally Waters",
+     "singles": [
+      "Br rejected"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "164",
+     "masters": [
+      "K 8049"
+     ],
+     "title": "Let's All Go Home",
+     "singles": [
+      "Br rejected"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "165",
+     "masters": [
+      "K 8052"
+     ],
+     "title": "Trade With Your Home Man",
+     "singles": [
+      "Br rejected"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "166",
+     "masters": [
+      "K 8053"
+     ],
+     "title": "I Wish I Had My Whiskey Back",
+     "singles": [
+      "Br rejected"
+     ],
+     "artist_credit": "UDM & DM"
+    },
+    {
+     "number": "167",
+     "masters": [
+      "K 8054"
+     ],
+     "title": "Going To The Mill",
+     "singles": [
+      "Br rejected"
+     ],
+     "artist_credit": "UDM & DM"
+    },
+    {
+     "number": "168",
+     "masters": [
+      "K 8055"
+     ],
+     "title": "Possum Pie",
+     "singles": [
+      "Br rejected"
+     ],
+     "artist_credit": "UDM & DM"
+    },
+    {
+     "number": "169",
+     "masters": [
+      "K 8056"
+     ],
+     "title": "Leave The Old Sheep Alone",
+     "singles": [
+      "Br rejected"
+     ],
+     "artist_credit": "UDM & DM"
+    },
+    {
+     "number": "170",
+     "masters": [
+      "K 8057"
+     ],
+     "title": "I Used To Love Somebody",
+     "singles": [
+      "Br rejected"
+     ],
+     "artist_credit": "UDM & DM"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "December 17, 1930",
+   "place": "Okeh Phonograph Corp., Jackson, Mississippi",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Sam McGee",
+     "role": "banjo-guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "171",
+     "masters": [
+      "404754-A"
+     ],
+     "title": "Tennessee Red Fox Chase",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Ok 45507"
+     ],
+     "cds": [
+      "BCD 15978-6/13"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "172",
+     "masters": [
+      "404755-B"
+     ],
+     "title": "The Wreck Of The Tennessee Gravy Train",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Ok 45507"
+     ],
+     "albums": [
+      "RBF RF-51"
+     ],
+     "cds": [
+      "BCD 15978-6/14"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "173",
+     "masters": [
+      "404756"
+     ],
+     "title": "Oh Baby, You Done Me Wrong",
+     "writers": [
+      "traditional",
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Ok 45552"
+     ],
+     "cds": [
+      "BCD 15978-6/15"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "174",
+     "masters": [
+      "404757-B"
+     ],
+     "title": "She's Got The Money Too",
+     "writers": [
+      "C. T. Lockwood",
+      "Johnny Wild"
+     ],
+     "singles": [
+      "Ok 45552"
+     ],
+     "cds": [
+      "BCD 15978-6/16"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "175",
+     "masters": [
+      "404758-A"
+     ],
+     "title": "Oh Lovin' Babe",
+     "writers": [
+      "traditional",
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Ok unissued"
+     ],
+     "albums": [
+      "Rounder 1028"
+     ],
+     "cds": [
+      "BCD 15978-6/17"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "176",
+     "masters": [
+      "404759"
+     ],
+     "title": "Mysteries Of The World",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Ok 45522"
+     ],
+     "cds": [
+      "BCD 15978-6/18"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "177",
+     "masters": [
+      "404760"
+     ],
+     "title": "Round Dice Reel",
+     "singles": [
+      "Ok unissued"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "178",
+     "masters": [
+      "404761"
+     ],
+     "title": "Come On Buddie, Don't You Want To Go",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Ok unissued"
+     ],
+     "albums": [
+      "Rounder 1028"
+     ],
+     "cds": [
+      "BCD 15978-6/19"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "179",
+     "masters": [
+      "404762"
+     ],
+     "title": "Go On, Nora Lee",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Ok unissued"
+     ],
+     "albums": [
+      "Rounder 1028"
+     ],
+     "cds": [
+      "BCD 15978-6/20"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "180",
+     "masters": [
+      "404763"
+     ],
+     "title": "Was You There When They Took My Lord Away",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Ok 45522"
+     ],
+     "cds": [
+      "BCD 15978-6/21"
+     ],
+     "artist_credit": "UDM"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "August 14, 1934",
+   "place": "Starr Piano Co. (Gennett Records), Richmond, Indiana",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon and/or McGee Brothers"
+    },
+    {
+     "name": "presumably Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Sam McGee",
+     "role": "guitar"
+    },
+    {
+     "name": "Kirk McGee",
+     "role": "vocal/banjo/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "181",
+     "masters": [
+      "N 19651"
+     ],
+     "title": "Thank God For Everything",
+     "writers": [
+      "Uncle Dave Macon",
+      "Kirk McGee"
+     ],
+     "singles": [
+      "Ch 16805",
+      "Ch 45105",
+      "De 5373"
+     ],
+     "cds": [
+      "BCD 15978-6/22"
+     ],
+     "artist_credit": "UDM & MB"
+    },
+    {
+     "number": "182",
+     "masters": [
+      "N 19652"
+     ],
+     "title": "When The Train Comes Along",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Ch 16805",
+      "Ch 45105",
+      "De 5373"
+     ],
+     "albums": [
+      "RBF RF-51"
+     ],
+     "cds": [
+      "BCD 15978-6/23"
+     ],
+     "artist_credit": "UDM & MB"
+    },
+    {
+     "number": "183",
+     "masters": [
+      "N 19653"
+     ],
+     "title": "The Train Done Left Me And Gone",
+     "singles": [
+      "Ch unissued"
+     ],
+     "artist_credit": "UDM & MB"
+    },
+    {
+     "number": "184",
+     "masters": [
+      "N 19654"
+     ],
+     "title": "You've Been A Friend To Me",
+     "singles": [
+      "Ch unissued"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "N 19655"
+     ],
+     "title": "Brown's Ferry Blues",
+     "writers": [
+      "Alton & Rabon Delmore"
+     ],
+     "singles": [
+      "Ch 16804",
+      "Ch 45033",
+      "De 5348"
+     ],
+     "artist_credit": "MB"
+    },
+    {
+     "number": "185",
+     "masters": [
+      "N 19656"
+     ],
+     "title": "There's Just One Way To The Pearly Gates",
+     "singles": [
+      "Ch unissued"
+     ],
+     "artist_credit": "UDM & MB"
+    },
+    {
+     "number": "186",
+     "masters": [
+      "N 19657"
+     ],
+     "title": "The Gray Cat",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Ch unissued"
+     ],
+     "artist_credit": "UDM"
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "August 15, 1934",
+   "place": "Starr Piano Co. (Gennett Records), Richmond, Indiana",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon and/or McGee Brothers"
+    },
+    {
+     "name": "presumably Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Sam McGee",
+     "role": "guitar"
+    },
+    {
+     "name": "Kirk McGee",
+     "role": "vocal/banjo/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "0",
+     "masters": [
+      "N 19658"
+     ],
+     "title": "Tune In On Heaven",
+     "singles": [
+      "Ch unissued"
+     ],
+     "artist_credit": "KM"
+    },
+    {
+     "number": "187",
+     "masters": [
+      "N 19659"
+     ],
+     "title": "Tennessee Tornado",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Ch unissued"
+     ],
+     "cds": [
+      "BCD 15978-6/24"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "0",
+     "masters": [
+      "N 19660"
+     ],
+     "title": "Railroad Blues",
+     "singles": [
+      "Ch 16804",
+      "Ch 45033",
+      "De 5348"
+     ],
+     "albums": [
+      "Cty 511"
+     ],
+     "artist_credit": "SM",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints De 5348 on the songwriter line. It is in the 78 rpm column here, as for Brown's Ferry Blues, the other side."
+      }
+     ]
+    },
+    {
+     "number": "188",
+     "masters": [
+      "N 19661"
+     ],
+     "title": "Eli Green's Cake Walk",
+     "singles": [
+      "Ch unissued"
+     ],
+     "artist_credit": "UDM"
+    },
+    {
+     "number": "189",
+     "masters": [
+      "N 19662"
+     ],
+     "title": "The Good Old Bible Line",
+     "singles": [
+      "Ch unissued"
+     ],
+     "artist_credit": "UDM & MB"
+    },
+    {
+     "number": "190",
+     "masters": [
+      "N 19663"
+     ],
+     "title": "Don't Get Weary Children",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Ch 16822",
+      "Ch 45048",
+      "De 5369",
+      "MW 8029"
+     ],
+     "albums": [
+      "Cty 515"
+     ],
+     "cds": [
+      "BCD 15978-6/25"
+     ],
+     "artist_credit": "UDM & MB"
+    },
+    {
+     "number": "191",
+     "masters": [
+      "N 19664"
+     ],
+     "title": "He's Up With The Angels Now",
+     "writers": [
+      "Joseph Newman"
+     ],
+     "singles": [
+      "Ch 16822",
+      "Ch 45048",
+      "De 5369",
+      "MW 8029"
+     ],
+     "cds": [
+      "BCD 15978-6/26"
+     ],
+     "artist_credit": "UDM & MB",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints De 5369 and MW 8029 in the LP column for nos. 190 and 191. They are 78 rpm numbers and are in the 78 rpm column here."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "January 22, 1935",
+   "place": "Victor Co.; New Orleans, Louisiana",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Alton Delmore",
+     "role": "guitar/vocal on chorus"
+    },
+    {
+     "name": "Rabon Delmore",
+     "role": "guitar/vocal on chorus (Only Macon credited on labels.)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "192",
+     "masters": [
+      "BS 87684-1"
+     ],
+     "title": "Over The Mountain",
+     "writers": [
+      "William Scanlon"
+     ],
+     "singles": [
+      "Bb B-5926"
+     ],
+     "albums": [
+      "VE 101"
+     ],
+     "cds": [
+      "BCD 15978-7/1"
+     ]
+    },
+    {
+     "number": "193",
+     "masters": [
+      "BS 87685-1"
+     ],
+     "title": "When The Harvest Days Are Over",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Bb B-5842",
+      "Mw M-4819"
+     ],
+     "cds": [
+      "BCD 15978-7/2"
+     ]
+    },
+    {
+     "number": "194",
+     "masters": [
+      "BS 87686-1"
+     ],
+     "title": "One More River To Cross",
+     "writers": [
+      "C. R. Blackman"
+     ],
+     "singles": [
+      "Bb B-5842",
+      "Mw M-4819"
+     ],
+     "cds": [
+      "BCD 15978-7/3"
+     ]
+    },
+    {
+     "number": "195",
+     "masters": [
+      "BS 87687-1"
+     ],
+     "title": "Just One Way To The Pearly Gates",
+     "writers": [
+      "James Rowe",
+      "James D. Vaughan"
+     ],
+     "singles": [
+      "Bb B-5926"
+     ],
+     "albums": [
+      "Cty 521"
+     ],
+     "cds": [
+      "BCD 15978-7/4"
+     ]
+    },
+    {
+     "number": "196",
+     "masters": [
+      "BS 87688-1"
+     ],
+     "title": "I'll Tickle Nancy",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Bb B-5873",
+      "RCX-7112"
+     ],
+     "albums": [
+      "CAL 898"
+     ],
+     "cds": [
+      "BCD 15978-7/5"
+     ]
+    },
+    {
+     "number": "197",
+     "masters": [
+      "BS 87689-1"
+     ],
+     "title": "I'll Keep My Skillet Good And Greasy",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Bb B-5873",
+      "RCX-7112"
+     ],
+     "albums": [
+      "CAL 898",
+      "Vi LPM-6015"
+     ],
+     "cds": [
+      "BCD 15978-7/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "August 3, 1937",
+   "place": "Victor Co.; Charlotte, North Carolina",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "unidentified fiddle/guitar/vocal on chorus (Only Macon credited on labels.)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "198",
+     "masters": [
+      "BS 011910-1"
+     ],
+     "title": "All In Down And Out Blues",
+     "writers": [
+      "traditional",
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Bb B-7350",
+      "Mw M-7347",
+      "RCX-7112"
+     ],
+     "albums": [
+      "RBF-RF 51"
+     ],
+     "cds": [
+      "BCD 15978-7/7"
+     ]
+    },
+    {
+     "number": "199",
+     "masters": [
+      "BS 011911-1"
+     ],
+     "title": "Honest Confession Is Good For The Soul",
+     "writers": [
+      "A. N. N."
+     ],
+     "singles": [
+      "Bb B-7174",
+      "Mw M-7348"
+     ],
+     "cds": [
+      "BCD 15978-7/8"
+     ]
+    },
+    {
+     "number": "200",
+     "masters": [
+      "BS 011912-1"
+     ],
+     "title": "Fame Apart From God's Approval",
+     "writers": [
+      "Walter E. Isenhower",
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Bb B-7385",
+      "Mw M-7348"
+     ],
+     "cds": [
+      "BCD 15978-7/9"
+     ]
+    },
+    {
+     "number": "201",
+     "masters": [
+      "BS 011913-1"
+     ],
+     "title": "The Bum Hotel",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Bb B-7350",
+      "Mw M-7347",
+      "RCX-7112"
+     ],
+     "cds": [
+      "BCD 15978-7/10"
+     ]
+    },
+    {
+     "number": "202",
+     "masters": [
+      "BS 011914-1"
+     ],
+     "title": "From Jerusalem To Jericho",
+     "writers": [
+      "W. M. Robison"
+     ],
+     "singles": [
+      "Bb B-7174",
+      "Mw M-7349"
+     ],
+     "albums": [
+      "VE 101"
+     ],
+     "cds": [
+      "BCD 15978-7/11"
+     ]
+    },
+    {
+     "number": "203",
+     "masters": [
+      "BS 011915-1"
+     ],
+     "title": "Two-In-One Chewing Gum",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Bb B-7234",
+      "Mw M-7350"
+     ],
+     "albums": [
+      "RBF RF-51"
+     ],
+     "cds": [
+      "BCD 15978-7/12"
+     ]
+    },
+    {
+     "number": "204",
+     "masters": [
+      "BS 011916-1"
+     ],
+     "title": "Travelin' Down The Road",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Bb B-7234",
+      "Mw M-7350"
+     ],
+     "cds": [
+      "BCD 15978-7/13"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Two-In-One Chewing Gum is identical to (She Was Always) Chewing Gum."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "January 24, 1938",
+   "place": "Victor Co.; Charlotte, North Carolina",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Smoky Mountain Glenn Stagner",
+     "role": "guitar/vocal on chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "205",
+     "masters": [
+      "BS 018644-1"
+     ],
+     "title": "Country Ham And Red Gravy",
+     "writers": [
+      "traditional",
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Bb B-7951",
+      "Mw M-7458"
+     ],
+     "albums": [
+      "VE 101"
+     ],
+     "cds": [
+      "BCD 15978-7/14"
+     ]
+    },
+    {
+     "number": "206",
+     "masters": [
+      "BS 018645-1"
+     ],
+     "title": "Summertime On The Beeno Line",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Bb B-7779",
+      "Mw M-7461"
+     ],
+     "cds": [
+      "BCD 15978-7/15"
+     ]
+    },
+    {
+     "number": "207",
+     "masters": [
+      "BS 018646-1"
+     ],
+     "title": "He Won The Heart Of Sarah Jane",
+     "singles": [
+      "Bb B-7549",
+      "Mw M-7458"
+     ],
+     "cds": [
+      "BCD 15978-7/16"
+     ]
+    },
+    {
+     "number": "208",
+     "masters": [
+      "BS 018647-1"
+     ],
+     "title": "Peek-A-Boo",
+     "writers": [
+      "William Scanlon"
+     ],
+     "singles": [
+      "Bb B-7779",
+      "Mw M-7462"
+     ],
+     "cds": [
+      "BCD 15978-7/17"
+     ]
+    },
+    {
+     "number": "209",
+     "masters": [
+      "BS 018648-1"
+     ],
+     "title": "Working For My Lord",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Bb B-8279",
+      "Mw M-7459"
+     ],
+     "cds": [
+      "BCD 15978-7/18"
+     ]
+    },
+    {
+     "number": "210",
+     "masters": [
+      "BS 018649-1"
+     ],
+     "title": "She's Got The Money Too",
+     "writers": [
+      "C. T. Lockwood",
+      "Johnny Wild"
+     ],
+     "singles": [
+      "Bb B-7549",
+      "Mw M-7884",
+      "RCX-7113"
+     ],
+     "albums": [
+      "VE 101"
+     ],
+     "cds": [
+      "BCD 15978-7/19"
+     ]
+    },
+    {
+     "number": "211",
+     "masters": [
+      "BS 018650-1"
+     ],
+     "title": "Wait Till The Clouds Roll By",
+     "writers": [
+      "J. T. Wood",
+      "H. J. Fulmore"
+     ],
+     "singles": [
+      "Bb B-8341",
+      "Mw M-7460"
+     ],
+     "cds": [
+      "BCD 15978-7/20"
+     ]
+    },
+    {
+     "number": "212",
+     "masters": [
+      "BS 018651-1"
+     ],
+     "title": "Things I Don't Like To See",
+     "writers": [
+      "George W. Peabody"
+     ],
+     "singles": [
+      "Bb B-8279",
+      "Mw M-7459"
+     ],
+     "cds": [
+      "BCD 15978-7/21"
+     ]
+    },
+    {
+     "number": "213",
+     "masters": [
+      "BS 018652-1"
+     ],
+     "title": "They're After Me",
+     "writers": [
+      "Frank Scott",
+      "Monroe Rosenfield"
+     ],
+     "singles": [
+      "Bb B-8422",
+      "Mw M-7460",
+      "RCX-7113"
+     ],
+     "cds": [
+      "BCD 15978-7/22"
+     ]
+    },
+    {
+     "number": "214",
+     "masters": [
+      "BS 018653-1"
+     ],
+     "title": "My Daughter Wished To Marry",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Bb B-8422",
+      "Mw M-7461",
+      "RCX-7113"
+     ],
+     "albums": [
+      "RBF RF-51"
+     ],
+     "cds": [
+      "BCD 15978-7/23"
+     ]
+    },
+    {
+     "number": "215",
+     "masters": [
+      "BS 018654-1"
+     ],
+     "title": "Beautiful Love",
+     "singles": [
+      "Bb B-8341",
+      "Mw M-7462"
+     ],
+     "cds": [
+      "BCD 15978-7/24"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "All labels credited to UDM except 018645 and 018650, which were credited to UDM & Smokey Mtn. Glenn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Discography: recordings for record companies, 1924–1938",
+   "date": "January 26, 1938",
+   "place": "Victor Co.; Charlotte, North Carolina",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "unidentified fiddle (Only Macon credited on labels.)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "216",
+     "masters": [
+      "BS 018758-1"
+     ],
+     "title": "Give Me Back My Five Dollars",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Bb B-8325",
+      "Mw M-7884"
+     ],
+     "albums": [
+      "CDN 5111"
+     ],
+     "cds": [
+      "BCD 15978-7/25"
+     ]
+    },
+    {
+     "number": "217",
+     "masters": [
+      "BS 018759-1"
+     ],
+     "title": "Railroadin' And Gamblin'",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "Bb B-8325",
+      "Mw M-7463"
+     ],
+     "albums": [
+      "LPV-507",
+      "CDN 5111"
+     ],
+     "cds": [
+      "BCD 15978-7/26"
+     ]
+    },
+    {
+     "number": "218",
+     "masters": [
+      "BS 018760"
+     ],
+     "title": "Cumberland Mountain Deer Race",
+     "writers": [
+      "Amaud Preot"
+     ],
+     "singles": [
+      "Bb B-7951",
+      "Mw M-7463",
+      "Vi 27494",
+      "RCX-7113"
+     ],
+     "albums": [
+      "LPV-507",
+      "RBF RF-51"
+     ],
+     "cds": [
+      "BCD 15978-7/27"
+     ]
+    },
+    {
+     "number": "219",
+     "masters": [
+      "BS 018761"
+     ],
+     "title": "Johnny Grey",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Bb B-8379",
+      "Mw M-7885"
+     ],
+     "albums": [
+      "RBF RF-51"
+     ],
+     "cds": [
+      "BCD 15978-8/1"
+     ]
+    },
+    {
+     "number": "220",
+     "masters": [
+      "BS 018762-1"
+     ],
+     "title": "The Gayest Old Dude That's Out",
+     "writers": [
+      "Chris Mercon",
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "Bb B-8379",
+      "Mw M-7885"
+     ],
+     "cds": [
+      "BCD 15978-8/2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "date": "October 14, 1939",
+   "place": "The Grand Ole Opry at the Ryman Auditorium, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Dorris Macon",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "title": "Cannon County Hills",
+     "writers": [
+      "traditional",
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/1"
+     ]
+    },
+    {
+     "number": "2",
+     "title": "Nobody's Darling But Mine",
+     "writers": [
+      "Jimmie Davis"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/2"
+     ]
+    },
+    {
+     "number": "3",
+     "title": "Away Out On The Mountain",
+     "writers": [
+      "Kelly Harrell"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/3"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives the Ryman Auditorium for the shows of 1939 and 1940. Paul Kingsbury's essay for the Library of Congress says the Opry had moved into the War Memorial Auditorium in July 1939, and that this show was there."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "date": "October 21, 1939",
+   "place": "The Grand Ole Opry at the Ryman Auditorium, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Dorris Macon",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "4",
+     "title": "Keep My Skillet Good And Greasy",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/4"
+     ]
+    },
+    {
+     "number": "5",
+     "title": "Pray For The Lights To Go Out",
+     "writers": [
+      "Ben Harney"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Bear Family's data sheet calls this track \"Brother Johnson\". MusicBrainz has the same title as the book."
+      }
+     ]
+    },
+    {
+     "number": "6",
+     "title": "Take Me Back To My Old Carolina Home",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "date": "October 28, 1939",
+   "place": "WSM Studio, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Dorris Macon",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "7",
+     "title": "(She Was Always) Chewing Gum",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/7"
+     ]
+    },
+    {
+     "number": "8",
+     "title": "Kissin' On The Sly",
+     "writers": [
+      "Billy Carter"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "date": "November 4, 1939",
+   "place": "WSM The Grand Ole Opry at the Ryman Auditorium, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Dorris Macon",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "9",
+     "title": "Turkey In The Straw",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/9"
+     ]
+    },
+    {
+     "number": "10",
+     "title": "I Intend To Make Heaven My Home",
+     "writers": [
+      "Carson",
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "date": "November 11, 1939",
+   "place": "WSM Studio, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Dorris Macon",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "11",
+     "title": "Honest Confession Is Good For The Soul",
+     "writers": [
+      "A. N. N."
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/11"
+     ]
+    },
+    {
+     "number": "12",
+     "title": "Come Dearest The Daylight Is Gone",
+     "writers": [
+      "B. R."
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/12"
+     ]
+    },
+    {
+     "number": "13",
+     "title": "The Preacher Got Drunk",
+     "writers": [
+      "traditional",
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/13"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Bear Family's data sheet calls this track \"I've Got A Mule To Ride\". MusicBrainz has the same title as the book."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "date": "November 18, 1939",
+   "place": "The Grand Ole Opry at the Ryman Auditorium, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Dorris Macon",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "14",
+     "title": "Late Last Night When My Willie Came Home",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/14"
+     ]
+    },
+    {
+     "number": "15",
+     "title": "Keep My Skillet Good And Greasy",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/15"
+     ]
+    },
+    {
+     "number": "16",
+     "title": "Shucking Of The Corn",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "date": "November 25, 1939",
+   "place": "The Grand Ole Opry at the Ryman Auditorium, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Dorris Macon",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "17",
+     "title": "How Beautiful Heaven Must Be",
+     "writers": [
+      "Bridgwater",
+      "Bland"
+     ],
+     "cds": [
+      "BCD 15978-9/17"
+     ]
+    },
+    {
+     "number": "18",
+     "title": "Peek-A-Boo",
+     "writers": [
+      "William Scanlon"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/18"
+     ]
+    },
+    {
+     "number": "19",
+     "title": "He Won The Heart Of My Sarah Jane",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/19"
+     ]
+    },
+    {
+     "number": "20",
+     "title": "Cumberland Mountain Deer Race",
+     "writers": [
+      "William Scanlon"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/20"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The title or the writer is probably a misprint. Bear Family's data sheet calls this track \"Over The Mountain\", and William Scanlon is the writer the book gives for that song (nos. 151 and 192). For Cumberland Mountain Deer Race it gives Amaud Preot (no. 218). MusicBrainz has the same title as the book."
+      }
+     ]
+    },
+    {
+     "number": "21",
+     "title": "I'm Going Away To Leave You, Love",
+     "writers": [
+      "arr. Uncle Dave Macon"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "date": "December 16, 1939",
+   "place": "The Grand Ole Opry at the Ryman Auditorium, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Dorris Macon",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "22",
+     "title": "Late Last Night When My Willie Came Home",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "date": "December 23, 1939",
+   "place": "The Grand Ole Opry at the Ryman Auditorium, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Dorris Macon",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "23",
+     "title": "All Go Hungry Hash House",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/23"
+     ]
+    },
+    {
+     "number": "24",
+     "title": "Turkey In The Straw",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/24"
+     ]
+    },
+    {
+     "number": "25",
+     "title": "Something's Always Sure To Tickle Me",
+     "writers": [
+      "Cal Stewart"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/25"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "date": "December 30, 1939",
+   "place": "The Grand Ole Opry at the Ryman Auditorium, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Dorris Macon",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "26",
+     "title": "Hand Me Down My Walking Cane",
+     "writers": [
+      "James Bland"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/26"
+     ]
+    },
+    {
+     "number": "27",
+     "title": "New Dude In Town",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/27"
+     ]
+    },
+    {
+     "number": "28",
+     "title": "From Jerusalem To Jericho",
+     "writers": [
+      "W. M. Robison"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/28"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "date": "March 2, 1940",
+   "place": "The Grand Ole Opry at the Ryman Auditorium, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Dorris Macon",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "29",
+     "title": "Old Dan Tucker",
+     "writers": [
+      "Dan Emmett"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/29"
+     ]
+    },
+    {
+     "number": "30",
+     "title": "All Go Hungry Hash House",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-9/30"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "date": "1939?",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "31",
+     "title": "The Gray Cat On The Tennessee Farm",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15978-8/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "date": "February 15, 1945",
+   "place": "poss. WSM Studio, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Dorris Macon",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "32",
+     "title": "Come Dearest The Daylight Is Gone / Nobody's Darling But Mine",
+     "writers": [
+      "B. R. / Jimmie Davis"
+     ],
+     "albums": [
+      "Rou LP 1028"
+     ],
+     "cds": [
+      "BCD 15978-8/3"
+     ]
+    },
+    {
+     "number": "33",
+     "title": "Don't Look For Trouble",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "albums": [
+      "Rou LP 1028"
+     ],
+     "cds": [
+      "BCD 15978-8/4"
+     ]
+    },
+    {
+     "number": "34",
+     "title": "I'm Free, I've Broken The Chain",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "albums": [
+      "Rou LP 1028"
+     ],
+     "cds": [
+      "BCD 15978-8/5"
+     ]
+    },
+    {
+     "number": "35",
+     "title": "Laugh Your Blues Away",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "albums": [
+      "Rou LP 1028"
+     ],
+     "cds": [
+      "BCD 15978-8/6"
+     ]
+    },
+    {
+     "number": "36",
+     "title": "Travellin' On My Mind",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "albums": [
+      "Rou LP 1028"
+     ],
+     "cds": [
+      "BCD 15978-8/7"
+     ]
+    },
+    {
+     "number": "37",
+     "title": "I'm Drifting Farther From You",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "albums": [
+      "Rou LP 1028"
+     ],
+     "cds": [
+      "BCD 15978-8/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "date": "c. 1946",
+   "place": "The Grand Ole Opry at the Ryman Auditorium, Nashville, Tennessee (various shows)",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Dorris Macon",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Sam McGee",
+     "role": "guitar*"
+    },
+    {
+     "name": "Kirk McGee",
+     "role": "fiddle*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "38",
+     "title": "Over The Mountain",
+     "writers": [
+      "William Scanlon"
+     ],
+     "albums": [
+      "Rou LP 1028"
+     ],
+     "cds": [
+      "BCD 15978-8/10"
+     ]
+    },
+    {
+     "number": "39",
+     "title": "Eleven Cent Cotton",
+     "writers": [
+      "Bob Miller"
+     ],
+     "albums": [
+      "Rou LP 1028"
+     ],
+     "cds": [
+      "BCD 15978-8/11"
+     ]
+    },
+    {
+     "number": "40",
+     "title": "Death Of John Henry (Steel Driving Man)*",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "Rou LP 1028"
+     ],
+     "cds": [
+      "BCD 15978-8/12"
+     ]
+    },
+    {
+     "number": "41",
+     "title": "From Jerusalem To Jericho*",
+     "writers": [
+      "W. M. Robison"
+     ],
+     "albums": [
+      "Rou LP 1028"
+     ],
+     "cds": [
+      "BCD 15978-8/13"
+     ]
+    },
+    {
+     "number": "42",
+     "title": "How Beautiful Heaven Must Be",
+     "writers": [
+      "Bridgwater",
+      "Bland"
+     ],
+     "albums": [
+      "Rou LP 1028"
+     ],
+     "cds": [
+      "BCD 15978-8/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "date": "Spring 1950",
+   "place": "Macon residence, Route 1, Kittrell, Tennessee",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "43",
+     "title": "Cumberland Mountain Deer Race",
+     "writers": [
+      "Amaud Preot"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/16"
+     ]
+    },
+    {
+     "number": "44",
+     "title": "Rabbit In The Pea Patch",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/17"
+     ]
+    },
+    {
+     "number": "45",
+     "title": "Bully Of The Town",
+     "writers": [
+      "May Irwin",
+      "arr. Uncle Dave Macon"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/18"
+     ]
+    },
+    {
+     "number": "46",
+     "title": "Mountain Dew",
+     "writers": [
+      "Bascom Lamar Lunsford"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/19"
+     ]
+    },
+    {
+     "number": "47",
+     "title": "Old Maid's Love Song",
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/20"
+     ]
+    },
+    {
+     "number": "48",
+     "title": "Rock Of Ages",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/21"
+     ]
+    },
+    {
+     "number": "49",
+     "title": "Keep My Skillet Good And Greasy",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/22"
+     ]
+    },
+    {
+     "number": "50",
+     "title": "Death Of John Henry (Steel Driving Man)",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/23"
+     ]
+    },
+    {
+     "number": "51",
+     "title": "That's Where My Money Goes",
+     "writers": [
+      "Walter Daniel",
+      "R. P. Lilly"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/24"
+     ]
+    },
+    {
+     "number": "52",
+     "title": "Long John Green",
+     "writers": [
+      "Handy"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/25"
+     ]
+    },
+    {
+     "number": "53",
+     "title": "Lady In The Car",
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/26"
+     ]
+    },
+    {
+     "number": "54",
+     "title": "Cotton-Eyed Joe",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/27"
+     ]
+    },
+    {
+     "number": "55",
+     "title": "Something's Always Sure To Tickle Me",
+     "writers": [
+      "Cal Stewart"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/28"
+     ]
+    },
+    {
+     "number": "56",
+     "title": "(She Was Always) Chewing Gum",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/29"
+     ]
+    },
+    {
+     "number": "57",
+     "title": "All In Down And Out Blues",
+     "writers": [
+      "traditional",
+      "arr. Uncle Dave Macon"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/30"
+     ]
+    },
+    {
+     "number": "58",
+     "title": "All Go Hungry Hash House",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/31"
+     ]
+    },
+    {
+     "number": "59",
+     "title": "Whoa Mule",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/32"
+     ]
+    },
+    {
+     "number": "60",
+     "title": "No One To Welcome Me Home",
+     "writers": [
+      "Alton & Rabon Delmore"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/33"
+     ]
+    },
+    {
+     "number": "61",
+     "title": "(Banjo Solo)",
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/34"
+     ]
+    },
+    {
+     "number": "62",
+     "title": "Jenny Put The Kettle On",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/35"
+     ]
+    },
+    {
+     "number": "63",
+     "title": "Kissin' On The Sly",
+     "writers": [
+      "Billy Carter"
+     ],
+     "albums": [
+      "DU TFS 101",
+      "BFX 15214"
+     ],
+     "cds": [
+      "BCD 15978-8/36"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "date": "November 25, 1950",
+   "place": "Grand Ole Opry Stage",
+   "personnel": [
+    {
+     "name": "Uncle Dave Macon",
+     "role": "vocal/banjo"
+    },
+    {
+     "name": "Dorris Macon",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "64",
+     "title": "(She Was Always) Chewin' Gum",
+     "writers": [
+      "Uncle Dave Macon"
+     ],
+     "albums": [
+      "MR 1156"
+     ],
+     "cds": [
+      "BCD 15978-8/15"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "BCD 15978": "Keep My Skillet Good And Greasy",
+  "RBF RF-51": "Uncle Dave Macon",
+  "VE 101": "The Dixie Dewdrop",
+  "Fw FA-2953": "Anthology Of American Folk Music, Volume Three: Songs",
+  "Cty 521": "Early Recordings",
+  "Cty 502": "A Collection Of Mountain Ballads",
+  "Cty 511": "A Collection Of Mountain Blues",
+  "Cty 515": "Mountain Banjo Songs & Tunes",
+  "De DL 4760": "First Featured Star Of The “Grand Ole Opry”",
+  "Br BL-59000": "Mountain Frolic",
+  "Br BL-59001": "Listen To Our Story",
+  "Yaz L-1024": "Mister Charlie's Blues (1926-1938)",
+  "Rounder 1028": "Laugh Your Blues Away",
+  "CAL 898": "Maple On The Hill And Other Old Country Favorites",
+  "Vi LPM-6015": "Stars Of The Grand Ole Opry",
+  "CDN 5111": "Authentic Country Music",
+  "LPV-507": "Smoky Mountain Ballads",
+  "DU TFS 101": "Uncle Dave Macon At Home",
+  "BFX 15214": "Uncle Dave Macon At Home: His Last Recordings, 1950",
+  "MR 1156": "Grand Ole You-Know-What"
+ },
+ "parts": [
+  {
+   "heading": "The Discography: recordings for record companies, 1924–1938",
+   "short": "1924–1938"
+  },
+  {
+   "heading": "Prince Albert Shows (Live Shows), and other recordings, 1939–1950",
+   "short": "1939–1950"
+  }
+ ]
+}

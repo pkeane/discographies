@@ -77,6 +77,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Bill Monroe</h1>
 <p>Discography, 1936–1979: Bluebird (with the Monroe Brothers to 1938), Columbia, Decca and MCA. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters. Sessions from 1959 are from a web list (see Notes).</p>
+<p><a href="bill_monroe.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -96,6 +97,7 @@ N|note printed in the book
 E|note added by the editor
 A|LP or CD number|album title                (end of file)
 Several values in one field: separated by "; ". Writers: separated by " - ".
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|Monroe Brothers, 1936–1938|1936
@@ -958,6 +960,27 @@ A|MCA 2315|Bluegrass Memories
 A|MCA 2367|Together Again (Bill & James Monroe)
 A|MCA 3209|Bean Blossom '79
 A|MCA2-8002|Bean Blossom (various artists)
+L|Bb|Bluebird
+L|Mw|Montgomery Ward
+L|Vi|RCA Victor
+L|Co|Columbia
+L|De|Decca
+L|ED|Decca EP
+L|MCA|MCA
+L|H|Columbia EP
+L|DL|Decca LP
+L|HL|Harmony LP
+L|VL|Vocalion LP
+L|CAL|RCA Camden LP
+L|CCS|County LP
+L|REB|Rebel LP
+L|Rou|Rounder
+L|NW|New World LP
+L|FC|Columbia LP
+L|BCD|Bear Family CD
+L|MCAD|MCA CD
+L|AXM, LPV|RCA Victor LP
+L|C, CK|Columbia CD
 </script>
 
 <script>
@@ -998,6 +1021,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), by:f[7], s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

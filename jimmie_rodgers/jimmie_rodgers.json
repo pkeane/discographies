@@ -1,0 +1,5823 @@
+{
+ "title": "Jimmie Rodgers",
+ "page": "https://pkeane.github.io/discographies/jimmie_rodgers/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Jimmie Rodgers",
+   "number": "Praguefrank web list",
+   "period": "1927–1933",
+   "compilers": [
+    "Tony Russell",
+    "Praguefrank",
+    "Michel Ruppli",
+    "Thieu Van De Vorst",
+    "Al Kato",
+    "Steve Hathaway",
+    "Vaclav Zpatecka"
+   ]
+  },
+  {
+   "title": "The Jimmie Rodgers Library",
+   "number": "booklets of Rounder CD 1056–1063",
+   "period": "1927–1933",
+   "compilers": [
+    "Nolan Porterfield"
+   ]
+  }
+ ],
+ "labels": {
+  "Vi": "Victor",
+  "Bb": "Bluebird",
+  "El": "Electradisk",
+  "Sr": "Sunrise",
+  "MW": "Montgomery Ward",
+  "Twin": "Twin (India)",
+  "RCA": "RCA Victor",
+  "EPA": "RCA Victor EP",
+  "EPB": "RCA Victor EP",
+  "EPAT": "RCA Victor EP",
+  "LPT": "RCA Victor LP",
+  "LPM": "RCA Victor LP",
+  "LSP": "RCA Victor LP",
+  "VPS": "RCA Victor LP",
+  "DPL": "RCA Victor LP",
+  "CPL": "RCA Victor LP",
+  "DPS": "RCA Victor LP (Britain)",
+  "RA": "RCA Victor LP (Japan)",
+  "NL": "RCA Victor LP (Germany)",
+  "ACM": "Anthology Of Country Music LP",
+  "BCD": "Bear Family CD",
+  "07863-": "RCA Victor CD",
+  "547-": "RCA Victor, single disc of a double EP"
+ },
+ "sessions": [
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "August 4, 1927",
+   "place": "Taylor Christian Hat Factory, 410 State St., Bristol, TN",
+   "producer": "Ralph Peer",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "masters": [
+      "BVE-39767-4"
+     ],
+     "title": "The Soldier's Sweetheart",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 20864",
+      "Bb 33-0513",
+      "MW M-4452"
+     ],
+     "albums": [
+      "LPM-2531",
+      "DPL2-0075",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1056-2",
+      "BCD 15540-1/1"
+     ]
+    },
+    {
+     "number": "002",
+     "masters": [
+      "BVE-39768-3"
+     ],
+     "title": "Sleep, Baby, Sleep",
+     "writers": [
+      "John J. Handley"
+     ],
+     "singles": [
+      "Vi 20864",
+      "Bb 33-0513",
+      "Bb B-6225",
+      "MW M-4452",
+      "RCA 21-0180",
+      "RCA 420-0104",
+      "EPAT-23"
+     ],
+     "albums": [
+      "LPT-3038",
+      "LPM-2213",
+      "CPL1-2504",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1056-4",
+      "BCD 15540-1/2",
+      "PDC2-1248",
+      "07863-67500-2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has 33-0513 here. The list of singles and Honking Duck have no. 010 on the other side of no. 001."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "November 30, 1927",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, NJ",
+   "producer": "Ralph Peer",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "003",
+     "masters": [
+      "BVE-40751-2"
+     ],
+     "title": "Ben Dewberry's Final Run",
+     "writers": [
+      "Andrew W. Jenkins"
+     ],
+     "singles": [
+      "Vi 21245",
+      "Bb B-5482"
+     ],
+     "albums": [
+      "LPM-1640",
+      "CPL1-2504",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1056-3",
+      "BCD 15540-1/3",
+      "PDC2-1248"
+     ]
+    },
+    {
+     "number": "004",
+     "masters": [
+      "BVE-40752-1"
+     ],
+     "title": "Mother Was A Lady",
+     "writers": [
+      "Edward B. Marks",
+      "Joseph W. Stern"
+     ],
+     "singles": [
+      "Vi 21433",
+      "Bb B-5482",
+      "MW M-4224"
+     ],
+     "albums": [
+      "LPM-2865",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1056-5",
+      "BCD 15540-1/4"
+     ]
+    },
+    {
+     "number": "005",
+     "masters": [
+      "BVE-40753-2"
+     ],
+     "title": "Blue Yodel (T For Texas)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 21142",
+      "Bb B-5085",
+      "Sr S-3172",
+      "MW M-3272",
+      "RCA 21-0042",
+      "RCA 420-0017",
+      "EPA-5097",
+      "EPAT-21"
+     ],
+     "albums": [
+      "LPT-3037",
+      "LPM-2112",
+      "LSP-3315",
+      "VPS-6091",
+      "DPL2-0075",
+      "CPL1-2504",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1056-1",
+      "BCD 15540-1/5",
+      "PDC2-1248",
+      "07863-67500-2"
+     ]
+    },
+    {
+     "number": "006",
+     "masters": [
+      "BVE-40754-2"
+     ],
+     "title": "Away Out On The Mountain",
+     "writers": [
+      "Kelly Harrell"
+     ],
+     "singles": [
+      "Vi 21142",
+      "Bb B-5085",
+      "Sr S-3172",
+      "MW M-3272",
+      "RCA 420-0017",
+      "RCA 21-0042",
+      "EPA-5097",
+      "EPAT-21"
+     ],
+     "albums": [
+      "LPT-3037",
+      "LPM-2112",
+      "LSP-3315",
+      "VPS-6091",
+      "DPL2-0075",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1056-7",
+      "BCD 15540-1/6",
+      "PDC2-1248",
+      "07863-67500-2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has EPA-5057 for nos. 006 and 009. The list of EPs has both titles on EPA-5097."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "February 14, 1928",
+   "details": "The Three Southerners",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, NJ",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel"
+    },
+    {
+     "name": "Julian R. Ninde",
+     "role": "guitar"
+    },
+    {
+     "name": "Ellswort C. Cozzens",
+     "role": "banjo"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "007",
+     "masters": [
+      "BVE-41736-1"
+     ],
+     "title": "Dear Old Sunny South By The Sea",
+     "writers": [
+      "Jimmie Rodgers",
+      "Ellsworth T. Cozzens"
+     ],
+     "singles": [
+      "Vi 21574",
+      "Bb B-6246",
+      "RCA 21-0182",
+      "RCA 420-0030",
+      "EPAT-410"
+     ],
+     "albums": [
+      "LPT-3039",
+      "LPM-1232",
+      "VPS-6091",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1056-6",
+      "BCD 15540-1/7",
+      "07863-67500-2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list prints the name as Ellswort C. Cozzens. The booklet of Rounder CD 1056 has Ellsworth T. Cozzens, and other instruments than the list, with no banjo on this date: no. 007, steel guitar and mandolin, with Rodgers on ukulele; nos. 008 and 010, steel guitar; no. 009, ukulele, without Ninde. It has Rodgers’s own guitar on nos. 009 and 010."
+      }
+     ]
+    },
+    {
+     "number": "008",
+     "masters": [
+      "BVE-41737-2"
+     ],
+     "title": "Treasures Untold",
+     "writers": [
+      "Jimmie Rodgers",
+      "Ellsworth T. Cozzens"
+     ],
+     "singles": [
+      "Vi 21433",
+      "Bb B-5838",
+      "MW M-4217"
+     ],
+     "albums": [
+      "LPM-1640",
+      "VPS-6091",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1056-8",
+      "BCD 15540-1/8"
+     ]
+    },
+    {
+     "number": "009",
+     "masters": [
+      "BVE-41738-1"
+     ],
+     "title": "The Brakeman's Blues (Yodeling The Blues Away)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 21291",
+      "MW M-4214",
+      "MW M-8121",
+      "RCA 21-0044",
+      "EPA-5097",
+      "EPAT-21"
+     ],
+     "albums": [
+      "LPT-3037",
+      "LPM-2112",
+      "VPS-6091",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1056-13",
+      "BCD 15540-1/9",
+      "07863-67500-2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list leaves out the Rounder CDs for nos. 009, 015, 016, 017, 025 and 084, but they are on the CD cases."
+      }
+     ]
+    },
+    {
+     "number": "010",
+     "masters": [
+      "BVE-41739-1"
+     ],
+     "title": "The Sailor's Plea",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi V-40054",
+      "Bb B-6246",
+      "Bb 33-0513",
+      "MW M-5036"
+     ],
+     "albums": [
+      "LPM-2531",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1056-10",
+      "BCD 15540-1/10",
+      "07863-67500-2"
+     ]
+    },
+    {
+     "number": "010A",
+     "masters": [
+      "BVE-41739-2"
+     ],
+     "title": "The Sailor's Plea",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "February 15, 1928",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, NJ",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel/guitar"
+    },
+    {
+     "name": "Ellswort C. Cozzens",
+     "role": "banjo"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "011",
+     "masters": [
+      "BVE-41740-1"
+     ],
+     "title": "In The Jailhouse Now",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 21245",
+      "Bb B-5223",
+      "Sr S-3306",
+      "MW M-4721"
+     ],
+     "albums": [
+      "LPM-2634",
+      "VPS-6091",
+      "DPL2-0075",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1056-11",
+      "BCD 15540-1/11",
+      "07863-67500-2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1056 has Cozzens only on nos. 011 and 012. Nos. 013 and 014 are Rodgers alone."
+      }
+     ]
+    },
+    {
+     "number": "012",
+     "masters": [
+      "BVE-41741-2"
+     ],
+     "title": "Blue Yodel No. 2 (My Lovin' Gal Lucille)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 21291",
+      "MW M-4214",
+      "RCA 21-0181",
+      "RCA 420-0105",
+      "EPAT-23"
+     ],
+     "albums": [
+      "LPT-3038",
+      "LPM-2213",
+      "DPS 2021",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1056-9",
+      "BCD 15540-1/12",
+      "07863-67500-2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of singles has “Sleep, Baby, Sleep” on the other side of RCA 21-0181. Honking Duck has no. 034, as on 420-0105."
+      }
+     ]
+    },
+    {
+     "number": "013",
+     "masters": [
+      "BVE-41742-2"
+     ],
+     "title": "Memphis Yodel",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 21636",
+      "MW M-4450",
+      "MW M-4725"
+     ],
+     "albums": [
+      "LPM-2213",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1056-12",
+      "BCD 15540-1/13",
+      "07863-67500-2"
+     ]
+    },
+    {
+     "number": "014",
+     "masters": [
+      "BVE-41743-2"
+     ],
+     "title": "Blue Yodel No. 3 (Evening Sun Yodel)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 21531",
+      "MW M-4213",
+      "RCA 21-0177",
+      "EPAT-22"
+     ],
+     "albums": [
+      "LPT-3037",
+      "LPM-2213",
+      "DPS 2021",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1056-14",
+      "BCD 15540-1/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "June 12, 1928",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, NJ",
+   "producer": "Ralph Peer",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "015",
+     "masters": [
+      "BVE-45090-1"
+     ],
+     "title": "My Old Pal",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi 21757",
+      "Bb B-5609",
+      "RCA 21-0176",
+      "RCA 420-0102",
+      "EPAT-22"
+     ],
+     "albums": [
+      "LPT-3037",
+      "LPM-2213",
+      "VPS-6091",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1057-13",
+      "BCD 15540-1/15",
+      "07863-67500-2"
+     ]
+    },
+    {
+     "number": "016",
+     "masters": [
+      "BVE-45091-1"
+     ],
+     "title": "Mississippi Moon",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ],
+     "cds": [
+      "Rounder CD 1057-8",
+      "BCD 15540-1/16"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1057 has master number 45901, probably a misprint for 45091."
+      }
+     ]
+    },
+    {
+     "number": "017",
+     "masters": [
+      "BVE-45093-1"
+     ],
+     "title": "My Little Old Home Down In New Orleans",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 21574",
+      "Bb B-5609",
+      "MW M-4218"
+     ],
+     "albums": [
+      "LPM-1640",
+      "DPL2-0075",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1057-14",
+      "BCD 15540-1/17",
+      "07863-67500-2"
+     ]
+    },
+    {
+     "number": "018",
+     "masters": [
+      "BVE-45094-1"
+     ],
+     "title": "You And My Old Guitar",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi V-40072",
+      "Bb B-5083",
+      "Sr S-3170",
+      "MW M-4224",
+      "RCA 420-0028",
+      "RCA 447-0028",
+      "EPAT-411"
+     ],
+     "albums": [
+      "LPT-3039",
+      "LPM-1232",
+      "CPL1-2504",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1057-5",
+      "BCD 15540-1/18",
+      "PDC2-1248"
+     ]
+    },
+    {
+     "number": "019",
+     "masters": [
+      "BVE-45095-1"
+     ],
+     "title": "Daddy And Home",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi 21757",
+      "Bb B-5991",
+      "MW M-8109",
+      "RCA 21-0043",
+      "RCA 420-0099",
+      "EPAT-409",
+      "EPB-1232",
+      "547-0901"
+     ],
+     "albums": [
+      "LPT-3038",
+      "LPM-1232",
+      "LSP-3315",
+      "VPS-6091",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1057-3",
+      "BCD 15540-1/19",
+      "07863-67500-2",
+      "PDC2-1248"
+     ]
+    },
+    {
+     "number": "020",
+     "masters": [
+      "BVE-45096-1"
+     ],
+     "title": "My Little Lady",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi V-40072",
+      "Bb B-5838",
+      "MW M-4731",
+      "RCA 420-0029",
+      "EPAT-411"
+     ],
+     "albums": [
+      "LPT-3039",
+      "LPM-1232",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1057-1",
+      "BCD 15540-1/20"
+     ]
+    },
+    {
+     "number": "021",
+     "masters": [
+      "BVE-45097-2"
+     ],
+     "title": "I'm Lonely And Blue",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ],
+     "cds": [
+      "Rounder CD 1057-10",
+      "BCD 15540-1/21"
+     ]
+    },
+    {
+     "number": "022",
+     "masters": [
+      "BVE-45098-2"
+     ],
+     "title": "Lullaby Yodel",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi 21636",
+      "Bb B-5337",
+      "Sr S-3418",
+      "MW M-4218"
+     ],
+     "albums": [
+      "LPM-1640",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1057-4",
+      "BCD 15540-1/22"
+     ]
+    },
+    {
+     "number": "023",
+     "masters": [
+      "BVE-45099-1"
+     ],
+     "title": "Never No Mo' Blues",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi 21531",
+      "Bb B-6225",
+      "RCA 21-0043",
+      "RCA 420-0099",
+      "EPA-793",
+      "EPAT-409",
+      "EPB-1232",
+      "547-0901"
+     ],
+     "albums": [
+      "LPT-3038",
+      "LPM-1232",
+      "VPS-6091",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1057-7",
+      "BCD 15540-1/23",
+      "07863-67500-2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "October 20, 1928",
+   "place": "Peach Tree Road, Atlanta, GA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel"
+    },
+    {
+     "name": "Dean Bryan",
+     "role": "guitar"
+    },
+    {
+     "name": "John Westrbook",
+     "role": "steel guitar"
+    },
+    {
+     "name": "George MacMillan",
+     "role": "bass"
+    },
+    {
+     "name": "C.L. Hutchison",
+     "role": "cornet"
+    },
+    {
+     "name": "James Ricard",
+     "role": "clarinet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "024",
+     "masters": [
+      "BVE-47215-3"
+     ],
+     "title": "My Carolina Sunshine Girl",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi V-40096",
+      "Bb B-5556",
+      "MW M-4451",
+      "RCA 21-0180",
+      "RCA 420-0104",
+      "EPAT-23",
+      "EPA-5097"
+     ],
+     "albums": [
+      "LPT-3038",
+      "LPM-2112",
+      "VPS-6091",
+      "DPL2-0075",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1057-9",
+      "BCD 15540-2/1"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list prints the names as John Westrbook and James Ricard. The booklet of Rounder CD 1057 and MusicBrainz have John Westbrook and James Rikard."
+      }
+     ]
+    },
+    {
+     "number": "025",
+     "masters": [
+      "BVE-47216-4"
+     ],
+     "title": "Blue Yodel No. 4 (California Blues)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi V-40014",
+      "MW M-4722",
+      "MW M-8124",
+      "RCA 21-0175",
+      "EPAT-409",
+      "EPB-1232",
+      "EPA-793",
+      "547-0902"
+     ],
+     "albums": [
+      "LPT-3038",
+      "LPM-1232",
+      "VPS-6091",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1057-2",
+      "BCD 15540-2/2",
+      "07863-67500-2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "October 22, 1928",
+   "place": "Peach Tree Road, Atlanta, GA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel"
+    },
+    {
+     "name": "Dean Bryan",
+     "role": "guitar"
+    },
+    {
+     "name": "John Westrbook",
+     "role": "steel guitar"
+    },
+    {
+     "name": "George MacMillan",
+     "role": "bass"
+    },
+    {
+     "name": "C.L. Hutchison",
+     "role": "cornet"
+    },
+    {
+     "name": "James Ricard",
+     "role": "clarinet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "026",
+     "masters": [
+      "BVE-47223-4"
+     ],
+     "title": "Waiting For A Train",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi V-40014",
+      "Bb B-5163",
+      "Sr S-3244",
+      "MW M-8109",
+      "RCA 21-0175",
+      "EPAT-409",
+      "EPB-1232",
+      "547-0902"
+     ],
+     "albums": [
+      "LPT-3038",
+      "LPM-1232",
+      "LSP-3315",
+      "VPS-6091",
+      "DPL2-0075",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1057-12",
+      "BCD 15540-2/3",
+      "07863-67500-2",
+      "PDC2-1248"
+     ]
+    },
+    {
+     "number": "027",
+     "masters": [
+      "BVE-47224-5"
+     ],
+     "title": "I'm Lonely And Blue",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi V-40054",
+      "MW M-4057",
+      "MW M-4217"
+     ],
+     "albums": [
+      "LPM-2634",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1057-11",
+      "BCD 15540-2/4",
+      "07863-67500-2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1057 has take “3/5”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "February 21, 1929",
+   "place": "Victor Studio, 44th St., New York City",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel"
+    },
+    {
+     "name": "Leonard Joy",
+     "role": "conductor"
+    },
+    {
+     "name": "house orchestra, musicians unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "028",
+     "masters": [
+      "BVE-48384-3"
+     ],
+     "title": "Desert Blues (Big Chief Buffalo Nickel)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi V-40096",
+      "MW M-4451",
+      "RCA 21-0176",
+      "RCA 420-0102",
+      "EPAT-22"
+     ],
+     "albums": [
+      "LPT-3037",
+      "LPM-2213",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1057-6",
+      "BCD 15540-2/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list prints the name as Leornad Joy. The booklet of Rounder CD 1057 has Leonard Joy, and unknown violin, cornet, clarinet, tuba, piano and trapman."
+      }
+     ]
+    },
+    {
+     "number": "029",
+     "masters": [
+      "BVE-48385-1"
+     ],
+     "title": "Any Old Time",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 22488",
+      "Bb B-5664",
+      "MW M-4730"
+     ],
+     "albums": [
+      "LPM-1640",
+      "LSP-3315",
+      "VPS-6091",
+      "DPL2-0075",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1057-16",
+      "BCD 15540-2/6",
+      "PDC2-1248"
+     ]
+    },
+    {
+     "number": "029A",
+     "masters": [
+      "BVE-48385-2"
+     ],
+     "title": "Any Old Time",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "February 23, 1929",
+   "place": "Victor Studio, 44th St., New York City",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "030",
+     "masters": [
+      "BVE-49990-2"
+     ],
+     "title": "Blue Yodel No. 5",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 22072",
+      "MW M-4212"
+     ],
+     "albums": [
+      "LPM-1640",
+      "DPS 2021",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1057-15",
+      "BCD 15540-2/7"
+     ]
+    },
+    {
+     "number": "031",
+     "masters": [
+      "BVE-49991-2"
+     ],
+     "title": "High Powered Mama",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 22523"
+     ],
+     "albums": [
+      "LPM-1640",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1058-1",
+      "BCD 15540-2/8"
+     ]
+    },
+    {
+     "number": "031A",
+     "masters": [
+      "BVE-49991-1 or 3"
+     ],
+     "title": "High Powered Mama",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ]
+    },
+    {
+     "number": "032",
+     "masters": [
+      "BVE-49992-1"
+     ],
+     "title": "I'm Sorry We Met",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 22072",
+      "RCA 21-0177",
+      "EPAT-22"
+     ],
+     "albums": [
+      "LPT-3037",
+      "LPM-2213",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1058-5",
+      "BCD 15540-2/9"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has 21-0777 here. The list of singles and Honking Duck have 21-0177."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "August 8, 1929",
+   "place": "Dallas, TX",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Billy Burkes",
+     "role": "guitar"
+    },
+    {
+     "name": "Weldon Burkes",
+     "role": "ukulele"
+    },
+    {
+     "name": "Joe Kaipo",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob MacGimsey",
+     "role": "whistling"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "033",
+     "masters": [
+      "BVE-55307-2"
+     ],
+     "title": "Everybody Does It In Hawaii",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi 22143"
+     ],
+     "albums": [
+      "LPM-2634",
+      "DPL2-0075",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1058-7",
+      "BCD 15540-2/10"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1058 has only Rodgers’s voice, not his guitar, on nos. 033–035, and MacGimsey only on no. 034."
+      }
+     ]
+    },
+    {
+     "number": "034",
+     "masters": [
+      "BVE-55308-1"
+     ],
+     "title": "Tuck Away My Lonesome Blues",
+     "writers": [
+      "Jimmie Rodgers",
+      "Joe Kaipo",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi 22220",
+      "Bb B-5664",
+      "MW M-5036",
+      "RCA 420-0105",
+      "RCA 21-0181",
+      "EPAT-23"
+     ],
+     "albums": [
+      "LPT-3038",
+      "LPM-2213",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1058-2",
+      "BCD 15540-2/11"
+     ]
+    },
+    {
+     "number": "035",
+     "masters": [
+      "BVE-55309-2"
+     ],
+     "title": "Train Whistle Blues",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 22379",
+      "MW M-4223"
+     ],
+     "albums": [
+      "LPM-1640",
+      "DPS 2021",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1058-6",
+      "BCD 15540-2/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "August 10, 1929",
+   "place": "Dallas, TX",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Billy Burkes",
+     "role": "guitar (-1)"
+    },
+    {
+     "name": "Joe Kaipo",
+     "role": "steel guitar (-2)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "036",
+     "masters": [
+      "BVE-55332-2"
+     ],
+     "title": "Jimmie's Texas Blues -1-2",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 22379",
+      "MW M-4212"
+     ],
+     "albums": [
+      "LPM-1640",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1058-8",
+      "BCD 15540-2/13"
+     ]
+    },
+    {
+     "number": "037",
+     "masters": [
+      "BVE-55333-2"
+     ],
+     "title": "Frankie And Johnny",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vi 22143",
+      "Bb B-5223",
+      "Sr S-3306",
+      "MW M-4309",
+      "MW M-4721",
+      "RCA 21-0044",
+      "EPAT-21"
+     ],
+     "albums": [
+      "LPT-3037",
+      "LPM-2213",
+      "VPS-6091",
+      "DPL2-0075",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1058-3",
+      "BCD 15540-2/15",
+      "07863-67500-2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1058 has “arr. Rodgers” for both takes."
+      }
+     ]
+    },
+    {
+     "number": "037A",
+     "masters": [
+      "BVE-55333-1"
+     ],
+     "title": "Frankie And Johnny",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "Rounder CD 1058-4",
+      "BCD 15540-2/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "August 12, 1929",
+   "place": "Dallas, TX",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Joe Kaipo",
+     "role": "steel guitar (-1)"
+    },
+    {
+     "name": "L.D. Dyke",
+     "role": "saw (-2)"
+    },
+    {
+     "name": "unknown musicians (-3)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "038",
+     "masters": [
+      "BVE-55344-3"
+     ],
+     "title": "Frankie And Johnny -1-2",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has this recording on BCD 15540, but the set has only two versions of the song, and MusicBrainz has both as nos. 037 and 037A."
+      }
+     ]
+    },
+    {
+     "number": "039",
+     "masters": [
+      "BVE-55345-2"
+     ],
+     "title": "Home Call -3",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15540-2/16"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "MusicBrainz has take 1 or 2 for BCD 15540-2/16."
+      }
+     ]
+    },
+    {
+     "number": "039A",
+     "masters": [
+      "BVE-55345-3"
+     ],
+     "title": "Home Call -3",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ],
+     "cds": [
+      "Rounder CD 1058-9",
+      "BCD 15540-2/17"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1058 has Joe Kaipo, steel guitar, on this take, where the list has unknown musicians."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "October 22, 1929",
+   "place": "Dallas, TX",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Billy Burkes",
+     "role": "guitar"
+    },
+    {
+     "name": "Weldon Burkes",
+     "role": "ukulele"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "040",
+     "masters": [
+      "BVE-56449-3"
+     ],
+     "title": "Whisper Your Mother's Name",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 22319",
+      "Bb B-5057",
+      "Sr S-3142",
+      "MW M-4207"
+     ],
+     "albums": [
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1058-15",
+      "BCD 15540-2/18"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1058 also has Joe Kaipo, steel guitar, on this title and, with Rodgers’s own guitar, on no. 044. It has only Rodgers’s own guitar on nos. 041, 041B, 042, 043 and 045."
+      }
+     ]
+    },
+    {
+     "number": "040A",
+     "masters": [
+      "BVE-56449-1 or 2"
+     ],
+     "title": "Whisper Your Mother's Name",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ]
+    },
+    {
+     "number": "040B",
+     "masters": [
+      "BVE-56449-4"
+     ],
+     "title": "Whisper Your Mother's Name",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ]
+    },
+    {
+     "number": "041",
+     "masters": [
+      "BVE-56450-1"
+     ],
+     "title": "The Land Of My Boyhood Dreams",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 23811",
+      "Bb B-5337",
+      "Sr S-3418",
+      "MW M-4450",
+      "MW M-4728"
+     ],
+     "albums": [
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1058-13",
+      "BCD 15540-2/19"
+     ]
+    },
+    {
+     "number": "041A",
+     "masters": [
+      "BVE-56450-2"
+     ],
+     "title": "The Land Of My Boyhood Dreams",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ],
+     "cds": [
+      "BCD 15540-2/20"
+     ]
+    },
+    {
+     "number": "041B",
+     "masters": [
+      "BVE-56450-3"
+     ],
+     "title": "The Land Of My Boyhood Dreams",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ],
+     "cds": [
+      "Rounder CD 1058-14"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1058 has take 3, as in the list. For BCD 15540 the list has take 2 (no. 041A), but MusicBrainz has the same recording as on the Rounder CD. Its running times differ by 11 seconds."
+      }
+     ]
+    },
+    {
+     "number": "041C",
+     "masters": [
+      "BVE-56450-4"
+     ],
+     "title": "The Land Of My Boyhood Dreams",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "LPM-2865"
+     ]
+    },
+    {
+     "number": "042",
+     "masters": [
+      "BVE-56453-3"
+     ],
+     "title": "Blue Yodel No. 6",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 22271",
+      "MW M-4211",
+      "RCA 21-0182",
+      "RCA 420-0030",
+      "EPAT-410",
+      "EPB-1232",
+      "EPA-793",
+      "547-0902"
+     ],
+     "albums": [
+      "LPT-3039",
+      "LPM-1232",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1058-10",
+      "BCD 15540-2/21"
+     ]
+    },
+    {
+     "number": "042A",
+     "masters": [
+      "BVE-56453-1"
+     ],
+     "title": "Blue Yodel No. 6",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ]
+    },
+    {
+     "number": "042B",
+     "masters": [
+      "BVE-56453-2"
+     ],
+     "title": "Blue Yodel No. 6",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ]
+    },
+    {
+     "number": "043",
+     "masters": [
+      "BVE-56454-3"
+     ],
+     "title": "Yodeling Cowboy",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi 22271",
+      "Bb B-5991",
+      "MW M-4058",
+      "MW M-4213"
+     ],
+     "albums": [
+      "LPM-2531",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1058-11",
+      "BCD 15540-2/22"
+     ]
+    },
+    {
+     "number": "043A",
+     "masters": [
+      "BVE-56454-1 or 2"
+     ],
+     "title": "Yodeling Cowboy",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ]
+    },
+    {
+     "number": "044",
+     "masters": [
+      "BVE-56455-1"
+     ],
+     "title": "My Rough And Rowdy Ways",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi 22220",
+      "MW M-4215"
+     ],
+     "albums": [
+      "LPM-2112",
+      "VPS-6091",
+      "DPL2-0075",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1058-12",
+      "BCD 15540-2/23"
+     ]
+    },
+    {
+     "number": "044A",
+     "masters": [
+      "BVE-56455-2"
+     ],
+     "title": "My Rough And Rowdy Ways",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ]
+    },
+    {
+     "number": "044B",
+     "masters": [
+      "BVE-56455-3"
+     ],
+     "title": "My Rough And Rowdy Ways",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has nos. 044A and 044B on ACM-12. The list of albums has takes 1 and 2 of this title on ACM-11 and none on ACM-12, so ACM-11 is shown here. The take numbers differ too."
+      }
+     ]
+    },
+    {
+     "number": "045",
+     "masters": [
+      "BVE-56456-3"
+     ],
+     "title": "I've Ranged, I've Roamed, I've Travelled",
+     "writers": [
+      "Goebel Reeves"
+     ],
+     "singles": [
+      "Bb B-5892",
+      "MW M-5013"
+     ],
+     "albums": [
+      "DPL2-0075",
+      "RA 5459/66?"
+     ],
+     "cds": [
+      "Rounder CD 1058-16",
+      "BCD 15540-2/25"
+     ]
+    },
+    {
+     "number": "045A",
+     "masters": [
+      "BVE-56456-1"
+     ],
+     "title": "I've Ranged, I've Roamed, I've Travelled",
+     "writers": [
+      "Goebel Reeves"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "LPM-2865",
+      "RA 5459/66?",
+      "ACM-12"
+     ],
+     "cds": [
+      "BCD 15540-2/24"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has this take, not take 3, on Rounder CD 1058. The booklet of the CD and MusicBrainz have take 3 (no. 045). The booklet gives the writers as Rodgers and McWilliams."
+      }
+     ]
+    },
+    {
+     "number": "045B",
+     "masters": [
+      "BVE-56456-2"
+     ],
+     "title": "I've Ranged, I've Roamed, I've Travelled",
+     "writers": [
+      "Goebel Reeves"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "November 13, 1929",
+   "place": "New Orleans, LA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Billy Burkes",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "046",
+     "masters": [
+      "BVE-56528-1"
+     ],
+     "title": "Hobo Bill's Last Ride",
+     "writers": [
+      "Waldo O'Neal"
+     ],
+     "singles": [
+      "Vi 22421",
+      "MW M-4210",
+      "Twin FT 1784"
+     ],
+     "albums": [
+      "LPM-1640",
+      "DPS 2021",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1058-17",
+      "BCD 15540-2/26"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1058 has a question mark after New Orleans."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "November 25, 1929",
+   "place": "Atlanta, GA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel"
+    },
+    {
+     "name": "Billy Burkes",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "047",
+     "masters": [
+      "PBVE-56594-3"
+     ],
+     "title": "Mississippi River Blues",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi 23535",
+      "Bb B-5393",
+      "MW M-4722",
+      "Twin FT 1356"
+     ],
+     "albums": [
+      "LPM-2531",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1059-4",
+      "BCD 15540-3/2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1059 has only Rodgers as the writer. It has the prefix BVE, not PBVE, for the Atlanta recordings (nos. 047–054A)."
+      }
+     ]
+    },
+    {
+     "number": "047A",
+     "masters": [
+      "PBVE-56594-1"
+     ],
+     "title": "Mississippi River Blues",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ],
+     "cds": [
+      "Rounder CD 1059-5",
+      "BCD 15540-3/1"
+     ]
+    },
+    {
+     "number": "048",
+     "masters": [
+      "PBVE-56595-4"
+     ],
+     "title": "Nobody Knows But Me",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi 23518",
+      "MW M-4724",
+      "Twin FT 9116"
+     ],
+     "albums": [
+      "LPM-2634",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1059-9",
+      "BCD 15540-3/3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "November 26, 1929",
+   "place": "Atlanta, GA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel/guitar (-1)"
+    },
+    {
+     "name": "Billy Burkes",
+     "role": "guitar (-2)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "049",
+     "masters": [
+      "PBVE-56607-1"
+     ],
+     "title": "Blue Yodel No. 7 (Anniversary Blue Yodel) -1-2",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi 22488",
+      "MW M-4210"
+     ],
+     "albums": [
+      "LPT-3073",
+      "LPM-2213",
+      "DPS 2021",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1059-1",
+      "BCD 15540-3/4"
+     ]
+    },
+    {
+     "number": "049A",
+     "masters": [
+      "PBVE-56607-2 or 3"
+     ],
+     "title": "Blue Yodel No. 7 (Anniversary Blue Yodel) -1-2",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ],
+     "cds": [
+      "Rounder CD 1059-2",
+      "BCD 15540-3/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1059 has take “?”."
+      }
+     ]
+    },
+    {
+     "number": "050",
+     "masters": [
+      "PBVE-56608-1"
+     ],
+     "title": "She Was Happy Till She Met You -2",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi 23681",
+      "Bb B-5057",
+      "Sr S-3142",
+      "MW M-4207",
+      "MW M-4324"
+     ],
+     "albums": [
+      "LPM-2531",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1059-6",
+      "BCD 15540-3/6"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1059 has Rodgers’s own guitar, not Billy Burkes, on this take."
+      }
+     ]
+    },
+    {
+     "number": "050A",
+     "masters": [
+      "PBVE-56608-2"
+     ],
+     "title": "She Was Happy Till She Met You -1",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "November 27, 1929",
+   "place": "Atlanta, GA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Billy Burkes",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "051",
+     "masters": [
+      "PBVE-56617-1"
+     ],
+     "title": "Blue Yodel No. 11 (Barefoot Blues)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 23796",
+      "Bb B-5942",
+      "MW M-4726"
+     ],
+     "albums": [
+      "LPM-2634",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1059-7",
+      "BCD 15540-3/7"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list gives “Barefoot Blues” as the second title of both no. 051 and no. 109. Honking Duck and the list of albums have it only for no. 109. The list of sessions has LPM-2213 here, but the list of albums has no. 109 on that LP."
+      }
+     ]
+    },
+    {
+     "number": "051A",
+     "masters": [
+      "PBVE-56617-4"
+     ],
+     "title": "Blue Yodel No. 11 (Barefoot Blues)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15540-3/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "November 28, 1929",
+   "place": "Atlanta, GA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel"
+    },
+    {
+     "name": "Billy Burkes",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "052",
+     "masters": [
+      "PBVE-56618-1"
+     ],
+     "title": "A Drunkard's Child",
+     "writers": [
+      "Jimmie Rodgers",
+      "Andrew W. Jenkins"
+     ],
+     "singles": [
+      "Vi 22319",
+      "MW M-4221"
+     ],
+     "albums": [
+      "LPM-2634",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1059-8",
+      "BCD 15540-3/9"
+     ]
+    },
+    {
+     "number": "053",
+     "masters": [
+      "PBVE-56619-1"
+     ],
+     "title": "That's Why I'm Blue",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi 22421",
+      "Bb B-6198",
+      "MW M-4222",
+      "Twin FT 1784"
+     ],
+     "albums": [
+      "LPM-2865",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1059-3",
+      "BCD 15540-3/10"
+     ]
+    },
+    {
+     "number": "054",
+     "masters": [
+      "PBVE-56620-3"
+     ],
+     "title": "Why Did You Give Me Your Love?",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Bb B-5892",
+      "MW M-5013"
+     ],
+     "albums": [
+      "LPM-2865",
+      "LSP-3315",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1059-12",
+      "BCD 15540-3/12"
+     ]
+    },
+    {
+     "number": "054A",
+     "masters": [
+      "PBVE-56620-1"
+     ],
+     "title": "Why Did You Give Me Your Love?",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ],
+     "cds": [
+      "Rounder CD 1059-11",
+      "BCD 15540-3/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "November 1929",
+   "place": "Victor studios, Camden, NJ",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "F1",
+     "title": "The Singing Brakeman (film soundtrack)",
+     "cds": [
+      "BCD 15540-6/15"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Not in the list. The film was made in Camden in November 1929 and released on December 31, 1929, according to Wikipedia. The songs are “Waiting For A Train”, “Daddy And Home” and “Blue Yodel”, according to AllMovie."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "June 30, 1930",
+   "place": "Hollywood Recording Studios, Los Angeles, CA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Bob Sawyer's Jazz Band",
+     "role": "Mickey Bloom: cornet"
+    },
+    {
+     "name": "Boyd Senter",
+     "role": "clarinet"
+    },
+    {
+     "name": "Bob Sawyer",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "banjo"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "055",
+     "masters": [
+      "PBVE-54849-2"
+     ],
+     "title": "My Blue-Eyed Jane",
+     "writers": [
+      "Jimmie Rodgers",
+      "Lulu Belle White"
+     ],
+     "singles": [
+      "Vi 23549",
+      "Bb B-5393",
+      "MW M-4222",
+      "Twin FT 9113"
+     ],
+     "albums": [
+      "LPM-2112",
+      "DPL2-0075",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1059-17",
+      "BCD 15540-3/13"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1059 names only Sawyer and has a tuba too. The booklet of 1060 has the same for no. 065, with Rodgers’s own guitar."
+      },
+      {
+       "from": "editor",
+       "text": "The list has three titles on Twin FT 9113 (nos. 055, 118 and 120). No. 055 may belong on FT 9114, with no. 073 on the other side, as on Victor 23549."
+      }
+     ]
+    },
+    {
+     "number": "055A",
+     "masters": [
+      "PBVE-54849-3"
+     ],
+     "title": "My Blue-Eyed Jane",
+     "writers": [
+      "Jimmie Rodgers",
+      "Lulu Belle White"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "June 30, 1930",
+   "place": "Hollywood Recording Studios, Los Angeles, CA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Lani McIntire's Hawaiians",
+     "role": "Lani McIntire: guitar"
+    },
+    {
+     "name": "Sam Koki",
+     "role": "steel guitar"
+    },
+    {
+     "name": "more unknown musicians"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "056",
+     "masters": [
+      "PBVE-54850-3"
+     ],
+     "title": "Why Should I Be Lonely",
+     "writers": [
+      "Jimmie Rodgers",
+      "Estelle Lovell"
+     ],
+     "singles": [
+      "Vi 23609",
+      "Bb B-5082",
+      "Sr S-3169",
+      "MW M-4204"
+     ],
+     "albums": [
+      "LPM-2634",
+      "LSP-3315",
+      "RA 5459/66",
+      "ACM-11"
+     ],
+     "cds": [
+      "Rounder CD 1059-14",
+      "BCD 15540-3/14"
+     ]
+    },
+    {
+     "number": "057",
+     "masters": [
+      "PBVE-54851-3"
+     ],
+     "title": "Moonlight And Skies",
+     "writers": [
+      "Jimmie Rodgers",
+      "Raymond E. Hall"
+     ],
+     "singles": [
+      "Vi 23574",
+      "Bb B-5000",
+      "El 1830",
+      "El 1958",
+      "Sr S-3104",
+      "MW M-4216",
+      "MW M-4720",
+      "Twin FT 9116"
+     ],
+     "albums": [
+      "LPM-2634",
+      "LSP-3315",
+      "DPL2-0075",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1059-10",
+      "BCD 15540-3/15",
+      "PDC2-1248"
+     ]
+    },
+    {
+     "number": "057A",
+     "masters": [
+      "PBVE-54851-1 or 2"
+     ],
+     "title": "Moonlight And Skies",
+     "writers": [
+      "Jimmie Rodgers",
+      "Raymond E. Hall"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "July 1, 1930",
+   "place": "Hollywood Recording Studios, Los Angeles, CA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "058",
+     "masters": [
+      "PBVE-54852-2"
+     ],
+     "title": "Pistol Packin' Papa",
+     "writers": [
+      "Jimmie Rodgers",
+      "Waldo O'Neal"
+     ],
+     "singles": [
+      "Vi 22554",
+      "MW M-4316",
+      "MW M-4730",
+      "RCA 420-0027",
+      "EPAT-410"
+     ],
+     "albums": [
+      "LPT-3039",
+      "LPM-1232",
+      "VPS-6091",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1059-13",
+      "BCD 15540-3/16",
+      "07863-67500-2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "July 2, 1930",
+   "place": "Hollywood Recording Studios, Los Angeles, CA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Lani McIntire's Hawaiians",
+     "role": "Lani McIntire: guitar"
+    },
+    {
+     "name": "Sam Koki",
+     "role": "steel guitar"
+    },
+    {
+     "name": "more unknown musicians"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "059",
+     "masters": [
+      "PBVE-54854-3"
+     ],
+     "title": "Take Me Back Again",
+     "writers": [
+      "Jimmie Rodgers",
+      "Raymond E. Hall"
+     ],
+     "singles": [
+      "Bb B-7600"
+     ],
+     "albums": [
+      "LPM-2634",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1059-15",
+      "BCD 15540-3/17"
+     ]
+    },
+    {
+     "number": "059A",
+     "masters": [
+      "PBVE-54854-2"
+     ],
+     "title": "Take Me Back Again",
+     "writers": [
+      "Jimmie Rodgers",
+      "Raymond E. Hall"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "July 5, 1930",
+   "place": "Hollywood Recording Studios, Los Angeles, CA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Lani McIntire",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "060",
+     "masters": [
+      "PBVE-54855-1"
+     ],
+     "title": "Those Gambler's Blues",
+     "writers": [
+      "Primrose",
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 22554",
+      "MW M-4211"
+     ],
+     "albums": [
+      "LPM-2865",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1059-16",
+      "BCD 15540-3/18"
+     ]
+    },
+    {
+     "number": "060A",
+     "masters": [
+      "PBVE-54855-2"
+     ],
+     "title": "Those Gambler's Blues",
+     "writers": [
+      "Primrose",
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "July 7, 1930",
+   "place": "Hollywood Recording Studios, Los Angeles, CA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Lani McIntire's Hawaiians",
+     "role": "Lani McIntire: guitar"
+    },
+    {
+     "name": "Sam Koki",
+     "role": "steel guitar"
+    },
+    {
+     "name": "more unknown musicians"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "061",
+     "masters": [
+      "PBVE-54856-2"
+     ],
+     "title": "I'm Lonesome Too",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 23564",
+      "Bb B-5739",
+      "MW M-4220",
+      "Twin FT 1822"
+     ],
+     "albums": [
+      "LPM-2531",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1060-3",
+      "BCD 15540-3/19"
+     ]
+    },
+    {
+     "number": "061A",
+     "masters": [
+      "PBVE-54856-1"
+     ],
+     "title": "I'm Lonesome Too",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ]
+    },
+    {
+     "number": "062",
+     "masters": [
+      "PBVE-54857-1"
+     ],
+     "title": "The One Rose (That's Left In My Heart)",
+     "writers": [
+      "Del Lyon",
+      "Lani McIntire"
+     ],
+     "singles": [
+      "Bb B-7280"
+     ],
+     "albums": [
+      "LPM-2112",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1060-5",
+      "BCD 15540-3/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "July 8, 1930",
+   "place": "Hollywood Recording Studios, Los Angeles, CA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Lani McIntire's Hawaiians",
+     "role": "Lani McIntire: guitar"
+    },
+    {
+     "name": "Sam Koki",
+     "role": "steel guitar"
+    },
+    {
+     "name": "more unknown musicians"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "063",
+     "masters": [
+      "PBVE-54860-1,2"
+     ],
+     "title": "For The Sake Of Days Gone By",
+     "writers": [
+      "Jimmie Rodgers",
+      "Jack White"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "July 9, 1930",
+   "place": "Hollywood Recording Studios, Los Angeles, CA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Lani McIntire's Hawaiians",
+     "role": "Lani McIntire: guitar"
+    },
+    {
+     "name": "Sam Koki",
+     "role": "steel guitar"
+    },
+    {
+     "name": "more unknown musicians"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "064",
+     "masters": [
+      "PBVE-54860-3"
+     ],
+     "title": "For The Sake Of Days Gone By",
+     "writers": [
+      "Jimmie Rodgers",
+      "Jack White"
+     ],
+     "singles": [
+      "Vi 23651",
+      "Bb B-5784",
+      "MW M-4221"
+     ],
+     "albums": [
+      "LPM-2531",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1060-7",
+      "BCD 15540-3/21"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has no. 063, takes 1 and 2 of July 8, on Rounder CD 1060 and also on BCD 15540. Each set has the song only once, and MusicBrainz has the same recording on both. The booklet of Rounder CD 1060 has take 3, dated July 7, 1930, so the CD positions are given here."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "July 10, 1930",
+   "place": "Hollywood Recording Studios, Los Angeles, CA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Bob Sawyer's Jazz Band",
+     "role": "Mickey Bloom: cornet"
+    },
+    {
+     "name": "Boyd Senter",
+     "role": "clarinet"
+    },
+    {
+     "name": "Bob Sawyer",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "banjo"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "065",
+     "masters": [
+      "PBVE-54861-3"
+     ],
+     "title": "Jimmie's Mean Mama Blues",
+     "writers": [
+      "Jimmie Rodgers",
+      "Waldo O'Neal",
+      "Bob Sawyer"
+     ],
+     "singles": [
+      "Vi 23503",
+      "MW M-4723",
+      "RCA 420-0027",
+      "EPA-793",
+      "EPAT-410",
+      "EPB-1232",
+      "547-0901"
+     ],
+     "albums": [
+      "LPT-3039",
+      "LPM-1232",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1060-2",
+      "BCD 15540-3/22"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1060 gives the writers as O’Neal and Sawyer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "July 11, 1930",
+   "place": "Hollywood Recording Studios, Los Angeles, CA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "066",
+     "masters": [
+      "PBVE-54862-3"
+     ],
+     "title": "The Mystery Of Number Five",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 23518",
+      "Bb B-5739",
+      "MW M-4223",
+      "Twin FT 1822"
+     ],
+     "albums": [
+      "LPM-2865",
+      "LSP-3315",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1060-4",
+      "BCD 15540-3/23"
+     ]
+    },
+    {
+     "number": "067",
+     "masters": [
+      "PBVE-54863-1"
+     ],
+     "title": "Blue Yodel No. 8 (Mule Skinner Blues)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 23503",
+      "Bb B-6275",
+      "MW M-4723",
+      "MW M-8235"
+     ],
+     "albums": [
+      "LPT-3073",
+      "LPM-2112",
+      "LSP-3315",
+      "VPS-6091",
+      "CPL1-2504",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1060-1",
+      "BCD 15540-3/24",
+      "PDC2-1248",
+      "07863-67500-2"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "July 12, 1930",
+   "place": "Hollywood Recording Studios, Los Angeles, CA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "068",
+     "masters": [
+      "PBVE-54864-1"
+     ],
+     "title": "In The Jailhouse Now No. 2",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 22523",
+      "MW M-4315"
+     ],
+     "albums": [
+      "LPT-3073",
+      "LPM-2112",
+      "CPL1-2504",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1060-6",
+      "BCD 15540-4/1",
+      "PDC2-1248"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has VPS-6091 and 67500-2 here. The list of albums has nos. 011 and 067 on them, and not this title."
+      }
+     ]
+    },
+    {
+     "number": "068A",
+     "masters": [
+      "PBVE-54864-2 or 3"
+     ],
+     "title": "In The Jailhouse Now No. 2",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "July 16, 1930",
+   "place": "Hollywood Recording Studios, Los Angeles, CA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Louis Armstrong",
+     "role": "cornet"
+    },
+    {
+     "name": "Lil Armstrong",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "069",
+     "masters": [
+      "PBVE-54867"
+     ],
+     "title": "Blue Yodel No. 9 (Standing On The Corner)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 23580",
+      "MW M-4209",
+      "MW M-4724",
+      "Twin FT 8832"
+     ],
+     "albums": [
+      "LPM-2112",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1060-8",
+      "BCD 15540-4/2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list gives no take number. The booklet of Rounder CD 1060, Honking Duck and MusicBrainz have take 2."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "July 17, 1930",
+   "place": "Hollywood Recording Studios, Los Angeles, CA",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "dialogue"
+    },
+    {
+     "name": "I.N. Bronson",
+     "role": "dialogue"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "070",
+     "masters": [
+      "PBVE 1302-1"
+     ],
+     "title": "The Pullman Porters",
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ],
+     "cds": [
+      "BCD 15540-6/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "January 31, 1931",
+   "place": "San Antonio, TX",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel/guitar"
+    },
+    {
+     "name": "M.T. Salazar",
+     "role": "guitar (-1)"
+    },
+    {
+     "name": "Charles Kama",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Mike Cordova",
+     "role": "bass (-1)"
+    },
+    {
+     "name": "Shelly Lee Alley",
+     "role": "fiddle (-1)"
+    },
+    {
+     "name": "Alvin Alley",
+     "role": "fiddle (-1)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "071",
+     "masters": [
+      "BVE-67133-3"
+     ],
+     "title": "T.B. Blues",
+     "writers": [
+      "Jimmie Rodgers",
+      "Raymond E. Hall"
+     ],
+     "singles": [
+      "Vi 23535",
+      "Bb B-6275",
+      "MW M-4067",
+      "MW M-4729"
+     ],
+     "albums": [
+      "LPM-2531",
+      "CPL1-2504",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1060-9",
+      "BCD 15540-4/4",
+      "07863-67500-2",
+      "PDC2-1248"
+     ]
+    },
+    {
+     "number": "071A",
+     "masters": [
+      "BVE-67133-2"
+     ],
+     "title": "T.B. Blues",
+     "writers": [
+      "Jimmie Rodgers",
+      "Raymond E. Hall"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15540-4/3"
+     ]
+    },
+    {
+     "number": "072",
+     "masters": [
+      "BVE-67134-2"
+     ],
+     "title": "Travellin' Blues -1",
+     "writers": [
+      "Jimmie Rodgers",
+      "Shelley Lee Alley"
+     ],
+     "singles": [
+      "Vi 23564",
+      "MW M-4729",
+      "EPB-3073"
+     ],
+     "albums": [
+      "LPT-3073",
+      "LPM-2112",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1060-10",
+      "BCD 15540-4/6"
+     ]
+    },
+    {
+     "number": "072A",
+     "masters": [
+      "BVE-67134-1"
+     ],
+     "title": "Travellin' Blues -1",
+     "writers": [
+      "Jimmie Rodgers",
+      "Shelley Lee Alley"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15540-4/5"
+     ]
+    },
+    {
+     "number": "072B",
+     "masters": [
+      "BVE-67134-3"
+     ],
+     "title": "Travellin' Blues -1",
+     "writers": [
+      "Jimmie Rodgers",
+      "Shelley Lee Alley"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "Rounder CD 1060-11",
+      "BCD 15540-4/7"
+     ]
+    },
+    {
+     "number": "073",
+     "masters": [
+      "BVE-67135-1"
+     ],
+     "title": "Jimmie The Kid (Parts Of The Life Of Rodgers) -1",
+     "writers": [
+      "Jimmie Rodgers",
+      "Jack Neville"
+     ],
+     "singles": [
+      "Vi 23549",
+      "MW M-4731",
+      "Twin FT 8832",
+      "Twin FT 9114"
+     ],
+     "albums": [
+      "LPM-2213",
+      "DPL2-0075",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1060-13",
+      "BCD 15540-4/8"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1060 has no fiddles on nos. 073 and 073A."
+      }
+     ]
+    },
+    {
+     "number": "073A",
+     "masters": [
+      "BVE-67135-3"
+     ],
+     "title": "Jimmie The Kid (Parts Of The Life Of Rodgers) -1",
+     "writers": [
+      "Jimmie Rodgers",
+      "Jack Neville"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "Rounder CD 1060-14",
+      "BCD 15540-4/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "June 10, 1931",
+   "details": "Jimmie Rodgers and Sara Carter",
+   "place": "Louisville, KY",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel"
+    },
+    {
+     "name": "Sara Carter",
+     "role": "vocal/guitar (-1)"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "074",
+     "masters": [
+      "BVE-69412-1"
+     ],
+     "title": "Why There's A Tear In My Eye",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Bb B-6698",
+      "MW M-7138",
+      "Twin FT 8313"
+     ],
+     "albums": [
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1060-12",
+      "BCD 15540-4/10",
+      "BCD 15865-3/18"
+     ]
+    },
+    {
+     "number": "074A",
+     "masters": [
+      "BVE-69412-3"
+     ],
+     "title": "Why There's A Tear In My Eye",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "LPM-2865",
+      "ACM-12"
+     ],
+     "cds": [
+      "BCD 15865-11/21"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has ACM-12 here, but its list of albums does not have this title on ACM-12. Praguefrank’s Carter Family list has this take on ACM-22."
+      }
+     ]
+    },
+    {
+     "number": "075",
+     "masters": [
+      "BVE-69413-2"
+     ],
+     "title": "The Wonderful City -1",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Bb B-6810",
+      "MW M-7137",
+      "Twin FT 8313"
+     ],
+     "albums": [
+      "LPM-2865",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1060-15",
+      "BCD 15540-4/11",
+      "BCD 15865-3/19"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1060 has only Maybelle Carter’s guitar on this title."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "June 11, 1931",
+   "place": "Louisville, KY",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Clifford Gibson",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "076",
+     "masters": [
+      "BVE-69424-3"
+     ],
+     "title": "Let Me Be Your Side Track",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 23621",
+      "Bb B-5084",
+      "Sr S-3171",
+      "MW M-4209"
+     ],
+     "albums": [
+      "LPM-1640",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1060-16",
+      "BCD 15540-4/13"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1060 has only Rodgers’s own guitar on this take, and only Clifford Gibson’s guitar on no. 076A."
+      },
+      {
+       "from": "editor",
+       "text": "The list of sessions has B 5081 and Montgomery Ward M 4709 here. Honking Duck has B 5084 and M 4209, and the list of singles has B 5084 too."
+      }
+     ]
+    },
+    {
+     "number": "076A",
+     "masters": [
+      "BVE-69424-2"
+     ],
+     "title": "Let Me Be Your Side Track",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "Rounder CD 1060-17",
+      "BCD 15540-4/12"
+     ]
+    },
+    {
+     "number": "076B",
+     "masters": [
+      "BVE-69424-4"
+     ],
+     "title": "Let Me Be Your Side Track",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15540-4/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "June 11, 1931",
+   "details": "Carter Family and Jimmie Rodgers",
+   "place": "Louisville, KY",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Sara Carter",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "077",
+     "masters": [
+      "BVE-69427-3"
+     ],
+     "title": "Jimmie Rodgers Visits The Carter Family",
+     "writers": [
+      "Theodore August Metz",
+      "Joe Hayden",
+      "A.P. Carter"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15865-11/22"
+     ]
+    },
+    {
+     "number": "078",
+     "masters": [
+      "BVE-69428-1,2,3"
+     ],
+     "title": "The Carter Family And Jimmie Rodgers In Texas",
+     "writers": [
+      "Rodgers"
+     ],
+     "albums": [
+      "ACM-11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "June 12, 1931",
+   "details": "Carter Family and Jimmie Rodgers",
+   "place": "Louisville, KY",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Sara Carter",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "079",
+     "masters": [
+      "BVE-69427-4"
+     ],
+     "title": "Jimmie Rodgers Visits The Carter Family",
+     "writers": [
+      "Theodore August Metz",
+      "Joe Hayden",
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23574",
+      "Bb B-6762",
+      "MW M-4720",
+      "Twin FT 8806"
+     ],
+     "albums": [
+      "LPM-2865",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1061-4",
+      "BCD 15540-4/15",
+      "BCD 15865-3/20"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1061 has only Rodgers as the writer. It has dialogue by A.P. Carter, vocal and guitar by Sara, and vocal and mandolin by Maybelle."
+      },
+      {
+       "from": "editor",
+       "text": "The list has B 6762 here too, but its list of singles has the Monroe Brothers on the other side of no. 080."
+      }
+     ]
+    },
+    {
+     "number": "080",
+     "masters": [
+      "BVE-69428-4"
+     ],
+     "title": "The Carter Family And Jimmie Rodgers In Texas",
+     "writers": [
+      "Rodgers"
+     ],
+     "singles": [
+      "Bb B-6762",
+      "MW M-7137"
+     ],
+     "albums": [
+      "LPM-2865",
+      "DPL2-0075",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1061-5",
+      "BCD 15540-4/16",
+      "BCD 15865-3/21"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1061 has Rodgers’s own guitar, vocal by Sara, and only dialogue by A.P. and Maybelle Carter."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "June 13, 1931",
+   "place": "Louisville, KY",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Wilbur Ball",
+     "role": "guitar"
+    },
+    {
+     "name": "Cliff Carlisle",
+     "role": "steel guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "081",
+     "masters": [
+      "BVE-69432-2"
+     ],
+     "title": "When The Cactus Is In Bloom",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 23636",
+      "Bb B-5163",
+      "El 2060",
+      "Sr S-3244",
+      "MW M-4216",
+      "Twin FT 8585"
+     ],
+     "albums": [
+      "LPM-2531",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1061-3",
+      "BCD 15540-4/17"
+     ]
+    },
+    {
+     "number": "081A",
+     "masters": [
+      "BVE-69432-3"
+     ],
+     "title": "When The Cactus Is In Bloom",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "June 15, 1931",
+   "place": "Louisville, KY",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Ruth Ann Moore",
+     "role": "piano (-1)"
+    },
+    {
+     "name": "Wilbur Ball",
+     "role": "guitar (-2)"
+    },
+    {
+     "name": "Cliff Carlisle",
+     "role": "steel guitar (-2)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "082",
+     "masters": [
+      "BVE-69439-2"
+     ],
+     "title": "Gambling Polka Dot Blues -1",
+     "writers": [
+      "Jimmie Rodgers",
+      "Raymond E. Hall"
+     ],
+     "singles": [
+      "Vi 23636"
+     ],
+     "albums": [
+      "LPM-2865",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1061-6",
+      "BCD 15540-4/18"
+     ]
+    },
+    {
+     "number": "082A",
+     "masters": [
+      "BVE-69439-1 or 3"
+     ],
+     "title": "Gambling Polka Dot Blues -1",
+     "writers": [
+      "Jimmie Rodgers",
+      "Raymond E. Hall"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ]
+    },
+    {
+     "number": "082B",
+     "masters": [
+      "BVE-69439-1"
+     ],
+     "title": "Gambling Polka Dot Blues -1",
+     "writers": [
+      "Jimmie Rodgers",
+      "Raymond E. Hall"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ]
+    },
+    {
+     "number": "082C",
+     "masters": [
+      "BVE-69439-3"
+     ],
+     "title": "Gambling Polka Dot Blues -1",
+     "writers": [
+      "Jimmie Rodgers",
+      "Raymond E. Hall"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-12"
+     ]
+    },
+    {
+     "number": "083",
+     "masters": [
+      "BVE-69443-3"
+     ],
+     "title": "Looking For A New Mama -2",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 23580",
+      "Bb B-5037",
+      "El 1966",
+      "Sr S-3131",
+      "MW M-4203"
+     ],
+     "albums": [
+      "LPM-2213",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1061-1",
+      "BCD 15540-4/20"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1061 has Rodgers on ukulele on nos. 083 and 083A."
+      }
+     ]
+    },
+    {
+     "number": "083A",
+     "masters": [
+      "BVE-69443-1"
+     ],
+     "title": "Looking For A New Mama -2",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "Rounder CD 1061-2",
+      "BCD 15540-4/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "June 16, 1931",
+   "place": "Louisville, KY",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Ruth Ann Moore",
+     "role": "piano (-1)"
+    },
+    {
+     "name": "Louisville Jug Band (-2)",
+     "role": "Cal Smith: guitar"
+    },
+    {
+     "name": "Freddie Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifford Hayes",
+     "role": "fiddle"
+    },
+    {
+     "name": "George Allen",
+     "role": "clarinet"
+    },
+    {
+     "name": "Earl McDonald",
+     "role": "jug"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "084",
+     "masters": [
+      "BVE-69448-1"
+     ],
+     "title": "What's It? -1",
+     "writers": [
+      "Jimmie Rodgers",
+      "Jack Neville"
+     ],
+     "singles": [
+      "Vi 23609",
+      "Bb B-5084",
+      "Sr S-3171",
+      "MW M-4208"
+     ],
+     "albums": [
+      "LPM-2865",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1061-11",
+      "BCD 15540-4/21"
+     ]
+    },
+    {
+     "number": "084A",
+     "masters": [
+      "BVE-69448-2,3 or 4"
+     ],
+     "title": "What's It? -1",
+     "writers": [
+      "Jimmie Rodgers",
+      "Jack Neville"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ]
+    },
+    {
+     "number": "085",
+     "masters": [
+      "BVE-69449-3"
+     ],
+     "title": "My Good Gal's Gone Blues -2",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Bb B-5942",
+      "MW M-5014",
+      "Twin FT 1925"
+     ],
+     "albums": [
+      "LPM-1640",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1061-7",
+      "BCD 15540-4/23"
+     ]
+    },
+    {
+     "number": "085A",
+     "masters": [
+      "BVE-69449-1"
+     ],
+     "title": "My Good Gal's Gone Blues -2",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ],
+     "cds": [
+      "Rounder CD 1061-8",
+      "BCD 15540-4/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "June 17, 1931",
+   "place": "Louisville, KY",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "086",
+     "masters": [
+      "BVE-69458-1"
+     ],
+     "title": "Southern Cannon-Ball",
+     "writers": [
+      "Jimmie Rodgers",
+      "Raymond E. Hall"
+     ],
+     "singles": [
+      "Vi 23811",
+      "MW M-4728"
+     ],
+     "albums": [
+      "LPM-2112",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1061-9",
+      "BCD 15540-4/24"
+     ]
+    },
+    {
+     "number": "086A",
+     "masters": [
+      "BVE-69458-4"
+     ],
+     "title": "Southern Cannon-Ball",
+     "writers": [
+      "Jimmie Rodgers",
+      "Raymond E. Hall"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "November 11, 1931",
+   "place": "Camden, NJ",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "P1",
+     "masters": [
+      "BVE-69032-3"
+     ],
+     "title": "Jimmie Rodgers' Puzzle Record",
+     "singles": [
+      "Vi 23621"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Not in the list of sessions; the list of singles has it on the other side of no. 076. Date, place and master number are from Honking Duck. According to Wikipedia it joins parts of nos. 005, 033 and 035."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "February 2, 1932",
+   "place": "Dallas, TX",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel"
+    },
+    {
+     "name": "Bill Boyd",
+     "role": "guitar"
+    },
+    {
+     "name": "Dick Bunyard",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Red Young",
+     "role": "mandolin"
+    },
+    {
+     "name": "Fred Koone",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "087",
+     "masters": [
+      "BVE-70645-2"
+     ],
+     "title": "Roll Along, Kentucky Moon",
+     "writers": [
+      "William H. Heagney"
+     ],
+     "singles": [
+      "Vi 23651",
+      "Bb B-5082",
+      "Sr S-3169",
+      "MW M-4219",
+      "Twin FT 8775"
+     ],
+     "albums": [
+      "LPM-2531",
+      "LSP-3315",
+      "DPL2-0075",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1061-10",
+      "BCD 15540-5/2"
+     ]
+    },
+    {
+     "number": "087A",
+     "masters": [
+      "BVE-70645-1"
+     ],
+     "title": "Roll Along, Kentucky Moon",
+     "writers": [
+      "William H. Heagney"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15540-5/1"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has takes 1 and 2 on Rounder CD 1061. The CD has the title once, and MusicBrainz has take 2 for it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "February 3, 1932",
+   "place": "Dallas, TX",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Bill Boyd",
+     "role": "guitar"
+    },
+    {
+     "name": "Dick Bunyard",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Red Young",
+     "role": "mandolin"
+    },
+    {
+     "name": "Fred Koone",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "088",
+     "masters": [
+      "BVE-70646-1"
+     ],
+     "title": "Hobo's Meditation",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 23711",
+      "MW M-4205",
+      "Twin FT 8902"
+     ],
+     "albums": [
+      "LPM-2634",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1061-13",
+      "BCD 15540-5/3"
+     ]
+    },
+    {
+     "number": "088A",
+     "masters": [
+      "BVE-70646-2"
+     ],
+     "title": "Hobo's Meditation",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15540-5/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "February 4, 1932",
+   "place": "Dallas, TX",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Weldon Burkes",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Burkes",
+     "role": "guitar/bass"
+    },
+    {
+     "name": "Charlie Burkes",
+     "role": "ukulele"
+    },
+    {
+     "name": "Fred Koone",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "089",
+     "masters": [
+      "BVE-70647-3"
+     ],
+     "title": "My Time Ain't Long",
+     "writers": [
+      "Jimmie Rodgers",
+      "Waldo O'Neal"
+     ],
+     "singles": [
+      "Vi 23669",
+      "Bb B-5083",
+      "El 2009",
+      "Sr S-3170"
+     ],
+     "albums": [
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1061-12",
+      "BCD 15540-5/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1061 has Billy Burkes on steel guitar on nos. 089 and 091, and on guitar, with Weldon Burkes and Rodgers, on no. 090. It has Charlie Burkes only on no. 089."
+      }
+     ]
+    },
+    {
+     "number": "089A",
+     "masters": [
+      "BVE-70647-1"
+     ],
+     "title": "My Time Ain't Long",
+     "writers": [
+      "Jimmie Rodgers",
+      "Waldo O'Neal"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "LPM-2865"
+     ]
+    },
+    {
+     "number": "089B",
+     "masters": [
+      "BVE-70647-2"
+     ],
+     "title": "My Time Ain't Long",
+     "writers": [
+      "Jimmie Rodgers",
+      "Waldo O'Neal"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has takes 2 and 3 on both Rounder CD 1061 and BCD 15540. Each set has the title only once. The CD positions are given under the issued take, no. 089."
+      }
+     ]
+    },
+    {
+     "number": "090",
+     "masters": [
+      "BVE-70648-2"
+     ],
+     "title": "Ninety-Nine Years Blues",
+     "writers": [
+      "Jimmie Rodgers",
+      "Raymond E. Hall"
+     ],
+     "singles": [
+      "Vi 23669",
+      "MW M-4215"
+     ],
+     "albums": [
+      "LPM-2634",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1061-14",
+      "BCD 15540-5/6"
+     ]
+    },
+    {
+     "number": "091",
+     "masters": [
+      "BVE-45095-5"
+     ],
+     "title": "Mississippi Moon",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi 23696",
+      "Bb B-5136",
+      "El 2042",
+      "Sr S-3217",
+      "MW M-4220"
+     ],
+     "albums": [
+      "LPM-2112",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1061-15",
+      "BCD 15540-5/7"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has the master number 45095 for nos. 091 and 091A, which is the number of no. 019. No. 016, the booklet of Rounder CD 1061, Honking Duck and MusicBrainz have 45091."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "February 5, 1932",
+   "place": "Dallas, TX",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Fred Koone",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "091A",
+     "masters": [
+      "BVE-45095-3"
+     ],
+     "title": "Mississippi Moon",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "cds": [
+      "BCD 15540-5/8"
+     ]
+    },
+    {
+     "number": "092",
+     "masters": [
+      "BVE-70649-1"
+     ],
+     "title": "Down The Old Road To Home",
+     "writers": [
+      "Jimmie Rodgers",
+      "Carey D. Harvey"
+     ],
+     "singles": [
+      "Vi 23711",
+      "Bb B-5081",
+      "Sr S-3168",
+      "MW M-4202"
+     ],
+     "albums": [
+      "LPM-1640",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1061-16",
+      "BCD 15540-5/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "February 6, 1932",
+   "place": "Dallas, TX",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "093",
+     "masters": [
+      "BVE-70650-1"
+     ],
+     "title": "Blue Yodel No. 10 (Ground Hog Rootin' In My Back Yard)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 23696",
+      "MW M-4208",
+      "MW M-4725",
+      "Twin FT 8858"
+     ],
+     "albums": [
+      "LPM-2634",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1062-1",
+      "BCD 15540-5/10"
+     ]
+    },
+    {
+     "number": "094",
+     "masters": [
+      "BVE-55345-4"
+     ],
+     "title": "Home Call",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Vi 23681",
+      "MW M-4219"
+     ],
+     "albums": [
+      "LPT-3073",
+      "LPM-2213",
+      "CPL1-2504",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1062-5",
+      "BCD 15540-5/11",
+      "PDC2-1248"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "August 10, 1932",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, NJ",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Slim Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Oddie McWinders",
+     "role": "banjo"
+    },
+    {
+     "name": "Dave Kanui",
+     "role": "steel guitar"
+    },
+    {
+     "name": "George Howell",
+     "role": "bass"
+    },
+    {
+     "name": "Clayton McMichen",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "095",
+     "masters": [
+      "BS-58960-5"
+     ],
+     "title": "In The Hills Of Tennessee",
+     "writers": [
+      "Ira Schuster",
+      "Sam M. Lewis"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "August 11, 1932",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, NJ",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Slim Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Oddie McWinders",
+     "role": "banjo"
+    },
+    {
+     "name": "Clayton McMichen",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "096",
+     "masters": [
+      "BS-58961-2A"
+     ],
+     "title": "Mother, The Queen Of My Heart",
+     "writers": [
+      "Jimmie Rodgers",
+      "Slim Bryant"
+     ],
+     "singles": [
+      "Vi 23721",
+      "Bb B-5080",
+      "El 2008",
+      "Sr S-3167",
+      "MW M-4206"
+     ],
+     "albums": [
+      "LPT-3073",
+      "LPM-2213",
+      "LSP-3315",
+      "DPL2-0075",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1062-6",
+      "BCD 15540-5/12",
+      "PDC2-1248"
+     ]
+    },
+    {
+     "number": "097",
+     "masters": [
+      "BS-58962-1,2"
+     ],
+     "title": "Prohibition Has Done Me Wrong",
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "098",
+     "masters": [
+      "BS-58963-1A"
+     ],
+     "title": "Rock All Our Babies To Sleep",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 23721",
+      "Bb B-5000",
+      "El 1830",
+      "El 1958",
+      "Sr S-3104",
+      "MW M-4201"
+     ],
+     "albums": [
+      "LPM-2634",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1062-4",
+      "BCD 15540-5/13"
+     ]
+    },
+    {
+     "number": "099",
+     "masters": [
+      "BS-58964-2"
+     ],
+     "title": "Whippin' That Old T.B.",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 23751",
+      "Bb B-5076",
+      "El 1999",
+      "Sr S-3157",
+      "MW M-4204"
+     ],
+     "albums": [
+      "LPM-2634",
+      "CPL1-2504",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1062-2",
+      "BCD 15540-5/15",
+      "PDC2-1248"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has LSP-2634 here, probably a misprint for LPM-2634."
+      }
+     ]
+    },
+    {
+     "number": "099A",
+     "masters": [
+      "BS-58964-1"
+     ],
+     "title": "Whippin' That Old T.B.",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "Rounder CD 1062-3",
+      "BCD 15540-5/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "August 15, 1932",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, NJ",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Slim Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Oddie McWinders",
+     "role": "banjo"
+    },
+    {
+     "name": "Clayton McMichen",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "100",
+     "masters": [
+      "BS-58968-2A"
+     ],
+     "title": "No Hard Times",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 23751",
+      "MW M-4205"
+     ],
+     "albums": [
+      "LPM-1640",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1062-7",
+      "BCD 15540-5/16"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1062 has only Rodgers and Slim Bryant, guitars, on nos. 100 and 100A, and only Rodgers, guitar, and Oddie McWinders, banjo, on no. 101."
+      }
+     ]
+    },
+    {
+     "number": "100A",
+     "masters": [
+      "BS-58968-3"
+     ],
+     "title": "No Hard Times",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACM-11"
+     ],
+     "cds": [
+      "Rounder CD 1062-8",
+      "BCD 15540-5/17"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "BS-58969-1A"
+     ],
+     "title": "Long Tall Mama Blues",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 23766",
+      "MW M-4202"
+     ],
+     "albums": [
+      "LPM-2112",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1062-10",
+      "BCD 15540-5/18"
+     ]
+    },
+    {
+     "number": "102",
+     "masters": [
+      "BS-58970-2A"
+     ],
+     "title": "Peach Pickin' Time Down In Georgia",
+     "writers": [
+      "Jimmie Rodgers",
+      "Clayton McMichen"
+     ],
+     "singles": [
+      "Vi 23781",
+      "Bb B-5080",
+      "El 2008",
+      "Sr S-3167",
+      "MW M-4200",
+      "Twin FT 1723"
+     ],
+     "albums": [
+      "LPT-3073",
+      "LPM-2112",
+      "VPS-6091",
+      "DPL2-0075",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1062-9",
+      "BCD 15540-5/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "August 16, 1932",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, NJ",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Slim Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Oddie McWinders",
+     "role": "banjo"
+    },
+    {
+     "name": "Clayton McMichen",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "103",
+     "masters": [
+      "BS-58971-3"
+     ],
+     "title": "Gambling Bar Room Blues",
+     "writers": [
+      "Jimmie Rodgers",
+      "Shelley Lee Alley"
+     ],
+     "singles": [
+      "Vi 23766",
+      "Bb B-5037",
+      "El 1966",
+      "Sr S-3131",
+      "MW M-4203"
+     ],
+     "albums": [
+      "LPM-2531",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1062-11",
+      "BCD 15540-5/20"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "BS-58972-1"
+     ],
+     "title": "I've Only Loved Three Women",
+     "writers": [
+      "Jimmie Rodgers",
+      "Carey D. Harvey"
+     ],
+     "singles": [
+      "Bb B-6810",
+      "MW M-7138",
+      "Twin FT 8334"
+     ],
+     "albums": [
+      "LPM-2865",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1062-12",
+      "BCD 15540-5/21"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1062 has take 1a."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "August 29, 1932",
+   "place": "Victor Studio, 44th St., New York City",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Slim Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "violin"
+    },
+    {
+     "name": "unknown",
+     "role": "piano"
+    },
+    {
+     "name": "unknown",
+     "role": "clarinet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "105",
+     "masters": [
+      "BS-73324-1"
+     ],
+     "title": "In The Hills Of Tennessee",
+     "writers": [
+      "Ira Schuster",
+      "Sam M. Lewis"
+     ],
+     "singles": [
+      "Vi 23736",
+      "Bb B-5784",
+      "MW M-4200",
+      "Twin FT 8538"
+     ],
+     "albums": [
+      "LPM-2865",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1062-13",
+      "BCD 15540-5/22"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1062 has two violins on nos. 105–108."
+      }
+     ]
+    },
+    {
+     "number": "106",
+     "masters": [
+      "BS-73325-1"
+     ],
+     "title": "Prairie Lullaby",
+     "writers": [
+      "Jimmie Rodgers",
+      "Billy Hill"
+     ],
+     "singles": [
+      "Vi 23781",
+      "Bb B-5076",
+      "El 1999",
+      "Sr S-3157",
+      "MW M-4201",
+      "RCA 420-0028",
+      "RCA 447-0028",
+      "EPAT-411",
+      "EPB-1232",
+      "547-0902"
+     ],
+     "albums": [
+      "LPT-3039",
+      "LPM-1232",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1062-14",
+      "BCD 15540-5/23"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1062 gives the writers as “Rodgers-Brown [Hill]”."
+      }
+     ]
+    },
+    {
+     "number": "107",
+     "masters": [
+      "BS-73326-1"
+     ],
+     "title": "Miss The Mississippi And You",
+     "writers": [
+      "William H. Heagney"
+     ],
+     "singles": [
+      "Vi 23736",
+      "Bb B-5081",
+      "Sr S-3168",
+      "MW M-4206",
+      "Twin FT 8858"
+     ],
+     "albums": [
+      "LPT-3073",
+      "LPM-2213",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1062-15",
+      "BCD 15540-5/24"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "BS-73327-1"
+     ],
+     "title": "Sweet Mama Hurry Home",
+     "writers": [
+      "Jimmie Rodgers",
+      "Jack Neville"
+     ],
+     "singles": [
+      "Vi 23796",
+      "MW M-4726"
+     ],
+     "albums": [
+      "LPM-2531",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1062-16",
+      "BCD 15540-6/1"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1062 has only Neville as the writer and gives no original record."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "May 17, 1933",
+   "place": "Victor Studio A, 155 E. 24th St., Manhattan, New York City",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "109",
+     "masters": [
+      "BS-76138-1"
+     ],
+     "title": "Blue Yodel No. 12 (Barefoot Blues)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Vi 18-6000",
+      "Vi 23796",
+      "Vi 24456",
+      "MW M-4727"
+     ],
+     "albums": [
+      "LPM-2213",
+      "DPS 2021",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1063-1",
+      "BCD 15540-6/2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has Victor 23796 for nos. 051, 108 and 109. Its list of singles has nos. 108 and 109 on it. Honking Duck has nos. 051 and 108, the same two titles as on Montgomery Ward M 4726. The Rounder booklets have 23796 for no. 051 and 24456 for no. 109. The booklet of 1063 has take “1/5r” for no. 109."
+      }
+     ]
+    },
+    {
+     "number": "110",
+     "masters": [
+      "BS-76139-1"
+     ],
+     "title": "Dreaming With Tears In My Eyes",
+     "writers": [
+      "Jimmie Rodgers",
+      "Waldo O'Neal"
+     ],
+     "singles": [
+      "Bb B-7600",
+      "MW M-7139"
+     ],
+     "albums": [
+      "RA 5459/66?"
+     ],
+     "cds": [
+      "Rounder CD 1063-2",
+      "BCD 15540-6/3"
+     ]
+    },
+    {
+     "number": "111",
+     "masters": [
+      "BS-76140-1"
+     ],
+     "title": "The Cowhand's Last Ride",
+     "writers": [
+      "Jimmie Rodgers",
+      "Arza Hitt"
+     ],
+     "singles": [
+      "Vi 18-6000",
+      "Vi 24456",
+      "MW M-4727"
+     ],
+     "albums": [
+      "LPM-2531",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1063-4",
+      "BCD 15540-6/4"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "BS-76141-1"
+     ],
+     "title": "I'm Free (From The Chain Gang Now)",
+     "writers": [
+      "Lou Herscher",
+      "Saul Klein"
+     ],
+     "singles": [
+      "Vi 23830",
+      "MW M-4453",
+      "Twin FT 9112"
+     ],
+     "albums": [
+      "LPM-2531",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1063-5",
+      "BCD 15540-6/5"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "May 18, 1933",
+   "place": "Victor Studio A, 155 E. 24th St., Manhattan, New York City",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "113",
+     "masters": [
+      "BS-76139-2"
+     ],
+     "title": "Dreaming With Tears In My Eyes",
+     "writers": [
+      "Jimmie Rodgers",
+      "Waldo O'Neal"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "LPM-2531",
+      "RA 5459/66?",
+      "ACM-12"
+     ],
+     "cds": [
+      "Rounder CD 1063-3",
+      "BCD 15540-6/6"
+     ]
+    },
+    {
+     "number": "114",
+     "masters": [
+      "BS-76151-1"
+     ],
+     "title": "Yodeling My Way Back Home",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Bb B-7280",
+      "MW M-7139",
+      "Twin FT 8538"
+     ],
+     "albums": [
+      "LPM-2634",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1063-6",
+      "BCD 15540-6/7"
+     ]
+    },
+    {
+     "number": "115",
+     "masters": [
+      "BS-76160-1"
+     ],
+     "title": "Jimmie Rodgers' Last Blue Yodel (Women Make A Fool Out Of Me)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "Bb B-5281",
+      "El 2155",
+      "Sr S-3362",
+      "MW M-4415",
+      "Twin FT 1874"
+     ],
+     "albums": [
+      "LPM-2112",
+      "DPL2-0075",
+      "RA 5459/66",
+      "NL 89370"
+     ],
+     "cds": [
+      "Rounder CD 1063-7",
+      "BCD 15540-6/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "May 20, 1933",
+   "place": "Victor Studio A, 155 E. 24th St., Manhattan, New York City",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/yodel/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "116",
+     "masters": [
+      "BS-76191-1"
+     ],
+     "title": "The Yodeling Ranger",
+     "writers": [
+      "Jimmie Rodgers",
+      "Raymond E. Hall"
+     ],
+     "singles": [
+      "Vi 23830",
+      "Bb B-5556",
+      "MW M-4453",
+      "Twin FT 9112"
+     ],
+     "albums": [
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1063-8",
+      "BCD 15540-6/9"
+     ]
+    },
+    {
+     "number": "117",
+     "masters": [
+      "BS-76192-1"
+     ],
+     "title": "Old Pal Of My Heart",
+     "writers": [
+      "Jimmie Rodgers",
+      "Joe B. Mason"
+     ],
+     "singles": [
+      "Vi 23816",
+      "Bb B-5136",
+      "El 2042",
+      "Sr S-3217",
+      "Twin FT 8185",
+      "RCA 420-0029",
+      "EPAT-411",
+      "EPB-1232",
+      "547-0901"
+     ],
+     "albums": [
+      "LPT-3039",
+      "LPM-1232",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1063-9",
+      "BCD 15540-6/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Victor recordings, 1927–1933",
+   "date": "May 24, 1933",
+   "place": "Victor Studio A, 155 E. 24th St., Manhattan, New York City",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Tony Colicchio",
+     "role": "guitar"
+    },
+    {
+     "name": "John Cali",
+     "role": "steel guitar/banjo"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "118",
+     "masters": [
+      "BS-76327"
+     ],
+     "title": "Old Love Letters (Bring Memories Of You)",
+     "writers": [
+      "Jimmie Rodgers",
+      "Dwight Butcher",
+      "Lou Herscher"
+     ],
+     "singles": [
+      "Vi 23840",
+      "Bb B-6198",
+      "MW M-4454",
+      "Twin FT 9113"
+     ],
+     "albums": [
+      "LPM-2531",
+      "CPL1-2504",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1063-12",
+      "BCD 15540-6/11",
+      "PDC2-1248"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list gives no take number. The booklet of Rounder CD 1063 has take 1, with Cali on steel guitar; it has him on banjo on no. 119 and on guitar on no. 120."
+      }
+     ]
+    },
+    {
+     "number": "119",
+     "masters": [
+      "BS-76328-1"
+     ],
+     "title": "Mississippi Delta Blues",
+     "writers": [
+      "Jimmie Rodgers",
+      "Jack Neville"
+     ],
+     "singles": [
+      "Vi 23816"
+     ],
+     "albums": [
+      "LPM-1640",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1063-13",
+      "BCD 15540-6/12"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "BS-76331-1"
+     ],
+     "title": "Somewhere Down Below The Dixon Line",
+     "writers": [
+      "Jimmie Rodgers",
+      "Ryan"
+     ],
+     "singles": [
+      "Vi 23840",
+      "MW M-4454",
+      "Twin FT 9113"
+     ],
+     "albums": [
+      "LPM-1640",
+      "DPS 2021",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1063-11",
+      "BCD 15540-6/13"
+     ]
+    },
+    {
+     "number": "121",
+     "masters": [
+      "BS-76332-1"
+     ],
+     "title": "Fifteen Years Ago Today (Years Ago)",
+     "writers": [
+      "Jimmie Rodgers",
+      "Lou Herscher",
+      "Richards"
+     ],
+     "singles": [
+      "Bb B-5281",
+      "El 2155",
+      "Sr S-3362",
+      "MW M-4415",
+      "Twin FT 1874",
+      "Twin FT 8902"
+     ],
+     "albums": [
+      "LPM-2634",
+      "RA 5459/66"
+     ],
+     "cds": [
+      "Rounder CD 1063-10",
+      "BCD 15540-6/14"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of Rounder CD 1063 has only Rodgers, with his own guitar."
+      },
+      {
+       "from": "source",
+       "text": "Masters 76329 and 76330: untraced."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Remastering and overdub sessions, 1935 and 1955",
+   "date": "October 28, 1935",
+   "details": "remastering session",
+   "place": "London, UK",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "122",
+     "masters": [
+      "WAR 3690-1"
+     ],
+     "title": "Jimmie Rodgers Medley, Part 1",
+     "singles": [
+      "Twin FT 1980",
+      "Regal MR 1918",
+      "G 22792",
+      "1Z414"
+     ]
+    },
+    {
+     "number": "123",
+     "masters": [
+      "WAR 3691"
+     ],
+     "title": "Jimmie Rodgers Medley, Part 2",
+     "singles": [
+      "Twin FT 1980",
+      "Regal MR 1918",
+      "G 22792",
+      "1Z414"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Remastering and overdub sessions, 1935 and 1955",
+   "date": "March 18, 1955",
+   "details": "overdub session",
+   "place": "RCA Victor Studio, Methodist Television, Radio and Film Commission, 1525 McGavock St., Nashville, TN",
+   "producer": "Stephen Sholes",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Rainbow Ranch Boys",
+     "role": "Chet Atkins: guitar"
+    },
+    {
+     "name": "Joe Talbot",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernie Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Tommy Vaden",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "124",
+     "masters": [
+      "F2-WB-0281 [54864]"
+     ],
+     "title": "In The Jailhouse Now No. 2",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "RCA 47-6092"
+     ],
+     "albums": [
+      "NL 89370"
+     ],
+     "cds": [
+      "BCD 15540-6/17"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The number in brackets in nos. 124–131 is the master number of the original recording."
+      }
+     ]
+    },
+    {
+     "number": "125",
+     "masters": [
+      "F2-WB-0282 [54863]"
+     ],
+     "title": "Mule Skinner Blues",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "RCA 47-6205"
+     ],
+     "cds": [
+      "BCD 15540-6/18"
+     ]
+    },
+    {
+     "number": "126",
+     "masters": [
+      "F2-WB-0283 [58970]"
+     ],
+     "title": "Peach Pickin' Time Down In Georgia",
+     "writers": [
+      "Jimmie Rodgers",
+      "Clayton McMichen"
+     ],
+     "singles": [
+      "RCA 47-6092"
+     ],
+     "cds": [
+      "BCD 15540-6/19"
+     ]
+    },
+    {
+     "number": "127",
+     "masters": [
+      "F2-WB-0284 [58961]"
+     ],
+     "title": "Mother, The Queen Of My Heart",
+     "writers": [
+      "Jimmie Rodgers",
+      "Slim Bryant"
+     ],
+     "singles": [
+      "RCA 47-6205"
+     ],
+     "cds": [
+      "BCD 15540-6/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Remastering and overdub sessions, 1935 and 1955",
+   "date": "July 22, 1955",
+   "details": "overdub session",
+   "place": "RCA Victor Studio, Methodist Television, Radio and Film Commission, 1525 McGavock St., Nashville, TN",
+   "producer": "Stephen Sholes",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "Rainbow Ranch Boys",
+     "role": "Chet Atkins: guitar"
+    },
+    {
+     "name": "Joe Talbot",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernie Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Tommy Vaden",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "128",
+     "masters": [
+      "F2-WB-3952 [45099]"
+     ],
+     "title": "Never No Mo' Blues",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "RCA 47-6408"
+     ],
+     "cds": [
+      "BCD 15540-6/21"
+     ]
+    },
+    {
+     "number": "129",
+     "masters": [
+      "F2-WB-3953 [40753]"
+     ],
+     "title": "Blue Yodel No. 1 (T For Texas)",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15540-6/22"
+     ]
+    },
+    {
+     "number": "130",
+     "masters": [
+      "F2-WB-3954 [45095]"
+     ],
+     "title": "Daddy And Home",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "RCA 47-6408"
+     ],
+     "cds": [
+      "BCD 15540-6/23"
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "F2-WB-3955 [41742]"
+     ],
+     "title": "Memphis Yodel",
+     "writers": [
+      "Jimmie Rodgers"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15540-6/24"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "BCD 15540": "The Singing Brakeman",
+  "BCD 15865": "In The Shadow Of Clinch Mountain",
+  "Rounder CD 1056": "First Sessions, 1927-1928",
+  "Rounder CD 1057": "The Early Years, 1928-1929",
+  "Rounder CD 1058": "On The Way Up, 1929",
+  "Rounder CD 1059": "Riding High, 1929-1930",
+  "Rounder CD 1060": "America's Blue Yodeler, 1930-1931",
+  "Rounder CD 1061": "Down The Old Road, 1931-1932",
+  "Rounder CD 1062": "No Hard Times, 1932",
+  "Rounder CD 1063": "Last Sessions, 1933",
+  "PDC2-1248": "A Country Legacy",
+  "07863-67500-2": "The Essential Jimmie Rodgers",
+  "LPT-3037": "A Memorial Album/Yodelingly Yours, Vol. I",
+  "LPT-3038": "A Memorial Album/Yodelingly Yours, Vol. II",
+  "LPT-3039": "A Memorial Album/Yodelingly Yours, Vol. III",
+  "LPT-3073": "Travellin' Blues",
+  "LPM-1232": "Never No Mo' Blues",
+  "LPM-1640": "Train Whistle Blues",
+  "LPM-2112": "My Rough And Rowdy Ways",
+  "LPM-2213": "Jimmie The Kid",
+  "LPM-2531": "Country Music Hall Of Fame",
+  "LPM-2634": "Short But Brilliant Life",
+  "LPM-2865": "My Time Ain't Long",
+  "LSP-3315": "The Best Of The Legendary Jimmie Rodgers",
+  "VPS-6091": "This Is Jimmie Rodgers",
+  "RA 5459/66": "The Legendary Jimmie Rodgers/110 Collections",
+  "DPL2-0075": "The Legendary Jimmie Rodgers, vol. 1",
+  "CPL1-2504": "Legendary Performer",
+  "ACM-11": "The Unissued Jimmie Rodgers",
+  "ACM-12": "The Unheard Jimmie Rodgers, vol. 2",
+  "NL 89370": "20 Of the Best",
+  "DPS 2021": "Famous Country Music Makers",
+  "EPAT-21": "Yodelingly Yours, Jimmie Rodgers, vol. 1",
+  "EPAT-22": "Yodelingly Yours, Jimmie Rodgers, vol. 2",
+  "EPAT-23": "Yodelingly Yours, Jimmie Rodgers, vol. 3",
+  "EPAT-409": "Yodelingly Yours, Jimmie Rodgers, vol. 4",
+  "EPAT-410": "Yodelingly Yours, Jimmie Rodgers, vol. 5",
+  "EPAT-411": "Yodelingly Yours, Jimmie Rodgers, vol. 6",
+  "547-0901": "Never No Mo' Blues, vol. 1",
+  "547-0902": "Never No Mo' Blues, vol. 2",
+  "EPB-1232": "Never No Mo' Blues, Vol.1 / 2",
+  "EPA-793": "Never No Mo' Blues, Vol.3",
+  "EPA-5097": "The Legendary Jimmie Rodgers"
+ },
+ "parts": [
+  {
+   "heading": "Victor recordings, 1927–1933",
+   "short": "1927–1933"
+  },
+  {
+   "heading": "Remastering and overdub sessions, 1935 and 1955",
+   "short": "1935–1955"
+  }
+ ]
+}

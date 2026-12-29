@@ -120,6 +120,12 @@ the Johnny Johnson with Bill Monroe in 1973 is not the one with Ernest Tubb and 
 
 When Peter names a new artist, the photos are in `<artist>/images/`. Do the whole process below without asking for a plan review.
 
+Every artist folder also has `<artist>.json`, linked at the top of the page: a copy of the data block with named fields, for download. Run `python3 tools/export_json.py`
+after any change to a data block (it turns each file back into the block and compares) and commit the JSON with the page; never edit it directly. The data blocks stay the source:
+Peter wants the format simple, so no parsing of dates, times or signs. L records at the end of a block (`L|DL, DXS|Decca LP`) say what the start of a release number stands for;
+only from the page's Notes, another page here or a named source, and rare ones without a source are left out. The pages ignore L records. For a new artist: L records, the
+download link in the header, and an entry in `EXTRA` in the script if the last T field is used.
+
 ## Process
 
 1. **Read the photos.** They are about 4 MB each. Make 2000px copies in the scratchpad (`sips -Z 2000 in.JPG --out out.JPG`)
@@ -174,9 +180,10 @@ The comment above the block in each page is the reference for that page. Johnny 
     N|note printed in the book
     E|note added by the editor (Claude)
     A|LP or CD number|album title                            (end of file)
+    L|start of a release number, ...|label (and kind)        (end of file; for the JSON file)
 
 - Several values in one field: separate with `; `. Writers: separate with ` - `.
-- In `red_simpson` the last T field is only `disc/track`, and there is no H record.
+- `red_simpson` has no H record; its page shows CD positions without the number of the set.
 - N and E lines go right after the track or session they refer to. E notes are also listed in the Notes view automatically,
   linked to the track before them, so an E line must follow a T line in the same session.
 - Write uncertain credits as printed: `poss. Name: role`, `Name: role?`. The People view marks them "possible".

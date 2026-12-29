@@ -1,0 +1,2311 @@
+{
+ "title": "The Blue Sky Boys",
+ "page": "https://pkeane.github.io/discographies/blue_sky_boys/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "The Sunny Side Of Life",
+   "number": "BCD 15951",
+   "period": "1936–1950",
+   "compilers": [
+    "Richard Weize"
+   ]
+  }
+ ],
+ "labels": {
+  "Bb": "Bluebird",
+  "Mw": "Montgomery Ward",
+  "Tw": "Twin",
+  "Rz": "Regal Zonophone",
+  "Vi": "RCA Victor",
+  "AXM": "RCA Victor LP",
+  "CAL": "RCA Camden LP"
+ },
+ "sessions": [
+  {
+   "date": "June 16, 1936",
+   "details": "13:00-15:00",
+   "place": "Southern Radio Corp. Building (3rd floor), 208 S. Tyron Street, Charlotte, North Carolina",
+   "producer": "Eli Oberstein",
+   "personnel": [
+    {
+     "name": "William Anderson 'Bill' Bolick",
+     "role": "duet vocal/mandolin"
+    },
+    {
+     "name": "Earl A. Bolick",
+     "role": "duet vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "BS 102 640-1"
+     ],
+     "title": "I'm Just Here To Get My Baby Out Of Jail",
+     "writers": [
+      "Karl Davis"
+     ],
+     "singles": [
+      "Bb B 6621",
+      "Mw M 7017"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The studio address is printed “208 S. Tyron Street” here and for October 13, 1936. The recording sheets reproduced in the book have “208 So. Tryon St.”"
+      }
+     ]
+    },
+    {
+     "number": "2",
+     "masters": [
+      "BS 102 641-1/2"
+     ],
+     "title": "Sunny Side Of Life",
+     "writers": [
+      "Tillit S. Teddlie",
+      "J. Wesley Watts"
+     ],
+     "singles": [
+      "Bb B 6457",
+      "Mw M 5029"
+     ],
+     "albums": [
+      "CAL 797"
+     ]
+    },
+    {
+     "number": "3",
+     "masters": [
+      "BS 102 642-1"
+     ],
+     "title": "There'll Come A Time",
+     "writers": [
+      "Charles K. Harris"
+     ],
+     "singles": [
+      "Bb B 6538",
+      "Mw M 7016"
+     ]
+    },
+    {
+     "number": "4",
+     "masters": [
+      "BS 102 643-1"
+     ],
+     "title": "Where The Soul (Of Man) Never Dies",
+     "writers": [
+      "William M. Golden"
+     ],
+     "singles": [
+      "Bb B 6457",
+      "Mw M 5029"
+     ]
+    },
+    {
+     "number": "5",
+     "masters": [
+      "BS 102 644-1"
+     ],
+     "title": "Midnight On The Stormy Sea",
+     "writers": [
+      "B. E. L."
+     ],
+     "singles": [
+      "Bb B 6480",
+      "Mw M 5033"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "6",
+     "masters": [
+      "BS 102 645-1"
+     ],
+     "title": "Take Up Thy Cross",
+     "writers": [
+      "Reverend A. H. Ackley"
+     ],
+     "singles": [
+      "Bb B 6567",
+      "Mw M 7018"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "7",
+     "masters": [
+      "BS 102 646-1"
+     ],
+     "title": "Row Us Over The Tide",
+     "writers": [
+      "E. C. Avis"
+     ],
+     "singles": [
+      "Bb B 6567",
+      "Mw M 7018"
+     ]
+    },
+    {
+     "number": "8",
+     "masters": [
+      "BS 102 647-1"
+     ],
+     "title": "Down On The Banks Of The Ohio",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 6480",
+      "Mw M 5033"
+     ],
+     "albums": [
+      "CAL 797"
+     ]
+    },
+    {
+     "number": "9",
+     "masters": [
+      "BS 102 648-2"
+     ],
+     "title": "I'm Troubled, I'm Troubled",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 6538",
+      "Mw M 7016"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "S 102 649-1"
+     ],
+     "title": "The Dying Boys Prayer",
+     "writers": [
+      "Rev. S. M. Brown"
+     ],
+     "singles": [
+      "Bb B 6621",
+      "Mw M 7017"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The master is printed with S only. The recording sheet reproduced in the book has BS, like the other nine."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 13, 1936",
+   "details": "14:00-16:35",
+   "place": "Southern Radio Corp. Building (3rd floor), 208 S. Tyron Street, Charlotte, North Carolina",
+   "producer": "Eli Oberstein",
+   "personnel": [
+    {
+     "name": "William Anderson 'Bill' Bolick",
+     "role": "duet vocal/mandolin"
+    },
+    {
+     "name": "Earl A. Bolick",
+     "role": "duet vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "11",
+     "masters": [
+      "BS 02569-2"
+     ],
+     "title": "No One To Welcome Me Home",
+     "writers": [
+      "Joe W. Earls"
+     ],
+     "singles": [
+      "Bb B 6669",
+      "Mw M 7158"
+     ]
+    },
+    {
+     "number": "12",
+     "masters": [
+      "BS 02570-2"
+     ],
+     "title": "Short Life Of Trouble",
+     "writers": [
+      "Dick Burnett"
+     ],
+     "singles": [
+      "Bb unissued/lost"
+     ]
+    },
+    {
+     "number": "13",
+     "masters": [
+      "BS 02571-1"
+     ],
+     "title": "Didn't They Crucify My Lord",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 6764",
+      "Mw M 7160"
+     ]
+    },
+    {
+     "number": "14",
+     "masters": [
+      "BS 02572-1"
+     ],
+     "title": "Only Let Me Walk With Thee",
+     "writers": [
+      "Johnson Oatman, jr",
+      "James D. Vaughan"
+     ],
+     "singles": [
+      "Bb B 6669",
+      "Mw M 7158"
+     ]
+    },
+    {
+     "number": "15",
+     "masters": [
+      "BS 02573-1"
+     ],
+     "title": "Can't You Hear That Night Bird Crying",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 6854",
+      "Mw M 7162"
+     ]
+    },
+    {
+     "number": "16",
+     "masters": [
+      "BS 02574-1"
+     ],
+     "title": "An Old Account Was Settled",
+     "writers": [
+      "F. M. Graham"
+     ],
+     "singles": [
+      "Bb B 6901",
+      "Mw M 7161"
+     ]
+    },
+    {
+     "number": "17",
+     "masters": [
+      "BS 02575-1"
+     ],
+     "title": "Sweet Allallee",
+     "writers": [
+      "Charles E. Stewart",
+      "James W. Porter"
+     ],
+     "singles": [
+      "Bb B 6854",
+      "Mw M 7162",
+      "Tw FT 8337"
+     ]
+    },
+    {
+     "number": "18",
+     "masters": [
+      "BS 02576-1"
+     ],
+     "title": "You Give Me Your Love",
+     "writers": [
+      "L. A. Davis",
+      "M. J. Fitzpatrick"
+     ],
+     "singles": [
+      "Bb B 6714",
+      "Mw M 7159"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "19",
+     "masters": [
+      "BS 02577-1"
+     ],
+     "title": "I Believe It",
+     "writers": [
+      "Paul Dresser"
+     ],
+     "singles": [
+      "Bb B 6808",
+      "Mw M 7085"
+     ]
+    },
+    {
+     "number": "20",
+     "masters": [
+      "BS 02578-1"
+     ],
+     "title": "When The Ransomed Get Home",
+     "writers": [
+      "Samuel W. Beazley"
+     ],
+     "singles": [
+      "Bb B 6764",
+      "Mw M 7160"
+     ]
+    },
+    {
+     "number": "21",
+     "masters": [
+      "BS 02579-1"
+     ],
+     "title": "Fair Eyed Ellen",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 6808",
+      "Mw M 7161"
+     ],
+     "albums": [
+      "CAL 797"
+     ]
+    },
+    {
+     "number": "22",
+     "masters": [
+      "BS 02580-2"
+     ],
+     "title": "Somebody Makes Me Think Of You",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 6714",
+      "Mw M 7159"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Reverse Bb B 6901 by The Dixon Brothers; Mw M 7085 as Bolick Brothers; reverse side by Mrs. Jimmie Rodgers; reverse Twin FT 8337 by Jimmie Revard."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 2, 1937",
+   "details": "09:30-11:30",
+   "place": "Charlotte Hotel (Rooms 1050-52-54), Charlotte, North Carolina",
+   "producer": "Eli Oberstein",
+   "personnel": [
+    {
+     "name": "William Anderson 'Bill' Bolick",
+     "role": "duet vocal/mandolin"
+    },
+    {
+     "name": "Earl A. Bolick",
+     "role": "duet vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "23",
+     "masters": [
+      "BS 011800-1"
+     ],
+     "title": "Sweet Evalina",
+     "writers": [
+      "Mrs. Parkhurst"
+     ],
+     "singles": [
+      "Bb B 7348",
+      "Mw M 7323"
+     ]
+    },
+    {
+     "number": "24",
+     "masters": [
+      "BS 011801-1"
+     ],
+     "title": "No Home",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 7311",
+      "Mw M 7323"
+     ]
+    },
+    {
+     "number": "25",
+     "masters": [
+      "BS 011802-1"
+     ],
+     "title": "What You Have Done",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 7173",
+      "Mw M 7324"
+     ]
+    },
+    {
+     "number": "26",
+     "masters": [
+      "BS 011803-1"
+     ],
+     "title": "Sing A Song For The Blind",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 8143",
+      "Mw M 7324"
+     ]
+    },
+    {
+     "number": "27",
+     "masters": [
+      "BS 011804-1"
+     ],
+     "title": "Within The Circle",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 7113",
+      "Mw M 7325"
+     ]
+    },
+    {
+     "number": "28",
+     "masters": [
+      "BS 011805-1"
+     ],
+     "title": "They're All Home But One",
+     "writers": [
+      "Karl Davis",
+      "Harty Taylor",
+      "Patrick McAdory"
+     ],
+     "singles": [
+      "Bb B 7173"
+     ]
+    },
+    {
+     "number": "29",
+     "masters": [
+      "BS 011806-1"
+     ],
+     "title": "Hymns My Mother Sang",
+     "writers": [
+      "B. B. Edmiston"
+     ],
+     "singles": [
+      "Bb B 7311",
+      "Mw M 7326"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "30",
+     "masters": [
+      "BS 011807-1"
+     ],
+     "title": "Have No Desire To Roam",
+     "writers": [
+      "James Rowe",
+      "James D. Vaughan"
+     ],
+     "singles": [
+      "Bb B 7348",
+      "Mw M 7326"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "31",
+     "masters": [
+      "BS 011808-1"
+     ],
+     "title": "No Disappointment In Heaven",
+     "writers": [
+      "Frederick M. Lehmann"
+     ],
+     "singles": [
+      "Bb B 7113",
+      "Mw M 7325"
+     ]
+    },
+    {
+     "number": "32",
+     "masters": [
+      "BS 011809-1"
+     ],
+     "title": "Story Of The Knoxville Girl",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 7755",
+      "Mw M 7327"
+     ],
+     "albums": [
+      "CAL 797"
+     ]
+    },
+    {
+     "number": "33",
+     "masters": [
+      "BS 011810-1"
+     ],
+     "title": "On The Old Plantation",
+     "writers": [
+      "Louis Staab"
+     ],
+     "singles": [
+      "Bb B 8128"
+     ]
+    },
+    {
+     "number": "34",
+     "masters": [
+      "BS 011811-1"
+     ],
+     "title": "In My Little Home In Tennessee",
+     "writers": [
+      "Carson Robison"
+     ],
+     "singles": [
+      "Bb B 8143",
+      "Mw M 7327"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 25, 1938",
+   "details": "11:30-13:30",
+   "place": "Charlotte Hotel (Rooms 1050-52-54), Charlotte, North Carolina",
+   "producer": "Eli Oberstein",
+   "personnel": [
+    {
+     "name": "William Anderson 'Bill' Bolick",
+     "role": "duet vocal/mandolin"
+    },
+    {
+     "name": "Earl A. Bolick",
+     "role": "duet vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "35",
+     "masters": [
+      "BS 018671-1"
+     ],
+     "title": "Beautiful, Beautiful Brown Eyes",
+     "writers": [
+      "Arthur Smith"
+     ],
+     "singles": [
+      "Bb B 7755",
+      "Mw M 7470"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "36",
+     "masters": [
+      "BS 018672-1"
+     ],
+     "title": "The Prisoner's Dream",
+     "writers": [
+      "Karl Davis",
+      "Harty Taylor",
+      "Patrick McAdory"
+     ],
+     "singles": [
+      "Bb B 7411",
+      "Mw M 7468"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "37",
+     "masters": [
+      "BS 018673-1"
+     ],
+     "title": "The Answer To The Prisoner's Dream",
+     "writers": [
+      "Karl Davis",
+      "Harty Taylor",
+      "Patrick McAdory"
+     ],
+     "singles": [
+      "Bb B 7411",
+      "Mw M 7469"
+     ]
+    },
+    {
+     "number": "38",
+     "masters": [
+      "BS 018674-1"
+     ],
+     "title": "When The Stars Begin To Fall",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 7472",
+      "Mw M 7471"
+     ]
+    },
+    {
+     "number": "39",
+     "masters": [
+      "BS 018675-1"
+     ],
+     "title": "We Buried Her",
+     "writers": [
+      "Karl Davis"
+     ],
+     "singles": [
+      "Bb B 8017",
+      "Rz MR 3021"
+     ]
+    },
+    {
+     "number": "40",
+     "masters": [
+      "BS 018676-1"
+     ],
+     "title": "Heaven Holds All To Me",
+     "writers": [
+      "Tillit S. Teddlie"
+     ],
+     "singles": [
+      "Bb B 7803",
+      "Mw M 7472"
+     ]
+    },
+    {
+     "number": "41",
+     "masters": [
+      "BS 018677-1"
+     ],
+     "title": "Little Bessie",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 8017",
+      "Mw M 7470",
+      "Rz MR 3021",
+      "Tw FT 8714"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "42",
+     "masters": [
+      "BS 018678-1"
+     ],
+     "title": "I Need The Prayers",
+     "writers": [
+      "J. E. Rankin",
+      "James D. Vaughan"
+     ],
+     "singles": [
+      "Bb B 7803",
+      "Mw M 7472"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "43",
+     "masters": [
+      "BS 018679-2"
+     ],
+     "title": "Old Fashioned Meeting",
+     "writers": [
+      "Herbert Buffum"
+     ],
+     "singles": [
+      "Bb B 7472"
+     ]
+    },
+    {
+     "number": "44",
+     "masters": [
+      "BS 018680-1"
+     ],
+     "title": "Katie Dear",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 7661",
+      "Mw M 7468"
+     ],
+     "albums": [
+      "CAL 797"
+     ]
+    },
+    {
+     "number": "45",
+     "masters": [
+      "BS 018681-1"
+     ],
+     "title": "Who Wouldn't Be Lonely",
+     "writers": [
+      "Leon Chappelear"
+     ],
+     "singles": [
+      "Bb B 7661",
+      "Mw M 7469"
+     ]
+    },
+    {
+     "number": "46",
+     "masters": [
+      "BS 018682-1"
+     ],
+     "title": "Life-Line",
+     "writers": [
+      "Rev. Edwin S. Ufford"
+     ],
+     "singles": [
+      "Bb B 7984",
+      "Mw M 7471"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Reverse Twin FT 8714 by Herald Goodman; Rz MR 3021 as by Alabama Barnstormers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 27, 1938",
+   "details": "13:00-15:00",
+   "place": "Andrew Jackson Hotel (Rooms 121-123), Rock Hill, South Carolina",
+   "producer": "Eli Oberstein",
+   "personnel": [
+    {
+     "name": "William Anderson 'Bill' Bolick",
+     "role": "duet vocal/mandolin"
+    },
+    {
+     "name": "Earl A. Bolick",
+     "role": "duet vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "47",
+     "masters": [
+      "BS 027739-1"
+     ],
+     "title": "When The Valley Moon Was Low",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 8152"
+     ]
+    },
+    {
+     "number": "48",
+     "masters": [
+      "BS 027740-1"
+     ],
+     "title": "My Last Letter",
+     "writers": [
+      "Rex Griffin"
+     ],
+     "singles": [
+      "Bb B 7878",
+      "Mw M 7568"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "49",
+     "masters": [
+      "BS 027741-2"
+     ],
+     "title": "Mother Went Her Holiness Way",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 7984"
+     ]
+    },
+    {
+     "number": "50",
+     "masters": [
+      "BS 027742-2"
+     ],
+     "title": "Hang Out The Front Door Key",
+     "writers": [
+      "Benjamin Hapgood Burt"
+     ],
+     "singles": [
+      "Bb B 8110",
+      "Mw M 7567"
+     ]
+    },
+    {
+     "number": "51",
+     "masters": [
+      "BS 027743-1"
+     ],
+     "title": "This Is Like Heaven To Me",
+     "writers": [
+      "J. E. French"
+     ],
+     "singles": [
+      "Bb B 7933",
+      "Mw M 7566"
+     ]
+    },
+    {
+     "number": "52",
+     "masters": [
+      "BS 027744-1"
+     ],
+     "title": "I've Found A Friend",
+     "writers": [
+      "Charles W. Fry"
+     ],
+     "singles": [
+      "Bb B 7933",
+      "Mw M 7566"
+     ]
+    },
+    {
+     "number": "53",
+     "masters": [
+      "BS 027745-2"
+     ],
+     "title": "Asleep In The Briny Deep",
+     "writers": [
+      "Doc Hopkins"
+     ],
+     "singles": [
+      "Mw M 7568"
+     ],
+     "albums": [
+      "CAL 797"
+     ]
+    },
+    {
+     "number": "54",
+     "masters": [
+      "BS 027746-2"
+     ],
+     "title": "Last Night While Standing By My Window",
+     "writers": [
+      "Mac & Bob"
+     ],
+     "singles": [
+      "Bb B 7878"
+     ]
+    },
+    {
+     "number": "55",
+     "masters": [
+      "BS 027747-1"
+     ],
+     "title": "There Was A Time",
+     "singles": [
+      "Bb B 8110",
+      "Mw M 7567"
+     ]
+    },
+    {
+     "number": "56",
+     "masters": [
+      "BS 027748-1"
+     ],
+     "title": "Bring Back My Wandering Boy",
+     "writers": [
+      "R. S. Hanna"
+     ],
+     "singles": [
+      "Bb B 8128"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 21, 1939",
+   "details": "15:45-18:00",
+   "place": "Kimball House, 30 South Pryor Street (Rooms 104 & 106), Atlanta, Georgia",
+   "producer": "Dan Hornsby and Frank Walker",
+   "personnel": [
+    {
+     "name": "William Anderson 'Bill' Bolick",
+     "role": "duet vocal/mandolin"
+    },
+    {
+     "name": "Earl A. Bolick",
+     "role": "duet vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "57",
+     "masters": [
+      "BS 041222-1"
+     ],
+     "title": "When The Roses Bloom In Dixieland",
+     "writers": [
+      "George Honey Boy Evans"
+     ],
+     "singles": [
+      "Bb B 8294",
+      "Mw M 8410"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "58",
+     "masters": [
+      "BS 041223-1"
+     ],
+     "title": "Are You From Dixie",
+     "writers": [
+      "Jack Yellen",
+      "George L. Cobb"
+     ],
+     "singles": [
+      "Bb B 8294",
+      "Mw M 8410"
+     ],
+     "albums": [
+      "CAL 797"
+     ]
+    },
+    {
+     "number": "59",
+     "masters": [
+      "BS 041224-1"
+     ],
+     "title": "Give Me My Roses Now",
+     "writers": [
+      "James Rowe",
+      "R. H. Cornelius"
+     ],
+     "singles": [
+      "Bb B 8308",
+      "Mw M 8411"
+     ]
+    },
+    {
+     "number": "60",
+     "masters": [
+      "BS 041225-1"
+     ],
+     "title": "The House Where We Were Wed",
+     "writers": [
+      "Karl Davis",
+      "Harty Taylor"
+     ],
+     "singles": [
+      "Bb B 8308",
+      "Mw M 8411"
+     ]
+    },
+    {
+     "number": "61",
+     "masters": [
+      "BS 041226-1"
+     ],
+     "title": "There's No Other Love For Me",
+     "writers": [
+      "Karl Davis",
+      "Harty Taylor"
+     ],
+     "singles": [
+      "Bb B 8339",
+      "Mw M 8412"
+     ]
+    },
+    {
+     "number": "62",
+     "masters": [
+      "BS 041227-1"
+     ],
+     "title": "God Sent My Little Girl",
+     "writers": [
+      "Karl Davis"
+     ],
+     "singles": [
+      "Bb B 8339",
+      "Mw M 8412"
+     ]
+    },
+    {
+     "number": "63",
+     "masters": [
+      "BS 041228-1"
+     ],
+     "title": "Someone's Last Day",
+     "writers": [
+      "M. H. McKee"
+     ],
+     "singles": [
+      "Bb B 8356",
+      "Mw M 8413"
+     ]
+    },
+    {
+     "number": "64",
+     "masters": [
+      "BS 041229-1"
+     ],
+     "title": "She'll Be There",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 8356",
+      "Mw M 8413"
+     ]
+    },
+    {
+     "number": "65",
+     "masters": [
+      "BS 041230-1"
+     ],
+     "title": "The Lightning Express",
+     "writers": [
+      "J. Fred Helf",
+      "E. P. Moran"
+     ],
+     "singles": [
+      "Bb B 8369",
+      "Mw M 8414"
+     ],
+     "albums": [
+      "CAL 797"
+     ]
+    },
+    {
+     "number": "66",
+     "masters": [
+      "BS 041231-1"
+     ],
+     "title": "The Royal Telephone",
+     "writers": [
+      "Frederick M. Lehman"
+     ],
+     "singles": [
+      "Bb B 8369",
+      "Mw M 8414"
+     ]
+    },
+    {
+     "number": "67",
+     "masters": [
+      "BS 041232-1"
+     ],
+     "title": "The Convict And The Rose",
+     "writers": [
+      "Ballard McDonald",
+      "Robert A. King"
+     ],
+     "singles": [
+      "Bb B 8522",
+      "Mw M 8415",
+      "Tw FT 8998"
+     ]
+    },
+    {
+     "number": "68",
+     "masters": [
+      "BS 041233-1"
+     ],
+     "title": "Father, Dear Father, Come Home",
+     "writers": [
+      "Henry Clay Work"
+     ],
+     "singles": [
+      "Bb B 8522",
+      "Mw M 8415",
+      "Tw FT 8998"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 5, 1940",
+   "details": "09:00-11:15",
+   "place": "Kimball House, 30 South Pryor Street (Rooms 104 & 106), Atlanta, Georgia",
+   "producer": "Dan Hornsby and Frank Walker",
+   "personnel": [
+    {
+     "name": "William Anderson 'Bill' Bolick",
+     "role": "duet vocal/mandolin"
+    },
+    {
+     "name": "Earl A. Bolick",
+     "role": "duet vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "69",
+     "masters": [
+      "BS 047500-1"
+     ],
+     "title": "Will The Angels Play Their Harps For Me",
+     "singles": [
+      "Bb unissued/lost"
+     ]
+    },
+    {
+     "number": "70",
+     "masters": [
+      "BS 047501-1"
+     ],
+     "title": "We Parted By The Riverside",
+     "writers": [
+      "Will S. Hays"
+     ],
+     "singles": [
+      "Bb B 8482",
+      "Mw M 8668"
+     ]
+    },
+    {
+     "number": "71",
+     "masters": [
+      "BS 047502-1"
+     ],
+     "title": "Only One Step More",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 8552",
+      "Mw M 8670"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "72",
+     "masters": [
+      "BS 047503-1"
+     ],
+     "title": "The East Bound Train",
+     "writers": [
+      "James Thornton"
+     ],
+     "singles": [
+      "Bb B 8552",
+      "Mw M 8670"
+     ]
+    },
+    {
+     "number": "73",
+     "masters": [
+      "BS 047504-1"
+     ],
+     "title": "Since The Angels Took My Mother Far Away",
+     "writers": [
+      "George Filenius",
+      "Beth Rhodes",
+      "Hal Kent"
+     ],
+     "singles": [
+      "Bb unissued/lost"
+     ]
+    },
+    {
+     "number": "74",
+     "masters": [
+      "BS 047505-1"
+     ],
+     "title": "The Last Mile Of The Way",
+     "writers": [
+      "Johnson Oatman",
+      "William Edie Marks"
+     ],
+     "singles": [
+      "Bb B 8597",
+      "Mw M 8669"
+     ]
+    },
+    {
+     "number": "75",
+     "masters": [
+      "BS 047506-1"
+     ],
+     "title": "She's Somebody's Darling Once More",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 8446",
+      "Mw M 8667"
+     ]
+    },
+    {
+     "number": "76",
+     "masters": [
+      "BS 047507-1"
+     ],
+     "title": "I'm S-A-V-E-D",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 8401",
+      "Mw M 8666"
+     ]
+    },
+    {
+     "number": "77",
+     "masters": [
+      "BS 047508-1"
+     ],
+     "title": "Whispering Hope",
+     "writers": [
+      "Septimus Winner"
+     ],
+     "singles": [
+      "Bb B 8401",
+      "Mw M 8666"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "78",
+     "masters": [
+      "BS 047509-1"
+     ],
+     "title": "The Butcher's Boy",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 8482",
+      "Mw M 8668"
+     ],
+     "albums": [
+      "CAL 797",
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "79",
+     "masters": [
+      "BS 047510-1"
+     ],
+     "title": "This Evening Light",
+     "writers": [
+      "H. R. Jeffrey",
+      "D. S. Warner"
+     ],
+     "singles": [
+      "Bb B 8597",
+      "Mw M 8669"
+     ]
+    },
+    {
+     "number": "80",
+     "masters": [
+      "BS 047511-1"
+     ],
+     "title": "Mary Of The Wild Moor",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 8446",
+      "Mw M 8667"
+     ],
+     "albums": [
+      "CAL 797"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 7, 1940",
+   "details": "09:00-11:30",
+   "place": "Kimball House, 30 South Pryor Street (Rooms 104 & 106), Atlanta, Georgia",
+   "producer": "Dan Hornsby and Frank Walker",
+   "personnel": [
+    {
+     "name": "William Anderson 'Bill' Bolick",
+     "role": "duet vocal/mandolin"
+    },
+    {
+     "name": "Earl A. Bolick",
+     "role": "duet vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "81",
+     "masters": [
+      "BS 054508-1"
+     ],
+     "title": "Why Not Confess",
+     "writers": [
+      "Ralph Hamrick"
+     ],
+     "singles": [
+      "Bb 33-0516",
+      "Mw M 8846"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "82",
+     "masters": [
+      "BS 054509-1"
+     ],
+     "title": "Turn Your Radio On",
+     "writers": [
+      "Albert Brumley"
+     ],
+     "singles": [
+      "Bb B 8843",
+      "Mw M 8846"
+     ]
+    },
+    {
+     "number": "83",
+     "masters": [
+      "BS 054510-1"
+     ],
+     "title": "Since The Angels Took My Mother Far Away",
+     "writers": [
+      "George Filenius",
+      "Beth Rhodes",
+      "Hal Kent"
+     ],
+     "singles": [
+      "Bb 33-0516",
+      "Mw M 8847"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "84",
+     "masters": [
+      "BS 054511-1"
+     ],
+     "title": "In The Hills Of Roane County",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 8693",
+      "Mw M 8848"
+     ],
+     "albums": [
+      "CAL 797"
+     ]
+    },
+    {
+     "number": "85",
+     "masters": [
+      "BS 054512-1"
+     ],
+     "title": "Kneel At The Cross",
+     "writers": [
+      "Charles E. Moody"
+     ],
+     "singles": [
+      "Bb B 8843",
+      "Mw M 8847"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "86",
+     "masters": [
+      "BS 054513-1"
+     ],
+     "title": "Brown Eyes",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "Bb B 8693",
+      "Mw M 8848"
+     ]
+    },
+    {
+     "number": "87",
+     "masters": [
+      "BS 054514-1"
+     ],
+     "title": "Short Life Of Trouble",
+     "writers": [
+      "Dick Burnett"
+     ],
+     "singles": [
+      "Bb B 8829",
+      "Mw M 8849"
+     ],
+     "albums": [
+      "CAL 797"
+     ]
+    },
+    {
+     "number": "88",
+     "masters": [
+      "BS 054515-1"
+     ],
+     "title": "A Picture On The Wall",
+     "writers": [
+      "Bud Landress",
+      "Charles E. Moody"
+     ],
+     "singles": [
+      "Bb B 8646",
+      "Mw M 8845"
+     ]
+    },
+    {
+     "number": "89",
+     "masters": [
+      "BS 054516-1"
+     ],
+     "title": "Pictures From Life's Other Side",
+     "writers": [
+      "Charles E. Baer"
+     ],
+     "singles": [
+      "Bb B 8646",
+      "Mw M 8845"
+     ]
+    },
+    {
+     "number": "90",
+     "masters": [
+      "BS 054517-1"
+     ],
+     "title": "Don't Say Goodbye If You Love Me",
+     "writers": [
+      "Bonnie Dodd",
+      "Jimmie Davis"
+     ],
+     "singles": [
+      "Bb B 8829",
+      "Mw M 8849"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 30, 1946",
+   "details": "14:00-15:45",
+   "place": "Piedmont Hotel, Atlanta, Georgia",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "William Anderson 'Bill' Bolick",
+     "role": "duet vocal/mandolin/leader"
+    },
+    {
+     "name": "Earl A. Bolick",
+     "role": "duet vocal/guitar"
+    },
+    {
+     "name": "Samuel Messer 'Curley' Parker",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "91",
+     "masters": [
+      "D6-VB-2964-1"
+     ],
+     "title": "Speak To Me Little Darling",
+     "writers": [
+      "Leslie York"
+     ],
+     "singles": [
+      "Vi 20-2022/48-0036"
+     ]
+    },
+    {
+     "number": "92",
+     "masters": [
+      "D6-VB-2965-1"
+     ],
+     "title": "Have You Seen My Daddy Here",
+     "writers": [
+      "Wallace Fowler",
+      "Russ Hull",
+      "Ida de Milo Lammers"
+     ],
+     "singles": [
+      "Vi 21-2151"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Printed as Vi 21-2151 for nos. 92 and 93. The recording sheet and the RCA leaflet reproduced in the book both have 20-2151, which is probably right."
+      }
+     ]
+    },
+    {
+     "number": "93",
+     "masters": [
+      "D6-VB-2966-1"
+     ],
+     "title": "I Love Her More, Now Mother's Old",
+     "writers": [
+      "Bill & Earl Bolick"
+     ],
+     "singles": [
+      "Vi 21-2151"
+     ]
+    },
+    {
+     "number": "94",
+     "masters": [
+      "D6-VB-2967-2"
+     ],
+     "title": "Dust On The Bible",
+     "writers": [
+      "Johnny & Walter Bailes"
+     ],
+     "singles": [
+      "Vi 20-2022/48-0036"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 7, 1947",
+   "details": "09:30-12:00",
+   "place": "RCA Victor Studio 1, New York City",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "William Anderson 'Bill' Bolick",
+     "role": "duet vocal/mandolin/leader"
+    },
+    {
+     "name": "Earl A. Bolick",
+     "role": "duet vocal/guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Samuel Messer 'Curley' Parker",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "95",
+     "masters": [
+      "D7-VB-830-1"
+     ],
+     "title": "Kentucky",
+     "writers": [
+      "Karl Davis"
+     ],
+     "singles": [
+      "Vi 20-2296"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "96",
+     "masters": [
+      "D7-VB-831-1"
+     ],
+     "title": "I'm Glad (I'm Glad He's Gone And Left You)",
+     "writers": [
+      "Famous Lashua",
+      "Bill Boyd"
+     ],
+     "singles": [
+      "Vi 20-2380"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "97",
+     "masters": [
+      "D7-VB-832-1"
+     ],
+     "title": "The Chapel In The Hills",
+     "writers": [
+      "Karl Davis",
+      "Harty Taylor"
+     ],
+     "singles": [
+      "Vi 20-3158"
+     ]
+    },
+    {
+     "number": "98",
+     "masters": [
+      "D7-VB-833-1"
+     ],
+     "title": "Sold Down The River",
+     "writers": [
+      "Vaughn Horton"
+     ],
+     "singles": [
+      "Vi 20-2380"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 7, 1947",
+   "details": "12:30-15:00",
+   "place": "RCA Victor Studio 1, New York City",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "William Anderson 'Bill' Bolick",
+     "role": "duet vocal/mandolin/leader"
+    },
+    {
+     "name": "Earl A. Bolick",
+     "role": "duet vocal/guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Samuel Messer 'Curley' Parker",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "99",
+     "masters": [
+      "D7-VB-834-1"
+     ],
+     "title": "I'm Going To Write To Heaven (For I Know My Daddy's There)",
+     "writers": [
+      "Chuck Hardin",
+      "Cousin Joe Maphis"
+     ],
+     "singles": [
+      "Vi 20-2296"
+     ]
+    },
+    {
+     "number": "100",
+     "masters": [
+      "D7-VB-835-1"
+     ],
+     "title": "Come To The Saviour",
+     "writers": [
+      "Earl & Bill Bolick",
+      "Thomas D. Lynn"
+     ],
+     "singles": [
+      "Vi 20-3055"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "D7-VB-836-1"
+     ],
+     "title": "Garden In The Sky",
+     "writers": [
+      "Eva Mae Greenwood (Louisiana Lou)"
+     ],
+     "singles": [
+      "Vi 20-2570"
+     ]
+    },
+    {
+     "number": "102",
+     "masters": [
+      "D7-VB-837-1"
+     ],
+     "title": "There's Been A Change",
+     "writers": [
+      "Earl & Bill Bolick",
+      "Calvin Van Pelt"
+     ],
+     "singles": [
+      "Vi 20-2570"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 16, 1947",
+   "details": "09:30-12:30",
+   "place": "RCA Victor Studio 1, New York City",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "William Anderson 'Bill' Bolick",
+     "role": "duet vocal/mandolin/leader"
+    },
+    {
+     "name": "Earl A. Bolick",
+     "role": "duet vocal/guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Ben Lambert",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "103",
+     "masters": [
+      "D7-VB-2693-1"
+     ],
+     "title": "Romans 6:23",
+     "writers": [
+      "Karl Davis",
+      "Harty Taylor"
+     ],
+     "singles": [
+      "Vi 20-2900"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "D7-VB-2694-1"
+     ],
+     "title": "I'll Take My Saviour By The Hand",
+     "writers": [
+      "Roy Grant",
+      "Arvak Hogan"
+     ],
+     "singles": [
+      "Vi 20-3055"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "D7-VB-2695-1"
+     ],
+     "title": "I Cannot Take You Back Now",
+     "writers": [
+      "Bill Bolick",
+      "Earl Bolick"
+     ],
+     "singles": [
+      "Vi 20-3158"
+     ]
+    },
+    {
+     "number": "106",
+     "masters": [
+      "D7-VB-2696-1"
+     ],
+     "title": "Behind These Prison Walls Of Love",
+     "writers": [
+      "Bill Bolick",
+      "Earl Bolick",
+      "Hazel Hope Jarrard"
+     ],
+     "singles": [
+      "Vi 20-3307"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 16, 1947",
+   "details": "13:30-16:00",
+   "place": "RCA Victor Studio 1, New York City",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "William Anderson 'Bill' Bolick",
+     "role": "duet vocal/mandolin/leader"
+    },
+    {
+     "name": "Earl A. Bolick",
+     "role": "duet vocal/guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Ben Lambert",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "107",
+     "masters": [
+      "D7-VB-2697-1"
+     ],
+     "title": "Angel Mother",
+     "writers": [
+      "Bill Bolick",
+      "Hugh Anglin"
+     ],
+     "singles": [
+      "Vi 20-2900"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "D7-VB-2698-1"
+     ],
+     "title": "Let's Not Sleep Again",
+     "writers": [
+      "Leslie York",
+      "Louis Buck"
+     ],
+     "singles": [
+      "Vi 20-2755"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "D7-VB-2699-1"
+     ],
+     "title": "Don't Take The Light (From My Dark Cell)",
+     "writers": [
+      "Calvin Van Pelt",
+      "Bill Bolick"
+     ],
+     "singles": [
+      "Vi 20-2755"
+     ]
+    },
+    {
+     "number": "110",
+     "masters": [
+      "D7-VB-2800-1"
+     ],
+     "title": "The Cross On The Hill",
+     "writers": [
+      "Deke Mason",
+      "Tex Jackson"
+     ],
+     "singles": [
+      "Vi 20-3307"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The master is 2800 in the book and on the recording sheet reproduced there. It follows 2699, and Praguefrank has 2700."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 31, 1949",
+   "details": "18:40-20:00",
+   "place": "Fox Theatre Building, 660 Peach Tree Street, N.E., Atlanta, Georgia",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "William Anderson 'Bill' Bolick",
+     "role": "duet vocal/mandolin/leader"
+    },
+    {
+     "name": "Earl A. Bolick",
+     "role": "duet vocal/guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Samuel Messer 'Curley' Parker",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "111",
+     "masters": [
+      "D9-VB-812-1"
+     ],
+     "title": "The Sweetest Gift, A Mother's Smile",
+     "writers": [
+      "J. B. Coats"
+     ],
+     "singles": [
+      "Vi 21-0034"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "D9-VB-813-1"
+     ],
+     "title": "You've Branded Your Name On My Heart",
+     "writers": [
+      "Bill & Earl Bolick"
+     ],
+     "singles": [
+      "Vi 21-0075/48-0072"
+     ]
+    },
+    {
+     "number": "113",
+     "masters": [
+      "D9-VB-814-1"
+     ],
+     "title": "Little Mother Of The Hills",
+     "writers": [
+      "The Vagabonds",
+      "Herald Goodman",
+      "Dean Upson",
+      "Curt Poulson"
+     ],
+     "singles": [
+      "Vi 21-0108/48-0111"
+     ]
+    },
+    {
+     "number": "114",
+     "masters": [
+      "D9-VB-815-1"
+     ],
+     "title": "Alabama",
+     "writers": [
+      "Eddie Hill",
+      "Ira & Charlie Louvin"
+     ],
+     "singles": [
+      "Vi 21-0075/48-0072"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 31, 1949",
+   "details": "21:15-23:30",
+   "place": "Fox Theatre Building, 660 Peach Tree Street, N.E., Atlanta, Georgia",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "William Anderson 'Bill' Bolick",
+     "role": "duet vocal/mandolin/leader"
+    },
+    {
+     "name": "Earl A. Bolick",
+     "role": "duet vocal/guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Samuel Messer 'Curley' Parker",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "115",
+     "masters": [
+      "D9-VB-816-1"
+     ],
+     "title": "One Cold Winter's Eve",
+     "singles": [
+      "Vi 21-0156/48-0163"
+     ]
+    },
+    {
+     "number": "116",
+     "masters": [
+      "D9-VB-817-1"
+     ],
+     "title": "Paper Boy",
+     "writers": [
+      "Johnnie Wright",
+      "Jack Anglin",
+      "Eddie Hill"
+     ],
+     "singles": [
+      "Vi 21-0034"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "117",
+     "masters": [
+      "D9-VB-818-1"
+     ],
+     "title": "Shake Hands With Your Mother Today",
+     "writers": [
+      "Pete Roy",
+      "Bill Bolick"
+     ],
+     "singles": [
+      "Vi 21-0108/48-0111"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "D9-VB-819-1"
+     ],
+     "title": "When Heaven Comes Down",
+     "writers": [
+      "Al Robinson",
+      "Johnnie Bailes"
+     ],
+     "singles": [
+      "Vi 21-0156/48-0163"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 26, 1950",
+   "details": "11:00-15:30",
+   "place": "Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "William Anderson 'Bill' Bolick",
+     "role": "duet vocal/mandolin/leader"
+    },
+    {
+     "name": "Earl A. Bolick",
+     "role": "duet vocal/guitar"
+    },
+    {
+     "name": "Ernest F. 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "L. C. Keith",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "119",
+     "masters": [
+      "E0-VB-4012-1"
+     ],
+     "title": "The Unfinished Rug",
+     "writers": [
+      "Karl Davis"
+     ],
+     "singles": [
+      "Vi 21/48-0317"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "E0-VB-4013-1"
+     ],
+     "title": "Tears On Her Bridal Bouquet",
+     "writers": [
+      "Arthur Q. Smith"
+     ],
+     "singles": [
+      "Vi 21/48-0317"
+     ]
+    },
+    {
+     "number": "121",
+     "masters": [
+      "E0-VB-4014-1"
+     ],
+     "title": "Lord Be With Us, Amen",
+     "writers": [
+      "Karl Davis"
+     ],
+     "singles": [
+      "Vi 21/48-0318"
+     ],
+     "albums": [
+      "Vi unissued"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“Vi unissued” is printed in the LP column next to this title, which also has a single number. The recording sheet reproduced in the book has 21-0318-A and 48-0318-A for it. The words probably belong to no. 123 or 125, which have no single number."
+      }
+     ]
+    },
+    {
+     "number": "122",
+     "masters": [
+      "E0-VB-4015-1"
+     ],
+     "title": "Drop Your Net",
+     "writers": [
+      "Tommy 'Butterball' Paige"
+     ],
+     "singles": [
+      "Vi 21/48-0370"
+     ]
+    },
+    {
+     "number": "123",
+     "masters": [
+      "E0-VB-4016-1"
+     ],
+     "title": "There'll Be No Broken Hearts For Me",
+     "writers": [
+      "Bill & Earl Bolick"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "124",
+     "masters": [
+      "E0-VB-4017-1"
+     ],
+     "title": "The New Golden Rule",
+     "writers": [
+      "Karl Davis"
+     ],
+     "singles": [
+      "Vi 21/48-0318"
+     ]
+    },
+    {
+     "number": "125",
+     "masters": [
+      "E0-VB-4018-1"
+     ],
+     "title": "Where Our Darling Sleeps Tonight",
+     "writers": [
+      "Bill & Earl Bolick"
+     ],
+     "albums": [
+      "AXM2-5525"
+     ]
+    },
+    {
+     "number": "126",
+     "masters": [
+      "E0-VB-4019-1"
+     ],
+     "title": "Sunny Side Of Life",
+     "writers": [
+      "Tillit S. Teddlie",
+      "J. Wesley Watts"
+     ],
+     "singles": [
+      "Vi 21/48-0370"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "CAL 797": "The Original And Great Blue Sky Boys – Bill And Earl Bolick",
+  "AXM2-5525": "The Blue Sky Boys"
+ }
+}

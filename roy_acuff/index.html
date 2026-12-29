@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Roy Acuff</h1>
 <p>Discography, 1953–1958: Capitol, Decca and MGM. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters.</p>
+<p><a href="roy_acuff.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -94,6 +95,7 @@ N|note printed in the book
 E|note added by the editor
 A|LP or CD number|album title                (end of file)
 Several values in one field: separated by "; ". Writers: separated by " - ".
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|Capitol, 1953–1955|1953
@@ -200,6 +202,15 @@ A|BFX 15239|The Golden Years 1949–1957 (Kitty Wells)
 A|E 3707|Hymn Time
 A|E 4044|Hymn Time (reissue of E 3707)
 A|M 508|Roy Acuff and the Smoky Mountain Boys
+L|Cap|Capitol
+L|EAP|Capitol EP
+L|De|Decca
+L|X|MGM EP
+L|T|Capitol LP
+L|E|MGM LP
+L|M|Metro LP
+L|BFX|Bear Family LP
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -234,6 +245,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

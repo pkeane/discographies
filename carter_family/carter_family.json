@@ -1,0 +1,7242 @@
+{
+ "title": "Carter Family",
+ "page": "https://pkeane.github.io/discographies/carter_family/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Carter Family (original)",
+   "number": "Praguefrank web list",
+   "period": "1927–1941",
+   "compilers": [
+    "Tony Russell",
+    "Praguefrank",
+    "Mario Manciotti",
+    "Ken Nelson",
+    "Thieu Van De Vorst"
+   ]
+  }
+ ],
+ "labels": {
+  "Vi": "Victor",
+  "Bb": "Bluebird",
+  "El": "Electradisk",
+  "Sr": "Sunrise",
+  "MW": "Montgomery Ward",
+  "Twin": "Twin (India)",
+  "ARC": "American Record Corporation, numbers used on several of its labels",
+  "Ba": "Banner",
+  "Me": "Melotone",
+  "Or": "Oriole",
+  "Pe": "Perfect",
+  "Ro": "Romeo",
+  "Cq": "Conqueror",
+  "Vo": "Vocalion",
+  "Co": "Columbia",
+  "De": "Decca",
+  "OK": "OKeh",
+  "RCA": "RCA Victor",
+  "CAL": "RCA Camden LP",
+  "CAS": "RCA Camden LP",
+  "ACL": "RCA Camden LP",
+  "LPM": "RCA Victor LP",
+  "CPM": "RCA Victor LP",
+  "RA": "RCA Victor LP (Japan)",
+  "HL": "Harmony LP",
+  "DL": "Decca LP",
+  "CMH": "CMH LP",
+  "ACM": "Anthology Of Country Music LP",
+  "VIM": "MCA LP (Japan)",
+  "OHS": "Old Homestead LP",
+  "TLCW": "Time-Life LP",
+  "BCD": "Bear Family CD",
+  "MCAD": "MCA CD"
+ },
+ "sessions": [
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "August 1, 1927",
+   "place": "410 State St., Bristol, Tennessee",
+   "producer": "Ralph Peer",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "masters": [
+      "BVE-39750-2"
+     ],
+     "title": "Bury Me Under The Weeping Willow",
+     "writers": [
+      "A.P. Carter",
+      "traditional"
+     ],
+     "singles": [
+      "Vi 21074",
+      "Bb B-6053",
+      "MW M-7020"
+     ],
+     "albums": [
+      "LPM-2772"
+     ],
+     "cds": [
+      "BCD 15865-1/1"
+     ]
+    },
+    {
+     "number": "002",
+     "masters": [
+      "BVE-39751-2"
+     ],
+     "title": "Little Log Cabin By The Sea",
+     "writers": [
+      "W. C. Hapley"
+     ],
+     "singles": [
+      "Vi 21074",
+      "Bb B-6271"
+     ],
+     "albums": [
+      "CAS-2554"
+     ],
+     "cds": [
+      "BCD 15865-1/2"
+     ]
+    },
+    {
+     "number": "003",
+     "masters": [
+      "BVE-39752-2"
+     ],
+     "title": "The Poor Orphan Child",
+     "writers": [
+      "Emmett Sidney Dean",
+      "H. W. Elliott"
+     ],
+     "singles": [
+      "Vi 20877",
+      "MW M-7445"
+     ],
+     "albums": [
+      "LPM-2772"
+     ],
+     "cds": [
+      "BCD 15865-1/3"
+     ]
+    },
+    {
+     "number": "004",
+     "masters": [
+      "BVE-39753-2"
+     ],
+     "title": "The Storms Are On The Ocean",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 20937",
+      "Bb B-6176",
+      "MW M-7021"
+     ],
+     "cds": [
+      "BCD 15865-1/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "August 2, 1927",
+   "place": "410 State St., Bristol, Tennessee",
+   "producer": "Ralph Peer",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "005",
+     "masters": [
+      "BVE-39754-2"
+     ],
+     "title": "Single Girl, Married Girl",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 20937",
+      "MW M-7445"
+     ],
+     "albums": [
+      "CPM1-2763"
+     ],
+     "cds": [
+      "BCD 15865-1/5"
+     ]
+    },
+    {
+     "number": "006",
+     "masters": [
+      "BVE-39755-1"
+     ],
+     "title": "The Wandering Boy",
+     "writers": [
+      "R. S. Hanna"
+     ],
+     "singles": [
+      "Vi 20877",
+      "MW M-7446"
+     ],
+     "albums": [
+      "ACL1-0047"
+     ],
+     "cds": [
+      "BCD 15865-1/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "May 9, 1928",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, New Jersey",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "007",
+     "masters": [
+      "BVE-45020-2"
+     ],
+     "title": "Meet Me By The Moonlight, Alone",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23731",
+      "Bb B-5096",
+      "El 2011",
+      "Sr S-3174",
+      "MW M-7149"
+     ],
+     "albums": [
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-1/7"
+     ]
+    },
+    {
+     "number": "008",
+     "masters": [
+      "BVE-45021-2"
+     ],
+     "title": "Little Darling, Pal Of Mine",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 21638",
+      "Bb B-5301",
+      "El 2172",
+      "Sr S-3382",
+      "MW M-4427"
+     ],
+     "albums": [
+      "CAS-2554"
+     ],
+     "cds": [
+      "BCD 15865-1/8"
+     ]
+    },
+    {
+     "number": "009",
+     "masters": [
+      "BVE-45022-1"
+     ],
+     "title": "Keep On The Sunny Side",
+     "writers": [
+      "A.P. Carter",
+      "J. Howard Entwisle",
+      "Ada Blenkhorn"
+     ],
+     "singles": [
+      "Vi 21434",
+      "Bb B-5006",
+      "MW M-4225",
+      "Sr S-3127"
+     ],
+     "albums": [
+      "LPM-2772",
+      "CPM1-2763"
+     ],
+     "cds": [
+      "BCD 15865-1/9"
+     ]
+    },
+    {
+     "number": "009A",
+     "masters": [
+      "BVE-45022-1R"
+     ],
+     "title": "Keep On The Sunny Side",
+     "writers": [
+      "A.P. Carter",
+      "J. Howard Entwisle",
+      "Ada Blenkhorn"
+     ],
+     "singles": [
+      "RCA 33-0537",
+      "RCA 20-3259"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list names BCD 15865 for this version, but the CD case has the 1928 title only once (no. 009)."
+      }
+     ]
+    },
+    {
+     "number": "010",
+     "masters": [
+      "BVE-45023-2"
+     ],
+     "title": "Anchored In Love",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40036",
+      "Bb B-5406",
+      "MW M-4740",
+      "Sr S-3427",
+      "Twin FT 1773"
+     ],
+     "albums": [
+      "CAS-2554",
+      "CMH-107"
+     ],
+     "cds": [
+      "BCD 15865-1/10"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "No. 009A: remastered on March 20, 1933 with enhanced bass."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "May 10, 1928",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, New Jersey",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "011",
+     "masters": [
+      "BVE-45024-2"
+     ],
+     "title": "John Hardy Was A Desperate Little Man",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vi V-40190",
+      "Bb B-6033",
+      "MW M-4741"
+     ],
+     "albums": [
+      "CPM1-2763"
+     ],
+     "cds": [
+      "BCD 15865-1/11"
+     ]
+    },
+    {
+     "number": "012",
+     "masters": [
+      "BVE-45025-1"
+     ],
+     "title": "I Ain't Goin' To Work Tomorrow",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 21517",
+      "MW M-7019"
+     ],
+     "albums": [
+      "CMH-118",
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-1/12"
+     ]
+    },
+    {
+     "number": "013",
+     "masters": [
+      "BVE-45026-1"
+     ],
+     "title": "Will You Miss Me When I'm Gone?",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 21638",
+      "MW M-4228"
+     ],
+     "albums": [
+      "LPM-2772"
+     ],
+     "cds": [
+      "BCD 15865-1/13"
+     ]
+    },
+    {
+     "number": "014",
+     "masters": [
+      "BVE-45027-2"
+     ],
+     "title": "River Of Jordan",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 21434",
+      "Bb B-5058",
+      "El 1984",
+      "Sr S-3143",
+      "MW M-4430"
+     ],
+     "albums": [
+      "CMH-107",
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-1/14"
+     ]
+    },
+    {
+     "number": "015",
+     "masters": [
+      "BVE-45028-2"
+     ],
+     "title": "Chewing Gum",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 21517",
+      "MW M-7019"
+     ],
+     "albums": [
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-1/15"
+     ]
+    },
+    {
+     "number": "016",
+     "masters": [
+      "BVE-45029-1"
+     ],
+     "title": "Wildwood Flower",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40000",
+      "Bb B-5356",
+      "MW M-4432",
+      "Sr S-3437"
+     ],
+     "albums": [
+      "CAL-586",
+      "CPM1-2763"
+     ],
+     "cds": [
+      "BCD 15865-1/16"
+     ]
+    },
+    {
+     "number": "017",
+     "masters": [
+      "BVE-45030-2"
+     ],
+     "title": "I Have No One To Love Me (But The Sailor On The Deep Blue Sea)",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Vi V-40036",
+      "Bb B-5356",
+      "MW M-4320",
+      "MW M-4740",
+      "Sr S-3437"
+     ],
+     "albums": [
+      "CAS-2554",
+      "CMH-107"
+     ],
+     "cds": [
+      "BCD 15865-1/17"
+     ]
+    },
+    {
+     "number": "018",
+     "masters": [
+      "BVE-45031-2"
+     ],
+     "title": "Forsaken Love",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40000",
+      "MW M-4734"
+     ],
+     "albums": [
+      "CAL-586"
+     ],
+     "cds": [
+      "BCD 15865-1/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "February 14, 1929",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, New Jersey",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "019",
+     "masters": [
+      "BVE-49856-2"
+     ],
+     "title": "Sweet Fern",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40126",
+      "Bb B-5927",
+      "MW M-4437"
+     ],
+     "albums": [
+      "CAL-586"
+     ],
+     "cds": [
+      "BCD 15865-1/19"
+     ]
+    },
+    {
+     "number": "020",
+     "masters": [
+      "BVE-49857-1"
+     ],
+     "title": "My Clinch Mountain Home",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40058",
+      "Bb B-5301",
+      "MW M-4432",
+      "El 2172",
+      "Sr S-3382"
+     ],
+     "albums": [
+      "LPM-2772"
+     ],
+     "cds": [
+      "BCD 15865-1/20"
+     ]
+    },
+    {
+     "number": "021",
+     "masters": [
+      "BVE-49858-1"
+     ],
+     "title": "God Gave Noah The Rainbow Sign",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40110",
+      "Bb B-5272",
+      "MW M-4427",
+      "El 2146",
+      "Sr S-3353"
+     ],
+     "albums": [
+      "CAL-586"
+     ],
+     "cds": [
+      "BCD 15865-1/21"
+     ]
+    },
+    {
+     "number": "022",
+     "masters": [
+      "BVE-49859-3"
+     ],
+     "title": "I'm Thinking Tonight Of My Blue Eyes",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40089",
+      "Bb B-5122",
+      "MW M-4230",
+      "El 2032",
+      "Sr S-3203"
+     ],
+     "albums": [
+      "CAL-586"
+     ],
+     "cds": [
+      "BCD 15865-1/22"
+     ]
+    },
+    {
+     "number": "023",
+     "masters": [
+      "BVE-49860-2"
+     ],
+     "title": "Little Moses",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vi V-40110",
+      "Bb B-5924",
+      "MW M-5010"
+     ],
+     "albums": [
+      "CAL-586",
+      "CPM1-2763"
+     ],
+     "cds": [
+      "BCD 15865-1/23"
+     ]
+    },
+    {
+     "number": "024",
+     "masters": [
+      "BVE-49861-2"
+     ],
+     "title": "Lulu Wall",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Vi V-40126",
+      "Bb B-5927",
+      "MW M-4437"
+     ],
+     "albums": [
+      "CAL-586"
+     ],
+     "cds": [
+      "BCD 15865-1/24"
+     ]
+    },
+    {
+     "number": "025",
+     "masters": [
+      "BVE-49862-2"
+     ],
+     "title": "The Grave On The Green Hillside",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40150",
+      "MW M-7021"
+     ],
+     "albums": [
+      "CAL-586"
+     ],
+     "cds": [
+      "BCD 15865-1/25"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "February 15, 1929",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, New Jersey",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "026",
+     "masters": [
+      "BVE-49864-2"
+     ],
+     "title": "Don't Forget This Song",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40328",
+      "MW M-7022"
+     ],
+     "albums": [
+      "CMH-107",
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-2/1"
+     ]
+    },
+    {
+     "number": "027",
+     "masters": [
+      "BVE-49865-2"
+     ],
+     "title": "The Foggy Mountain Top",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40058",
+      "MW M-4743"
+     ],
+     "albums": [
+      "LPM-2772"
+     ],
+     "cds": [
+      "BCD 15865-2/2"
+     ]
+    },
+    {
+     "number": "028",
+     "masters": [
+      "BVE-49866-2"
+     ],
+     "title": "Bring Back My Blue-Eyed Boy To Me",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40190",
+      "Bb B-6271",
+      "MW M-4741"
+     ],
+     "albums": [
+      "CMH-107",
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-2/3"
+     ]
+    },
+    {
+     "number": "029",
+     "masters": [
+      "BVE-49867-2"
+     ],
+     "title": "Diamonds In The Rough",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40150",
+      "MW M-4434",
+      "Bb B-6033"
+     ],
+     "albums": [
+      "CAL-586",
+      "CPM1-2763"
+     ],
+     "cds": [
+      "BCD 15865-2/4"
+     ]
+    },
+    {
+     "number": "030",
+     "masters": [
+      "BVE-49868-2"
+     ],
+     "title": "Engine One-Forty-Three",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vi V-40089",
+      "Bb B-6223",
+      "MW M-4743"
+     ],
+     "albums": [
+      "CAS-2473",
+      "CPM1-2763"
+     ],
+     "cds": [
+      "BCD 15865-2/5"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "November 22, 1929",
+   "place": "Atlanta, Georgia",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "031",
+     "masters": [
+      "PBVE-56566-1"
+     ],
+     "title": "The Homestead On The Farm",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40207",
+      "MW M-7023"
+     ],
+     "albums": [
+      "LPM-2772",
+      "CPM1-2763"
+     ],
+     "cds": [
+      "BCD 15865-2/6"
+     ]
+    },
+    {
+     "number": "032",
+     "masters": [
+      "PBVE-56567-3"
+     ],
+     "title": "The Cyclone Of Rye Cove",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40207",
+      "MW M-7023"
+     ],
+     "albums": [
+      "CMH-107",
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-2/7"
+     ]
+    },
+    {
+     "number": "033",
+     "masters": [
+      "PBVE-56568-3"
+     ],
+     "title": "Motherless Children",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23641",
+      "Bb B-5924",
+      "MW M-5010"
+     ],
+     "albums": [
+      "LPM-2772"
+     ],
+     "cds": [
+      "BCD 15865-2/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "November 24, 1929",
+   "place": "Atlanta, Georgia",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "034",
+     "masters": [
+      "PBVE-56581-2"
+     ],
+     "title": "When The Roses Bloom In Dixieland",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40229",
+      "Bb B-5716",
+      "MW M-4323",
+      "MW M-4544"
+     ],
+     "cds": [
+      "BCD 15865-2/9"
+     ]
+    },
+    {
+     "number": "035",
+     "masters": [
+      "PBVE-56582-2"
+     ],
+     "title": "No Telephone In Heaven",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40229",
+      "Bb B-5272",
+      "MW M-4430",
+      "Sr S-3353"
+     ],
+     "albums": [
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-2/10"
+     ]
+    },
+    {
+     "number": "036",
+     "masters": [
+      "PBVE-56583-2"
+     ],
+     "title": "Western Hobo",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40255",
+      "Bb B-6223",
+      "MW M-7147"
+     ],
+     "albums": [
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-2/11"
+     ]
+    },
+    {
+     "number": "037",
+     "masters": [
+      "PBVE-56584-1"
+     ],
+     "title": "Carter's Blues",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23716",
+      "Bb B-6036",
+      "MW M-5012"
+     ],
+     "albums": [
+      "CMH-118",
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-2/12"
+     ]
+    },
+    {
+     "number": "038",
+     "masters": [
+      "PBVE-56585-3"
+     ],
+     "title": "Wabash Cannonball",
+     "writers": [
+      "A.P. Carter",
+      "William Kindt"
+     ],
+     "singles": [
+      "Vi 23731",
+      "Bb B-8350",
+      "MW M-7444"
+     ],
+     "albums": [
+      "CAL-586",
+      "CPM1-2763"
+     ],
+     "cds": [
+      "BCD 15865-2/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "November 25, 1929",
+   "place": "Atlanta, Georgia",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "039",
+     "masters": [
+      "PBVE-56586-2"
+     ],
+     "title": "A Distant Land To Roam",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40255",
+      "Bb B-5543",
+      "MW M-7020"
+     ],
+     "albums": [
+      "CAS-2473"
+     ],
+     "cds": [
+      "BCD 15865-2/14"
+     ]
+    },
+    {
+     "number": "040",
+     "masters": [
+      "PBVE-56587-2"
+     ],
+     "title": "Jimmie Brown The Newsboy",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23554",
+      "MW M-5027"
+     ],
+     "albums": [
+      "CPM1-2763"
+     ],
+     "cds": [
+      "BCD 15865-2/15"
+     ]
+    },
+    {
+     "number": "041",
+     "masters": [
+      "PBVE-56588-1"
+     ],
+     "title": "Kitty Waltz",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40277",
+      "MW M-4434",
+      "Bb B-5990"
+     ],
+     "albums": [
+      "CAL-586"
+     ],
+     "cds": [
+      "BCD 15865-2/16"
+     ]
+    },
+    {
+     "number": "042",
+     "masters": [
+      "PBVE-56589-2"
+     ],
+     "title": "Fond Affection",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23585",
+      "Bb B-6176",
+      "MW M-4744"
+     ],
+     "albums": [
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-2/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "May 24, 1930",
+   "place": "Memphis, Tennessee",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "043",
+     "masters": [
+      "BVE-59979-1"
+     ],
+     "title": "The Cannon-Ball",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40317",
+      "Bb B-6020",
+      "MW M-4742",
+      "Twin FT 1962"
+     ],
+     "albums": [
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-2/18"
+     ]
+    },
+    {
+     "number": "044",
+     "masters": [
+      "BVE-59980-2"
+     ],
+     "title": "The Lovers' Farewell",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40277",
+      "Bb B-6036",
+      "MW M-5012",
+      "Twin FT 1992"
+     ],
+     "albums": [
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-2/19"
+     ]
+    },
+    {
+     "number": "045",
+     "masters": [
+      "BVE-59981-2"
+     ],
+     "title": "There's Someone Awaiting For Me",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23554"
+     ],
+     "albums": [
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-2/20"
+     ]
+    },
+    {
+     "number": "046",
+     "masters": [
+      "BVE-59982-2"
+     ],
+     "title": "The Little Log Hut In The Lane",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40328",
+      "MW M-7022"
+     ],
+     "albums": [
+      "CMH-107",
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-2/21"
+     ]
+    },
+    {
+     "number": "047",
+     "masters": [
+      "BVE-59983-2"
+     ],
+     "title": "When The Springtime Comes Again",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40293",
+      "MW M-4227",
+      "Bb B-5122",
+      "Sr S-3203"
+     ],
+     "albums": [
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-2/22"
+     ]
+    },
+    {
+     "number": "048",
+     "masters": [
+      "BVE-59984-2"
+     ],
+     "title": "When The World's On Fire",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi V-40293",
+      "Bb B-5006",
+      "MW M-4229",
+      "RCA 33-0537",
+      "Sr S-3127"
+     ],
+     "albums": [
+      "CMH-118",
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-2/23"
+     ]
+    },
+    {
+     "number": "049",
+     "masters": [
+      "BVE-59985-2"
+     ],
+     "title": "I Have An Aged Mother",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "MW M-7446"
+     ],
+     "albums": [
+      "CMH-107",
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-2/24"
+     ]
+    },
+    {
+     "number": "050",
+     "masters": [
+      "BVE-59986-2"
+     ],
+     "title": "The Dying Soldier",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23641",
+      "MW M-4735"
+     ],
+     "albums": [
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-2/25"
+     ]
+    },
+    {
+     "number": "051",
+     "masters": [
+      "BVE-59987-2"
+     ],
+     "title": "Worried Man Blues",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vi V-40317",
+      "Vi 27497",
+      "Bb B-6020",
+      "MW M-4742"
+     ],
+     "albums": [
+      "ACL1-0047"
+     ],
+     "cds": [
+      "BCD 15865-2/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "November 24, 1930",
+   "place": "Memphis, Tennessee",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "052",
+     "masters": [
+      "BVE-64705-2"
+     ],
+     "title": "Lonesome Valley",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vi 23541",
+      "Bb B-6117",
+      "MW M-4735",
+      "Twin FT 1962"
+     ],
+     "albums": [
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-3/1"
+     ]
+    },
+    {
+     "number": "053",
+     "masters": [
+      "BVE-64706-2"
+     ],
+     "title": "On The Rock Where Moses Stood",
+     "writers": [
+      "The Carter Family"
+     ],
+     "singles": [
+      "Vi 23513",
+      "Bb B-6055",
+      "MW M-4739"
+     ],
+     "albums": [
+      "CAL-586"
+     ],
+     "cds": [
+      "BCD 15865-3/2"
+     ]
+    },
+    {
+     "number": "054",
+     "masters": [
+      "BVE-64707-2"
+     ],
+     "title": "Room In Heaven For Me",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23618",
+      "Bb B-5993",
+      "MW M-4733"
+     ],
+     "albums": [
+      "CMH-107",
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-3/3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "November 25, 1930",
+   "place": "Memphis, Tennessee",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "055",
+     "masters": [
+      "BVE-64714-2"
+     ],
+     "title": "Lonesome Pine Special",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23716",
+      "MW M-4737"
+     ],
+     "albums": [
+      "CAS-2473"
+     ],
+     "cds": [
+      "BCD 15865-3/4"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has Victor 23701 here. Honking Duck and Wikipedia have this title on Victor 23716, which gives each record two titles."
+      }
+     ]
+    },
+    {
+     "number": "056",
+     "masters": [
+      "BVE-64715-2"
+     ],
+     "title": "No More The Moon Shines On Lorena",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23523",
+      "MW M-5027"
+     ],
+     "albums": [
+      "ACL1-0501"
+     ],
+     "cds": [
+      "BCD 15865-3/5"
+     ]
+    },
+    {
+     "number": "057",
+     "masters": [
+      "BVE-64716-2"
+     ],
+     "title": "On My Way To Canaan's Land",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Bb B-8167"
+     ],
+     "albums": [
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-3/6"
+     ]
+    },
+    {
+     "number": "058",
+     "masters": [
+      "BVE-64717-2"
+     ],
+     "title": "Where Shall I Be?",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vi 23523",
+      "MW M-4229",
+      "Bb B-6055"
+     ],
+     "albums": [
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-3/7"
+     ]
+    },
+    {
+     "number": "059",
+     "masters": [
+      "BVE-64718-2"
+     ],
+     "title": "Sow 'Em On The Mountain (Reap 'Em In The Valley)",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23585",
+      "Bb B-5468",
+      "MW M-4744"
+     ],
+     "albums": [
+      "CMH-118",
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-3/8"
+     ]
+    },
+    {
+     "number": "060",
+     "masters": [
+      "BVE-64719-2"
+     ],
+     "title": "Darling Nellie Across The Sea",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23513",
+      "MW M-4739"
+     ],
+     "albums": [
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-3/9"
+     ]
+    },
+    {
+     "number": "061",
+     "masters": [
+      "BVE-64720-2"
+     ],
+     "title": "The Birds Were Singing Of You",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23541",
+      "MW M-4226",
+      "Bb B-6117"
+     ],
+     "albums": [
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-3/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "May 25, 1931",
+   "place": "Hotel Charlotte, 237 West Trade St., Charlotte, North Carolina",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "062",
+     "masters": [
+      "BVE-69345-2"
+     ],
+     "title": "Weary Prodigal Son",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23626",
+      "MW M-7443"
+     ],
+     "albums": [
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-3/11"
+     ]
+    },
+    {
+     "number": "063",
+     "masters": [
+      "BVE-69346-2"
+     ],
+     "title": "My Old Cottage Home",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23599",
+      "Bb B-6000",
+      "MW M-5011"
+     ],
+     "albums": [
+      "ACL1-0047"
+     ],
+     "cds": [
+      "BCD 15865-3/12"
+     ]
+    },
+    {
+     "number": "064",
+     "masters": [
+      "BVE-69347-1"
+     ],
+     "title": "When I'm Gone",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23569",
+      "Bb B-6053",
+      "MW M-4736",
+      "Twin FT 1978"
+     ],
+     "albums": [
+      "ACM-15"
+     ],
+     "cds": [
+      "BCD 15865-3/13"
+     ]
+    },
+    {
+     "number": "065",
+     "masters": [
+      "BVE-69348-2"
+     ],
+     "title": "Sunshine In The Shadows",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23626",
+      "Bb B-5468",
+      "MW M-7148"
+     ],
+     "albums": [
+      "CAS-2554",
+      "CMH-107"
+     ],
+     "cds": [
+      "BCD 15865-3/14"
+     ]
+    },
+    {
+     "number": "066",
+     "masters": [
+      "BVE-69349-2"
+     ],
+     "title": "Let The Church Roll On",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23618",
+      "MW M-4733"
+     ],
+     "albums": [
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-3/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "May 26, 1931",
+   "place": "Hotel Charlotte, 237 West Trade St., Charlotte, North Carolina",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "067",
+     "masters": [
+      "BVE-69350-2"
+     ],
+     "title": "Lonesome For You",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23599",
+      "Bb B-6000",
+      "MW M-5011"
+     ],
+     "albums": [
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-3/16"
+     ]
+    },
+    {
+     "number": "068",
+     "masters": [
+      "BVE-69351-2"
+     ],
+     "title": "Can't Feel At Home",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23569",
+      "Bb B-6257",
+      "MW M-4736"
+     ],
+     "albums": [
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-3/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "June 10, 1931",
+   "place": "Louisville, Kentucky",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Sara Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "069",
+     "masters": [
+      "BVE-69412-1"
+     ],
+     "title": "Why There's A Tear In My Eye (with Jimmie Rodgers)",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Bb B-6698",
+      "MW M-7138",
+      "Twin FT 8313"
+     ],
+     "cds": [
+      "BCD 15865-3/18"
+     ]
+    },
+    {
+     "number": "069A",
+     "masters": [
+      "BVE-69412-3"
+     ],
+     "title": "Why There's A Tear In My Eye (& Jimmie Rodgers) (alt)",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "LPM-2865",
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-11/21"
+     ]
+    },
+    {
+     "number": "070",
+     "masters": [
+      "BVE-69413-2"
+     ],
+     "title": "The Wonderful City (with Jimmie Rodgers)",
+     "writers": [
+      "Jimmie Rodgers",
+      "Elsie McWilliams"
+     ],
+     "singles": [
+      "Bb B-6810",
+      "MW M-7137"
+     ],
+     "albums": [
+      "LPM-2865"
+     ],
+     "cds": [
+      "BCD 15865-3/19"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "McWilliams is from the booklet of Rounder CD 1060, which has “Rodgers-McWilliams”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "June 11, 1931",
+   "place": "Louisville, Kentucky",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "071",
+     "masters": [
+      "BVE-69427-3"
+     ],
+     "title": "Jimmie Rodgers Visits The Carter Family (alt)",
+     "writers": [
+      "Theodore August Metz",
+      "Joe Hayden",
+      "A.P. Carter"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "RA 5645"
+     ],
+     "cds": [
+      "BCD 15865-11/22"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has this take as unissued except for the Japanese LP RA 5645. According to MusicBrainz it is the alternate on BCD 15865-11/22, dated June 12, 1931."
+      }
+     ]
+    },
+    {
+     "number": "072",
+     "masters": [
+      "BVE-69428-3"
+     ],
+     "title": "The Carter Family And Jimmie Rodgers In Texas",
+     "writers": [
+      "Rodgers"
+     ],
+     "albums": [
+      "ACM-11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "June 12, 1931",
+   "place": "Louisville, Kentucky",
+   "personnel": [
+    {
+     "name": "Jimmie Rodgers",
+     "role": "vocal"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Sara Carter",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "073",
+     "masters": [
+      "BVE-69427-4"
+     ],
+     "title": "Jimmie Rodgers Visits The Carter Family",
+     "writers": [
+      "Theodore August Metz",
+      "Joe Hayden",
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23574",
+      "MW M-4720",
+      "Bb B-6762"
+     ],
+     "albums": [
+      "LPM-2865"
+     ],
+     "cds": [
+      "BCD 15865-3/20"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list also names B 6762 for this title, but its own list of singles has the Monroe Brothers on the other side of no. 074."
+      }
+     ]
+    },
+    {
+     "number": "074",
+     "masters": [
+      "BVE-69428-4"
+     ],
+     "title": "The Carter Family And Jimmie Rodgers In Texas",
+     "writers": [
+      "Rodgers"
+     ],
+     "singles": [
+      "Bb B-6762",
+      "MW M-7137"
+     ],
+     "albums": [
+      "LPM-2865"
+     ],
+     "cds": [
+      "BCD 15865-3/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "February 23, 1932",
+   "place": "Atlanta, Georgia",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "075",
+     "masters": [
+      "BVE-71609-1"
+     ],
+     "title": "'Mid The Green Fields Of Virginia",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23686",
+      "Bb B-5243",
+      "MW M-4737",
+      "El 2126",
+      "Sr S-3326"
+     ],
+     "albums": [
+      "LPM-2772"
+     ],
+     "cds": [
+      "BCD 15865-3/22"
+     ]
+    },
+    {
+     "number": "076",
+     "masters": [
+      "BVE-71610-2"
+     ],
+     "title": "Happiest Days Of All",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23701",
+      "Bb B-6106",
+      "MW M-4738"
+     ],
+     "albums": [
+      "CMH-107",
+      "ACL1-0501",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-3/23"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has Victor 23686 here. Honking Duck and Wikipedia have this title on Victor 23701, which gives each record two titles."
+      }
+     ]
+    },
+    {
+     "number": "077",
+     "masters": [
+      "BVE-71611-1"
+     ],
+     "title": "Picture On The Wall",
+     "writers": [
+      "Bud Landress",
+      "Charles Ernest Moody"
+     ],
+     "singles": [
+      "Vi 23686",
+      "Bb B-5185",
+      "RCA 20-3259",
+      "El 2078",
+      "MW M-4228",
+      "Sr S-3265"
+     ],
+     "albums": [
+      "LPM-2772"
+     ],
+     "cds": [
+      "BCD 15865-3/24"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has Montgomery Ward M 4225 here. The list of singles and Honking Duck have this title on M 4228."
+      }
+     ]
+    },
+    {
+     "number": "078",
+     "masters": [
+      "BVE-71612-1"
+     ],
+     "title": "Amber Tresses",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23701",
+      "Bb B-5185",
+      "El 2058",
+      "Sr S-3265",
+      "MW M-4738"
+     ],
+     "albums": [
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-3/25"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "February 24, 1932",
+   "place": "Atlanta, Georgia",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "079",
+     "masters": [
+      "BVE-71613-1"
+     ],
+     "title": "I Never Loved But One",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23656",
+      "MW M-4734",
+      "Bb B-6257"
+     ],
+     "albums": [
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-4/1"
+     ]
+    },
+    {
+     "number": "080",
+     "masters": [
+      "BVE-71614-1"
+     ],
+     "title": "Tell Me That You Love Me",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23656",
+      "MW M-4230",
+      "Bb B-5406"
+     ],
+     "albums": [
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-4/2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has Victor 23641 here. Honking Duck and Wikipedia have this title on Victor 23656, which gives each record two titles."
+      }
+     ]
+    },
+    {
+     "number": "081",
+     "masters": [
+      "BVE-71615-1"
+     ],
+     "title": "Where We'll Never Grow Old",
+     "writers": [
+      "James C. Moore"
+     ],
+     "singles": [
+      "Vi 23672",
+      "Bb B-5058",
+      "MW M-4349",
+      "MW M-4732",
+      "El 1984",
+      "Sr S-3143"
+     ],
+     "albums": [
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-4/3"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has Victor 23656 here. Honking Duck and Wikipedia have this title on Victor 23672, which gives each record two titles."
+      }
+     ]
+    },
+    {
+     "number": "082",
+     "masters": [
+      "BVE-71616-2"
+     ],
+     "title": "We Will March Through The Streets Of The City",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23672",
+      "Bb B-5161",
+      "MW M-4336",
+      "Sr S-3242"
+     ],
+     "albums": [
+      "CMH-107"
+     ],
+     "cds": [
+      "BCD 15865-4/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "October 12, 1932",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, New Jersey",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "083",
+     "masters": [
+      "BS-59017-1"
+     ],
+     "title": "Sweet As The Flowers In May Time",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23761",
+      "Bb B-5096",
+      "MW M-4226",
+      "El 2011",
+      "Sr S-3174"
+     ],
+     "albums": [
+      "ACL1-0047",
+      "CMH-107"
+     ],
+     "cds": [
+      "BCD 15865-4/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has Victor 23748 here. Honking Duck and Wikipedia have this title on Victor 23761, which gives each record two titles."
+      }
+     ]
+    },
+    {
+     "number": "084",
+     "masters": [
+      "BS-59018-1"
+     ],
+     "title": "Will The Roses Bloom In Heaven",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23748",
+      "Bb B-5161",
+      "MW M-7149",
+      "Sr S-3242"
+     ],
+     "albums": [
+      "CAS-2554",
+      "ACL1-0501"
+     ],
+     "cds": [
+      "BCD 15865-4/6"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has Victor 23731 here. Honking Duck and Wikipedia have this title on Victor 23748, which gives each record two titles."
+      }
+     ]
+    },
+    {
+     "number": "085",
+     "masters": [
+      "BS-59019-1-2"
+     ],
+     "title": "On A Hill Lone And Grey",
+     "singles": [
+      "unissued/lost"
+     ]
+    },
+    {
+     "number": "086",
+     "masters": [
+      "BS-59020-2"
+     ],
+     "title": "My Little Home In Tennessee",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "RCA CNV-102"
+     ],
+     "albums": [
+      "CAS-2473"
+     ],
+     "cds": [
+      "BCD 15865-4/7"
+     ]
+    },
+    {
+     "number": "087",
+     "masters": [
+      "BS-59021-2"
+     ],
+     "title": "The Sun Of The Soul",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23776",
+      "MW M-7148",
+      "Bb B-5543"
+     ],
+     "albums": [
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-4/8"
+     ]
+    },
+    {
+     "number": "088",
+     "masters": [
+      "BS-59022-2"
+     ],
+     "title": "If One Won't Another One Will",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23761",
+      "MW M-7444"
+     ],
+     "albums": [
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-4/9"
+     ]
+    },
+    {
+     "number": "089",
+     "masters": [
+      "BS-59023-2"
+     ],
+     "title": "The Broken Hearted Lover",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Vi 23791",
+      "MW M-4433"
+     ],
+     "albums": [
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-4/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "October 13, 1932",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, New Jersey",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "090",
+     "masters": [
+      "BS-59024-1"
+     ],
+     "title": "Two Sweethearts",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Vi 23791",
+      "MW M-4433",
+      "Bb B-6106"
+     ],
+     "albums": [
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-4/11"
+     ]
+    },
+    {
+     "number": "091",
+     "masters": [
+      "BS-59025-1"
+     ],
+     "title": "The Winding Stream",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23807",
+      "MW M-7443"
+     ],
+     "albums": [
+      "LPM-2772"
+     ],
+     "cds": [
+      "BCD 15865-4/12"
+     ]
+    },
+    {
+     "number": "092",
+     "masters": [
+      "BS-59026-1"
+     ],
+     "title": "I Wouldn't Mind Dying",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vi 23807",
+      "MW M-7358"
+     ],
+     "albums": [
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-4/13"
+     ]
+    },
+    {
+     "number": "093",
+     "masters": [
+      "BS-59027-1"
+     ],
+     "title": "The Spirit Of Love Watches Over Me",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Vi 23748",
+      "Bb B-5243",
+      "MW M-4227",
+      "Sr S-3326"
+     ],
+     "albums": [
+      "ACL1-0501"
+     ],
+     "cds": [
+      "BCD 15865-4/14"
+     ]
+    },
+    {
+     "number": "094",
+     "masters": [
+      "BS-59028-1"
+     ],
+     "title": "The Church In The Wildwood",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Vi 23776",
+      "MW M-4225",
+      "Bb B-5993"
+     ],
+     "albums": [
+      "CMH-118",
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-4/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "June 17, 1933",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, New Jersey",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "095",
+     "masters": [
+      "BS-76278-1",
+      "BS-76701"
+     ],
+     "title": "Give Me Roses While I Live",
+     "writers": [
+      "R.H. Cornelius",
+      "Jimmy Rose"
+     ],
+     "singles": [
+      "Vi 23821",
+      "MW M-7356"
+     ],
+     "albums": [
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-4/16"
+     ]
+    },
+    {
+     "number": "096",
+     "masters": [
+      "BS-76279-1",
+      "BS-76702"
+     ],
+     "title": "I Never Will Marry",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Bb B-8350",
+      "MW M-7356"
+     ],
+     "albums": [
+      "CAS-2554"
+     ],
+     "cds": [
+      "BCD 15865-4/17"
+     ]
+    },
+    {
+     "number": "097",
+     "masters": [
+      "BS-76280-1",
+      "BS-76703"
+     ],
+     "title": "On The Sea Of Galilee",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Vi 23845",
+      "MW M-7355"
+     ],
+     "albums": [
+      "ACL1-0047"
+     ],
+     "cds": [
+      "BCD 15865-4/18"
+     ]
+    },
+    {
+     "number": "098",
+     "masters": [
+      "BS-76281-1",
+      "BS-76704"
+     ],
+     "title": "Home By The Sea",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "MW M-7146",
+      "MW M-7357",
+      "RCA CNV-103"
+     ],
+     "albums": [
+      "CAS-2473"
+     ],
+     "cds": [
+      "BCD 15865-4/19"
+     ]
+    },
+    {
+     "number": "099",
+     "masters": [
+      "BS-76282-1",
+      "BS-76705"
+     ],
+     "title": "When The Roses Come Again",
+     "writers": [
+      "Finch",
+      "Persley"
+     ],
+     "singles": [
+      "RCA CNV-103"
+     ],
+     "albums": [
+      "CAS-2473"
+     ],
+     "cds": [
+      "BCD 15865-4/20"
+     ]
+    },
+    {
+     "number": "100",
+     "masters": [
+      "BS-76283-1",
+      "BS-76706"
+     ],
+     "title": "I Loved You Better Than You Knew",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vi 23835",
+      "MW M-7357"
+     ],
+     "albums": [
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-4/21"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "BS-76284-1",
+      "BS-76707"
+     ],
+     "title": "This Is Like Heaven To Me",
+     "writers": [
+      "French"
+     ],
+     "singles": [
+      "Vi 23845",
+      "MW M-7358"
+     ],
+     "albums": [
+      "LPM-2772"
+     ],
+     "cds": [
+      "BCD 15865-4/22"
+     ]
+    },
+    {
+     "number": "102",
+     "masters": [
+      "BS-76285-1",
+      "BS-76708"
+     ],
+     "title": "See That My Grave Is Kept Green",
+     "writers": [
+      "Williams"
+     ],
+     "singles": [
+      "Vi 23835"
+     ],
+     "albums": [
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-4/23"
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "BS-76286-1",
+      "BS-76709"
+     ],
+     "title": "The Old Rugged Cross",
+     "singles": [
+      "rejected"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "BS-76287-1",
+      "BS-76710"
+     ],
+     "title": "Will The Circle Be Unbroken?",
+     "singles": [
+      "rejected"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "BS-76288-1",
+      "BS-76711"
+     ],
+     "title": "Over The Garden Wall",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "MW M-7354"
+     ],
+     "albums": [
+      "LPM-2772"
+     ],
+     "cds": [
+      "BCD 15865-4/24"
+     ]
+    },
+    {
+     "number": "106",
+     "masters": [
+      "BS-76289-1",
+      "BS-76712"
+     ],
+     "title": "Gold Watch And Chain",
+     "writers": [
+      "Westendorf"
+     ],
+     "singles": [
+      "Vi 23821",
+      "MW M-7354"
+     ],
+     "albums": [
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-4/25"
+     ]
+    },
+    {
+     "number": "107",
+     "masters": [
+      "BS-76290-1",
+      "BS-76713"
+     ],
+     "title": "School House On The Hill",
+     "writers": [
+      "Kieffer"
+     ],
+     "singles": [
+      "RCA CNV-101"
+     ],
+     "albums": [
+      "CAS-2473"
+     ],
+     "cds": [
+      "BCD 15865-4/26"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "BS-76291-1",
+      "BS-76714"
+     ],
+     "title": "Will My Mother Know Me There?",
+     "writers": [
+      "Golden",
+      "Oatman"
+     ],
+     "singles": [
+      "MW M-7355"
+     ],
+     "albums": [
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-5/1"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "BS-76292-1",
+      "BS-76715"
+     ],
+     "title": "Faded Flowers",
+     "writers": [
+      "Brown",
+      "Power"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "ACL1-0501"
+     ],
+     "cds": [
+      "BCD 15865-5/2"
+     ]
+    },
+    {
+     "number": "110",
+     "masters": [
+      "BS-76293-1",
+      "BS-76716"
+     ],
+     "title": "Poor Little Orphaned Boy",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "RCA CNV-101"
+     ],
+     "albums": [
+      "ACL1-0047"
+     ],
+     "cds": [
+      "BCD 15865-5/3"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Masters BS 76701 to 76716 are actual rerecordings or simultaneously recorded duplicates, all unissued."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "May 8, 1934",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, New Jersey",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "111",
+     "masters": [
+      "BS-59019-3"
+     ],
+     "title": "On A Hill Lone And Gray",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Bb B-5961",
+      "MW M-4545"
+     ],
+     "albums": [
+      "ACL1-0047"
+     ],
+     "cds": [
+      "BCD 15865-5/4"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "BS-83129-1"
+     ],
+     "title": "Cowboy Jack",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "MW M-4545",
+      "Bb B-8167"
+     ],
+     "albums": [
+      "LPM-2772"
+     ],
+     "cds": [
+      "BCD 15865-5/5"
+     ]
+    },
+    {
+     "number": "113",
+     "masters": [
+      "BS-83130-1"
+     ],
+     "title": "I'll Be All Smiles Tonight",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Bb B-5529",
+      "MW M-4497"
+     ],
+     "albums": [
+      "CMH-107",
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-5/6"
+     ]
+    },
+    {
+     "number": "114",
+     "masters": [
+      "BS-83131-1"
+     ],
+     "title": "Away Out On The Old Saint Sabbeth",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Bb B-5817",
+      "MW M-4544"
+     ],
+     "albums": [
+      "ACL1-0501"
+     ],
+     "cds": [
+      "BCD 15865-5/7"
+     ]
+    },
+    {
+     "number": "115",
+     "masters": [
+      "BS-83132-1"
+     ],
+     "title": "The Cuban Soldier",
+     "singles": [
+      "unissued/lost"
+     ]
+    },
+    {
+     "number": "116",
+     "masters": [
+      "BS-83133-1"
+     ],
+     "title": "Darling Little Joe",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "RCA CNV-102"
+     ],
+     "albums": [
+      "CAS-2473"
+     ],
+     "cds": [
+      "BCD 15865-5/8"
+     ]
+    },
+    {
+     "number": "117",
+     "masters": [
+      "BS-83134-1"
+     ],
+     "title": "Happy Or Lonesome",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Bb B-5650",
+      "MW M-4550"
+     ],
+     "albums": [
+      "CMH-118",
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-5/9"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "BS-83135-1"
+     ],
+     "title": "One Little Word",
+     "writers": [
+      "Gussie Davis"
+     ],
+     "singles": [
+      "Bb B-5771",
+      "MW M-4546"
+     ],
+     "albums": [
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-5/10"
+     ]
+    },
+    {
+     "number": "119",
+     "masters": [
+      "BS-83136-1"
+     ],
+     "title": "Darling Daisies",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Bb B-5586",
+      "MW M-7146",
+      "MW M-4496"
+     ],
+     "albums": [
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-5/11"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "BS-83137"
+     ],
+     "title": "The East Virginia Blues",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Bb B-5650",
+      "Vi 27494",
+      "MW M-4550"
+     ],
+     "albums": [
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-5/12"
+     ]
+    },
+    {
+     "number": "121",
+     "masters": [
+      "BS-83138-1"
+     ],
+     "title": "What Does The Deep Sea Say?",
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "122",
+     "masters": [
+      "BS-83139-1"
+     ],
+     "title": "Lovers Return",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Bb B-5586",
+      "MW M-4496",
+      "MW M-7147"
+     ],
+     "albums": [
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-5/13"
+     ]
+    },
+    {
+     "number": "123",
+     "masters": [
+      "BS-83140-1"
+     ],
+     "title": "It'll Aggravate Your Soul",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Bb B-5817",
+      "MW M-4541"
+     ],
+     "albums": [
+      "CMH-107",
+      "ACM-22",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-5/14"
+     ]
+    },
+    {
+     "number": "124",
+     "masters": [
+      "BS-83141-1"
+     ],
+     "title": "Hello, Central! Give Me Heaven",
+     "writers": [
+      "Charles K. Harris"
+     ],
+     "singles": [
+      "Bb B-5529",
+      "MW M-4497"
+     ],
+     "albums": [
+      "CAS-2554"
+     ],
+     "cds": [
+      "BCD 15865-5/15"
+     ]
+    },
+    {
+     "number": "125",
+     "masters": [
+      "BS-83142-1"
+     ],
+     "title": "I'm Working On A Building",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Bb B-5716",
+      "MW M-4541"
+     ],
+     "albums": [
+      "ACM-8"
+     ],
+     "cds": [
+      "BCD 15865-5/16"
+     ]
+    },
+    {
+     "number": "126",
+     "masters": [
+      "BS-83143-1"
+     ],
+     "title": "You've Been Fooling Me, Baby",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Bb B-5771",
+      "MW M-4548"
+     ],
+     "albums": [
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-5/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "December 11, 1934",
+   "place": "Victor Studio, Trinity Baptist Church, 114 N. 5th St., Camden, New Jersey",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "127",
+     "masters": [
+      "BS-87020-1"
+     ],
+     "title": "Longing For Old Virginia",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Bb B-5856",
+      "MW M-5018",
+      "Twin FT 1894"
+     ],
+     "albums": [
+      "LPM-2772"
+     ],
+     "cds": [
+      "BCD 15865-5/18"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has B 5886 here. The list of singles and Honking Duck have B 5856, with no. 138 on the other side."
+      }
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "BS-87021-1"
+     ],
+     "title": "March Winds Goin' To Blow My Blues All Away",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Bb B-5990",
+      "MW M-4548",
+      "Twin FT 1944"
+     ],
+     "albums": [
+      "ACM-22"
+     ],
+     "cds": [
+      "BCD 15865-5/19"
+     ]
+    },
+    {
+     "number": "129",
+     "masters": [
+      "BS-87022-1"
+     ],
+     "title": "There'll Be Joy, Joy, Joy",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Bb B-5911",
+      "MW M-4547"
+     ],
+     "albums": [
+      "ACL1-0047"
+     ],
+     "cds": [
+      "BCD 15865-5/20"
+     ]
+    },
+    {
+     "number": "130",
+     "masters": [
+      "BS-87023-1"
+     ],
+     "title": "Home In Tennessee",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "RCA CNV-104"
+     ],
+     "albums": [
+      "CAS-2473"
+     ],
+     "cds": [
+      "BCD 15865-5/21"
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "BS-87024-1"
+     ],
+     "title": "Are You Tired Of Me, My Darling",
+     "writers": [
+      "G.P. Cook",
+      "Ralph Roland"
+     ],
+     "singles": [
+      "Bb B-5956",
+      "MW M-4546"
+     ],
+     "albums": [
+      "CMH-118"
+     ],
+     "cds": [
+      "BCD 15865-5/22"
+     ]
+    },
+    {
+     "number": "132",
+     "masters": [
+      "BS-87025-1"
+     ],
+     "title": "I Cannot Be Your Sweetheart",
+     "writers": [
+      "Abbie A. Ford"
+     ],
+     "singles": [
+      "RCA CNV-104"
+     ],
+     "albums": [
+      "CAS-2473"
+     ],
+     "cds": [
+      "BCD 15865-5/23"
+     ]
+    },
+    {
+     "number": "133",
+     "masters": [
+      "BS-87026-1"
+     ],
+     "title": "My Heart's Tonight In Texas",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Bb B-5908",
+      "MW M-4549",
+      "Twin FT 1911"
+     ],
+     "albums": [
+      "CMH-118"
+     ],
+     "cds": [
+      "BCD 15865-5/24"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has Montgomery Ward M 4548 here. Honking Duck has this title on M 4549, with no. 135 on the other side. The list of singles has both titles on M 4548."
+      }
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "BS-87029-1"
+     ],
+     "title": "There's No Hiding Place Down Here",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Bb B-5961",
+      "MW M-4547"
+     ],
+     "albums": [
+      "CAS-2554"
+     ],
+     "cds": [
+      "BCD 15865-5/25"
+     ]
+    },
+    {
+     "number": "135",
+     "masters": [
+      "BS-87030-1"
+     ],
+     "title": "Cowboy's Wild Song To His Herd",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Bb B-5908",
+      "Twin FT 1911",
+      "MW M-4549"
+     ],
+     "albums": [
+      "ACL1-0501",
+      "CMH-118"
+     ],
+     "cds": [
+      "BCD 15865-5/26"
+     ]
+    },
+    {
+     "number": "136",
+     "masters": [
+      "BS-87031-1"
+     ],
+     "title": "A Lad From Old Virginia",
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "137",
+     "masters": [
+      "BS-87032-1"
+     ],
+     "title": "Sad And Lonesome Day",
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "138",
+     "masters": [
+      "BS-87033-1"
+     ],
+     "title": "The Evening Bells Are Ringing",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Bb B-5856",
+      "MW M-5018",
+      "Twin FT 1894"
+     ],
+     "albums": [
+      "LPM-2772"
+     ],
+     "cds": [
+      "BCD 15865-6/1"
+     ]
+    },
+    {
+     "number": "139",
+     "masters": [
+      "BS-87034-1"
+     ],
+     "title": "The Little Dobe Shack",
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "140",
+     "masters": [
+      "BS-87035-1"
+     ],
+     "title": "The Mountains Of Tennessee",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Bb B-5956",
+      "MW M-4542"
+     ],
+     "albums": [
+      "ACL1-0501",
+      "CMH-118"
+     ],
+     "cds": [
+      "BCD 15865-6/2"
+     ]
+    },
+    {
+     "number": "141",
+     "masters": [
+      "BS-87036-1"
+     ],
+     "title": "Texas Girl",
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "142",
+     "masters": [
+      "BS-87037-1"
+     ],
+     "title": "I'll Be Home Some Day",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Bb B-5911",
+      "MW M-4543"
+     ],
+     "albums": [
+      "CAS-2554"
+     ],
+     "cds": [
+      "BCD 15865-6/3"
+     ]
+    },
+    {
+     "number": "143",
+     "masters": [
+      "BS-87038-1"
+     ],
+     "title": "Faded Coat Of Blue",
+     "writers": [
+      "John Hugh McNaughton"
+     ],
+     "singles": [
+      "Bb B-5974",
+      "MW M-4543"
+     ],
+     "albums": [
+      "CMH-107"
+     ],
+     "cds": [
+      "BCD 15865-6/4"
+     ]
+    },
+    {
+     "number": "144",
+     "masters": [
+      "BS-87039-1"
+     ],
+     "title": "Sailor Boy",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Bb B-5974",
+      "MW M-4542"
+     ],
+     "albums": [
+      "CMH-118"
+     ],
+     "cds": [
+      "BCD 15865-6/5"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "May 5, 1935",
+   "place": "ARC Recording Studio, 55 W. 16th St., New York City",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "145",
+     "masters": [
+      "17476-1"
+     ],
+     "title": "Glory To The Lamb",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Ba 33465",
+      "Pe 13155",
+      "Me M-13432",
+      "Cq 8529",
+      "Vo 03027",
+      "Ro 5484",
+      "Or 8484",
+      "Co 37669",
+      "Co 20268"
+     ],
+     "albums": [
+      "HL 7396"
+     ],
+     "cds": [
+      "BCD 15865-6/6"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Honking Duck dates nos. 145–147 May 6 and nos. 148, 149 and 151 May 5, 1935, which fits the order of the master numbers."
+      }
+     ]
+    },
+    {
+     "number": "146",
+     "masters": [
+      "17477-1"
+     ],
+     "title": "Behind Those Stone Walls",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 8633",
+      "ARC 6-03-51"
+     ],
+     "albums": [
+      "HL 7422"
+     ],
+     "cds": [
+      "BCD 15865-6/7"
+     ]
+    },
+    {
+     "number": "147",
+     "masters": [
+      "17478-2"
+     ],
+     "title": "Sinking In The Lonesome Sea",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vo 03160",
+      "ARC 7-12-63",
+      "Cq 8644",
+      "Co 37756",
+      "Co 20333"
+     ],
+     "albums": [
+      "HL 7422"
+     ],
+     "cds": [
+      "BCD 15865-6/8"
+     ]
+    },
+    {
+     "number": "147A",
+     "masters": [
+      "17478-1"
+     ],
+     "title": "Sinking In The Lonesome Sea (alt)",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-11/23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "May 6, 1935",
+   "place": "ARC Recording Studio, 55 W. 16th St., New York City",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "148",
+     "masters": [
+      "17471-2"
+     ],
+     "title": "He Took A White Rose From Her Hair",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Me M-13429",
+      "Pe 13152",
+      "Cq 8530",
+      "Or 8481",
+      "Ro 5481",
+      "Ba 33462"
+     ],
+     "albums": [
+      "HL 7344"
+     ],
+     "cds": [
+      "BCD 15865-6/9",
+      "KMCD-3811"
+     ]
+    },
+    {
+     "number": "149",
+     "masters": [
+      "17472-2"
+     ],
+     "title": "Can The Circle Be Unbroken (Bye And Bye)",
+     "writers": [
+      "Charles Hutchinson Gabriel",
+      "A.P. Carter",
+      "Ada Ruth Habershon"
+     ],
+     "singles": [
+      "Ba 33465",
+      "Me M-13432",
+      "Cq 8529",
+      "Vo 03027",
+      "Ro 5484",
+      "Co 37669",
+      "Pe 13155",
+      "Or 8484",
+      "Co 20268"
+     ],
+     "albums": [
+      "HL 7280",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-6/10",
+      "KMCD-3811"
+     ]
+    },
+    {
+     "number": "150",
+     "masters": [
+      "17473-2"
+     ],
+     "title": "Let's Be Lovers Again",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Cq 8539",
+      "ARC 350923",
+      "Vo 04442"
+     ],
+     "cds": [
+      "BCD 15865-6/11"
+     ]
+    },
+    {
+     "number": "151",
+     "masters": [
+      "17474-1"
+     ],
+     "title": "Your Mother Still Prays (For You, Jack)",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Ba 33462",
+      "Me M-13429",
+      "Cq 8530",
+      "Or 8481",
+      "Pe 13152",
+      "Ro 5481"
+     ],
+     "cds": [
+      "BCD 15865-6/12"
+     ]
+    },
+    {
+     "number": "152",
+     "masters": [
+      "17475-1"
+     ],
+     "title": "Kissing Is A Crime",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 8643",
+      "ARC 6-05-53"
+     ],
+     "albums": [
+      "HL 7300",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-6/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "May 7, 1935",
+   "place": "ARC Recording Studio, 55 W. 16th St., New York City",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "153",
+     "masters": [
+      "17479-1"
+     ],
+     "title": "Don't Forget Me Little Darling",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Vo 04390",
+      "ARC 6-01-59",
+      "Cq 8636",
+      "Co 37636",
+      "Co 20235"
+     ],
+     "albums": [
+      "HL 7422"
+     ],
+     "cds": [
+      "BCD 15865-6/14",
+      "KMCD-3811"
+     ]
+    },
+    {
+     "number": "154",
+     "masters": [
+      "17480-2"
+     ],
+     "title": "Sad And Lonesome Day",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Cq 8735",
+      "ARC 7-04-53"
+     ],
+     "albums": [
+      "HL 7344"
+     ],
+     "cds": [
+      "BCD 15865-6/15"
+     ]
+    },
+    {
+     "number": "155",
+     "masters": [
+      "17481-2"
+     ],
+     "title": "By The Touch Of Her Hand",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 8644",
+      "ARC 6-09-59"
+     ],
+     "albums": [
+      "HL 7422"
+     ],
+     "cds": [
+      "BCD 15865-6/16"
+     ]
+    },
+    {
+     "number": "156",
+     "masters": [
+      "17482-2"
+     ],
+     "title": "East Virginia Blues No. 2",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Ba 33463",
+      "Me M-13430",
+      "Cq 8535",
+      "Pe 13153",
+      "Or 8482",
+      "Ro 5482"
+     ],
+     "albums": [
+      "HL 7422",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-6/17"
+     ]
+    },
+    {
+     "number": "157",
+     "masters": [
+      "17483-1"
+     ],
+     "title": "My Old Virginia Home",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 8633",
+      "ARC 6-03-51"
+     ],
+     "albums": [
+      "HL 7344"
+     ],
+     "cds": [
+      "BCD 15865-6/18",
+      "KMCD-3811"
+     ]
+    },
+    {
+     "number": "158",
+     "masters": [
+      "17484-2"
+     ],
+     "title": "My Virginia Rose Is Blooming",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Vo 05475",
+      "ARC 7-02-58",
+      "Cq 8691",
+      "Cq 9663"
+     ],
+     "cds": [
+      "BCD 15865-6/19"
+     ]
+    },
+    {
+     "number": "159",
+     "masters": [
+      "17489-2"
+     ],
+     "title": "My Texas Girl",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 8691",
+      "ARC 6-09-59"
+     ],
+     "albums": [
+      "HL 7344",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-6/20"
+     ]
+    },
+    {
+     "number": "160",
+     "masters": [
+      "17490-2"
+     ],
+     "title": "No Other's Bride I'll Be",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 8733",
+      "ARC 7-08-69"
+     ],
+     "albums": [
+      "HL 7344"
+     ],
+     "cds": [
+      "BCD 15865-6/21"
+     ]
+    },
+    {
+     "number": "161",
+     "masters": [
+      "17491-2"
+     ],
+     "title": "Gathering Flowers From The Hillside",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vo 04390",
+      "ARC 6-01-59",
+      "Cq 8636",
+      "Co 37636",
+      "Co 20235"
+     ],
+     "albums": [
+      "HL 7280"
+     ],
+     "cds": [
+      "BCD 15865-6/22"
+     ]
+    },
+    {
+     "number": "162",
+     "masters": [
+      "17492-2"
+     ],
+     "title": "Gospel Ship",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Cq 8692",
+      "ARC 6-07-56"
+     ],
+     "albums": [
+      "HL 7280",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-6/23",
+      "KMCD-3811"
+     ]
+    },
+    {
+     "number": "163",
+     "masters": [
+      "17493-1"
+     ],
+     "title": "The Little Black Train",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 8815",
+      "ARC 7-07-62",
+      "Vo 03112"
+     ],
+     "albums": [
+      "HL 7396"
+     ],
+     "cds": [
+      "BCD 15865-6/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "May 8, 1935",
+   "place": "ARC Recording Studio, 55 W. 16th St., New York City",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "164",
+     "masters": [
+      "17498-1"
+     ],
+     "title": "Keep On The Sunny Side",
+     "writers": [
+      "A.P. Carter",
+      "J. Howard Entwisle",
+      "Ada Blenkhorn"
+     ],
+     "singles": [
+      "Cq 8692",
+      "ARC 6-07-56"
+     ],
+     "albums": [
+      "HL 7280",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-6/25"
+     ]
+    },
+    {
+     "number": "165",
+     "masters": [
+      "17499-2"
+     ],
+     "title": "River Of Jordan",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Ba 33466",
+      "Me M-13433",
+      "Cq 8541",
+      "Pe 13156",
+      "Or 8485",
+      "Ro 5485"
+     ],
+     "albums": [
+      "HL 7396"
+     ],
+     "cds": [
+      "BCD 15865-6/26"
+     ]
+    },
+    {
+     "number": "166",
+     "masters": [
+      "17500-1"
+     ],
+     "title": "Lonesome Valley",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Cq 8815",
+      "ARC 7-07-62",
+      "Vo 03112"
+     ],
+     "albums": [
+      "HL 7280"
+     ],
+     "cds": [
+      "BCD 15865-7/1"
+     ]
+    },
+    {
+     "number": "166A",
+     "masters": [
+      "17500-2"
+     ],
+     "title": "Lonesome Valley (alt)",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-11/24"
+     ]
+    },
+    {
+     "number": "167",
+     "masters": [
+      "17501-1"
+     ],
+     "title": "God Gave Noah The Rainbow Sign",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Cq 8693",
+      "ARC 6-11-59"
+     ],
+     "albums": [
+      "HL 7396",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-7/2"
+     ]
+    },
+    {
+     "number": "168",
+     "masters": [
+      "17502-1"
+     ],
+     "title": "Single Girl, Married Girl",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Cq 8733",
+      "ARC 7-04-53"
+     ],
+     "cds": [
+      "BCD 15865-7/3"
+     ]
+    },
+    {
+     "number": "168A",
+     "masters": [
+      "17502-2"
+     ],
+     "title": "Single Girl, Married Girl (alt)",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-11/27"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has TLCW-02 here, probably a misprint for TLCW-06."
+      }
+     ]
+    },
+    {
+     "number": "169",
+     "masters": [
+      "17503-1"
+     ],
+     "title": "The Fate Of Dewey Lee",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 8535",
+      "Me M-13430",
+      "Ba 33463",
+      "Ro 5482",
+      "Or 8482",
+      "Pe 13153"
+     ],
+     "cds": [
+      "BCD 15865-7/4"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has Romeo 5483 and Oriole 8483 here. Its list of singles has this title on Romeo 5482 and Oriole 8482, with no. 156 on the other side."
+      }
+     ]
+    },
+    {
+     "number": "170",
+     "masters": [
+      "17504-2"
+     ],
+     "title": "Wildwood Flower",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Cq 8542",
+      "ARC 5-11-65"
+     ],
+     "albums": [
+      "HL 7280",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-7/5",
+      "KMCD-3811"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "May 9, 1935",
+   "place": "ARC Recording Studio, 55 W. 16th St., New York City",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "171",
+     "masters": [
+      "17505-1"
+     ],
+     "title": "Sea Of Galilee",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 8541",
+      "Ba 33466",
+      "Me M-13433",
+      "Or 8485",
+      "Ro 5485",
+      "Pe 13156"
+     ],
+     "albums": [
+      "HL 7300"
+     ],
+     "cds": [
+      "BCD 15865-7/6"
+     ]
+    },
+    {
+     "number": "172",
+     "masters": [
+      "17506-1"
+     ],
+     "title": "Don't Forget This Song",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Cq 8734",
+      "ARC 7-01-54"
+     ],
+     "albums": [
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-7/7"
+     ]
+    },
+    {
+     "number": "173",
+     "masters": [
+      "17507-1"
+     ],
+     "title": "My Clinch Mountain Home",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Cq 8806",
+      "ARC 7-08-69"
+     ],
+     "albums": [
+      "HL 7280"
+     ],
+     "cds": [
+      "BCD 15865-7/8"
+     ]
+    },
+    {
+     "number": "174",
+     "masters": [
+      "17508-2"
+     ],
+     "title": "The Storms Are On The Ocean",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "ARC 7-12-63",
+      "Cq 8806",
+      "Co 37756",
+      "Co 20333",
+      "Vo 03160"
+     ],
+     "albums": [
+      "HL 7396"
+     ],
+     "cds": [
+      "BCD 15865-7/9"
+     ]
+    },
+    {
+     "number": "175",
+     "masters": [
+      "17509-1"
+     ],
+     "title": "Will You Miss Me When I'm Gone",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Cq 8540",
+      "Me M-13431",
+      "Ba 33464",
+      "Ro 5483",
+      "Pe 13154",
+      "Or 8483",
+      "Vo 02990"
+     ],
+     "albums": [
+      "HL 7422",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-7/10"
+     ]
+    },
+    {
+     "number": "176",
+     "masters": [
+      "17510-1"
+     ],
+     "title": "Broken Hearted Lover",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 8540",
+      "Me M-13431",
+      "Ba 33464",
+      "Ro 5483",
+      "Or 8483",
+      "Pe 13154",
+      "Vo 02990"
+     ],
+     "albums": [
+      "HL 7344"
+     ],
+     "cds": [
+      "BCD 15865-7/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "May 10, 1935",
+   "place": "ARC Recording Studio, 55 W. 16th St., New York City",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "177",
+     "masters": [
+      "17519-1-2"
+     ],
+     "title": "Little Darling Pal Of Mine",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Cq 8542",
+      "ARC 5-11-65"
+     ],
+     "albums": [
+      "HL 7280"
+     ],
+     "cds": [
+      "BCD 15865-7/12"
+     ]
+    },
+    {
+     "number": "178",
+     "masters": [
+      "17520-2"
+     ],
+     "title": "The Homestead On The Farm",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vo 05475",
+      "ARC 7-02-58",
+      "Cq 8735",
+      "Cq 9663"
+     ],
+     "cds": [
+      "BCD 15865-7/13"
+     ]
+    },
+    {
+     "number": "179",
+     "masters": [
+      "17521-2"
+     ],
+     "title": "Cannon Ball Blues",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Cq 8816",
+      "ARC 7-05-55"
+     ],
+     "albums": [
+      "HL 7422"
+     ],
+     "cds": [
+      "BCD 15865-7/14"
+     ]
+    },
+    {
+     "number": "179A",
+     "masters": [
+      "17521-1"
+     ],
+     "title": "Cannon Ball Blues (alt)",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-11/25"
+     ]
+    },
+    {
+     "number": "180",
+     "masters": [
+      "17522-2"
+     ],
+     "title": "Meet Me By The Moonlight Alone",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Cq 8734",
+      "ARC 7-01-54"
+     ],
+     "cds": [
+      "BCD 15865-7/15"
+     ]
+    },
+    {
+     "number": "181",
+     "masters": [
+      "17523-2"
+     ],
+     "title": "On The Rock Where Moses Stood",
+     "writers": [
+      "The Carter Family"
+     ],
+     "singles": [
+      "Cq 8693",
+      "ARC 6-11-59"
+     ],
+     "albums": [
+      "HL 7396",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-7/16"
+     ]
+    },
+    {
+     "number": "182",
+     "masters": [
+      "17524-2"
+     ],
+     "title": "Lulu Walls",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 8643",
+      "ARC 6-05-53"
+     ],
+     "albums": [
+      "HL 7280"
+     ],
+     "cds": [
+      "BCD 15865-7/17",
+      "KMCD-3811"
+     ]
+    },
+    {
+     "number": "183",
+     "masters": [
+      "17525-2"
+     ],
+     "title": "I'm Thinking Tonight Of My Blue Eyes",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Vo 04442",
+      "ARC 350923",
+      "Cq 8539"
+     ],
+     "albums": [
+      "HL 7422",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-7/18",
+      "KMCD-3811"
+     ]
+    },
+    {
+     "number": "184",
+     "masters": [
+      "17526-2"
+     ],
+     "title": "Worried Man Blues",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Cq 8816",
+      "ARC 7-05-55"
+     ],
+     "albums": [
+      "HL 7280"
+     ],
+     "cds": [
+      "BCD 15865-7/19"
+     ]
+    },
+    {
+     "number": "184A",
+     "masters": [
+      "17526-1"
+     ],
+     "title": "Worried Man Blues (alt)",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "albums": [
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-11/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "June 8, 1936",
+   "place": "Decca Recording Studio, Pythian Temple, 135 West 70th St., New York City",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "185",
+     "masters": [
+      "61128-A"
+     ],
+     "title": "My Dixie Darling",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "De 5240",
+      "MW M-8000",
+      "De 46086"
+     ],
+     "albums": [
+      "DL 4404",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-7/20",
+      "MCAD-10088"
+     ]
+    },
+    {
+     "number": "186",
+     "masters": [
+      "61129-B"
+     ],
+     "title": "Give Me Your Love And I'll Give You Mine",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5318",
+      "MW M-8001"
+     ],
+     "albums": [
+      "CMH-112"
+     ],
+     "cds": [
+      "BCD 15865-7/21"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list has take A on BCD 15865 and take B on the single. MusicBrainz has take B for the CD."
+      }
+     ]
+    },
+    {
+     "number": "187",
+     "masters": [
+      "61130-A"
+     ],
+     "title": "Are You Lonesome Tonight?",
+     "writers": [
+      "Lou Handman",
+      "Roy Turk"
+     ],
+     "singles": [
+      "De 5240",
+      "MW M-8000"
+     ],
+     "albums": [
+      "CMH-112"
+     ],
+     "cds": [
+      "BCD 15865-7/22"
+     ]
+    },
+    {
+     "number": "188",
+     "masters": [
+      "61131-A"
+     ],
+     "title": "The Last Move For Me",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5386",
+      "MW M-8002"
+     ],
+     "albums": [
+      "CMH-112"
+     ],
+     "cds": [
+      "BCD 15865-7/23"
+     ]
+    },
+    {
+     "number": "189",
+     "masters": [
+      "61132-A"
+     ],
+     "title": "The Wayworn Traveler",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5359",
+      "MW M-8003"
+     ],
+     "albums": [
+      "DL 4404"
+     ],
+     "cds": [
+      "BCD 15865-7/24"
+     ]
+    },
+    {
+     "number": "190",
+     "masters": [
+      "61133-A"
+     ],
+     "title": "Just Another Broken Heart",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "De 5254",
+      "MW M-8004"
+     ],
+     "albums": [
+      "DL 4557"
+     ],
+     "cds": [
+      "BCD 15865-7/25"
+     ]
+    },
+    {
+     "number": "191",
+     "masters": [
+      "61134-A"
+     ],
+     "title": "When Silver Threads Are Gold Again",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5304",
+      "MW M-8005"
+     ],
+     "albums": [
+      "CMH-112"
+     ],
+     "cds": [
+      "BCD 15865-7/26"
+     ]
+    },
+    {
+     "number": "192",
+     "masters": [
+      "61135-A"
+     ],
+     "title": "There's No One Like Mother To Me",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5242",
+      "MW M-8006"
+     ],
+     "albums": [
+      "VIM 4012"
+     ],
+     "cds": [
+      "BCD 15865-8/1"
+     ]
+    },
+    {
+     "number": "193",
+     "masters": [
+      "61136-A"
+     ],
+     "title": "In A Little Village Churchyard",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5386",
+      "MW M-8002"
+     ],
+     "albums": [
+      "CMH-112"
+     ],
+     "cds": [
+      "BCD 15865-8/2"
+     ]
+    },
+    {
+     "number": "194",
+     "masters": [
+      "61137-A"
+     ],
+     "title": "Jealous Hearted Me",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5241",
+      "MW M-8007",
+      "De 46005"
+     ],
+     "albums": [
+      "DL 4404",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-8/3"
+     ]
+    },
+    {
+     "number": "195",
+     "masters": [
+      "61138-A"
+     ],
+     "title": "My Native Home",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5241",
+      "MW M-8007"
+     ],
+     "albums": [
+      "DL 4557"
+     ],
+     "cds": [
+      "BCD 15865-8/4"
+     ]
+    },
+    {
+     "number": "196",
+     "masters": [
+      "61139-B"
+     ],
+     "title": "Sweet Heaven In My View",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5318",
+      "MW M-8001"
+     ],
+     "albums": [
+      "DL 4404"
+     ],
+     "cds": [
+      "BCD 15865-8/5"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "June 9, 1936",
+   "place": "Decca Recording Studio, Pythian Temple, 135 West 70th St., New York City",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "197",
+     "masters": [
+      "61140-A"
+     ],
+     "title": "No Depression",
+     "writers": [
+      "James D. Vaughan"
+     ],
+     "singles": [
+      "De 5242",
+      "MW M-8006"
+     ],
+     "albums": [
+      "DL 4557"
+     ],
+     "cds": [
+      "BCD 15865-8/6"
+     ]
+    },
+    {
+     "number": "198",
+     "masters": [
+      "61141-A"
+     ],
+     "title": "Bonnie Blue Eyes",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "De 5304",
+      "MW M-8005"
+     ],
+     "albums": [
+      "CMH-112"
+     ],
+     "cds": [
+      "BCD 15865-8/7",
+      "MCAD-10088"
+     ]
+    },
+    {
+     "number": "199",
+     "masters": [
+      "61142-A"
+     ],
+     "title": "My Honey Lou",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "De 5263",
+      "MW M-8008"
+     ],
+     "albums": [
+      "CMH-112"
+     ],
+     "cds": [
+      "BCD 15865-8/8"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has Decca 5264 here. The list of singles and Honking Duck have this title on 5263, with no. 203 on the other side."
+      }
+     ]
+    },
+    {
+     "number": "200",
+     "masters": [
+      "61143-A"
+     ],
+     "title": "In The Shadow Of The Pines",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "De 5359",
+      "MW M-8003"
+     ],
+     "albums": [
+      "VIM 4012",
+      "CMH-112"
+     ],
+     "cds": [
+      "BCD 15865-8/9"
+     ]
+    },
+    {
+     "number": "201",
+     "masters": [
+      "61144-A"
+     ],
+     "title": "Answer To Weeping Willow",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5254",
+      "MW M-8004"
+     ],
+     "albums": [
+      "VIM 4012"
+     ],
+     "cds": [
+      "BCD 15865-8/10",
+      "MCAD-10088"
+     ]
+    },
+    {
+     "number": "202",
+     "masters": [
+      "61145-A"
+     ],
+     "title": "You've Been A Friend To Me",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5283",
+      "MW M-8009"
+     ],
+     "albums": [
+      "DL 4404",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-8/11"
+     ]
+    },
+    {
+     "number": "203",
+     "masters": [
+      "61146-A"
+     ],
+     "title": "Where The Silvery Colorado Wends Its Way",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5263",
+      "MW M-8008"
+     ],
+     "albums": [
+      "CMH-112"
+     ],
+     "cds": [
+      "BCD 15865-8/12"
+     ]
+    },
+    {
+     "number": "204",
+     "masters": [
+      "61147-A"
+     ],
+     "title": "Lay My Head Beneath The Rose",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5283",
+      "MW M-8009",
+      "De 46005"
+     ],
+     "albums": [
+      "CMH-112"
+     ],
+     "cds": [
+      "BCD 15865-8/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "June 17, 1937",
+   "place": "Decca Recording Studio, Pythian Temple, 135 West 70th St., New York City",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "205",
+     "masters": [
+      "62280-A"
+     ],
+     "title": "The Broken Down Tramp",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5518",
+      "Coral 64019"
+     ],
+     "albums": [
+      "CMH-112"
+     ],
+     "cds": [
+      "BCD 15865-9/3"
+     ]
+    },
+    {
+     "number": "206",
+     "masters": [
+      "62281-C"
+     ],
+     "title": "Lover's Lane",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5430",
+      "MW M-8023"
+     ],
+     "albums": [
+      "VIM 4012"
+     ],
+     "cds": [
+      "BCD 15865-9/4",
+      "MCAD-10088"
+     ]
+    },
+    {
+     "number": "207",
+     "masters": [
+      "62282-A"
+     ],
+     "title": "Hold Fast To The Right",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5494",
+      "MW M-8028"
+     ],
+     "cds": [
+      "BCD 15865-9/5",
+      "MCAD-10088"
+     ]
+    },
+    {
+     "number": "208",
+     "masters": [
+      "62283-A"
+     ],
+     "title": "Lord I'm In Your Care",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5494",
+      "MW M-8028"
+     ],
+     "albums": [
+      "CMH-112"
+     ],
+     "cds": [
+      "BCD 15865-9/6"
+     ]
+    },
+    {
+     "number": "209",
+     "masters": [
+      "62290-C"
+     ],
+     "title": "Funny When You Feel That Way",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5411",
+      "MW M-8022"
+     ],
+     "albums": [
+      "DL 4404"
+     ],
+     "cds": [
+      "BCD 15865-9/7"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Honking Duck dates nos. 209, 210, 211, 214 and 215 June 18, 1937, and no. 217 June 17, which fits the order of the master numbers."
+      }
+     ]
+    },
+    {
+     "number": "210",
+     "masters": [
+      "62291-C"
+     ],
+     "title": "In The Shadow Of Clinch Mountain",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5430",
+      "MW M-8023"
+     ],
+     "albums": [
+      "VIM 4012"
+     ],
+     "cds": [
+      "BCD 15865-9/8",
+      "MCAD-10088"
+     ]
+    },
+    {
+     "number": "211",
+     "masters": [
+      "62292-A"
+     ],
+     "title": "Hello Stranger",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "De 5479",
+      "MW M-8027"
+     ],
+     "albums": [
+      "DL 4404",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-9/9",
+      "MCAD-10088"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has DL 4407 here. The list of albums has this title on DL 4404."
+      }
+     ]
+    },
+    {
+     "number": "212",
+     "masters": [
+      "62293-A"
+     ],
+     "title": "Never Let The Devil Get The Upper Hand Of You",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5479",
+      "MW M-8027"
+     ],
+     "albums": [
+      "DL 4557"
+     ],
+     "cds": [
+      "BCD 15865-9/10"
+     ]
+    },
+    {
+     "number": "213",
+     "masters": [
+      "62294-A"
+     ],
+     "title": "When This Evening Sun Goes Down",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5467",
+      "MW M-8026"
+     ],
+     "albums": [
+      "VIM 4012"
+     ],
+     "cds": [
+      "BCD 15865-9/11"
+     ]
+    },
+    {
+     "number": "214",
+     "masters": [
+      "62295-A"
+     ],
+     "title": "Jim Blake's Message",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5467",
+      "MW M-8026"
+     ],
+     "albums": [
+      "DL 4557"
+     ],
+     "cds": [
+      "BCD 15865-9/12"
+     ]
+    },
+    {
+     "number": "215",
+     "masters": [
+      "62296-B"
+     ],
+     "title": "Honey In The Rock",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5452",
+      "MW M-8024",
+      "Coral 64019"
+     ],
+     "albums": [
+      "CMH-112"
+     ],
+     "cds": [
+      "BCD 15865-9/13"
+     ]
+    },
+    {
+     "number": "216",
+     "masters": [
+      "62297-A"
+     ],
+     "title": "Look How This World Has Made A Change",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5452",
+      "MW M-8024"
+     ],
+     "albums": [
+      "VIM 4012"
+     ],
+     "cds": [
+      "BCD 15865-9/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "June 18, 1937",
+   "place": "Decca Recording Studio, Pythian Temple, 135 West 70th St., New York City",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "217",
+     "masters": [
+      "62288-B"
+     ],
+     "title": "The Little Girl That Played On My Knee",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5677"
+     ],
+     "albums": [
+      "VIM 4012"
+     ],
+     "cds": [
+      "BCD 15865-9/15"
+     ]
+    },
+    {
+     "number": "218",
+     "masters": [
+      "62289-A"
+     ],
+     "title": "You Better Let That Liar Alone",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5518"
+     ],
+     "albums": [
+      "DL 4557"
+     ],
+     "cds": [
+      "BCD 15865-9/16"
+     ]
+    },
+    {
+     "number": "219",
+     "masters": [
+      "62298-A"
+     ],
+     "title": "Farewell Nellie",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5677"
+     ],
+     "albums": [
+      "VIM 4012"
+     ],
+     "cds": [
+      "BCD 15865-9/17"
+     ]
+    },
+    {
+     "number": "220",
+     "masters": [
+      "62299-C"
+     ],
+     "title": "The Only Girl (I Ever Cared About)",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5411",
+      "MW M-8022"
+     ],
+     "albums": [
+      "CMH-112"
+     ],
+     "cds": [
+      "BCD 15865-9/18"
+     ]
+    },
+    {
+     "number": "221",
+     "masters": [
+      "62300-A"
+     ],
+     "title": "Goodbye To The Plains",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5532"
+     ],
+     "albums": [
+      "CMH-112"
+     ],
+     "cds": [
+      "BCD 15865-9/19"
+     ]
+    },
+    {
+     "number": "222",
+     "masters": [
+      "62301-A"
+     ],
+     "title": "My Home's Across The Blue Ridge Mountains",
+     "writers": [
+      "traditional",
+      "Clarence Ashley"
+     ],
+     "singles": [
+      "De 5532"
+     ],
+     "albums": [
+      "DL 4557"
+     ],
+     "cds": [
+      "BCD 15865-9/20"
+     ]
+    },
+    {
+     "number": "223",
+     "masters": [
+      "62302-A"
+     ],
+     "title": "Dark Haired True Lover",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5447",
+      "MW M-8025"
+     ],
+     "albums": [
+      "VIM 4012"
+     ],
+     "cds": [
+      "BCD 15865-9/21",
+      "MCAD-10088"
+     ]
+    },
+    {
+     "number": "224",
+     "masters": [
+      "62303-A"
+     ],
+     "title": "He Never Came Back",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5447",
+      "MW M-8025"
+     ],
+     "albums": [
+      "VIM 4012",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-9/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "June 8, 1938",
+   "place": "Charlotte, North Carolina",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "225",
+     "masters": [
+      "64086-A"
+     ],
+     "title": "Happy In The Prison",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5579",
+      "MW M-8066"
+     ],
+     "albums": [
+      "CMH-112"
+     ],
+     "cds": [
+      "BCD 15865-9/23"
+     ]
+    },
+    {
+     "number": "226",
+     "masters": [
+      "64087-A"
+     ],
+     "title": "Walking In The King's Highway",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5579",
+      "MW M-8066"
+     ],
+     "albums": [
+      "DL 4557"
+     ],
+     "cds": [
+      "BCD 15865-9/24"
+     ]
+    },
+    {
+     "number": "227",
+     "masters": [
+      "64088-A"
+     ],
+     "title": "St. Regious Girl",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5649",
+      "MW M-8067"
+     ],
+     "albums": [
+      "DL 4557"
+     ],
+     "cds": [
+      "BCD 15865-9/25"
+     ]
+    },
+    {
+     "number": "228",
+     "masters": [
+      "64089-A"
+     ],
+     "title": "Just A Few More Days",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5632",
+      "MW M-8068"
+     ],
+     "albums": [
+      "VIM 4012"
+     ],
+     "cds": [
+      "BCD 15865-9/26",
+      "MCAD-10088"
+     ]
+    },
+    {
+     "number": "229",
+     "masters": [
+      "64090-A"
+     ],
+     "title": "Bring Back My Boy",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5649",
+      "MW M-8067"
+     ],
+     "albums": [
+      "DL 4557"
+     ],
+     "cds": [
+      "BCD 15865-10/1"
+     ]
+    },
+    {
+     "number": "230",
+     "masters": [
+      "64091-A"
+     ],
+     "title": "It Is Better Farther On",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5692"
+     ],
+     "cds": [
+      "BCD 15865-10/2"
+     ]
+    },
+    {
+     "number": "231",
+     "masters": [
+      "64092-A"
+     ],
+     "title": "Charlie And Nellie",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5702"
+     ],
+     "cds": [
+      "BCD 15865-10/3",
+      "MCAD-10088"
+     ]
+    },
+    {
+     "number": "232",
+     "masters": [
+      "64093-A"
+     ],
+     "title": "Cuban Soldier",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5662",
+      "MW M-8069"
+     ],
+     "albums": [
+      "DL 4557"
+     ],
+     "cds": [
+      "BCD 15865-10/4"
+     ]
+    },
+    {
+     "number": "233",
+     "masters": [
+      "64094-A"
+     ],
+     "title": "The Heart That Was Broken For Me",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5662",
+      "MW M-8069"
+     ],
+     "cds": [
+      "BCD 15865-10/5"
+     ]
+    },
+    {
+     "number": "234",
+     "masters": [
+      "64095-A"
+     ],
+     "title": "You're Nothing More To Me",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5722"
+     ],
+     "cds": [
+      "BCD 15865-10/6",
+      "MCAD-10088"
+     ]
+    },
+    {
+     "number": "235",
+     "masters": [
+      "64096-A"
+     ],
+     "title": "Stern Old Bachelor",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5565",
+      "MW M-8070"
+     ],
+     "albums": [
+      "DL 4404"
+     ],
+     "cds": [
+      "BCD 15865-10/7"
+     ]
+    },
+    {
+     "number": "236",
+     "masters": [
+      "64097-A"
+     ],
+     "title": "Little Joe",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5632",
+      "MW M-8068"
+     ],
+     "albums": [
+      "DL 4404",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-10/8"
+     ]
+    },
+    {
+     "number": "237",
+     "masters": [
+      "64098-A"
+     ],
+     "title": "Reckless Motorman",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5722"
+     ],
+     "albums": [
+      "DL 4557"
+     ],
+     "cds": [
+      "BCD 15865-10/9"
+     ]
+    },
+    {
+     "number": "238",
+     "masters": [
+      "64099-A"
+     ],
+     "title": "You Denied Your Love",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5702"
+     ],
+     "cds": [
+      "BCD 15865-10/10",
+      "MCAD-10088"
+     ]
+    },
+    {
+     "number": "239",
+     "masters": [
+      "64100-A"
+     ],
+     "title": "Oh, Take Me Back",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5565",
+      "MW M-8070"
+     ],
+     "albums": [
+      "DL 4404"
+     ],
+     "cds": [
+      "BCD 15865-10/11",
+      "MCAD-10088"
+     ]
+    },
+    {
+     "number": "240",
+     "masters": [
+      "64101-A"
+     ],
+     "title": "You Are My Flower",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "De 5692"
+     ],
+     "albums": [
+      "DL 4404"
+     ],
+     "cds": [
+      "BCD 15865-10/12",
+      "MCAD-10088"
+     ]
+    },
+    {
+     "number": "241",
+     "masters": [
+      "64102-A"
+     ],
+     "title": "Who's That Knockin' On My Window",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5612",
+      "MW M-8071"
+     ],
+     "albums": [
+      "VIM 4012"
+     ],
+     "cds": [
+      "BCD 15865-10/13"
+     ]
+    },
+    {
+     "number": "242",
+     "masters": [
+      "64103-A"
+     ],
+     "title": "They Call Her Mother",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5596",
+      "MW M-8072"
+     ],
+     "albums": [
+      "VIM 4012"
+     ],
+     "cds": [
+      "BCD 15865-10/14"
+     ]
+    },
+    {
+     "number": "243",
+     "masters": [
+      "64104-A"
+     ],
+     "title": "Coal Miner's Blues",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "De 5596",
+      "MW M-8072",
+      "De 46086"
+     ],
+     "albums": [
+      "DL 4404",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-10/15",
+      "MCAD-10088"
+     ]
+    },
+    {
+     "number": "244",
+     "masters": [
+      "64105-A"
+     ],
+     "title": "Young Freda Bolt",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "De 5612",
+      "MW M-8071"
+     ],
+     "cds": [
+      "BCD 15865-10/16",
+      "MCAD-10088"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "October 3, 1940",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "245",
+     "masters": [
+      "C 3349-1"
+     ],
+     "title": "Little Poplar Log House On The Hill",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 9568",
+      "OK 06078",
+      "Co 37654",
+      "Co 20253"
+     ],
+     "albums": [
+      "HL 7344"
+     ],
+     "cds": [
+      "BCD 15865-10/17"
+     ]
+    },
+    {
+     "number": "246",
+     "masters": [
+      "C 3350-1"
+     ],
+     "title": "The Dying Mother",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 9569"
+     ],
+     "albums": [
+      "HL 7300"
+     ],
+     "cds": [
+      "BCD 15865-10/18"
+     ]
+    },
+    {
+     "number": "247",
+     "masters": [
+      "C 3351-1"
+     ],
+     "title": "Buddies In The Saddle",
+     "writers": [
+      "Maybelle Carter"
+     ],
+     "singles": [
+      "Cq 9570"
+     ],
+     "albums": [
+      "HL 7300"
+     ],
+     "cds": [
+      "BCD 15865-10/19"
+     ]
+    },
+    {
+     "number": "248",
+     "masters": [
+      "C 3352-1"
+     ],
+     "title": "Heaven's Radio",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "OK 05931",
+      "Cq 9666"
+     ],
+     "albums": [
+      "HL 7300"
+     ],
+     "cds": [
+      "BCD 15865-10/20"
+     ]
+    },
+    {
+     "number": "249",
+     "masters": [
+      "C 3353-1"
+     ],
+     "title": "Beautiful Home",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 9568"
+     ],
+     "albums": [
+      "HL 7396"
+     ],
+     "cds": [
+      "BCD 15865-10/21"
+     ]
+    },
+    {
+     "number": "250",
+     "masters": [
+      "C 3354-1"
+     ],
+     "title": "There'll Be No Distinction There",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "OK 05982",
+      "Cq 9572"
+     ],
+     "albums": [
+      "HL 7396"
+     ],
+     "cds": [
+      "BCD 15865-10/22"
+     ]
+    },
+    {
+     "number": "251",
+     "masters": [
+      "C 3355-1"
+     ],
+     "title": "Give Him One More As He Goes",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 9664"
+     ],
+     "albums": [
+      "HL 7300"
+     ],
+     "cds": [
+      "BCD 15865-10/23"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list of sessions has Conqueror 9644 here. The list of singles and Honking Duck have 9664, with no. 259 on the other side."
+      }
+     ]
+    },
+    {
+     "number": "252",
+     "masters": [
+      "C 3356-1"
+     ],
+     "title": "Lonesome For You Darling",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "OK 05843",
+      "Cq 9575"
+     ],
+     "albums": [
+      "HL 7422"
+     ],
+     "cds": [
+      "BCD 15865-10/24"
+     ]
+    },
+    {
+     "number": "253",
+     "masters": [
+      "C 3357-1"
+     ],
+     "title": "Blackie's Gunman",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "OK 06313",
+      "Cq 9570"
+     ],
+     "albums": [
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-10/25"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "October 4, 1940",
+   "place": "Chicago, Illinois",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "254",
+     "masters": [
+      "C 3358-1"
+     ],
+     "title": "You've Got To Righten That Wrong",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "OK 05982",
+      "Cq 9867"
+     ],
+     "albums": [
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-10/26"
+     ]
+    },
+    {
+     "number": "255",
+     "masters": [
+      "C 3359-1"
+     ],
+     "title": "Meeting In The Air",
+     "writers": [
+      "May Taylor Roberts"
+     ],
+     "singles": [
+      "OK 05931",
+      "Cq 9666"
+     ],
+     "albums": [
+      "HL 7300"
+     ],
+     "cds": [
+      "BCD 15865-10/27"
+     ]
+    },
+    {
+     "number": "256",
+     "masters": [
+      "C 3360-1"
+     ],
+     "title": "My Home Among The Hills",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "OK 06078",
+      "Cq 9867",
+      "Co 37654",
+      "Co 20253"
+     ],
+     "albums": [
+      "HL 7344",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-10/28"
+     ]
+    },
+    {
+     "number": "257",
+     "masters": [
+      "C 3361-1"
+     ],
+     "title": "Black Jack David",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "Cq 9574",
+      "OK 05613"
+     ],
+     "albums": [
+      "HL 7422",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-11/1",
+      "KMCD-3811"
+     ]
+    },
+    {
+     "number": "258",
+     "masters": [
+      "C 3362-1"
+     ],
+     "title": "Look Away From The Cross",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "OK 06030",
+      "Cq 9572",
+      "Cq 9665"
+     ],
+     "albums": [
+      "HL 7396"
+     ],
+     "cds": [
+      "BCD 15865-11/2"
+     ]
+    },
+    {
+     "number": "259",
+     "masters": [
+      "C 3363-1"
+     ],
+     "title": "We Shall Rise",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "OK 06030",
+      "Cq 9664"
+     ],
+     "albums": [
+      "HL 7344"
+     ],
+     "cds": [
+      "BCD 15865-11/3"
+     ]
+    },
+    {
+     "number": "260",
+     "masters": [
+      "C 3364-1"
+     ],
+     "title": "I Found You Among The Roses",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 9575"
+     ],
+     "albums": [
+      "HL 7300"
+     ],
+     "cds": [
+      "BCD 15865-11/4"
+     ]
+    },
+    {
+     "number": "261",
+     "masters": [
+      "C 3365-1"
+     ],
+     "title": "Bear Creek Blues",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Cq 9574"
+     ],
+     "albums": [
+      "HL 7300",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-11/5"
+     ]
+    },
+    {
+     "number": "262",
+     "masters": [
+      "C 3366-1"
+     ],
+     "title": "I'll Never Forsake You",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "OK 05843",
+      "Cq 9569"
+     ],
+     "albums": [
+      "HL 7344"
+     ],
+     "cds": [
+      "BCD 15865-11/6"
+     ]
+    },
+    {
+     "number": "263",
+     "masters": [
+      "C 3367-1"
+     ],
+     "title": "Beautiful Isle O'er The Sea",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Pe 16-102"
+     ],
+     "albums": [
+      "HL 7396",
+      "TLCW-06"
+     ],
+     "cds": [
+      "BCD 15865-11/7"
+     ]
+    },
+    {
+     "number": "264",
+     "masters": [
+      "C 3368-1"
+     ],
+     "title": "It's A Long Long Road To Travel Alone",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Cq 9665"
+     ],
+     "albums": [
+      "HL 7300"
+     ],
+     "cds": [
+      "BCD 15865-11/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Carter Family: recordings of 1927–1941",
+   "date": "October 14, 1941",
+   "place": "RCA Victor Studio A, 155 E. 24th St., Manhattan, New York City",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "vocal/autoharp"
+    },
+    {
+     "name": "A.P. Carter",
+     "role": "vocal"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "vocal/guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "265",
+     "masters": [
+      "BS-063780-1"
+     ],
+     "title": "Why Do You Cry, Little Darling",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "RCA 33-0502"
+     ],
+     "albums": [
+      "CMH-118"
+     ],
+     "cds": [
+      "BCD 15865-11/9"
+     ]
+    },
+    {
+     "number": "266",
+     "masters": [
+      "BS-063781-1"
+     ],
+     "title": "You Tied A Love Knot In My Heart",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "RCA CNV-105"
+     ],
+     "albums": [
+      "CAS-2473"
+     ],
+     "cds": [
+      "BCD 15865-11/10"
+     ]
+    },
+    {
+     "number": "267",
+     "masters": [
+      "BS-063782-1"
+     ],
+     "title": "Lonesome Homesick Blues",
+     "writers": [
+      "Maybelle Carter"
+     ],
+     "singles": [
+      "RCA 33-0502"
+     ],
+     "albums": [
+      "CPM1-2763",
+      "CMH-118"
+     ],
+     "cds": [
+      "BCD 15865-11/11"
+     ]
+    },
+    {
+     "number": "268",
+     "masters": [
+      "BS-063783-1"
+     ],
+     "title": "Wabash Cannon Ball",
+     "singles": [
+      "unissued/lost"
+     ]
+    },
+    {
+     "number": "269",
+     "masters": [
+      "BS-067991-1"
+     ],
+     "title": "Dark And Stormy Weather",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Bb B-8868"
+     ],
+     "albums": [
+      "CMH-118"
+     ],
+     "cds": [
+      "BCD 15865-11/12"
+     ]
+    },
+    {
+     "number": "270",
+     "masters": [
+      "BS-067992-1"
+     ],
+     "title": "In The Valley Of The Shenandoah",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Bb B-8868"
+     ],
+     "cds": [
+      "BCD 15865-11/13"
+     ]
+    },
+    {
+     "number": "271",
+     "masters": [
+      "BS-067993-1"
+     ],
+     "title": "Girl On The Greenbrier Shore",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Bb B-8947"
+     ],
+     "albums": [
+      "CMH-118"
+     ],
+     "cds": [
+      "BCD 15865-11/14"
+     ]
+    },
+    {
+     "number": "272",
+     "masters": [
+      "BS-067994-1"
+     ],
+     "title": "Something Got A Hold Of Me",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "Bb B-8947"
+     ],
+     "cds": [
+      "BCD 15865-11/15"
+     ]
+    },
+    {
+     "number": "273",
+     "masters": [
+      "BS-067995-1"
+     ],
+     "title": "Fifty Miles Of Elbow Room",
+     "writers": [
+      "Rev. F.W. McGee"
+     ],
+     "singles": [
+      "Bb B-9026"
+     ],
+     "albums": [
+      "ACL1-0501",
+      "CMH-118"
+     ],
+     "cds": [
+      "BCD 15865-11/16"
+     ]
+    },
+    {
+     "number": "274",
+     "masters": [
+      "BS-067996-1"
+     ],
+     "title": "Keep On The Firing Line",
+     "writers": [
+      "Alphus LeFevre",
+      "Bessie Frances Hatcher"
+     ],
+     "singles": [
+      "Bb B-9026"
+     ],
+     "albums": [
+      "ACL1-0047"
+     ],
+     "cds": [
+      "BCD 15865-11/17"
+     ]
+    },
+    {
+     "number": "275",
+     "masters": [
+      "BS-067997-1"
+     ],
+     "title": "The Wave On The Sea",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "RCA 33-0512"
+     ],
+     "cds": [
+      "BCD 15865-11/18"
+     ]
+    },
+    {
+     "number": "276",
+     "masters": [
+      "BS-067998-1"
+     ],
+     "title": "The Rambling Boy",
+     "writers": [
+      "Carter",
+      "traditional"
+     ],
+     "singles": [
+      "RCA 33-0512"
+     ],
+     "cds": [
+      "BCD 15865-11/19"
+     ]
+    },
+    {
+     "number": "277",
+     "masters": [
+      "BS-067999-1"
+     ],
+     "title": "You're Gonna Be Sorry You Let Me Down",
+     "writers": [
+      "Carter"
+     ],
+     "singles": [
+      "RCA CNV-105"
+     ],
+     "albums": [
+      "CAS-2473"
+     ],
+     "cds": [
+      "BCD 15865-11/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Radio transcriptions, 1936",
+   "date": "June 10, 1936",
+   "place": "Radio transcriptions",
+   "personnel": [
+    {
+     "name": "Carter Family",
+     "role": "group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "R1",
+     "title": "No Depression In Heaven",
+     "writers": [
+      "James D. Vaughan"
+     ],
+     "albums": [
+      "OHS-90045"
+     ],
+     "cds": [
+      "BCD 15865-8/14"
+     ]
+    },
+    {
+     "number": "R2",
+     "title": "My Native Home",
+     "writers": [
+      "Carter"
+     ],
+     "albums": [
+      "OHS-90045"
+     ],
+     "cds": [
+      "BCD 15865-8/15"
+     ]
+    },
+    {
+     "number": "R3",
+     "title": "Jealous Hearted Me",
+     "writers": [
+      "Carter"
+     ],
+     "albums": [
+      "OHS-90045"
+     ],
+     "cds": [
+      "BCD 15865-8/16"
+     ]
+    },
+    {
+     "number": "R4",
+     "title": "A Distant Land To Roam",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "albums": [
+      "OHS-90045"
+     ],
+     "cds": [
+      "BCD 15865-8/17"
+     ]
+    },
+    {
+     "number": "R5",
+     "title": "I'm Working On A Building",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "albums": [
+      "OHS-90045"
+     ],
+     "cds": [
+      "BCD 15865-8/18"
+     ]
+    },
+    {
+     "number": "R6",
+     "title": "East Virginia Blues",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "albums": [
+      "OHS-90045"
+     ],
+     "cds": [
+      "BCD 15865-8/19"
+     ]
+    },
+    {
+     "number": "R7",
+     "title": "Dixie Darling",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "albums": [
+      "OHS-90045"
+     ],
+     "cds": [
+      "BCD 15865-8/20"
+     ]
+    },
+    {
+     "number": "R8",
+     "title": "Keep On The Sunny Side",
+     "writers": [
+      "A.P. Carter",
+      "J. Howard Entwisle",
+      "Ada Blenkhorn"
+     ],
+     "albums": [
+      "OHS-90045"
+     ],
+     "cds": [
+      "BCD 15865-8/21"
+     ]
+    },
+    {
+     "number": "R9",
+     "title": "Kissin' Is A Crime",
+     "writers": [
+      "Carter"
+     ],
+     "albums": [
+      "OHS-90045"
+     ],
+     "cds": [
+      "BCD 15865-8/22"
+     ]
+    },
+    {
+     "number": "R10",
+     "title": "Single Girl, Married Girl",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "albums": [
+      "OHS-90045"
+     ],
+     "cds": [
+      "BCD 15865-8/23"
+     ]
+    },
+    {
+     "number": "R11",
+     "title": "Little Darling Pal Of Mine",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "albums": [
+      "OHS-90045"
+     ],
+     "cds": [
+      "BCD 15865-8/24"
+     ]
+    },
+    {
+     "number": "R12",
+     "title": "Lonesome Valley",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "OHS-90045"
+     ],
+     "cds": [
+      "BCD 15865-8/25"
+     ]
+    },
+    {
+     "number": "R13",
+     "title": "Cannonball Blues",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "albums": [
+      "OHS-90045"
+     ],
+     "cds": [
+      "BCD 15865-8/26"
+     ]
+    },
+    {
+     "number": "R14",
+     "title": "Happy Or Lonesome",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "albums": [
+      "OHS-90045"
+     ],
+     "cds": [
+      "BCD 15865-8/27"
+     ]
+    },
+    {
+     "number": "R15",
+     "title": "Are You Lonesome Tonight",
+     "writers": [
+      "Lou Handman",
+      "Roy Turk"
+     ],
+     "albums": [
+      "OHS-90045"
+     ],
+     "cds": [
+      "BCD 15865-9/1"
+     ]
+    },
+    {
+     "number": "R16",
+     "title": "Just Another Broken Heart",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "albums": [
+      "OHS-90045"
+     ],
+     "cds": [
+      "BCD 15865-9/2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Nos. R1–R16 were added here. MusicBrainz has them as a radio transcription of June 10, 1936. Praguefrank’s list of albums has the same 16 titles on Old Homestead OHS-90045, “From 1936 Radio Transcription”, but its list of sessions marks most of them as “alt.” takes of the studio recordings on BCD 15865."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Interviews and songs, 1963 and 1973",
+   "date": "April 24, 1963",
+   "place": "Home of Sara Carter Bayes, Angel's Camp, California",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "interview"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "interview"
+    },
+    {
+     "name": "Ed Kahn",
+     "role": "interviewer"
+    },
+    {
+     "name": "Mike Seeger",
+     "role": "interviewer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "C1",
+     "title": "Sara & Maybelle Carter Interview, April 24, 1963",
+     "cds": [
+      "BCD 15865-12/1"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Nos. C1–C19 were added here. According to the CD case, Ed Kahn and Mike Seeger taped this interview at the home of Sara and her husband Coy Bayes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Interviews and songs, 1963 and 1973",
+   "date": "April 23, 1963",
+   "place": "Home of Sara Carter Bayes, Angel's Camp, California",
+   "personnel": [
+    {
+     "name": "Sara Carter",
+     "role": "performer"
+    },
+    {
+     "name": "Maybelle Carter",
+     "role": "performer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "C2",
+     "title": "The Ship That Never Returned",
+     "writers": [
+      "Henry Clay Work"
+     ],
+     "cds": [
+      "BCD 15865-12/2"
+     ]
+    },
+    {
+     "number": "C3",
+     "title": "Jesse James",
+     "cds": [
+      "BCD 15865-12/3"
+     ]
+    },
+    {
+     "number": "C4",
+     "title": "I Was Born 4000 Years Ago",
+     "cds": [
+      "BCD 15865-12/4"
+     ]
+    },
+    {
+     "number": "C5",
+     "title": "I'm Leaving You",
+     "cds": [
+      "BCD 15865-12/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Nos. C2–C5 were recorded by Kahn and Seeger at Sara’s home on April 23, 1963, according to the CD case."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Interviews and songs, 1963 and 1973",
+   "date": "1973",
+   "place": "Interview LP for disc jockeys",
+   "personnel": [
+    {
+     "name": "Maybelle Carter",
+     "role": "interview"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "C6",
+     "title": "Re-Autoharp/Fingerpicking/Allie Lee Intro",
+     "cds": [
+      "BCD 15865-12/6"
+     ]
+    },
+    {
+     "number": "C7",
+     "title": "Her Favorite Guitar Pickers",
+     "cds": [
+      "BCD 15865-12/7"
+     ]
+    },
+    {
+     "number": "C8",
+     "title": "The First Grand Ole Opry Appearance",
+     "cds": [
+      "BCD 15865-12/8"
+     ]
+    },
+    {
+     "number": "C9",
+     "title": "How The Maybelle Style Developed",
+     "cds": [
+      "BCD 15865-12/9"
+     ]
+    },
+    {
+     "number": "C10",
+     "title": "Thank You's From Musicians",
+     "cds": [
+      "BCD 15865-12/10"
+     ]
+    },
+    {
+     "number": "C11",
+     "title": "Do You Still Have Your Original Guitar?",
+     "cds": [
+      "BCD 15865-12/11"
+     ]
+    },
+    {
+     "number": "C12",
+     "title": "An Autoharp Discussion",
+     "cds": [
+      "BCD 15865-12/12"
+     ]
+    },
+    {
+     "number": "C13",
+     "title": "The Wildwood Flower Discussion",
+     "cds": [
+      "BCD 15865-12/13"
+     ]
+    },
+    {
+     "number": "C14",
+     "title": "The Floyd Cramer Reference",
+     "cds": [
+      "BCD 15865-12/14"
+     ]
+    },
+    {
+     "number": "C15",
+     "title": "The Kids Dig That Style/The College Audience",
+     "cds": [
+      "BCD 15865-12/15"
+     ]
+    },
+    {
+     "number": "C16",
+     "title": "How Many Songs Did You Record in Your Career?",
+     "cds": [
+      "BCD 15865-12/16"
+     ]
+    },
+    {
+     "number": "C17",
+     "title": "The Early Recording And Radio Background",
+     "cds": [
+      "BCD 15865-12/17"
+     ]
+    },
+    {
+     "number": "C18",
+     "title": "Early Record Sales",
+     "cds": [
+      "BCD 15865-12/18"
+     ]
+    },
+    {
+     "number": "C19",
+     "title": "Discussion About A.P. And Sara Carter",
+     "cds": [
+      "BCD 15865-12/19"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Nos. C6–C19 were first on an LP that was “circulated to US disc jockeys in 1973”, according to the CD case."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "BCD 15865": "In The Shadow Of Clinch Mountain",
+  "CAL-586": "The Original And Great Carter Family",
+  "HL 7280": "The Famous Carter Family",
+  "LPM-2772": "'Mid The Green Fields Of Virginia",
+  "DL 4404": "The Carter Family",
+  "HL 7300": "Great Original Recordings By The Carter Family",
+  "DL 4557": "More Favorites By The Carter Family",
+  "HL 7344": "Home Among The Hills",
+  "HL 7396": "Great Sacred Songs",
+  "HL 7422": "Country Sounds Of The Original Carter Family",
+  "CAS-2473": "Lonesome Pine Special",
+  "CAS-2554": "More Golden Gems From The Original Carter Family",
+  "ACL1-0047": "My Old Cottage Home",
+  "ACL1-0501": "The Happiest Days Of All",
+  "CMH-107": "Volume 1 - Old Family Melodies",
+  "CMH-112": "The Original And Essential Carter Family",
+  "CMH-118": "The Carter Family, Vol. 4",
+  "VIM 4012": "The Carter Family: From The Southeast To The Southwest",
+  "CPM1-2763": "Legendary Performers, Vol. 1",
+  "ACM-8": "A Sacred Collection",
+  "ACM-15": "Early Classics",
+  "ACM-22": "Gold Watch And Chain, Volume III",
+  "OHS-90045": "From 1936 Radio Transcription",
+  "TLCW-06": "Country & Western Classics",
+  "MCAD-10088": "Country Music Hall Of Fame",
+  "KMCD-3811": "Country Music Hall Of Fame 1970"
+ },
+ "parts": [
+  {
+   "heading": "The Carter Family: recordings of 1927–1941",
+   "short": "1927–1941"
+  },
+  {
+   "heading": "Radio transcriptions, 1936",
+   "short": "1936"
+  },
+  {
+   "heading": "Interviews and songs, 1963 and 1973",
+   "short": "1963–1973"
+  }
+ ]
+}

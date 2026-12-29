@@ -1,0 +1,5258 @@
+{
+ "title": "Bobby Bare",
+ "page": "https://pkeane.github.io/discographies/bobby_bare/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Bobby Bare Sings Shel Silverstein Plus",
+   "number": "BCD 17570",
+   "period": "1972–1983",
+   "compilers": [
+    "Richard Weize",
+    "Dave Samuelson"
+   ]
+  }
+ ],
+ "labels": {
+  "APBO": "RCA single",
+  "PB": "RCA single",
+  "JB": "RCA single",
+  "GB": "RCA single",
+  "Co": "Columbia",
+  "APL": "RCA LP",
+  "CPL": "RCA LP",
+  "AYL": "RCA LP",
+  "KC": "Columbia LP",
+  "FC": "Columbia LP",
+  "JC": "Columbia LP",
+  "UA-LA": "United Artists LP",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "date": "June 15, 1972",
+   "details": "10:00-13:00",
+   "place": "Mercury Custom Recording Studio, 1512 Hawkins St., Nashville, Tennessee",
+   "producer": "Jerry Glenn Kennedy",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry Glenn Kennedy",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr.",
+     "role": "drums"
+    },
+    {
+     "name": "Hargus M. 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Charles R. 'Charlie' McCoy",
+     "role": "harmonica/vibes/organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "2-49824"
+     ],
+     "title": "Sylvia's Mother",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "Mercury 73317"
+     ],
+     "albums": [
+      "UA-LA-427-F"
+     ],
+     "cds": [
+      "BCD 15417",
+      "BCD 17570-3/13"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Overdub: July 14, 1972",
+     "personnel": [
+      {
+       "name": "Pete L. Rodis Drake",
+       "role": "steel guitar"
+      },
+      {
+       "name": "Jerry Glenn Kennedy",
+       "role": "Dobro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 11, 1972",
+   "details": "18:00-21:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "electric bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Hargus M. 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Charles R. 'Charlie' McCoy",
+     "role": "harmonica/vibes"
+    },
+    {
+     "name": "Roger Murrah, The Jordanaires",
+     "role": "vocal chorus#"
+    },
+    {
+     "name": "Bill Vandevort",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "2",
+     "masters": [
+      "BW-A4-1822"
+     ],
+     "title": "You Know Who*/**/***/#",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "APBO 0063"
+     ],
+     "albums": [
+      "APL1-0040"
+     ],
+     "cds": [
+      "BCD 17570-3/14"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: October 30, 1972, 14:00-17:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Fred F. Carter, Jr",
+       "role": "electric guitar/leader"
+      },
+      {
+       "name": "Pete L. Rodis Drake",
+       "role": "steel guitar"
+      },
+      {
+       "name": "Bill Rice",
+       "role": "guitar"
+      },
+      {
+       "name": "Chuck Seitz",
+       "role": "engineer"
+      }
+     ]
+    },
+    {
+     "heading": "**Overdub: October 31, 1972, 00:00-00:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Hoyt H. Hawkins, Mildred 'Millie' Kirkham, Neal Matthews Jr., Hugh Gordon Stoker, Raymond C. Walker Jr.",
+       "role": "vocal chorus"
+      }
+     ]
+    },
+    {
+     "heading": "***Overdub: January 25, 1973, 18:00-21:00; RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Norman Keith 'Buddy' Spicher",
+       "role": "fiddle/leader"
+      },
+      {
+       "name": "Chuck Seitz",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 28, 1973",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "Hollis 'Red Lane' DeLaughter",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Lloyd Lamar Green",
+     "role": "steel guitar/Dobro"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Ron O. Oates",
+     "role": "piano"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "3",
+     "masters": [
+      "CW-A4-1224"
+     ],
+     "title": "Lullabies, Legends And Lies",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "CPL2-0290"
+     ],
+     "cds": [
+      "BCD 15683",
+      "BCD 17570-1/1"
+     ]
+    },
+    {
+     "number": "4",
+     "masters": [
+      "CW-A4-1225"
+     ],
+     "title": "Bottomless Well",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "CPL2-0290"
+     ],
+     "cds": [
+      "BCD 15683",
+      "BCD 17570-1/11"
+     ]
+    },
+    {
+     "number": "5",
+     "masters": [
+      "CW-A4-1226"
+     ],
+     "title": "Paul",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "CPL2-0290"
+     ],
+     "cds": [
+      "BCD 15683",
+      "BCD 17570-1/2"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Overdub: May 17, 1973, 10:00-13:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Bill Rice",
+       "role": "guitar/piano"
+      },
+      {
+       "name": "Robert C. 'Bobby' Thompson",
+       "role": "banjo/leader"
+      },
+      {
+       "name": "Tommy Williams",
+       "role": "fiddle"
+      },
+      {
+       "name": "Danny Epps",
+       "role": "harmonica"
+      },
+      {
+       "name": "Roger Murrah, Bill Rice",
+       "role": "vocal chorus"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 28, 1973",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Robert C. 'Bobby' Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Hollis 'Red Lane' DeLaughter",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Harald 'Hal' Rugg",
+     "role": "steel guitar/Dobro"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry K. Carrigan",
+     "role": "drums"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "6",
+     "masters": [
+      "CW-A4-1228"
+     ],
+     "title": "The Winner*",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "PB 10556"
+     ],
+     "albums": [
+      "CPL2-0290",
+      "APL1-1786"
+     ],
+     "cds": [
+      "BCD 15683",
+      "BCD 17570-1/6"
+     ]
+    },
+    {
+     "number": "7",
+     "masters": [
+      "CW-A4-1229"
+     ],
+     "title": "She's My Ever Lovin' Machine*",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "CPL2-0290"
+     ],
+     "cds": [
+      "BCD 15683",
+      "BCD 17570-1/8"
+     ]
+    },
+    {
+     "number": "8",
+     "masters": [
+      "CW-A4-1230"
+     ],
+     "title": "Sure Hit Songwriters Pen",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "CPL2-0290"
+     ],
+     "cds": [
+      "BCD 15683",
+      "BCD 17570-1/13"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: May 17, 1973, 10:00-13:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Bill Rice",
+       "role": "guitar/piano"
+      },
+      {
+       "name": "Robert C. 'Bobby' Thompson",
+       "role": "banjo/leader"
+      },
+      {
+       "name": "Tommy Williams",
+       "role": "fiddle"
+      },
+      {
+       "name": "Danny Epps",
+       "role": "harmonica"
+      },
+      {
+       "name": "Roger Murrah, Bill Rice",
+       "role": "vocal chorus"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 14, 1973",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Lamar Green",
+     "role": "steel guitar/Dobro"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "9",
+     "masters": [
+      "CW-A4-1231"
+     ],
+     "title": "Marie Laveau*",
+     "writers": [
+      "Shel Silverstein",
+      "Baxter Taylor III"
+     ],
+     "singles": [
+      "APBO-0261",
+      "GB 10496"
+     ],
+     "albums": [
+      "CPL2-0290",
+      "AYL1-4118"
+     ],
+     "cds": [
+      "BCD 15683",
+      "BCD 17570-1/3"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "CW-A4-1232"
+     ],
+     "title": "Daddy What If*",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "APBO 0197",
+      "GB 10166"
+     ],
+     "albums": [
+      "CPL2-0290",
+      "CPL-1904",
+      "AYL1-4118"
+     ],
+     "cds": [
+      "BCD 15683",
+      "BCD 17570-1/4"
+     ]
+    },
+    {
+     "number": "11",
+     "masters": [
+      "CW-A4-1233"
+     ],
+     "title": "Rosalie's Good Eats Cafe*/**",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "CPL2-0290",
+      "AYL1-4118"
+     ],
+     "cds": [
+      "BCD 15683",
+      "BCD 17570-1/14"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: May 17, 1973, 10:00-13:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Bill Rice",
+       "role": "guitar/piano"
+      },
+      {
+       "name": "Robert C. 'Bobby' Thompson",
+       "role": "banjo/leader"
+      },
+      {
+       "name": "Tommy Williams",
+       "role": "fiddle"
+      },
+      {
+       "name": "Danny Epps",
+       "role": "harmonica"
+      },
+      {
+       "name": "Roger Murrah, Bill Rice",
+       "role": "vocal chorus"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    },
+    {
+     "heading": "**Overdub: December 12, 1974, 14:00-17:00; RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Glen Ray McGuirt",
+       "role": "steel guitar/leader"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 11, 1973",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Hollis 'Red Lane' DeLaughter",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Lamar Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joe Allen",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Ron O. Oates",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "12",
+     "masters": [
+      "CW-A4-1303"
+     ],
+     "title": "Rest Awhile",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "CPL2-0290"
+     ],
+     "cds": [
+      "BCD 15683",
+      "BCD 17570-1/10"
+     ]
+    },
+    {
+     "number": "13",
+     "masters": [
+      "CW-A4-1304"
+     ],
+     "title": "In The Hills Of Shiloh",
+     "writers": [
+      "Shel Silverstein",
+      "Jim Friedman"
+     ],
+     "albums": [
+      "CPL2-0290"
+     ],
+     "cds": [
+      "BCD 15683",
+      "BCD 17570-1/7"
+     ]
+    },
+    {
+     "number": "14",
+     "masters": [
+      "CW-A4-1305"
+     ],
+     "title": "The Mermaid",
+     "writers": [
+      "Shel Silverstein",
+      "Jim Friedman"
+     ],
+     "singles": [
+      "APBO 0261",
+      "GB 10496"
+     ],
+     "albums": [
+      "CPL2-0290",
+      "AYL1-4118"
+     ],
+     "cds": [
+      "BCD 15683",
+      "BCD 17570-1/9"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints “BCD 17570-9”, without the disc number. Disc 1 is added here from Bear Family’s dealer sheet."
+      }
+     ]
+    },
+    {
+     "number": "15",
+     "masters": [
+      "CW-A4-1306"
+     ],
+     "title": "The Wonderful Soup Stone",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "CPL2-0290"
+     ],
+     "cds": [
+      "BCD 15683",
+      "BCD 17570-1/5"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Overdub: May 17, 1973, 10:00-13:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Bill Rice",
+       "role": "guitar/piano"
+      },
+      {
+       "name": "Robert C. 'Bobby' Thompson",
+       "role": "banjo/leader"
+      },
+      {
+       "name": "Tommy Williams",
+       "role": "fiddle"
+      },
+      {
+       "name": "Danny Epps",
+       "role": "harmonica"
+      },
+      {
+       "name": "Roger Murrah, Bill Rice",
+       "role": "vocal chorus"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 17, 1973",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "guitar"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "16",
+     "masters": [
+      "CW-A4-1337"
+     ],
+     "title": "True Story",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "CPL2-0290"
+     ],
+     "cds": [
+      "BCD 15683",
+      "BCD 17570-1/12"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 18, 1974",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bobby Bare & Bill Rice",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "David 'Dave' C. Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Lamar Green",
+     "role": "steel guitar/Dobro"
+    },
+    {
+     "name": "Joe Allen",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Ron O. Oates",
+     "role": "piano"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "17",
+     "masters": [
+      "DW-A4-0955"
+     ],
+     "title": "Warm And Free**/****",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "PB-10223"
+     ],
+     "albums": [
+      "APL1-0906"
+     ],
+     "cds": [
+      "BCD 17570-2/7"
+     ]
+    },
+    {
+     "number": "18",
+     "masters": [
+      "DW-A4-0956"
+     ],
+     "title": "Back Home In Huntsville Again***",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "PB-10223"
+     ],
+     "albums": [
+      "APL1-0906"
+     ],
+     "cds": [
+      "BCD 17570-2/5"
+     ]
+    },
+    {
+     "number": "19",
+     "masters": [
+      "DW-A4-0957"
+     ],
+     "title": "Able Bodied Man*",
+     "writers": [
+      "Bill Rice",
+      "Jerry Foster"
+     ],
+     "albums": [
+      "APL1-0906"
+     ],
+     "cds": [
+      "BCD 17570-2/8"
+     ]
+    },
+    {
+     "number": "20",
+     "masters": [
+      "DW-A4-0958"
+     ],
+     "title": "Things To Sell",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-2/14"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: June 6, 1974, 10:00-13:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Lloyd Lamar Green",
+       "role": "leader/steel guitar"
+      },
+      {
+       "name": "Jerry W. Shook",
+       "role": "guitar"
+      },
+      {
+       "name": "Chuck Seitz",
+       "role": "engineer"
+      }
+     ]
+    },
+    {
+     "heading": "**Overdub: June 26, 1974, 10:00-13:00 & 14:00-17:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Roger Murrah, Bill Rice",
+       "role": "vocal chorus"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    },
+    {
+     "heading": "***Overdub: December 9, 1974, 18:00-21:00 & 22:00-1:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Lloyd Lamar Green",
+       "role": "leader/steel guitar"
+      },
+      {
+       "name": "David 'Dave' C. Kirby",
+       "role": "guitar"
+      },
+      {
+       "name": "Henry P. Strzelecki",
+       "role": "bass"
+      },
+      {
+       "name": "Hayward Bishop",
+       "role": "drums"
+      },
+      {
+       "name": "Hargus M. 'Pig' Robbins",
+       "role": "piano"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    },
+    {
+     "heading": "****Overdub: December 12, 1974, 14:00-17:00; RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Glen Ray McGuirt",
+       "role": "steel guitar/leader"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 15, 1974",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bobby Bare & Bill Rice",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "David 'Dave' C. Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Reggie G. Young",
+     "role": "guitar"
+    },
+    {
+     "name": "Harald 'Hal' Rugg",
+     "role": "steel guitar/Dobro"
+    },
+    {
+     "name": "Thomas Clarke 'Tommy' Cogbill",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larrie London' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "21",
+     "masters": [
+      "DW-A4-0959 **"
+     ],
+     "title": "Alimony",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "PB 10318"
+     ],
+     "albums": [
+      "AYL1-4118",
+      "APL1-0906"
+     ],
+     "cds": [
+      "BCD 17570-2/3"
+     ]
+    },
+    {
+     "number": "22",
+     "masters": [
+      "DW-A4-0960 **/***"
+     ],
+     "title": "It's Good To Know The Sun's Still Shinin' Somewhere",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-2/17"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "**Overdub: June 6, 1974, 10:00-13:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Lloyd Lamar Green",
+       "role": "leader/steel guitar"
+      },
+      {
+       "name": "Jerry W. Shook",
+       "role": "guitar"
+      },
+      {
+       "name": "Chuck Seitz",
+       "role": "engineer"
+      }
+     ]
+    },
+    {
+     "heading": "***Overdub: June 26, 1974, 10:00-13:00 & 14:00-17:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Roger Murrah, Bill Rice",
+       "role": "vocal chorus"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 16, 1974",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bobby Bare* & Bill Rice",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "David 'Dave' C. Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry W. Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Lamar Green",
+     "role": "steel guitar/Dobro"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "23",
+     "masters": [
+      "DW-A4-0964"
+     ],
+     "title": "Bottles And Boxes",
+     "writers": [
+      "Roger Murrah"
+     ],
+     "albums": [
+      "APL1-0906"
+     ],
+     "cds": [
+      "BCD 17570-2/10"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 24, 1974",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bobby Bare & Bill Rice#",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "David 'Dave' C. Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Lamar Green",
+     "role": "steel guitar/Dobro"
+    },
+    {
+     "name": "Thomas Clarke 'Tommy' Cogbill",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "24",
+     "masters": [
+      "DW-A4-1038"
+     ],
+     "title": "$100,000 In Pennies*/#",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-0906"
+     ],
+     "cds": [
+      "BCD 17570-2/9"
+     ]
+    },
+    {
+     "number": "25",
+     "masters": [
+      "DW-A4-1039"
+     ],
+     "title": "Door To Door*",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-2/15"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: June 26, 1974, 10:00-13:00 & 14:00-17:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Roger Murrah, Bill Rice",
+       "role": "vocal chorus"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 25, 1974",
+   "details": "Bobby Bare & The Family#, 10:00-13:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "David 'Dave' C. Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Lamar Green",
+     "role": "steel guitar/Dobro"
+    },
+    {
+     "name": "Thomas Clarke 'Tommy' Cogbill",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "26",
+     "masters": [
+      "DW-A4-1041"
+     ],
+     "title": "Hard Time Hungrys*",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-0906"
+     ],
+     "cds": [
+      "BCD 17570-2/1"
+     ]
+    },
+    {
+     "number": "27",
+     "masters": [
+      "DW-A4-1042"
+     ],
+     "title": "You Are#",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "PB 10096"
+     ],
+     "albums": [
+      "APL1-0700"
+     ],
+     "cds": [
+      "BCD 17570-3/7"
+     ]
+    },
+    {
+     "number": "28",
+     "masters": [
+      "DW-A4-1043"
+     ],
+     "title": "Singin' In The Kitchen**/#",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "PB 10096"
+     ],
+     "albums": [
+      "APL1-0700",
+      "CPL2-1286"
+     ],
+     "cds": [
+      "BCD 17570-3/1"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: June 26, 1974, 10:00-13:00 & 14:00-17:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Roger Murrah, Bill Rice",
+       "role": "vocal chorus"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    },
+    {
+     "heading": "**Overdub: July 9, 1974, 18:00-21:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Robert C. 'Bobby' Thompson",
+       "role": "leader/banjo"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 26, 1974",
+   "details": "Bobby Bare & The Family, 10:00-13:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "David 'Dave' C. Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Lamar Green",
+     "role": "steel guitar/Dobro"
+    },
+    {
+     "name": "Thomas Clarke 'Tommy' Cogbill",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "29",
+     "masters": [
+      "DW-A4-1044"
+     ],
+     "title": "The Unicorn*",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-0700"
+     ],
+     "cds": [
+      "BCD 17570-3/8"
+     ]
+    },
+    {
+     "number": "30",
+     "masters": [
+      "DW-A4-1045"
+     ],
+     "title": "The Monkey And The Elephant*",
+     "writers": [
+      "Shel Silverstein",
+      "Baxter Taylor III"
+     ],
+     "albums": [
+      "APL1-0700"
+     ],
+     "cds": [
+      "BCD 17570-3/2"
+     ]
+    },
+    {
+     "number": "31",
+     "masters": [
+      "DW-A4-1046"
+     ],
+     "title": "Ricky Ticky Song",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-0700"
+     ],
+     "cds": [
+      "BCD 17570-3/5"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: July 9, 1974, 18:00-21:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Robert C. 'Bobby' Thompson",
+       "role": "leader/banjo"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 26, 1974",
+   "details": "Bobby Bare & The Family, 14:00-17:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Billy R. Sanford",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Lamar Green",
+     "role": "steel guitar/Dobro"
+    },
+    {
+     "name": "Joe Allen",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "32",
+     "masters": [
+      "DW-A4-1047"
+     ],
+     "title": "She Thinks I Can",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-0700"
+     ],
+     "cds": [
+      "BCD 17570-3/10"
+     ]
+    },
+    {
+     "number": "33",
+     "masters": [
+      "DW-A4-1059"
+     ],
+     "title": "Lovin' You Anyway",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-0700"
+     ],
+     "cds": [
+      "BCD 17570-3/3"
+     ]
+    },
+    {
+     "number": "34",
+     "masters": [
+      "DW-A4-1060"
+     ],
+     "title": "The Giving Tree*",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-0700"
+     ],
+     "cds": [
+      "BCD 17570-3/6"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: June 26, 1974, 10:00-13:00 & 14:00-17:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Roger Murrah, Bill Rice",
+       "role": "vocal chorus"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 27, 1974",
+   "details": "*Bobby Bare, Jr. & Mama, **Jeannie Bare, 10:00-13:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "David 'Dave' C. Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Lamar Green",
+     "role": "steel guitar/Dobro"
+    },
+    {
+     "name": "Thomas Clarke 'Tommy' Cogbill",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano"
+    },
+    {
+     "name": "Jean A. Bare, Bobby Bare, Jr.",
+     "role": "vocal chorus"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "35",
+     "masters": [
+      "DW-A4-1061*"
+     ],
+     "title": "Where'd I Come From",
+     "writers": [
+      "Bill Rice",
+      "Jerry Foster"
+     ],
+     "singles": [
+      "PB-10037",
+      "GB 10497"
+     ],
+     "albums": [
+      "APL1-0700"
+     ],
+     "cds": [
+      "BCD 17570-3/4"
+     ]
+    },
+    {
+     "number": "36",
+     "masters": [
+      "DW-A4-1062**"
+     ],
+     "title": "Scarlet Ribbons",
+     "writers": [
+      "Evelyn Danzig",
+      "Jack O. Segal"
+     ],
+     "singles": [
+      "PB-10037",
+      "GB 10497"
+     ],
+     "albums": [
+      "APL1-0700"
+     ],
+     "cds": [
+      "BCD 17570-3/11"
+     ]
+    },
+    {
+     "number": "37",
+     "masters": [
+      "DW-A4-1063"
+     ],
+     "title": "Staying Here With Me",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-3/15"
+     ]
+    },
+    {
+     "number": "38",
+     "masters": [
+      "DW-A4-1068"
+     ],
+     "title": "Too Much Blues",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-2/13"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 2, 1974",
+   "details": "Bobby Bare & The Family, 18:00-21:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Bill Rice",
+     "role": "guitar"
+    },
+    {
+     "name": "Joe Allen",
+     "role": "bass"
+    },
+    {
+     "name": "Randy Cullers",
+     "role": "drums"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "39",
+     "masters": [
+      "DW-A4-1069"
+     ],
+     "title": "Cloudy Sky",
+     "writers": [
+      "Shel Silverstein",
+      "Baxter Taylor III"
+     ],
+     "albums": [
+      "APL1-0700"
+     ],
+     "cds": [
+      "BCD 17570-3/9"
+     ]
+    },
+    {
+     "number": "40",
+     "masters": [
+      "DW-A4-1070"
+     ],
+     "title": "See That Bluebird",
+     "writers": [
+      "Shel Silverstein",
+      "Mike Settle"
+     ],
+     "albums": [
+      "APL1-0700"
+     ],
+     "cds": [
+      "BCD 17570-3/12"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 9, 1974",
+   "details": "18:00-21:00 & 22:00-1:00",
+   "place": "RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bobby Bare* & Bill Rice",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "Lloyd Lamar Green",
+     "role": "steel guitar/leader"
+    },
+    {
+     "name": "Hollis 'Red Lane' DeLaughter",
+     "role": "guitar"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "David 'Dave' C. Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Hayward Bishop",
+     "role": "drums"
+    },
+    {
+     "name": "Hargus M. 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "41",
+     "masters": [
+      "DW-A4-1322"
+     ],
+     "title": "Lead Me Back Home",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-2/18"
+     ]
+    },
+    {
+     "number": "42",
+     "masters": [
+      "DW-A4-1323"
+     ],
+     "title": "Daddy's Been Around The House Too Long*/**",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "PB 10318"
+     ],
+     "albums": [
+      "APL1-0906"
+     ],
+     "cds": [
+      "BCD 17570-2/6"
+     ]
+    },
+    {
+     "number": "43",
+     "masters": [
+      "DW-A4-1324"
+     ],
+     "title": "Truck Driver, Truck Driver*",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-0906"
+     ],
+     "cds": [
+      "BCD 17570-2/11"
+     ]
+    },
+    {
+     "number": "44",
+     "masters": [
+      "DW-A4-1325"
+     ],
+     "title": "Two For A Dollar*",
+     "writers": [
+      "Bobby Gosh"
+     ],
+     "albums": [
+      "APL1-0906"
+     ],
+     "cds": [
+      "BCD 17570-2/4"
+     ]
+    },
+    {
+     "number": "45",
+     "masters": [
+      "DW-A4-1354"
+     ],
+     "title": "Poor Blues",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-2/16"
+     ]
+    },
+    {
+     "number": "46",
+     "masters": [
+      "DW-A4-1356"
+     ],
+     "title": "(Taxes On) The Farmer Feeds Us All*",
+     "writers": [
+      "trad., arr. Ry Cooder"
+     ],
+     "albums": [
+      "APL1-0906"
+     ],
+     "cds": [
+      "BCD 17570-2/2"
+     ]
+    },
+    {
+     "number": "47",
+     "masters": [
+      "DW-A4-1371"
+     ],
+     "title": "The Unemployment Line*",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-0906"
+     ],
+     "cds": [
+      "BCD 17570-2/12"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "**Overdub: December 9, 1974, 18:00-21:00; RCA Victor Studio B, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare & Bill Rice",
+     "personnel": [
+      {
+       "name": "Bobby Bare, Jr., Cari J. Bare, Jean A. Bare, Shannon A. Bare",
+       "role": "vocal chorus"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 13, 1975",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "James N. Colvard",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Theodore Irwin",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Dennis Locorriere",
+     "role": "rhythm guitar/leader"
+    },
+    {
+     "name": "Harald 'Hal' Rugg",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Ron O. Oates",
+     "role": "piano"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "48",
+     "masters": [
+      "EW-A4-0824"
+     ],
+     "title": "The Wheel",
+     "writers": [
+      "Shel Silverstein",
+      "Dennis Locorriere"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-3/16"
+     ]
+    },
+    {
+     "number": "49",
+     "masters": [
+      "EW-A4-0825"
+     ],
+     "title": "Love And Flowers*",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-3/17"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: June 16, 1975, 10:00-13:00; RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Steven A. Gibson",
+       "role": "lead guitar"
+      },
+      {
+       "name": "Russell E. Hicks",
+       "role": "steel guitar"
+      },
+      {
+       "name": "Ron O. Oates",
+       "role": "electric piano/leader"
+      },
+      {
+       "name": "*The Gary Paxton Singers",
+       "role": "Phil Forrest, Laverna Moore, Gary Paxton, Diane Tidwell: vocal chorus"
+      },
+      {
+       "name": "Al Pachucki",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 9, 1975",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bill Rice & Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "David 'Dave' C. Kirby",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Fred Koller",
+     "role": "rhythm guitar/leader"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "electric piano"
+    },
+    {
+     "name": "John P. 'Johnny' Gimble",
+     "role": "fiddle"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "50",
+     "masters": [
+      "EW-A4-0960"
+     ],
+     "title": "The Stranger*",
+     "writers": [
+      "Shel Silverstein",
+      "Murray Roman"
+     ],
+     "albums": [
+      "APL1-1222"
+     ],
+     "cds": [
+      "BCD 17570-3/18"
+     ]
+    },
+    {
+     "number": "51",
+     "masters": [
+      "EW-A4-0962"
+     ],
+     "title": "Chester",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-1222"
+     ],
+     "cds": [
+      "BCD 17570-3/19"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: September 9, 1975, 10:00-13:00; RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee; Producer: Bill Rice & Bobby Bare",
+     "personnel": [
+      {
+       "name": "Buddy Gene Emmons",
+       "role": "steel guitar/leader"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 12, 1976",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bill Rice & Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "John Lee Christopher, Jr",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton, Jr",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "David 'Dave' C. Kirby",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry K. Carrigan",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano"
+    },
+    {
+     "name": "Tommy Williams",
+     "role": "fiddle"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "52",
+     "masters": [
+      "FW-A4-0815"
+     ],
+     "title": "Bald Headed Woman",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-1786"
+     ],
+     "cds": [
+      "BCD 17570-3/20"
+     ]
+    },
+    {
+     "number": "53",
+     "masters": [
+      "FW-A4-0816"
+     ],
+     "title": "Baby Wants To Boogie*",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "PB-10790"
+     ],
+     "albums": [
+      "APL1-1786"
+     ],
+     "cds": [
+      "BCD 17570-3/21"
+     ]
+    },
+    {
+     "number": "54",
+     "masters": [
+      "FW-A4-0817"
+     ],
+     "title": "Brian Hennessey",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-1786"
+     ],
+     "cds": [
+      "BCD 17570-3/22"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: April 20, 1976, 14:00-17:00; RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee; Producer: Bill Rice & Bobby Bare",
+     "personnel": [
+      {
+       "name": "Buddy Gene Emmons",
+       "role": "steel guitar/Dobro"
+      },
+      {
+       "name": "Tommy Williams",
+       "role": "fiddle/leader"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 12, 1976",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bill Rice & Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "John Lee Raymond Q. 'Ray' Edenton, Jr",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "David 'Dave' C. Kirby",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano/leader"
+    },
+    {
+     "name": "Tommy Williams",
+     "role": "fiddle"
+    },
+    {
+     "name": "Bobby Bare, Jr., Jean A. Bare, Shannon Bare",
+     "role": "vocal chorus"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "55",
+     "masters": [
+      "FW-A4-0818"
+     ],
+     "title": "Climbin' The Ladder And Climbin' The Walls",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-1786"
+     ],
+     "cds": [
+      "BCD 17570-3/23"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“John Lee Raymond Q. ‘Ray’ Edenton, Jr” is printed for this session and for those of April 13 (14:00), April 15 and October 29, 1976, and January 11, 1977. The morning session of April 12 has two musicians, John Lee Christopher, Jr and Raymond Q. ‘Ray’ Edenton, Jr, so Christopher’s surname may have been left out."
+      }
+     ]
+    },
+    {
+     "number": "56",
+     "masters": [
+      "FW-A4-0819"
+     ],
+     "title": "Sweet Larraine",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-4/1"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 13, 1976",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bill Rice & Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "John Christopher",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "David 'Dave' C. Kirby",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Buddy G. Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums/leader"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano"
+    },
+    {
+     "name": "Tommy Williams",
+     "role": "fiddle"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "57",
+     "masters": [
+      "FW-A4-0822"
+     ],
+     "title": "Yes, Mr. Rodgers",
+     "writers": [
+      "Fred Koller",
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-1786"
+     ],
+     "cds": [
+      "BCD 17570-3/24"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 13, 1976",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bill Rice & Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "John Lee Raymond Q. 'Ray' Edenton, Jr",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "David 'Dave' C. Kirby",
+     "role": "rhythm guitar/leader"
+    },
+    {
+     "name": "Buddy G. Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano"
+    },
+    {
+     "name": "Tommy Williams",
+     "role": "fiddle"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "58",
+     "masters": [
+      "FW-A4-0825"
+     ],
+     "title": "Dirty Ol' Me",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued*"
+     ]
+    },
+    {
+     "number": "59",
+     "masters": [
+      "FW-A4-0826"
+     ],
+     "title": "Lemme Be Somethin'",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-4/2"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "* FW-A4-0825 may have been used as a basic track for: GW-A4-2463"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 15, 1976",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bill Rice & Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "John Lee Raymond Q. 'Ray' Edenton, Jr",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Hollis 'Red Lane' DeLaughter",
+     "role": "rhythm guitar/leader"
+    },
+    {
+     "name": "David 'Dave' C. Kirby",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ted Reynolds",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry K. Carrigan",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "60",
+     "masters": [
+      "FW-A4-0838"
+     ],
+     "title": "Vince*",
+     "writers": [
+      "Larry Wilkerson",
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-1786"
+     ],
+     "cds": [
+      "BCD 17570-4/3"
+     ]
+    },
+    {
+     "number": "61",
+     "masters": [
+      "FW-A4-0840"
+     ],
+     "title": "Make It Pretty For Me Baby*",
+     "writers": [
+      "Shel Silverstein",
+      "Fred Koller"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-4/4"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: April 20, 1976, 14:00-17:00; RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee; Producer: Bill Rice & Bobby Bare",
+     "personnel": [
+      {
+       "name": "Buddy Gene Emmons",
+       "role": "steel guitar/Dobro"
+      },
+      {
+       "name": "Tommy Williams",
+       "role": "fiddle/leader"
+      },
+      {
+       "name": "Tom Pick",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 29, 1976",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bill Rice & Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "Jeannie Bare",
+     "role": "vocal*"
+    },
+    {
+     "name": "John Lee Raymond Q. 'Ray' Edenton, Jr",
+     "role": "guitar"
+    },
+    {
+     "name": "Hollis 'Red Lane' DeLaughter",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "David 'Dave' C. Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Lamar Green",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry K. Carrigan",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "62",
+     "masters": [
+      "FW-A4-1074"
+     ],
+     "title": "Vegas*",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "PB-10852"
+     ],
+     "cds": [
+      "BCD 17570-4/5"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 11, 1977",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bill Rice & Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "John Lee Raymond Q. 'Ray' Edenton, Jr",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "Benny 'Ben Keith' Schaeufele",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass/leader"
+    },
+    {
+     "name": "James Carlisle Isbell",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "piano"
+    },
+    {
+     "name": "Lloyd Lamar Green",
+     "role": "Dobro"
+    },
+    {
+     "name": "Tom Pick",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "63",
+     "masters": [
+      "GW-A4-2412"
+     ],
+     "title": "Me And Jimmie Rodgers",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-2335",
+      "BFD 228"
+     ],
+     "cds": [
+      "BCD 17570-6/14"
+     ]
+    },
+    {
+     "number": "64",
+     "masters": [
+      "GW-A4-2413"
+     ],
+     "title": "They Won't Let Us Show It At The Beach*/**",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-2335",
+      "BFD 228"
+     ],
+     "cds": [
+      "BCD 17570-6/10"
+     ]
+    },
+    {
+     "number": "65",
+     "masters": [
+      "GW-A4-2414"
+     ],
+     "title": "Livin' Legend",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-2335",
+      "BFD 228"
+     ],
+     "cds": [
+      "BCD 17570-6/9"
+     ]
+    },
+    {
+     "number": "66",
+     "masters": [
+      "GW-A4-2415"
+     ],
+     "title": "Paintin' Her Fingernails*/**",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-2335",
+      "BFD 228"
+     ],
+     "cds": [
+      "BCD 17570-6/6"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: January 19, 1977, 14:00-17:00; Fireside Studio, Nashville, Tennessee; Producer: Bill Rice & Bobby Bare",
+     "personnel": [
+      {
+       "name": "Thomas Dale Sellers",
+       "role": "guitar/leader"
+      },
+      {
+       "name": "Tom Pick & Roy Shockley",
+       "role": "engineer"
+      }
+     ]
+    },
+    {
+     "heading": "**Overdub: January 20, 1977, 18:00-21:00; Fireside Studio, Nashville, Tennessee; Producer: Bill Rice & Bobby Bare",
+     "personnel": [
+      {
+       "name": "Tony Migliore",
+       "role": "piano/leader"
+      },
+      {
+       "name": "Tom Pick & Roy Shockley",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 12, 1977",
+   "details": "14:00-17:00 & 18:00-21:00",
+   "place": "RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bill Rice & Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton, Jr",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Benny 'Ben Keith' Schaeufele",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "James Carlisle Isbell",
+     "role": "drums"
+    },
+    {
+     "name": "Ron O. Oates",
+     "role": "piano"
+    },
+    {
+     "name": "Lloyd Lamar Green",
+     "role": "Dobro"
+    },
+    {
+     "name": "Tom Pick & Roy Shockley",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "67",
+     "masters": [
+      "GW-A4-2416"
+     ],
+     "title": "Red-Neck Hippie Romance (unedited)",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "PB 11037",
+      "JB 11037"
+     ],
+     "albums": [
+      "APL1-2335",
+      "BFD 228"
+     ],
+     "cds": [
+      "BCD 17570-6/2"
+     ]
+    },
+    {
+     "number": "68",
+     "masters": [
+      "GW-A4-2417"
+     ],
+     "title": "The Diet Song",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-2335",
+      "BFD 228"
+     ],
+     "cds": [
+      "BCD 17570-6/5"
+     ]
+    },
+    {
+     "number": "69",
+     "masters": [
+      "GW-A4-2418"
+     ],
+     "title": "I Can't Sleep",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-6/8"
+     ]
+    },
+    {
+     "number": "70",
+     "masters": [
+      "GW-A4-2419"
+     ],
+     "title": "Great American Saturday Night",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-2335",
+      "BFD 228"
+     ],
+     "cds": [
+      "BCD 17570-6/1"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The dealer sheet and MusicBrainz list the title again as disc 6, track 16. The book does not mention a second version. Praguefrank lists a reprise, possibly from this session."
+      }
+     ]
+    },
+    {
+     "number": "71",
+     "masters": [
+      "GW-A4-2420"
+     ],
+     "title": "Someone To Talk To*/**",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-2335",
+      "BFD 228"
+     ],
+     "cds": [
+      "BCD 17570-6/15"
+     ]
+    },
+    {
+     "number": "72",
+     "masters": [
+      "GW-A4-2421"
+     ],
+     "title": "Kids Today",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-6/3"
+     ]
+    },
+    {
+     "number": "00",
+     "masters": [
+      "GW-A4-2632"
+     ],
+     "title": "Red-Neck Hippie Romance (edited for radio play)",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "JB-11037"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: January 19, 1977, 14:00-17:00; Fireside Studio, Nashville, Tennessee; Producer: Bill Rice & Bobby Bare",
+     "personnel": [
+      {
+       "name": "Thomas Dale Sellers",
+       "role": "guitar/leader"
+      },
+      {
+       "name": "Tom Pick & Roy Shockley",
+       "role": "engineer"
+      }
+     ]
+    },
+    {
+     "heading": "**Overdub: January 20, 1977, 18:00-21:00; Fireside Studio, Nashville, Tennessee; Producer: Bill Rice & Bobby Bare",
+     "personnel": [
+      {
+       "name": "Tony Migliore",
+       "role": "piano/leader"
+      },
+      {
+       "name": "Tom Pick & Roy Shockley",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 14, 1977",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, 806 17th Avenue South, Nashville, Tennessee",
+   "producer": "Bill Rice & Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Solomon",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry 'Chip Young' Stembridge",
+     "role": "guitar"
+    },
+    {
+     "name": "Benny 'Ben Keith' Schaeufele",
+     "role": "steel guitar/leader"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "James Carlisle Isbell",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby Ogdin",
+     "role": "piano"
+    },
+    {
+     "name": "Bill Vandevort",
+     "role": "engineer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "73",
+     "masters": [
+      "GW-A4-2432"
+     ],
+     "title": "The Day All The Yes Men Said No",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-2335",
+      "BFD 228"
+     ],
+     "cds": [
+      "BCD 17570-6/11"
+     ]
+    },
+    {
+     "number": "74",
+     "masters": [
+      "GW-A4-2433"
+     ],
+     "title": "Time*/**",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-2335",
+      "BFD 228"
+     ],
+     "cds": [
+      "BCD 17570-6/12"
+     ]
+    },
+    {
+     "number": "75",
+     "masters": [
+      "GW-A4-2434"
+     ],
+     "title": "Whiplash Will",
+     "writers": [
+      "Fred Koller",
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-2335",
+      "BFD 228"
+     ],
+     "cds": [
+      "BCD 17570-6/13"
+     ]
+    },
+    {
+     "number": "76",
+     "masters": [
+      "GW-A4-2435"
+     ],
+     "title": "Goodnight Little House Plant",
+     "writers": [
+      "Fred Koller",
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "APL1-2335",
+      "BFD 228"
+     ],
+     "cds": [
+      "BCD 17570-6/7"
+     ]
+    },
+    {
+     "number": "77",
+     "masters": [
+      "GW-A4-2463"
+     ],
+     "title": "Dirty Ol' Me",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-6/4"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Although assigned an RCA catalog number, APL1-2335 was never released. It was finally issued on BFD 228, March 2020."
+      }
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: January 19, 1977, 14:00-17:00; Fireside Studio, Nashville, Tennessee; Producer: Bill Rice & Bobby Bare",
+     "personnel": [
+      {
+       "name": "Thomas Dale Sellers",
+       "role": "guitar/leader"
+      },
+      {
+       "name": "Tom Pick & Roy Shockley",
+       "role": "engineer"
+      }
+     ]
+    },
+    {
+     "heading": "**Overdub: January 20, 1977, 18:00-21:00; Fireside Studio, Nashville, Tennessee; Producer: Bill Rice & Bobby Bare",
+     "personnel": [
+      {
+       "name": "Tony Migliore",
+       "role": "piano/leader"
+      },
+      {
+       "name": "Tom Pick & Roy Shockley",
+       "role": "engineer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 10, 1977",
+   "details": "10:00-13:00",
+   "place": "Columbia Studio B, 34 Music Square East, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "John Lee Christopher, Jr",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton, Jr",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Benny 'Ben Keith' Schaeufele",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joe Osborn",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby Emmons",
+     "role": "keyboards"
+    },
+    {
+     "name": "Fletcher B. 'Biff' Watson",
+     "role": "synthesizer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "78",
+     "masters": [
+      "NCO 127 048"
+     ],
+     "title": "The Jungle To The Zoo",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-4/9"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Overdub: November 8, 1977, 14:00-17:00; Columbia Studio, 34 Music Square East, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "David C. Gillon",
+       "role": "lead guitar"
+      },
+      {
+       "name": "Kenneth Smith",
+       "role": "bass guitar/leader"
+      },
+      {
+       "name": "Fletcher B. 'Biff' Watson",
+       "role": "synthesizer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 10, 1977",
+   "details": "14:00-17:00",
+   "place": "Columbia Studio B, 34 Music Square East, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "John Lee Christopher, Jr",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton, Jr",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Benny 'Ben Keith' Schaeufele",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joe Osborn",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Charles 'Chuck' Cochran",
+     "role": "keyboards"
+    },
+    {
+     "name": "Bobby Emmons",
+     "role": "keyboards"
+    },
+    {
+     "name": "Fletcher B. 'Biff' Watson",
+     "role": "synthesizer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "79",
+     "masters": [
+      "NCO 127 045"
+     ],
+     "title": "February Snow*",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "KC 35314"
+     ],
+     "cds": [
+      "BCD 17570-4/7"
+     ]
+    },
+    {
+     "number": "80",
+     "masters": [
+      "NCO 127 044"
+     ],
+     "title": "It Ain't Easy",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-4/6"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: November 8, 1977, 18:00-21:00; Columbia Studio A, 34 Music Square East, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Robert J. 'Bobby' Bare",
+       "role": "vocal"
+      },
+      {
+       "name": "David C. Gillon",
+       "role": "lead guitar/leader"
+      },
+      {
+       "name": "Kenneth Smith",
+       "role": "bass guitar"
+      }
+     ]
+    },
+    {
+     "heading": "*Overdub: November 9, 1977, 10:00-13:00; Columbia Studio, 34 Music Square East, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Robert J. 'Bobby' Bare",
+       "role": "vocal"
+      },
+      {
+       "name": "David C. Gillon",
+       "role": "lead guitar"
+      },
+      {
+       "name": "Kenneth Smith",
+       "role": "bass guitar"
+      },
+      {
+       "name": "Thomas L. Kaelin",
+       "role": "drums/leader"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 11, 1977",
+   "details": "18:00-21:00",
+   "place": "Columbia Studio B, 34 Music Square East, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "John Lee Christopher, Jr",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Benny 'Ben Keith' Schaeufele",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ted Reynolds",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Jack Solomon",
+     "role": "guitar"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr.",
+     "role": "drums"
+    },
+    {
+     "name": "Charles 'Chuck' Cochran",
+     "role": "keyboards"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "keyboards"
+    },
+    {
+     "name": "Fletcher B. 'Biff' Watson",
+     "role": "synthesizer"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "81",
+     "masters": [
+      "NCO 127 046"
+     ],
+     "title": "Sing For The Song",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "KC 35314"
+     ],
+     "cds": [
+      "BCD 17570-4/8"
+     ]
+    },
+    {
+     "number": "82",
+     "masters": [
+      "NCO 127 047"
+     ],
+     "title": "Too Many Nights Alone*",
+     "writers": [
+      "Shel Silverstein",
+      "Even Stevens"
+     ],
+     "singles": [
+      "Co 3-10690"
+     ],
+     "albums": [
+      "KC 35314"
+     ],
+     "cds": [
+      "BCD 17570-4/10"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: November 8, 1977, 18:00-21:00; Columbia Studio A, 34 Music Square East, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Robert J. 'Bobby' Bare",
+       "role": "vocal"
+      },
+      {
+       "name": "David C. Gillon",
+       "role": "lead guitar/leader"
+      },
+      {
+       "name": "Kenneth Smith",
+       "role": "bass guitar"
+      }
+     ]
+    },
+    {
+     "heading": "*Overdub: November 9, 1977, 10:00-13:00; Columbia Studio, 34 Music Square East, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Robert J. 'Bobby' Bare",
+       "role": "vocal"
+      },
+      {
+       "name": "David C. Gillon",
+       "role": "lead guitar"
+      },
+      {
+       "name": "Kenneth Smith",
+       "role": "bass guitar"
+      },
+      {
+       "name": "Thomas L. Kaelin",
+       "role": "drums/leader"
+      }
+     ]
+    },
+    {
+     "heading": "*Overdub: November 22, 1977, 10:00-13:00; Columbia Studio, 34 Music Square East, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Fred F. Carter, Jr",
+       "role": "guitar/leader"
+      },
+      {
+       "name": "Michael Spriggs",
+       "role": "guitar"
+      }
+     ]
+    },
+    {
+     "heading": "*Overdub: November 23, 1977, 10:00-13:00; Columbia Studio, 34 Music Square East, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Shane Keister",
+       "role": "keyboards"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 25, 1977",
+   "details": "18:00-21:00",
+   "place": "Columbia Studio B, 34 Music Square East, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "John Lee Christopher, Jr",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton, Jr",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Benny 'Ben Keith' Schaeufele",
+     "role": "steel guitar/Dobro"
+    },
+    {
+     "name": "Joe Osborn",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "keyboards"
+    },
+    {
+     "name": "Willie Nelson, Waylon Jennings, Dennis Locorriere, Shel Silverstein",
+     "role": "vocals on NCO 127 053"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "83",
+     "masters": [
+      "NCO 127 053"
+     ],
+     "title": "Greasy Grit Gravy*",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "KC 35314"
+     ],
+     "cds": [
+      "BCD 17570-4/11"
+     ]
+    },
+    {
+     "number": "84",
+     "masters": [
+      "NCO 127 054"
+     ],
+     "title": "They Held Me Down",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-4/12"
+     ]
+    },
+    {
+     "number": "85",
+     "masters": [
+      "NCO 127 055"
+     ],
+     "title": "This Guitar Is For Sale",
+     "writers": [
+      "Shel Silverstein",
+      "Fred Koller"
+     ],
+     "albums": [
+      "KC 35314"
+     ],
+     "cds": [
+      "BCD 17570-4/13"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: November 8, 1977, 14:00-17:00; Columbia Studio, 34 Music Square East, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "David C. Gillon",
+       "role": "lead guitar"
+      },
+      {
+       "name": "Kenneth Smith",
+       "role": "bass guitar/leader"
+      },
+      {
+       "name": "Fletcher B. 'Biff' Watson",
+       "role": "synthesizer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 26, 1977",
+   "details": "10:00-13:00",
+   "place": "Columbia Studio B, 34 Music Square East, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "John Lee Christopher, Jr",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton, Jr",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Benny 'Ben Keith' Schaeufele",
+     "role": "steel guitar/Dobro"
+    },
+    {
+     "name": "Joe Osborn",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "keyboards"
+    },
+    {
+     "name": "Shel Silverstein",
+     "role": "vocal on NCO 127 059"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "86",
+     "masters": [
+      "NCO 127 056"
+     ],
+     "title": "There's An 18-Wheeler In Front Of The Ritz Hotel",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-4/14"
+     ]
+    },
+    {
+     "number": "87",
+     "masters": [
+      "NCO 127 058*"
+     ],
+     "title": "More Like The Movies",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-4/15"
+     ]
+    },
+    {
+     "number": "88",
+     "masters": [
+      "NCO 127 059"
+     ],
+     "title": "Hattie Halle And Big Dupree",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "KC 35314"
+     ],
+     "cds": [
+      "BCD 17570-4/16"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints KC 35314 in the column for 45s. It is the LP number, so it is in the LP column here. The LP cover pictured in the book, and Praguefrank, have the title as “Big Dupree”."
+      }
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: November 9, 1977, 18:00-21:00; Columbia Studio, 34 Music Square East, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "David C. Gillon",
+       "role": "lead guitar"
+      },
+      {
+       "name": "Kenneth Smith",
+       "role": "bass guitar"
+      },
+      {
+       "name": "Thomas L. Kaelin",
+       "role": "drums"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 28, 1977",
+   "details": "10:00-13:00",
+   "place": "Columbia Studio B, 34 Music Square East, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "John Lee Christopher, Jr",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton, Jr",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Benny 'Ben Keith' Schaeufele",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joe Osborn",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "keyboards"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "89",
+     "masters": [
+      "NCO 127 063"
+     ],
+     "title": "A Week On The Town (Gone As A Goose)*",
+     "writers": [
+      "Gary Sefton"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-5/3"
+     ]
+    },
+    {
+     "number": "90",
+     "masters": [
+      "NCO 127 064"
+     ],
+     "title": "Yard Full Of Rusty Cars",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "Co 3-10690"
+     ],
+     "albums": [
+      "KC 35314"
+     ],
+     "cds": [
+      "BCD 17570-5/4"
+     ]
+    },
+    {
+     "number": "91",
+     "masters": [
+      "NCO 127 065"
+     ],
+     "title": "When She Cries",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-5/5"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "“A Week On The Town (Gone As A Goose)” lacked a writer credit in the Columbia recording ledgers. Initially thought to be a Silverstein composition slated for release on KC 35314, later research revealed that Gary Sefton was the actual composer."
+      }
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: November 9, 1977, 18:00-21:00; Columbia Studio, 34 Music Square East, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "David C. Gillon",
+       "role": "lead guitar"
+      },
+      {
+       "name": "Kenneth Smith",
+       "role": "bass guitar"
+      },
+      {
+       "name": "Thomas L. Kaelin",
+       "role": "drums"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 28, 1977",
+   "details": "18:00-21:00",
+   "place": "Columbia Studio B, 34 Music Square East, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "John Lee Christopher, Jr",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Raymond Q. 'Ray' Edenton, Jr",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Benny 'Ben Keith' Schaeufele",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joe Osborn",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Ralph 'Larrie Londin' Gallant",
+     "role": "drums"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "keyboards"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "92",
+     "masters": [
+      "NCO 127 061"
+     ],
+     "title": "Nobody Wants To Go Home*",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-5/1"
+     ]
+    },
+    {
+     "number": "93",
+     "masters": [
+      "NCO 127 062"
+     ],
+     "title": "Childhood Hero",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "KC 35314"
+     ],
+     "cds": [
+      "BCD 17570-5/2"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Overdub Session: October 31, 1977 (18:00-21:00), Columbia Studio B, 34 Music Square East, Nashville, Tennessee; Producer: Bobby Bare; (4 songs - AFoM Contract) Charles L. Vaughn, Jr: guitar; John P. 'Johnny' Gimble: fiddle"
+      }
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: November 8, 1977, 14:00-17:00; Columbia Studio, 34 Music Square East, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "David C. Gillon",
+       "role": "lead guitar"
+      },
+      {
+       "name": "Kenneth Smith",
+       "role": "bass guitar/leader"
+      },
+      {
+       "name": "Fletcher B. 'Biff' Watson",
+       "role": "synthesizer"
+      }
+     ]
+    },
+    {
+     "heading": "*Overdub: November 9, 1977, 10:00-13:00; Columbia Studio, 34 Music Square East, Nashville, Tennessee; Producer: Bobby Bare",
+     "personnel": [
+      {
+       "name": "Robert J. 'Bobby' Bare",
+       "role": "vocal"
+      },
+      {
+       "name": "David C. Gillon",
+       "role": "lead guitar"
+      },
+      {
+       "name": "Kenneth Smith",
+       "role": "bass guitar"
+      },
+      {
+       "name": "Thomas L. Kaelin",
+       "role": "drums/leader"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 28, 1979",
+   "details": "14:00-17:00",
+   "place": "Soundshop, 1307 Division Street, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "Jerry Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Benny 'Ben Keith' Schaeufele",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Rich Alves",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Edward H. 'Eddie' Bayers",
+     "role": "drums"
+    },
+    {
+     "name": "Bob Emmons",
+     "role": "piano"
+    },
+    {
+     "name": "Hargus 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Terry Lee McMillan",
+     "role": "harmonica"
+    },
+    {
+     "name": "David L. Perkins",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "94",
+     "masters": [
+      "NCO 130 479"
+     ],
+     "title": "Some Days Are Diamonds (Some Days Are Stone)*",
+     "writers": [
+      "Dick Feller"
+     ],
+     "albums": [
+      "KC 36323"
+     ],
+     "cds": [
+      "BCD 17570-7/3"
+     ]
+    },
+    {
+     "number": "95",
+     "masters": [
+      "NCO 130 481"
+     ],
+     "title": "Rock Star's Lament",
+     "writers": [
+      "Fred Koller",
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "KC 36323"
+     ],
+     "cds": [
+      "BCD 17570-7/5"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: October 4, 1979, 14:00-17:00; Soundshop, 1307 Division Street, Nashville, Tennessee; Producer: Bobby Bare & Bill Rice",
+     "personnel": [
+      {
+       "name": "Phil Baugh",
+       "role": "guitar/leader"
+      },
+      {
+       "name": "Benny E. Martin",
+       "role": "fiddle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 28, 1979",
+   "details": "18:00-21:00",
+   "place": "Soundshop, 1307 Division Street, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "Jerry Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Benny 'Ben Keith' Schaeufele",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Rich Alves",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Edward H. 'Eddie' Bayers",
+     "role": "drums"
+    },
+    {
+     "name": "Bob Emmons",
+     "role": "piano"
+    },
+    {
+     "name": "Hargus 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Terry Lee McMillan",
+     "role": "harmonica"
+    },
+    {
+     "name": "David L. Perkins",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "96",
+     "masters": [
+      "NCO 130 476"
+     ],
+     "title": "Good For Nothing Blues (Funky Water)",
+     "writers": [
+      "Kris Kristofferson"
+     ],
+     "albums": [
+      "KC 36323"
+     ],
+     "cds": [
+      "BCD 17570-7/1"
+     ]
+    },
+    {
+     "number": "97",
+     "masters": [
+      "NCO 130 477"
+     ],
+     "title": "Numbers",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "Co 1-11170",
+      "Co 13-03135"
+     ],
+     "albums": [
+      "KC 36323"
+     ],
+     "cds": [
+      "BCD 17570-7/2"
+     ]
+    },
+    {
+     "number": "98",
+     "masters": [
+      "NCO 130 478"
+     ],
+     "title": "Down To My Last Come And Get Me",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 1, 1979",
+   "details": "14:00-17:00",
+   "place": "Soundshop, 1307 Division Street, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "David L. Perkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Robert C. 'Bobby' Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Benny 'Ben Keith' Schaeufele",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Rich Alves",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Edward H. 'Eddie' Bayers",
+     "role": "drums"
+    },
+    {
+     "name": "Bob Emmons",
+     "role": "piano"
+    },
+    {
+     "name": "Bobby Ogdin",
+     "role": "piano"
+    },
+    {
+     "name": "Terry Lee McMillan",
+     "role": "harmonica"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "99",
+     "masters": [
+      "NCO 130 482"
+     ],
+     "title": "Blind Willie Harper",
+     "writers": [
+      "Shel Silverstein",
+      "Jim Casey"
+     ],
+     "albums": [
+      "KC 36323"
+     ],
+     "cds": [
+      "BCD 17570-7/8"
+     ]
+    },
+    {
+     "number": "100",
+     "masters": [
+      "NCO 130 484"
+     ],
+     "title": "Crazy Again",
+     "writers": [
+      "Bob McDill"
+     ],
+     "albums": [
+      "KC 36323"
+     ],
+     "cds": [
+      "BCD 17570-7/6"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "NCO 130 485"
+     ],
+     "title": "Tecumseh Valley*",
+     "writers": [
+      "Townes Van Zandt"
+     ],
+     "albums": [
+      "KC 36323"
+     ],
+     "cds": [
+      "BCD 17570-7/7"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "*Overdub: October 4, 1979, 14:00-17:00; Soundshop, 1307 Division Street, Nashville, Tennessee; Producer: Bobby Bare & Bill Rice",
+     "personnel": [
+      {
+       "name": "Phil Baugh",
+       "role": "guitar/leader"
+      },
+      {
+       "name": "Benny E. Martin",
+       "role": "fiddle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 1, 1979",
+   "details": "18:00-21:00",
+   "place": "Soundshop, 1307 Division Street, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "Tom Corbett",
+     "role": "guitar"
+    },
+    {
+     "name": "David L. Perkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Robert C. 'Bobby' Thompson",
+     "role": "guitar"
+    },
+    {
+     "name": "Benny 'Ben Keith' Schaeufele",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Rich Alves",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Jerry Kroon",
+     "role": "drums"
+    },
+    {
+     "name": "Bob Emmons",
+     "role": "piano"
+    },
+    {
+     "name": "Bobby Ogdin",
+     "role": "piano"
+    },
+    {
+     "name": "Terry McMillan",
+     "role": "harmonica"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "102",
+     "masters": [
+      "NCO 130 581"
+     ],
+     "title": "I Can't Watch The Movie Anymore",
+     "writers": [
+      "Jerry Foster",
+      "Bill Rice"
+     ],
+     "albums": [
+      "KC 36323"
+     ],
+     "cds": [
+      "BCD 17570-7/13"
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "NCO 130 576"
+     ],
+     "title": "Rough On The Living",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "KC 36323"
+     ],
+     "cds": [
+      "BCD 17570-7/9"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "NCO 130 483"
+     ],
+     "title": "Down To My Last Come And Get Me (remake)",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "KC 36323"
+     ],
+     "cds": [
+      "BCD 17570-7/10"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 7, 1979",
+   "details": "14:00-17:00",
+   "place": "Soundshop, 1307 Division Street, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "David L. Perkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry W. Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Benny 'Ben Keith' Schaeufele",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Rich Alves",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Edward H. 'Eddie' Bayers",
+     "role": "drums"
+    },
+    {
+     "name": "Bob Emmons",
+     "role": "piano"
+    },
+    {
+     "name": "Hargus 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Terry McMillan",
+     "role": "harmonica"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "105",
+     "masters": [
+      "NCO 130 578"
+     ],
+     "title": "Tequila Sheila",
+     "writers": [
+      "Shel Silverstein",
+      "Mac Davis"
+     ],
+     "singles": [
+      "Co 1-11259"
+     ],
+     "albums": [
+      "KC 36323"
+     ],
+     "cds": [
+      "BCD 17570-7/4"
+     ]
+    },
+    {
+     "number": "106",
+     "masters": [
+      "NCO 130 579"
+     ],
+     "title": "When Hippies Get Older",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "Co 1-11170"
+     ],
+     "cds": [
+      "BCD 17570-5/9"
+     ]
+    },
+    {
+     "number": "107",
+     "masters": [
+      "NCO 130 580"
+     ],
+     "title": "Quaaludes Again",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "Co 1-11259"
+     ],
+     "albums": [
+      "KC 36323"
+     ],
+     "cds": [
+      "BCD 17570-7/11"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "NCO 130 582"
+     ],
+     "title": "Goin' Back To Texas",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "KC 36323"
+     ],
+     "cds": [
+      "BCD 17570-7/12"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 1, 1980",
+   "place": "L.S.I. Studio, Nashville, Tennessee; July 3 - July 8, 1980 sessions: Soundshop, 1307 Division Street, Nashville, Tennessee",
+   "producer": "Bobby Bare & Bill Rice",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "109",
+     "masters": [
+      "NCO 130 949"
+     ],
+     "title": "Drunk And Crazy",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "JC 36785"
+     ],
+     "cds": [
+      "BCD 17570-8/1"
+     ]
+    },
+    {
+     "number": "110",
+     "masters": [
+      "NCO 130 955"
+     ],
+     "title": "Song Of The South",
+     "writers": [
+      "Bob McDill"
+     ],
+     "albums": [
+      "JC 36785"
+     ],
+     "cds": [
+      "BCD 17570-8/8"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 3, 1980",
+   "place": "Soundshop, 1307 Division Street, Nashville, Tennessee",
+   "producer": "Bobby Bare & Bill Rice",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "David 'Spig' Davis",
+     "role": "organ*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "111",
+     "masters": [
+      "NCO 130 956"
+     ],
+     "title": "Appaloosa Rider",
+     "writers": [
+      "George M. Jones"
+     ],
+     "singles": [
+      "Co 11-02038"
+     ],
+     "albums": [
+      "JC 36785"
+     ],
+     "cds": [
+      "BCD 17570-8/9"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "NCO 130 953"
+     ],
+     "title": "If That Ain't Love",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "Co 11-11408"
+     ],
+     "albums": [
+      "JC 36785"
+     ],
+     "cds": [
+      "BCD 17570-8/5"
+     ]
+    },
+    {
+     "number": "113",
+     "masters": [
+      "NCO 130 960"
+     ],
+     "title": "Your Credit Card Won't Get You Into Heaven*",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "JC 36785"
+     ],
+     "cds": [
+      "BCD 17570-8/14"
+     ]
+    },
+    {
+     "number": "114",
+     "masters": [
+      "NCO 130 950"
+     ],
+     "title": "Food Blues",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "Co 1-11365"
+     ],
+     "albums": [
+      "JC 36785"
+     ],
+     "cds": [
+      "BCD 17570-8/2"
+     ]
+    },
+    {
+     "number": "115",
+     "masters": [
+      "NCO 130 951"
+     ],
+     "title": "The World's Last Truck Drivin' Man",
+     "writers": [
+      "Shel Silverstein",
+      "Robert Goldstein"
+     ],
+     "albums": [
+      "JC 36785"
+     ],
+     "cds": [
+      "BCD 17570-8/3"
+     ]
+    },
+    {
+     "number": "116",
+     "masters": [
+      "NCO 130 954"
+     ],
+     "title": "Rock And Roll Hotel",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "JC 36785"
+     ],
+     "cds": [
+      "BCD 17570-8/6"
+     ]
+    },
+    {
+     "number": "117",
+     "masters": [
+      "none"
+     ],
+     "title": "This Much Rain",
+     "writers": [
+      "Shel Silverstein",
+      "Dennis Morgan"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-8/7"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 8, 1980",
+   "place": "Soundshop, 1307 Division Street, Nashville, Tennessee",
+   "producer": "Bobby Bare & Bill Rice",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "Charles Edward 'Charlie' Daniels",
+     "role": "vocal/guitar*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "118",
+     "masters": [
+      "NCO 130 961"
+     ],
+     "title": "Bathroom Tissue Paper Letter",
+     "writers": [
+      "Edward Lee Pangborn"
+     ],
+     "albums": [
+      "JC 36785"
+     ],
+     "cds": [
+      "BCD 17570-8/10"
+     ]
+    },
+    {
+     "number": "119",
+     "masters": [
+      "NCO 130 957"
+     ],
+     "title": "Drinkin' And Druggin' And Watchin' TV",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "JC 36785"
+     ],
+     "cds": [
+      "BCD 17570-8/13"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "NCO 130 962"
+     ],
+     "title": "I've Never Gone To Bed With An Ugly Woman",
+     "writers": [
+      "Royal C. Bannon"
+     ],
+     "albums": [
+      "JC 36785"
+     ],
+     "cds": [
+      "BCD 17570-8/15"
+     ]
+    },
+    {
+     "number": "121",
+     "masters": [
+      "NCO 130 963"
+     ],
+     "title": "Desperados Waiting For A Train",
+     "writers": [
+      "Guy Clark"
+     ],
+     "albums": [
+      "JC 36785"
+     ],
+     "cds": [
+      "BCD 17570-8/16"
+     ]
+    },
+    {
+     "number": "122",
+     "masters": [
+      "NCO 130 958"
+     ],
+     "title": "Willie Jones*",
+     "writers": [
+      "Charlie Daniels"
+     ],
+     "singles": [
+      "Co 11-11408"
+     ],
+     "albums": [
+      "JC 36785"
+     ],
+     "cds": [
+      "BCD 17570-8/11"
+     ]
+    },
+    {
+     "number": "123",
+     "masters": [
+      "NCO 130 959"
+     ],
+     "title": "Gotta Get Rid Of This Band",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "JC 36785"
+     ],
+     "cds": [
+      "BCD 17570-8/12"
+     ]
+    },
+    {
+     "number": "124",
+     "masters": [
+      "NCO 130 952"
+     ],
+     "title": "I Can Almost See Houston From Here",
+     "writers": [
+      "Ray D. Willis"
+     ],
+     "albums": [
+      "JC 36785"
+     ],
+     "cds": [
+      "BCD 17570-8/4"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The album cover for JC 36785 credits two sets of musicians:"
+      },
+      {
+       "from": "source",
+       "text": "Set one: Robert J. 'Bobby' Bare: vocal; Raymond Q. 'Ray' Edenton, Jr: guitar; Jerry W. Shook: guitar; Fletcher 'Biff' Watson: guitar; Rich Alves: bass guitar; Henry P. Strzelecki: bass; Edward H. 'Eddie' Bayers: drums; Jerry Kroon: drums; Bob Emmons: piano; Hargus 'Pig' Robbins: piano; Terry Lee McMillan: harmonica"
+      },
+      {
+       "from": "source",
+       "text": "Set two (The Pulleybone - Bobby Bare's road band): Robert J. 'Bobby' Bare: vocal; Dave Harris: lead guitar/vocals; Tommy Hamilton: steel guitar/Dobro/slide guitar; Ken Smith: vocals/bass guitar; Gary Kubal: drums/percussion; Lewis Stephens: vocals/keyboards"
+      },
+      {
+       "from": "editor",
+       "text": "The LP cover pictured beside this list credits “Dave Hargis” on lead guitar, not Dave Harris. Praguefrank also has Hargis."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 11, 1981",
+   "place": "Jacks Tracks Studio A, 3102 Belmont Blvd., Nashville, Tennessee",
+   "producer": "Allen Reynolds",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "Jon Goin",
+     "role": "guitar"
+    },
+    {
+     "name": "David C. 'Dave' Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Chris Leuzinger",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy R. Sanford",
+     "role": "guitar"
+    },
+    {
+     "name": "Joe Allen",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Clark 'Tommy' Cogbill",
+     "role": "bass"
+    },
+    {
+     "name": "Gene Chrisman",
+     "role": "drums/percussion"
+    },
+    {
+     "name": "Kenneth M. 'Kenny' Malone",
+     "role": "drums/percussion"
+    },
+    {
+     "name": "Charles 'Chuck' Cochran",
+     "role": "keyboards"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "keyboards"
+    },
+    {
+     "name": "Denis H. Solee",
+     "role": "saxophone"
+    },
+    {
+     "name": "Allen Reynolds, Louis Nunley, Judy Rodman, Donna Sheridan, Hugh Gordon Stoker, Hurshel Wayne Wiginton",
+     "role": "background vocals"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "125",
+     "masters": [
+      "NCO 130 684"
+     ],
+     "title": "Cold Day In Hell",
+     "writers": [
+      "Shel Silverstein",
+      "Billy Ray Reynolds"
+     ],
+     "albums": [
+      "FC 37719"
+     ],
+     "cds": [
+      "BCD 17570-5/6"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 3, 1981",
+   "place": "Jacks Tracks Studio A, 3102 Belmont Blvd., Nashville, Tennessee",
+   "producer": "Allen Reynolds",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "Jon Goin",
+     "role": "guitar"
+    },
+    {
+     "name": "David C. 'Dave' Kirby",
+     "role": "guitar"
+    },
+    {
+     "name": "Chris Leuzinger",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy R. Sanford",
+     "role": "guitar"
+    },
+    {
+     "name": "Joe Allen",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Clark 'Tommy' Cogbill",
+     "role": "bass"
+    },
+    {
+     "name": "Gene Chrisman",
+     "role": "drums/percussion"
+    },
+    {
+     "name": "Kenneth M. 'Kenny' Malone",
+     "role": "drums/percussion"
+    },
+    {
+     "name": "Charles 'Chuck' Cochran",
+     "role": "keyboards"
+    },
+    {
+     "name": "Bobby R. Wood",
+     "role": "keyboards"
+    },
+    {
+     "name": "Denis H. Solee",
+     "role": "saxophone"
+    },
+    {
+     "name": "Allen Reynolds, Louis Nunley, Judy Rodman, Donna Sheridan, Hugh Gordon Stoker, Hurshel Wayne Wiginton",
+     "role": "background vocals"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "126",
+     "masters": [
+      "NCO 130 687"
+     ],
+     "title": "So Good To So Bad",
+     "writers": [
+      "Shel Silverstein",
+      "Robert Goldstein"
+     ],
+     "albums": [
+      "FC 37719"
+     ],
+     "cds": [
+      "BCD 17570-5/7"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 7, 1983",
+   "place": "Soundshop, 1307 Division Street, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "127",
+     "masters": [
+      "NCO 131 294"
+     ],
+     "title": "The Diet Song (Version 1)",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "Co 38-04092"
+     ],
+     "albums": [
+      "FC 38670"
+     ],
+     "cds": [
+      "BCD 17570-5/6"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives disc 5, track 6 to no. 125 as well. Bear Family’s dealer sheet and MusicBrainz have “Cold Day In Hell” (no. 125) as track 6 and “The Diet Song” (Version 1) as track 8, a position the book does not give to any title."
+      }
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "NCO 131 306"
+     ],
+     "title": "The Diet Song (Version 2)",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17570-5/20"
+     ]
+    },
+    {
+     "number": "129",
+     "masters": [
+      "NCO 131 295"
+     ],
+     "title": "Jennifer Johnson And Me",
+     "writers": [
+      "Shel Silverstein",
+      "Fred Koller"
+     ],
+     "albums": [
+      "FC 38670"
+     ],
+     "cds": [
+      "BCD 17570-5/10"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 10, 1983",
+   "place": "Soundshop, 1307 Division Street, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "130",
+     "masters": [
+      "NCO 131 281"
+     ],
+     "title": "Me And Jimmie Rodgers",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "FC 38670"
+     ],
+     "cds": [
+      "BCD 17570-5/11"
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "NCO 131 282"
+     ],
+     "title": "You Jumped Off The Gravy Train",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "Co 38-03809"
+     ],
+     "cds": [
+      "BCD 17570-5/12"
+     ]
+    },
+    {
+     "number": "132",
+     "masters": [
+      "NCO 131 283"
+     ],
+     "title": "Time",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "FC 38670"
+     ],
+     "cds": [
+      "BCD 17570-5/13"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 13, 1983",
+   "place": "Soundshop, 1307 Division Street, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "133",
+     "masters": [
+      "NCO 131 296"
+     ],
+     "title": "Drinkin' From The Bottle",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "FC 38670"
+     ],
+     "cds": [
+      "BCD 17570-5/14"
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "NCO 131 297"
+     ],
+     "title": "Someplace To Come When It Rains",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "FC 38670"
+     ],
+     "cds": [
+      "BCD 17570-5/15"
+     ]
+    },
+    {
+     "number": "135",
+     "masters": [
+      "NCO 131 298"
+     ],
+     "title": "Stacy Brown Got Two",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "Co 38-04092"
+     ],
+     "albums": [
+      "FC 38670"
+     ],
+     "cds": [
+      "BCD 17570-5/16"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 21, 1983",
+   "place": "Soundshop, 1307 Division Street, Nashville, Tennessee",
+   "producer": "Bobby Bare",
+   "personnel": [
+    {
+     "name": "Robert J. 'Bobby' Bare",
+     "role": "vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "136",
+     "masters": [
+      "NCO 131 333"
+     ],
+     "title": "The Jogger",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "singles": [
+      "Co 38-03809"
+     ],
+     "albums": [
+      "FC 38670"
+     ],
+     "cds": [
+      "BCD 17570-5/17"
+     ]
+    },
+    {
+     "number": "137",
+     "masters": [
+      "NCO 131 335"
+     ],
+     "title": "Three-Legged Man",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "FC 38670"
+     ],
+     "cds": [
+      "BCD 17570-5/18"
+     ]
+    },
+    {
+     "number": "138",
+     "masters": [
+      "NCO 131 337"
+     ],
+     "title": "Rodeo Queen",
+     "writers": [
+      "Shel Silverstein"
+     ],
+     "albums": [
+      "FC 38670"
+     ],
+     "cds": [
+      "BCD 17570-5/19"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "UA-LA-427-F": "The Very Best Of Bobby Bare",
+  "APL1-0040": "I Hate Goodbyes / Ride Me Down Easy",
+  "CPL2-0290": "Bobby Bare Sings Lullabys, Legends And Lies",
+  "APL1-0700": "Singin' In The Kitchen",
+  "APL1-0906": "Hard Time Hungrys",
+  "APL1-1222": "Cowboys And Daddys",
+  "APL1-1786": "The Winner And Other Losers",
+  "AYL1-4118": "Bobby Bare's Greatest Hits",
+  "APL1-2335": "Great American Saturday Night (never released)",
+  "CPL2-1286": "20 Great Country Hits (various artists)",
+  "CPL-1904": "Great Moments/Grand Ole Opry (various artists)",
+  "BFD 228": "Great American Saturday Night",
+  "KC 35314": "Bare",
+  "KC 36323": "Down & Dirty",
+  "JC 36785": "Drunk & Crazy",
+  "FC 37719": "Ain't Got Nothin' To Lose",
+  "FC 38670": "Drinkin' From The Bottle, Singin' From The Heart",
+  "BCD 15417": "The Mercury Years",
+  "BCD 15683": "Bobby Bare Sings Lullabys, Legends And Lies",
+  "BCD 17570": "Bobby Bare Sings Shel Silverstein Plus"
+ }
+}

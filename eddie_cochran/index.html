@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Eddie Cochran</h1>
 <p>Discography, 1953–1960: home recordings, Ekko, Crest, Liberty and demos, and recordings as a session musician for other artists. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters.</p>
+<p><a href="eddie_cochran.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -94,6 +95,7 @@ T|number|masters (;)|title|writers|45s and EPs (;)|LPs (;)|CDs (;)
 N|note printed in the book
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|Discography, 1953–1960|1953–1960
@@ -549,6 +551,10 @@ A|LBY 1319|Last Recordings
 A|Hydra BLK 7706|Record Date
 A|CFRC 505|The Many Sides Of Eddie Cochran
 A|BCD 15989|Somethin' Else! The Ultimate Collection
+L|F 55|Liberty single
+L|F 3461, F 3515, F 4051|Capitol single
+L|RSR|RockStar
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -587,6 +593,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

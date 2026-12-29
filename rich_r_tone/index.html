@@ -86,6 +86,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Rich-R-Tone and Folk Star</h1>
 <p>Label discography, 1946–1954, arranged by artist: the labels of Hobart Stanton, with related issues on other labels. Recording sessions, personnel, control numbers, 78s, release dates, CD positions and songwriters.</p>
+<p><a href="rich_r_tone.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -106,6 +107,7 @@ At the end, the release date list:
 G|heading of a series
 R|record|artist as printed|year|pressing plant date|Billboard dates|note|artist on this page (only if two artists share the number)
 O|artist signed, no record known|Billboard date|label
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|Bill Alford
@@ -1235,6 +1237,9 @@ O|Rupert McClendon|1950/04/29|Folk Star
 O|Estel Lee|1950/10/14|
 O|Marvin Lacy & Tune Twisters|1951/04/21|Rich-R-Tone
 O|Don Ridgeway & Country Cousins|1952/03/15|Rich-R-Tone
+L|RRT|Rich-R-Tone
+L|FS|Folk Star
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -1265,6 +1270,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
   if (k === "H") artist = f[0];
   else if (k === "S") sessions.push({artist, id:"s"+(sessions.length+1), date:f[0], place:f[1], credit:f[2], pers:"", items:[]});
   else if (k === "P") s.pers = f[0];
+  else if (k === "L") {}
   else if (k === "G") dateList.push({name:f[0], rs:[]});
   else if (k === "R") dateList[dateList.length-1].rs.push({no:f[0], artist:f[1], year:f[2], plant:f[3], bb:f[4], note:f[5], who:f[6]});
   else if (k === "O") orphans.push(f);

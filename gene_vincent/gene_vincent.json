@@ -1,0 +1,6053 @@
+{
+ "title": "Gene Vincent",
+ "page": "https://pkeane.github.io/discographies/gene_vincent/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "The Road Is Rocky: The Complete Studio Masters 1956–1971",
+   "number": "BCD 16257",
+   "period": "1956–1971",
+   "compilers": [
+    "Richard Weize",
+    "Russell Wapensky",
+    "Derek Henderson"
+   ]
+  }
+ ],
+ "labels": {
+  "F": "Capitol single",
+  "CL": "Capitol single (UK)",
+  "EAP": "Capitol EP",
+  "DB": "Columbia single (UK)",
+  "K": "Kama Sutra",
+  "KA": "Kama Sutra",
+  "T": "Capitol LP",
+  "ST": "Capitol LP",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "date": "May 4, 1956",
+   "details": "Session 4270",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Cliff Gallup",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Ervin 'Willie' Williams",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Jack Neal",
+     "role": "bass"
+    },
+    {
+     "name": "Richard Charles 'Dickie' Harrell",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "15229-11"
+     ],
+     "title": "Race With The Devil",
+     "writers": [
+      "Gene Vincent",
+      "Bill Davis"
+     ],
+     "singles": [
+      "F 3530"
+     ],
+     "cds": [
+      "BCD 16257-1/1"
+     ]
+    },
+    {
+     "number": "2",
+     "masters": [
+      "15230-12"
+     ],
+     "title": "Be-Bop-A-Lula",
+     "writers": [
+      "Gene Vincent",
+      "Bill Davis"
+     ],
+     "singles": [
+      "F 3450"
+     ],
+     "albums": [
+      "T 1009"
+     ],
+     "cds": [
+      "BCD 16257-1/2"
+     ]
+    },
+    {
+     "number": "3",
+     "masters": [
+      "15231-12"
+     ],
+     "title": "Woman Love",
+     "writers": [
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "F 3450"
+     ],
+     "cds": [
+      "BCD 16257-1/3"
+     ]
+    },
+    {
+     "number": "4",
+     "masters": [
+      "15232-8"
+     ],
+     "title": "I Sure Miss You",
+     "writers": [
+      "Bill Davis",
+      "Eddie Bryan"
+     ],
+     "albums": [
+      "T 811"
+     ],
+     "cds": [
+      "BCD 16257-1/4"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 24, 1956",
+   "details": "Session 4404",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Cliff Gallup",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Ervin 'Willie' Williams",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Jack Neal",
+     "role": "bass"
+    },
+    {
+     "name": "Richard Charles 'Dickie' Harrell",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "5",
+     "masters": [
+      "15547-17"
+     ],
+     "title": "Jezebel",
+     "writers": [
+      "Wayne Shanklin"
+     ],
+     "albums": [
+      "T 764"
+     ],
+     "cds": [
+      "BCD 16257-1/5"
+     ]
+    },
+    {
+     "number": "6",
+     "masters": [
+      "15548-7/8"
+     ],
+     "title": "Crazy Legs",
+     "writers": [
+      "Jerry Reed"
+     ],
+     "singles": [
+      "F 3617"
+     ],
+     "cds": [
+      "BCD 16257-1/6"
+     ]
+    },
+    {
+     "number": "7",
+     "masters": [
+      "15549-7"
+     ],
+     "title": "Peg O' My Heart",
+     "writers": [
+      "Fred Fisher",
+      "Alfred Bryan"
+     ],
+     "albums": [
+      "T 764"
+     ],
+     "cds": [
+      "BCD 16257-1/7"
+     ]
+    },
+    {
+     "number": "8",
+     "masters": [
+      "15550-8"
+     ],
+     "title": "Wedding Bells (Are Breaking Up That Old Gang Of Mine)",
+     "writers": [
+      "Sammy Fain",
+      "Irving Kahal",
+      "Willie Raskin"
+     ],
+     "albums": [
+      "T 764"
+     ],
+     "cds": [
+      "BCD 16257-1/8"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 25, 1956",
+   "details": "Session 4405",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Cliff Gallup",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Ervin 'Willie' Williams",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Jack Neal",
+     "role": "bass"
+    },
+    {
+     "name": "Richard Charles 'Dickie' Harrell",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "9",
+     "masters": [
+      "15551-6"
+     ],
+     "title": "Waltz Of The Wind",
+     "writers": [
+      "Fred Rose"
+     ],
+     "albums": [
+      "T 764"
+     ],
+     "cds": [
+      "BCD 16257-1/9"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "15552-2"
+     ],
+     "title": "Up A Lazy River",
+     "writers": [
+      "Hoagy Carmichael",
+      "Sidney Arodin"
+     ],
+     "albums": [
+      "T 764"
+     ],
+     "cds": [
+      "BCD 16257-1/10"
+     ]
+    },
+    {
+     "number": "11",
+     "masters": [
+      "15553-17"
+     ],
+     "title": "Ain't She Sweet",
+     "writers": [
+      "Milton Ager",
+      "Jack Yellin"
+     ],
+     "albums": [
+      "T 764"
+     ],
+     "cds": [
+      "BCD 16257-1/11"
+     ]
+    },
+    {
+     "number": "12",
+     "masters": [
+      "15554-2/3"
+     ],
+     "title": "Gonna Back Up Baby",
+     "writers": [
+      "Danny Wolfe"
+     ],
+     "singles": [
+      "F 3530"
+     ],
+     "cds": [
+      "BCD 16257-1/12"
+     ]
+    },
+    {
+     "number": "13",
+     "masters": [
+      "15567"
+     ],
+     "title": "Race With The Devil",
+     "writers": [
+      "Gene Vincent",
+      "Bill Davis"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 26, 1956",
+   "details": "Session 4406",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Cliff Gallup",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Ervin 'Willie' Williams",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Jack Neal",
+     "role": "bass"
+    },
+    {
+     "name": "Richard Charles 'Dickie' Harrell",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "14",
+     "masters": [
+      "15555-8"
+     ],
+     "title": "Who Slapped John",
+     "writers": [
+      "Gene Vincent",
+      "Bill Davis"
+     ],
+     "singles": [
+      "F 3558"
+     ],
+     "albums": [
+      "T 764"
+     ],
+     "cds": [
+      "BCD 16257-1/13"
+     ]
+    },
+    {
+     "number": "15",
+     "masters": [
+      "15556-17"
+     ],
+     "title": "Jumps, Giggles And Shouts",
+     "writers": [
+      "Gene Vincent",
+      "Bill Davis"
+     ],
+     "albums": [
+      "T 764"
+     ],
+     "cds": [
+      "BCD 16257-1/14"
+     ]
+    },
+    {
+     "number": "16",
+     "masters": [
+      "15557-11"
+     ],
+     "title": "Bluejean Bop",
+     "writers": [
+      "Gene Vincent",
+      "Hal Levy"
+     ],
+     "singles": [
+      "F 3558"
+     ],
+     "albums": [
+      "T 764"
+     ],
+     "cds": [
+      "BCD 16257-1/15"
+     ]
+    },
+    {
+     "number": "17",
+     "masters": [
+      "15558-7"
+     ],
+     "title": "I Flipped",
+     "writers": [
+      "Bobbie Carrol",
+      "Bill Hicks"
+     ],
+     "albums": [
+      "T 764"
+     ],
+     "cds": [
+      "BCD 16257-1/16"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 27, 1956",
+   "details": "Session 4407",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Cliff Gallup",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Ervin 'Willie' Williams",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Jack Neal",
+     "role": "bass"
+    },
+    {
+     "name": "Richard Charles 'Dickie' Harrell",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "18",
+     "masters": [
+      "15559-10"
+     ],
+     "title": "Bop Street",
+     "writers": [
+      "Cliff Gallup",
+      "Bill Davis"
+     ],
+     "albums": [
+      "T 764"
+     ],
+     "cds": [
+      "BCD 16257-1/17"
+     ]
+    },
+    {
+     "number": "19",
+     "masters": [
+      "15560-7/8"
+     ],
+     "title": "Well, I Knocked Bim Bam",
+     "writers": [
+      "Bobbie Carrol"
+     ],
+     "albums": [
+      "T 1009"
+     ],
+     "cds": [
+      "BCD 16257-1/18"
+     ]
+    },
+    {
+     "number": "20",
+     "masters": [
+      "15561-29/24"
+     ],
+     "title": "You Told A Fib",
+     "writers": [
+      "Cliff Gallup",
+      "Gene Vincent"
+     ],
+     "albums": [
+      "T 811"
+     ],
+     "cds": [
+      "BCD 16257-1/19"
+     ]
+    },
+    {
+     "number": "21",
+     "masters": [
+      "15562-7"
+     ],
+     "title": "Jump Back, Honey, Jump Back",
+     "writers": [
+      "Hadda Brooks"
+     ],
+     "albums": [
+      "T 764"
+     ],
+     "cds": [
+      "BCD 16257-1/20"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 15, 1956",
+   "details": "Session 4587",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Cliff Gallup",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Paul Peek, jr",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Jack Neal",
+     "role": "bass"
+    },
+    {
+     "name": "Richard Charles 'Dickie' Harrell",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "22",
+     "masters": [
+      "15978-11"
+     ],
+     "title": "Teenage Partner (version 1)",
+     "writers": [
+      "Gene Vincent",
+      "Bill Davis"
+     ],
+     "albums": [
+      "2C066-81618 (F)"
+     ],
+     "cds": [
+      "BCD 16257-1/21"
+     ]
+    },
+    {
+     "number": "23",
+     "masters": [
+      "15979"
+     ],
+     "title": "Blues Stay Away From Me",
+     "writers": [
+      "Alton & Rabon Delmore",
+      "Wayne Raney",
+      "P. Henry Glover"
+     ],
+     "albums": [
+      "T 811"
+     ],
+     "cds": [
+      "BCD 16257-1/22"
+     ]
+    },
+    {
+     "number": "24",
+     "masters": [
+      "15980-20"
+     ],
+     "title": "Five Feet Of Lovin' (version 1)",
+     "writers": [
+      "Buck Peddy",
+      "Mel Tillis"
+     ],
+     "albums": [
+      "2C066-81618 (F)"
+     ],
+     "cds": [
+      "BCD 16257-1/23"
+     ]
+    },
+    {
+     "number": "25",
+     "masters": [
+      "15981"
+     ],
+     "title": "Cat Man",
+     "writers": [
+      "Gene Vincent",
+      "Bill Davis"
+     ],
+     "albums": [
+      "T 811"
+     ],
+     "cds": [
+      "BCD 16257-1/24"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 16, 1956",
+   "details": "Session 4588",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Cliff Gallup",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Paul Peek, jr",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Jack Neal",
+     "role": "bass"
+    },
+    {
+     "name": "Richard Charles 'Dickie' Harrell",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "26",
+     "masters": [
+      "15982"
+     ],
+     "title": "Double Talkin' Baby",
+     "writers": [
+      "Danny Wolfe"
+     ],
+     "albums": [
+      "T 811"
+     ],
+     "cds": [
+      "BCD 16257-1/25"
+     ]
+    },
+    {
+     "number": "27",
+     "masters": [
+      "15983"
+     ],
+     "title": "Hold Me. Hug Me, Rock Me",
+     "writers": [
+      "Gene Vincent",
+      "Bill Davis"
+     ],
+     "albums": [
+      "T 811"
+     ],
+     "cds": [
+      "BCD 16257-1/26"
+     ]
+    },
+    {
+     "number": "28",
+     "masters": [
+      "15984"
+     ],
+     "title": "Unchained Melody",
+     "writers": [
+      "Alex North",
+      "Hy Zaret"
+     ],
+     "albums": [
+      "T 811"
+     ],
+     "cds": [
+      "BCD 16257-1/27"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 17, 1956",
+   "details": "Session 4589",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Cliff Gallup",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Paul Peek, jr",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Jack Neal",
+     "role": "bass"
+    },
+    {
+     "name": "Richard Charles 'Dickie' Harrell",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "29",
+     "masters": [
+      "15986-15"
+     ],
+     "title": "B-I-Bickey-Bi Bo Bo Go",
+     "writers": [
+      "Don Carter",
+      "Dub Nalls",
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "F 3678"
+     ],
+     "cds": [
+      "BCD 16257-2/1"
+     ]
+    },
+    {
+     "number": "30",
+     "masters": [
+      "15987"
+     ],
+     "title": "Pink Thunderbird",
+     "writers": [
+      "Paul Peek",
+      "Bill Davis"
+     ],
+     "albums": [
+      "T 811"
+     ],
+     "cds": [
+      "BCD 16257-2/2"
+     ]
+    },
+    {
+     "number": "31",
+     "masters": [
+      "15988"
+     ],
+     "title": "Pretty, Pretty Baby",
+     "writers": [
+      "Danny Wolfe"
+     ],
+     "albums": [
+      "T 811"
+     ],
+     "cds": [
+      "BCD 16257-2/3"
+     ]
+    },
+    {
+     "number": "32",
+     "masters": [
+      "15989"
+     ],
+     "title": "Cruisin'",
+     "writers": [
+      "Gene Vincent",
+      "Bill Davis"
+     ],
+     "albums": [
+      "T 811"
+     ],
+     "cds": [
+      "BCD 16257-2/4"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 18, 1956",
+   "details": "Session 4590",
+   "place": "Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Cliff Gallup",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Paul Peek, jr",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Jack Neal",
+     "role": "bass"
+    },
+    {
+     "name": "Richard Charles 'Dickie' Harrell",
+     "role": "drums"
+    },
+    {
+     "name": "The Jordanaires (Hoyt H. Hawkins, Hugh T. Jarrett, Neal Matthews, jr, Hugh Gordon Stoker)",
+     "role": "vocal chorus*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "33",
+     "masters": [
+      "15990-14"
+     ],
+     "title": "Important Words (version 1)*",
+     "writers": [
+      "Gene Vincent",
+      "Bill Davis"
+     ],
+     "singles": [
+      "F 3617"
+     ],
+     "cds": [
+      "BCD 16257-2/5"
+     ]
+    },
+    {
+     "number": "34",
+     "masters": [
+      "15991"
+     ],
+     "title": "You Better Believe*",
+     "writers": [
+      "Cliff Gallup"
+     ],
+     "albums": [
+      "T 811"
+     ],
+     "cds": [
+      "BCD 16257-2/6"
+     ]
+    },
+    {
+     "number": "35",
+     "masters": [
+      "15992"
+     ],
+     "title": "Red Bluejeans And A Pony Tail",
+     "writers": [
+      "Jack Rhodes",
+      "Bill Davis"
+     ],
+     "albums": [
+      "T 811"
+     ],
+     "cds": [
+      "BCD 16257-2/7"
+     ]
+    },
+    {
+     "number": "36",
+     "masters": [
+      "15993-9"
+     ],
+     "title": "Five Days, Five Days*",
+     "writers": [
+      "Jack Rhodes",
+      "Billy Willey",
+      "Freddy Franks"
+     ],
+     "singles": [
+      "F 3678"
+     ],
+     "cds": [
+      "BCD 16257-2/8"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 1957",
+   "details": "Demo session",
+   "place": "Sellers Co., 2102 Jackson Street, Dallas, Texas",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Bobby Lee Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Richard Charles 'Dickie' Harrell",
+     "role": "drums"
+    },
+    {
+     "name": "Paul Peek, jr, Tommy Facenda",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "Demo 1",
+     "masters": [
+      "none"
+     ],
+     "title": "In My Dreams",
+     "writers": [
+      "Bernice Bedwell"
+     ],
+     "cds": [
+      "DCD 70198",
+      "BCD 16257-2/9"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 19, 1957",
+   "details": "Session 6099: 14:00-17:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Alvis E. 'Buck' Owens",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Robert Lee 'Bobby' Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Richard Charles 'Dickie' Harrell",
+     "role": "drums"
+    },
+    {
+     "name": "Eugene Thomas 'Tommy' Facenda",
+     "role": "hand-clapping/vocal chorus"
+    },
+    {
+     "name": "Paul Peek jr",
+     "role": "hand-clapping/vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "37",
+     "masters": [
+      "17207-6"
+     ],
+     "title": "I Got It",
+     "writers": [
+      "Dick Glasser"
+     ],
+     "singles": [
+      "F 3839"
+     ],
+     "cds": [
+      "BCD 16257-2/10"
+     ]
+    },
+    {
+     "number": "38",
+     "masters": [
+      "17208-5"
+     ],
+     "title": "Wear My Ring",
+     "writers": [
+      "Bobby Darin",
+      "Don Kirshner"
+     ],
+     "singles": [
+      "F 3763"
+     ],
+     "cds": [
+      "BCD 16257-2/11"
+     ]
+    },
+    {
+     "number": "39",
+     "masters": [
+      "17209-9"
+     ],
+     "title": "Lotta Lovin'",
+     "writers": [
+      "Bernice Bedwell"
+     ],
+     "singles": [
+      "F 3763"
+     ],
+     "albums": [
+      "T 1009"
+     ],
+     "cds": [
+      "BCD 16257-2/12"
+     ]
+    },
+    {
+     "number": "40",
+     "masters": [
+      "17210-20"
+     ],
+     "title": "Rollin' Danny",
+     "writers": [
+      "Joe Steen",
+      "Paul Edwards"
+     ],
+     "albums": [
+      "T 970"
+     ],
+     "cds": [
+      "BCD 16257-2/13"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 20, 1957",
+   "details": "Session 6100: 14:00-17:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Alvis E. 'Buck' Owens",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Robert Lee 'Bobby' Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Richard Charles 'Dickie' Harrell",
+     "role": "drums"
+    },
+    {
+     "name": "Eugene Thomas 'Tommy' Facenda",
+     "role": "hand-clapping/vocal chorus"
+    },
+    {
+     "name": "Paul Peek, jr",
+     "role": "hand-clapping/vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "41",
+     "masters": [
+      "17220-10"
+     ],
+     "title": "Time Will Bring You Everything",
+     "writers": [
+      "Gene Vincent",
+      "Paul Peek"
+     ],
+     "albums": [
+      "T 970"
+     ],
+     "cds": [
+      "BCD 16257-2/14"
+     ]
+    },
+    {
+     "number": "42",
+     "masters": [
+      "17221-12"
+     ],
+     "title": "True To You",
+     "writers": [
+      "Hefty Beale"
+     ],
+     "singles": [
+      "F 3959"
+     ],
+     "cds": [
+      "BCD 16257-2/15"
+     ]
+    },
+    {
+     "number": "43",
+     "masters": [
+      "17222-11"
+     ],
+     "title": "In My Dreams",
+     "writers": [
+      "Bernice Bedwell"
+     ],
+     "albums": [
+      "T 970"
+     ],
+     "cds": [
+      "BCD 16257-2/16"
+     ]
+    },
+    {
+     "number": "44",
+     "masters": [
+      "17223-8"
+     ],
+     "title": "Dance To The Bop",
+     "writers": [
+      "Floyd Edge"
+     ],
+     "singles": [
+      "F 3839"
+     ],
+     "albums": [
+      "T 1009"
+     ],
+     "cds": [
+      "BCD 16257-2/17"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 5, 1957",
+   "details": "Session 6440: 10:00-13:00 & 13:00-14:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Robert Lee 'Bobby' Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Richard Charles 'Dickie' Harrell",
+     "role": "drums"
+    },
+    {
+     "name": "Max Karl Lipscomb",
+     "role": "piano/rhythm guitar"
+    },
+    {
+     "name": "Eugene Thomas 'Tommy' Facenda",
+     "role": "hand-clapping/vocal chorus"
+    },
+    {
+     "name": "Paul Peek, jr",
+     "role": "hand-clapping/vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "45",
+     "masters": [
+      "17961-10"
+     ],
+     "title": "By The Light Of The Silvery Moon",
+     "writers": [
+      "Gus Edwards",
+      "Ed Madden"
+     ],
+     "albums": [
+      "T 970"
+     ],
+     "cds": [
+      "BCD 16257-2/18"
+     ]
+    },
+    {
+     "number": "46",
+     "masters": [
+      "17979-9"
+     ],
+     "title": "Right Now",
+     "writers": [
+      "Sylvester Bradford",
+      "Al Lewis"
+     ],
+     "singles": [
+      "F 4237"
+     ],
+     "cds": [
+      "BCD 16257-2/19"
+     ]
+    },
+    {
+     "number": "47",
+     "masters": [
+      "18035-10"
+     ],
+     "title": "You'll Never Walk Alone",
+     "writers": [
+      "Richard Rodgers",
+      "Oscar Hammerstein II"
+     ],
+     "albums": [
+      "T 970"
+     ],
+     "cds": [
+      "BCD 16257-2/20"
+     ]
+    },
+    {
+     "number": "48",
+     "masters": [
+      "18036-9"
+     ],
+     "title": "I Got A Baby",
+     "writers": [
+      "Charles Matthews"
+     ],
+     "singles": [
+      "F 3874"
+     ],
+     "cds": [
+      "BCD 16257-2/21"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 6, 1957",
+   "details": "Session 6368: 10:00-13:00 & 13:00-14:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Robert Lee 'Bobby' Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Richard Charles 'Dickie' Harrell",
+     "role": "drums"
+    },
+    {
+     "name": "Max Karl Lipscomb",
+     "role": "piano/rhythm guitar"
+    },
+    {
+     "name": "Eugene Thomas 'Tommy' Facenda",
+     "role": "hand-clapping/vocal chorus"
+    },
+    {
+     "name": "Paul Peek, jr",
+     "role": "hand-clapping/vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "49",
+     "masters": [
+      "17820-10"
+     ],
+     "title": "Your Cheatin' Heart",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "T 970"
+     ],
+     "cds": [
+      "BCD 16257-2/22"
+     ]
+    },
+    {
+     "number": "50",
+     "masters": [
+      "17821-7"
+     ],
+     "title": "Baby Blue (version 1)",
+     "writers": [
+      "Gene Vincent",
+      "Bobby Jones"
+     ],
+     "singles": [
+      "F 3959"
+     ],
+     "cds": [
+      "BCD 16257-2/23"
+     ]
+    },
+    {
+     "number": "51",
+     "masters": [
+      "17822-15"
+     ],
+     "title": "Walkin' Home From School",
+     "writers": [
+      "Sylvester Bradford",
+      "Al Lewis"
+     ],
+     "singles": [
+      "F 3874"
+     ],
+     "cds": [
+      "BCD 16257-2/24"
+     ]
+    },
+    {
+     "number": "52",
+     "masters": [
+      "17823-10"
+     ],
+     "title": "It's No Lie",
+     "writers": [
+      "Otis Blackwell"
+     ],
+     "albums": [
+      "T 970"
+     ],
+     "cds": [
+      "BCD 16257-2/25"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 9, 1957",
+   "details": "Session 6369: 10:00-13:00 & 13:00-14:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Robert Lee 'Bobby' Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Richard Charles 'Dickie' Harrell",
+     "role": "drums"
+    },
+    {
+     "name": "Max Karl Lipscomb",
+     "role": "piano/rhythm guitar"
+    },
+    {
+     "name": "Eugene Thomas 'Tommy' Facenda",
+     "role": "hand-clapping/vocal chorus"
+    },
+    {
+     "name": "Paul Peek, jr",
+     "role": "hand-clapping/vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "53",
+     "masters": [
+      "17824-12"
+     ],
+     "title": "Should I Ever Love Again",
+     "writers": [
+      "Edward Gates",
+      "H. M. Cockel"
+     ],
+     "albums": [
+      "T 970"
+     ],
+     "cds": [
+      "BCD 16257-2/26"
+     ]
+    },
+    {
+     "number": "54",
+     "masters": [
+      "17825-10"
+     ],
+     "title": "Flea Brain",
+     "writers": [
+      "Bob Center"
+     ],
+     "albums": [
+      "T 970"
+     ],
+     "cds": [
+      "BCD 16257-2/27"
+     ]
+    },
+    {
+     "number": "55",
+     "masters": [
+      "17826-39"
+     ],
+     "title": "Brand New Beat",
+     "writers": [
+      "Joe & Audrey Allison"
+     ],
+     "albums": [
+      "T 970"
+     ],
+     "cds": [
+      "BCD 16257-2/28"
+     ]
+    },
+    {
+     "number": "56",
+     "masters": [
+      "17827-2"
+     ],
+     "title": "Frankie And Johnny",
+     "writers": [
+      "arr. Gene Vincent"
+     ],
+     "albums": [
+      "T 970"
+     ],
+     "cds": [
+      "BCD 16257-2/29"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 10, 1957",
+   "details": "Session 6370: 10:00-13:00 & 13:00-14:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Robert Lee 'Bobby' Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Richard Charles 'Dickie' Harrell",
+     "role": "drums"
+    },
+    {
+     "name": "Max Karl Lipscomb",
+     "role": "piano/rhythm guitar"
+    },
+    {
+     "name": "Eugene Thomas 'Tommy' Facenda",
+     "role": "hand-clapping/vocal chorus"
+    },
+    {
+     "name": "Paul Peek, jr",
+     "role": "hand-clapping/vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "57",
+     "masters": [
+      "17828-8"
+     ],
+     "title": "You Belong To Me",
+     "writers": [
+      "Pee Wee King",
+      "Redd Stewart",
+      "Chilton Price"
+     ],
+     "albums": [
+      "T 970"
+     ],
+     "cds": [
+      "BCD 16257-3/1"
+     ]
+    },
+    {
+     "number": "58",
+     "masters": [
+      "17829"
+     ],
+     "title": "Keep It A Secret",
+     "writers": [
+      "Jesse Mae Robinson"
+     ],
+     "albums": [
+      "T 1059"
+     ],
+     "cds": [
+      "BCD 16257-3/2"
+     ]
+    },
+    {
+     "number": "59",
+     "masters": [
+      "17830-8"
+     ],
+     "title": "Yes, I Love You Baby",
+     "writers": [
+      "Gene Vincent",
+      "Paul Peek",
+      "Max Lipscomb",
+      "Tommy Facenda"
+     ],
+     "singles": [
+      "F 4010"
+     ],
+     "cds": [
+      "BCD 16257-3/3"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 25, 1958",
+   "details": "Session 6687: 10:00-13:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Grady Lynn Owen",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Robert Lee 'Bobby' Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Juvenal Rene 'Juvey' Gomez",
+     "role": "drums"
+    },
+    {
+     "name": "Clifton Bruce Simmons",
+     "role": "piano"
+    },
+    {
+     "name": "Edward R. 'Eddie' Cochran",
+     "role": "bass vocal*"
+    },
+    {
+     "name": "Eugene Thomas 'Tommy' Facenda",
+     "role": "hand-clapping/vocal chorus"
+    },
+    {
+     "name": "Paul Peek, jr",
+     "role": "hand-clapping/vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "60",
+     "masters": [
+      "18639-18"
+     ],
+     "title": "Dance In The Street",
+     "writers": [
+      "Al Davis",
+      "Don Welch"
+     ],
+     "singles": [
+      "EAP1-985"
+     ],
+     "cds": [
+      "BCD 16257-3/4"
+     ]
+    },
+    {
+     "number": "61",
+     "masters": [
+      "18640"
+     ],
+     "title": "Git It*",
+     "writers": [
+      "Bob Kelly"
+     ],
+     "singles": [
+      "F 4051"
+     ],
+     "albums": [
+      "T 1059"
+     ],
+     "cds": [
+      "BCD 16257-3/5"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 26, 1958",
+   "details": "Session 6689: 10:00-13:00 & 13:00-13:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Grady Lynn Owen",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Robert Lee 'Bobby' Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Juvenal Rene 'Juvey' Gomez",
+     "role": "drums"
+    },
+    {
+     "name": "Clifton Bruce Simmons",
+     "role": "piano"
+    },
+    {
+     "name": "Edward R. 'Eddie' Cochran",
+     "role": "bass vocal*"
+    },
+    {
+     "name": "Eugene Thomas 'Tommy' Facenda",
+     "role": "hand-clapping/vocal chorus"
+    },
+    {
+     "name": "Paul Peek, jr",
+     "role": "hand-clapping/vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "62",
+     "masters": [
+      "18650"
+     ],
+     "title": "I Love You",
+     "writers": [
+      "Gene Vincent",
+      "Grady Owen"
+     ],
+     "albums": [
+      "T 1059"
+     ],
+     "cds": [
+      "BCD 16257-3/6"
+     ]
+    },
+    {
+     "number": "63",
+     "masters": [
+      "18651"
+     ],
+     "title": "Teenage Partner (remake of 15978)*",
+     "writers": [
+      "Gene Vincent",
+      "Bill Davis"
+     ],
+     "albums": [
+      "T 1059"
+     ],
+     "cds": [
+      "BCD 16257-3/7"
+     ]
+    },
+    {
+     "number": "64",
+     "masters": [
+      "18652"
+     ],
+     "title": "Peace Of Mind*",
+     "writers": [
+      "James Bracken"
+     ],
+     "albums": [
+      "T 1059"
+     ],
+     "cds": [
+      "BCD 16257-3/8"
+     ]
+    },
+    {
+     "number": "65",
+     "masters": [
+      "18653-10"
+     ],
+     "title": "Lovely Loretta*",
+     "writers": [
+      "Grady Owen",
+      "Ed Watt"
+     ],
+     "singles": [
+      "EAP1-985"
+     ],
+     "cds": [
+      "BCD 16257-3/9"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book lists EAP1-985 only for nos. 60 and 65. The Capitol control sheet for EAP1-985 pictured beside this session has four titles: Dance In The Street, Baby Blue (17821, no. 50), Lovely Loretta and Dance To The Bop (17223, no. 44)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 27, 1958",
+   "details": "Session 6692: 10:00-13:00 & 13:00-13:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Grady Lynn Owen",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Robert Lee 'Bobby' Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Juvenal Rene 'Juvey' Gomez",
+     "role": "drums"
+    },
+    {
+     "name": "Clifton Bruce Simmons",
+     "role": "piano"
+    },
+    {
+     "name": "Edward R. 'Eddie' Cochran",
+     "role": "bass vocal*"
+    },
+    {
+     "name": "Eugene Thomas 'Tommy' Facenda",
+     "role": "hand-clapping/vocal chorus"
+    },
+    {
+     "name": "Paul Peek, jr",
+     "role": "hand-clapping/vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "66",
+     "masters": [
+      "18658-10"
+     ],
+     "title": "Little Lover",
+     "writers": [
+      "Bobbie Carrol"
+     ],
+     "singles": [
+      "F 4051"
+     ],
+     "cds": [
+      "BCD 16257-3/10"
+     ]
+    },
+    {
+     "number": "67",
+     "masters": [
+      "18659-24"
+     ],
+     "title": "Rocky Road Blues",
+     "writers": [
+      "Bill Monroe"
+     ],
+     "singles": [
+      "F 4010"
+     ],
+     "cds": [
+      "BCD 16257-3/11"
+     ]
+    },
+    {
+     "number": "68",
+     "masters": [
+      "18660"
+     ],
+     "title": "Somebody Help Me*",
+     "writers": [
+      "Bob Kelly"
+     ],
+     "albums": [
+      "T 1059"
+     ],
+     "cds": [
+      "BCD 16257-3/12"
+     ]
+    },
+    {
+     "number": "69",
+     "masters": [
+      "18661"
+     ],
+     "title": "Five Feet Of Lovin' (remake of 15980)*",
+     "writers": [
+      "Buck Peddy",
+      "Mel Tillis"
+     ],
+     "albums": [
+      "T 1059"
+     ],
+     "cds": [
+      "BCD 16257-3/13"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 28, 1958",
+   "details": "Session 6704: 14:30-17:30 & 17:30-18:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Grady Lynn Owen",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Robert Lee 'Bobby' Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Juvenal Rene 'Juvey' Gomez",
+     "role": "drums"
+    },
+    {
+     "name": "Clifton Bruce Simmons",
+     "role": "piano"
+    },
+    {
+     "name": "Eugene Thomas 'Tommy' Facenda",
+     "role": "hand-clapping/vocal chorus"
+    },
+    {
+     "name": "Paul Peek, jr",
+     "role": "hand-clapping/vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "70",
+     "masters": [
+      "18682"
+     ],
+     "title": "Look What You Gone And Done To Me",
+     "writers": [
+      "Bobby Jones"
+     ],
+     "albums": [
+      "T 1059"
+     ],
+     "cds": [
+      "BCD 16257-3/14"
+     ]
+    },
+    {
+     "number": "71",
+     "masters": [
+      "18683"
+     ],
+     "title": "Hey, Good Lookin'",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "T 1059"
+     ],
+     "cds": [
+      "BCD 16257-3/15"
+     ]
+    },
+    {
+     "number": "72",
+     "masters": [
+      "18684"
+     ],
+     "title": "Summertime",
+     "writers": [
+      "George Gershwin",
+      "Du Bose Heyward"
+     ],
+     "albums": [
+      "T 1059"
+     ],
+     "cds": [
+      "BCD 16257-3/16"
+     ]
+    },
+    {
+     "number": "73",
+     "masters": [
+      "18685"
+     ],
+     "title": "I Can't Help It (If I'm Still In Love With You)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "T 1059"
+     ],
+     "cds": [
+      "BCD 16257-3/17"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 29, 1958",
+   "details": "Session 6709: 11:30-14:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Grady Lynn Owen",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Robert Lee 'Bobby' Jones",
+     "role": "bass"
+    },
+    {
+     "name": "Juvenal Rene 'Juvey' Gomez",
+     "role": "drums"
+    },
+    {
+     "name": "Clifton Bruce Simmons",
+     "role": "piano"
+    },
+    {
+     "name": "Edward R. 'Eddie' Cochran",
+     "role": "bass vocal*"
+    },
+    {
+     "name": "Eugene Thomas 'Tommy' Facenda",
+     "role": "hand-clapping/vocal chorus"
+    },
+    {
+     "name": "Paul Peek, jr",
+     "role": "hand-clapping/vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "74",
+     "masters": [
+      "18708"
+     ],
+     "title": "The Wayward Wind*",
+     "writers": [
+      "Stan Lebowsky",
+      "Herb Newman"
+     ],
+     "albums": [
+      "T 1059"
+     ],
+     "cds": [
+      "BCD 16257-3/18"
+     ]
+    },
+    {
+     "number": "75",
+     "masters": [
+      "18709"
+     ],
+     "title": "Now Is The Hour*",
+     "writers": [
+      "Maewe Kaihan",
+      "Clement Scott",
+      "Dorothy Stewart"
+     ],
+     "albums": [
+      "T 1207"
+     ],
+     "cds": [
+      "BCD 16257-3/19"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The session time is printed “11:30:14:30”. The union contract pictured in the book has 11:30 – 2:30."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "poss. September 1958",
+   "details": "Demo sessions",
+   "place": "Sellers Co., 2102 Jackson Street, Dallas, Texas",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/acoustic guitar*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "Demo 2",
+     "masters": [
+      "none"
+     ],
+     "title": "In Love Again*",
+     "writers": [
+      "Gene Vincent"
+     ],
+     "cds": [
+      "DCD 70198",
+      "BCD 16257-3/20"
+     ]
+    },
+    {
+     "number": "Demo 3",
+     "masters": [
+      "none"
+     ],
+     "title": "Say Mama (Hey Mama)**",
+     "writers": [
+      "Johnny Meeks",
+      "Johnny Earl"
+     ],
+     "cds": [
+      "DCD 70198",
+      "BCD 16257-3/21"
+     ]
+    },
+    {
+     "number": "Demo 4",
+     "masters": [
+      "none"
+     ],
+     "title": "The Night Is So Lonely (version 1)",
+     "writers": [
+      "Clifton Simmons",
+      "Gene Vincent"
+     ],
+     "cds": [
+      "DCD 70198",
+      "BCD 16257-3/22"
+     ]
+    },
+    {
+     "number": "Demo 5",
+     "masters": [
+      "none"
+     ],
+     "title": "The Night Is So Lonely (version 2)",
+     "writers": [
+      "Clifton Simmons",
+      "Gene Vincent"
+     ],
+     "cds": [
+      "DCD 70198",
+      "BCD 16257-3/23"
+     ]
+    },
+    {
+     "number": "Demo 6",
+     "masters": [
+      "none"
+     ],
+     "title": "Lonesome Boy",
+     "writers": [
+      "Tommy Bedwell"
+     ],
+     "cds": [
+      "DCD 70198",
+      "BCD 16257-3/24"
+     ]
+    },
+    {
+     "number": "Demo 7",
+     "masters": [
+      "none"
+     ],
+     "title": "Lady Bug",
+     "writers": [
+      "Johnny Carroll"
+     ],
+     "cds": [
+      "DCD 70198",
+      "BCD 16257-3/25"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Titles marked **",
+     "personnel": [
+      {
+       "name": "Gene Vincent",
+       "role": "vocal"
+      },
+      {
+       "name": "Ronnie Dawson",
+       "role": "guitar"
+      },
+      {
+       "name": "Ken Cobb",
+       "role": "bass"
+      },
+      {
+       "name": "poss. Mickey Williams",
+       "role": "drums**"
+      }
+     ]
+    },
+    {
+     "heading": "Titles not marked",
+     "personnel": [
+      {
+       "name": "Gene Vincent",
+       "role": "vocal"
+      },
+      {
+       "name": "Johnny Thomas Meeks",
+       "role": "lead guitar/vocal chorus"
+      },
+      {
+       "name": "Grady Lynn Owen",
+       "role": "bass"
+      },
+      {
+       "name": "Clyde Lewis Pennington",
+       "role": "drums"
+      },
+      {
+       "name": "Clifton Bruce Simmons",
+       "role": "piano"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 13, 1958",
+   "details": "Session 7320: 11:00-14:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar/vocal chorus"
+    },
+    {
+     "name": "Grady Lynn Owen",
+     "role": "rhythm guitar/vocal chorus"
+    },
+    {
+     "name": "Clyde Lewis Pennington",
+     "role": "drums"
+    },
+    {
+     "name": "Clifton Bruce Simmons",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "76",
+     "masters": [
+      "30346-7"
+     ],
+     "title": "Lonesome Boy",
+     "writers": [
+      "Tommy Bedwell"
+     ],
+     "albums": [
+      "T 20453 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-3/26"
+     ]
+    },
+    {
+     "number": "77",
+     "masters": [
+      "30347-9"
+     ],
+     "title": "You Are The One For Me",
+     "writers": [
+      "Clifton Simmons"
+     ],
+     "albums": [
+      "T 1207"
+     ],
+     "cds": [
+      "BCD 16257-3/27"
+     ]
+    },
+    {
+     "number": "78",
+     "masters": [
+      "30348"
+     ],
+     "title": "Maybe",
+     "writers": [
+      "Johnny Carroll",
+      "Paulette Williams"
+     ],
+     "albums": [
+      "T 1207"
+     ],
+     "cds": [
+      "BCD 16257-3/28"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 14, 1958",
+   "details": "Session 7334: 10:00-13:00 & 13:00-14:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar/vocal chorus"
+    },
+    {
+     "name": "Grady Lynn Owen",
+     "role": "rhythm guitar/vocal chorus"
+    },
+    {
+     "name": "Clyde Lewis Pennington",
+     "role": "drums"
+    },
+    {
+     "name": "Clifton Bruce Simmons",
+     "role": "piano"
+    },
+    {
+     "name": "John Joseph 'Jackie Kelso' Kelson, jr",
+     "role": "tenor saxophone"
+    },
+    {
+     "name": "Alexander Nelson",
+     "role": "baritone saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "79",
+     "masters": [
+      "30404"
+     ],
+     "title": "In Love Again",
+     "writers": [
+      "Gene Vincent"
+     ],
+     "albums": [
+      "T 1207"
+     ],
+     "cds": [
+      "BCD 16257-4/1"
+     ]
+    },
+    {
+     "number": "80",
+     "masters": [
+      "30405"
+     ],
+     "title": "Say Mama",
+     "writers": [
+      "Johnny Meeks",
+      "Johnny Earl"
+     ],
+     "singles": [
+      "F 4105"
+     ],
+     "cds": [
+      "BCD 16257-4/2"
+     ]
+    },
+    {
+     "number": "81",
+     "masters": [
+      "30406-18"
+     ],
+     "title": "Be Bop Boogie Boy",
+     "writers": [
+      "Gene Vincent"
+     ],
+     "singles": [
+      "F 4105"
+     ],
+     "cds": [
+      "BCD 16257-4/3"
+     ]
+    },
+    {
+     "number": "82",
+     "masters": [
+      "30407"
+     ],
+     "title": "I Can't Believe You Want To Leave",
+     "writers": [
+      "Lloyd Price",
+      "Richard Penniman"
+     ],
+     "albums": [
+      "T 1207"
+     ],
+     "cds": [
+      "BCD 16257-4/4"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 15, 1958",
+   "details": "Session 7325: 10:00-13:00 & 13:00-14:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar/vocal chorus"
+    },
+    {
+     "name": "Grady Lynn Owen",
+     "role": "rhythm guitar/vocal chorus"
+    },
+    {
+     "name": "Clyde Lewis Pennington",
+     "role": "drums"
+    },
+    {
+     "name": "Clifton Bruce Simmons",
+     "role": "piano/celeste*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "83",
+     "masters": [
+      "30364"
+     ],
+     "title": "I Got To Get To You Yet",
+     "writers": [
+      "Johnny Burnette"
+     ],
+     "albums": [
+      "T 1207"
+     ],
+     "cds": [
+      "BCD 16257-4/5"
+     ]
+    },
+    {
+     "number": "84",
+     "masters": [
+      "30365"
+     ],
+     "title": "My Heart",
+     "writers": [
+      "Johnny Burnette"
+     ],
+     "albums": [
+      "T 1207"
+     ],
+     "cds": [
+      "BCD 16257-4/6"
+     ]
+    },
+    {
+     "number": "85",
+     "masters": [
+      "30366"
+     ],
+     "title": "The Night Is So Lonely*",
+     "writers": [
+      "Clifton Simmons",
+      "Gene Vincent"
+     ],
+     "singles": [
+      "F 4237"
+     ],
+     "cds": [
+      "BCD 16257-4/7"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 16, 1958",
+   "details": "Session 7331: 10:00-13:00 & 13:00-13:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Grady Lynn Owen",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Clyde Lewis Pennington",
+     "role": "drums"
+    },
+    {
+     "name": "Clifton Bruce Simmons",
+     "role": "piano"
+    },
+    {
+     "name": "Gil Bernal",
+     "role": "saxophone"
+    },
+    {
+     "name": "Herbert 'Herbie' Steward",
+     "role": "saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "86",
+     "masters": [
+      "30392-16"
+     ],
+     "title": "Beautiful Brown Eyes",
+     "writers": [
+      "Alton Delmore",
+      "Arthur Smith",
+      "Jimmy Capehart"
+     ],
+     "albums": [
+      "2C066-81618 (F)"
+     ],
+     "cds": [
+      "BCD 16257-4/8"
+     ]
+    },
+    {
+     "number": "87",
+     "masters": [
+      "30393-13"
+     ],
+     "title": "Rip It Up",
+     "writers": [
+      "Robert Alexander Blackwell",
+      "John S. Marascalco"
+     ],
+     "albums": [
+      "T 20453 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-4/9"
+     ]
+    },
+    {
+     "number": "88",
+     "masters": [
+      "30394-9"
+     ],
+     "title": "Maybelline",
+     "writers": [
+      "Chuck Berry"
+     ],
+     "albums": [
+      "T 1207"
+     ],
+     "cds": [
+      "BCD 16257-4/10"
+     ]
+    },
+    {
+     "number": "89",
+     "masters": [
+      "30395-10"
+     ],
+     "title": "High Blood Pressure",
+     "writers": [
+      "Huey Smith",
+      "John Vincent"
+     ],
+     "albums": [
+      "T 20453 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-4/11"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 17, 1958",
+   "details": "Session 7338: 10:00-13:00 & 13:00-13:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Grady Lynn Owen",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Clyde Lewis Pennington",
+     "role": "drums"
+    },
+    {
+     "name": "Clifton Bruce Simmons",
+     "role": "piano"
+    },
+    {
+     "name": "John Joseph 'Jackie Kelso' Kelson, jr",
+     "role": "tenor saxophone"
+    },
+    {
+     "name": "Alexander Nelson",
+     "role": "baritone saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "90",
+     "masters": [
+      "30420-10"
+     ],
+     "title": "Who's Pushing Your Swing",
+     "writers": [
+      "Artie Glenn"
+     ],
+     "singles": [
+      "F 4153"
+     ],
+     "cds": [
+      "BCD 16257-4/12"
+     ]
+    },
+    {
+     "number": "91",
+     "masters": [
+      "30421-10"
+     ],
+     "title": "Anna Annabelle",
+     "writers": [
+      "Clifford Simmons"
+     ],
+     "singles": [
+      "F 4442"
+     ],
+     "cds": [
+      "BCD 16257-4/13"
+     ]
+    },
+    {
+     "number": "92",
+     "masters": [
+      "30422-11"
+     ],
+     "title": "Gone, Gone, Gone",
+     "writers": [
+      "Joe South"
+     ],
+     "albums": [
+      "T 20453 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-4/14"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 20, 1958",
+   "details": "Session 7346: 11:00-14:00 & 14:00-15:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Grady Lynn Owen",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Clyde Lewis Pennington",
+     "role": "drums"
+    },
+    {
+     "name": "Clifton Bruce Simmons",
+     "role": "piano/celeste*"
+    },
+    {
+     "name": "John Joseph 'Jackie Kelso' Kelson, jr",
+     "role": "tenor saxophone (11:00-14:00)"
+    },
+    {
+     "name": "Alexander Nelson",
+     "role": "baritone saxophone (11:00-14:00)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "93",
+     "masters": [
+      "30440-10"
+     ],
+     "title": "I Might Have Known",
+     "writers": [
+      "Joe South"
+     ],
+     "albums": [
+      "T 1207"
+     ],
+     "cds": [
+      "BCD 16257-4/15"
+     ]
+    },
+    {
+     "number": "94",
+     "masters": [
+      "30441-13"
+     ],
+     "title": "Important Words (remake of: 15990)",
+     "writers": [
+      "Gene Vincent",
+      "Bill Davis"
+     ],
+     "albums": [
+      "T 20453 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-4/16"
+     ]
+    },
+    {
+     "number": "95",
+     "masters": [
+      "30442"
+     ],
+     "title": "My Baby Don't Low",
+     "writers": [
+      "Gene Vincent"
+     ],
+     "albums": [
+      "T 1207"
+     ],
+     "cds": [
+      "BCD 16257-4/17"
+     ]
+    },
+    {
+     "number": "96",
+     "masters": [
+      "30443-8"
+     ],
+     "title": "Over The Rainbow*",
+     "writers": [
+      "Harold Arlen",
+      "E. Y. Harburg"
+     ],
+     "singles": [
+      "F 4153"
+     ],
+     "cds": [
+      "BCD 16257-4/18"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 21, 1958",
+   "details": "Session 7349: 10:00-13:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal/leader"
+    },
+    {
+     "name": "Johnny Thomas Meeks",
+     "role": "lead guitar"
+    },
+    {
+     "name": "Grady Lynn Owen",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Clyde Lewis Pennington",
+     "role": "drums"
+    },
+    {
+     "name": "Clifton Bruce Simmons",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "97",
+     "masters": [
+      "30454"
+     ],
+     "title": "Ready Teddy",
+     "writers": [
+      "J. Marascalco",
+      "R. Blackwell"
+     ],
+     "albums": [
+      "T 1207"
+     ],
+     "cds": [
+      "BCD 16257-4/19"
+     ]
+    },
+    {
+     "number": "98",
+     "masters": [
+      "30455"
+     ],
+     "title": "Vincent's Blues",
+     "writers": [
+      "Gene Vincent"
+     ],
+     "albums": [
+      "T 1207"
+     ],
+     "cds": [
+      "BCD 16257-4/20"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 3, 1959",
+   "details": "Session 7873: 10:00-01:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Gerald Lee 'Jerry' Merritt",
+     "role": "guitar"
+    },
+    {
+     "name": "Dwight A. 'Whitey' Pullen",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "John Lee Parker",
+     "role": "bass"
+    },
+    {
+     "name": "Sander 'Sandy' Nelson",
+     "role": "drums"
+    },
+    {
+     "name": "James A. 'Jimmy' Pruett",
+     "role": "piano"
+    },
+    {
+     "name": "John Joseph 'Jackie Kelso' Kelson, jr",
+     "role": "tenor saxophone"
+    },
+    {
+     "name": "Alexander Nelson",
+     "role": "baritone saxophone"
+    },
+    {
+     "name": "The Eligibles (Stan Farber, Ron Hicklin, Ron Rolla, Bob Zwirn)",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "99",
+     "masters": [
+      "32153"
+     ],
+     "title": "Pretty Little Pearly",
+     "writers": [
+      "Don & Diane Johnson"
+     ],
+     "albums": [
+      "T 1342",
+      "ST 1342"
+     ],
+     "cds": [
+      "BCD 16257-4/21",
+      "BCD 16257-5/1"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The session time is printed “10:00-01:30”. Praguefrank has 10:00-13:30."
+      }
+     ]
+    },
+    {
+     "number": "100",
+     "masters": [
+      "32154-5"
+     ],
+     "title": "Accentuate The Positive",
+     "writers": [
+      "Harold Arlen",
+      "Johnny Mercer"
+     ],
+     "albums": [
+      "T 1342",
+      "ST 1342"
+     ],
+     "cds": [
+      "BCD 16257-4/22",
+      "BCD 16257-5/2"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "32155-6"
+     ],
+     "title": "She She Little Sheila",
+     "writers": [
+      "Jerry Merritt",
+      "Whitey Pullen"
+     ],
+     "albums": [
+      "T 1342",
+      "ST 1342"
+     ],
+     "cds": [
+      "BCD 16257-4/23",
+      "BCD 16257-5/3"
+     ]
+    },
+    {
+     "number": "102",
+     "masters": [
+      "32156"
+     ],
+     "title": "Darlene (version 1) (Mono)",
+     "writers": [
+      "Gene Vincent"
+     ],
+     "albums": [
+      "T 1342"
+     ],
+     "cds": [
+      "BCD 16257-4/24"
+     ]
+    },
+    {
+     "number": "102A",
+     "masters": [
+      "32156-9"
+     ],
+     "title": "Darlene (version 2) (Stereo)",
+     "writers": [
+      "Gene Vincent"
+     ],
+     "albums": [
+      "ST 1342"
+     ],
+     "cds": [
+      "BCD 16257-5/4"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Although Gene Vincent claimed Pretty Pearly, it is actually Pretty Little Pearly by Don & Diane Johnson"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 4, 1959",
+   "details": "Session 7874: 14:00-17:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Gerald Lee 'Jerry' Merritt",
+     "role": "guitar"
+    },
+    {
+     "name": "Dwight A. 'Whitey' Pullen",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "John Lee Parker",
+     "role": "bass"
+    },
+    {
+     "name": "Sander 'Sandy' Nelson",
+     "role": "drums"
+    },
+    {
+     "name": "James A. 'Jimmy' Pruett",
+     "role": "piano"
+    },
+    {
+     "name": "John Joseph 'Jackie Kelso' Kelson, jr",
+     "role": "tenor saxophone"
+    },
+    {
+     "name": "Alexander Nelson",
+     "role": "baritone saxophone"
+    },
+    {
+     "name": "The Eligibles (Stan Farber, Ron Hicklin, Ron Rolla, Bob Zwirn)",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "103",
+     "masters": [
+      "32157-24"
+     ],
+     "title": "Why Don't You People Learn To Drive",
+     "writers": [
+      "James Noble"
+     ],
+     "albums": [
+      "T 1342",
+      "ST 1342"
+     ],
+     "cds": [
+      "BCD 16257-4/25",
+      "BCD 16257-5/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Bear Family’s data sheet and Praguefrank have the title as Why Don't You People Learn How To Drive."
+      }
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "32158-12"
+     ],
+     "title": "Crazy Times",
+     "writers": [
+      "Paul Hampton",
+      "Burt F. Bacharach"
+     ],
+     "albums": [
+      "T 1342",
+      "ST 1342"
+     ],
+     "cds": [
+      "BCD 16257-4/26",
+      "BCD 16257-5/6"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "32159-15"
+     ],
+     "title": "Greenback Dollar",
+     "writers": [
+      "PD"
+     ],
+     "albums": [
+      "T 1342",
+      "ST 1342"
+     ],
+     "cds": [
+      "BCD 16257-4/27",
+      "BCD 16257-5/7"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 5, 1959",
+   "details": "Session 7878: 14:00-17:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Gerald Lee 'Jerry' Merritt",
+     "role": "guitar"
+    },
+    {
+     "name": "Dwight A. 'Whitey' Pullen",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "John Lee Parker",
+     "role": "bass"
+    },
+    {
+     "name": "Sander 'Sandy' Nelson",
+     "role": "drums"
+    },
+    {
+     "name": "James A. 'Jimmy' Pruett",
+     "role": "piano"
+    },
+    {
+     "name": "John Joseph 'Jackie Kelso' Kelson, jr",
+     "role": "tenor saxophone"
+    },
+    {
+     "name": "Alexander Nelson",
+     "role": "baritone saxophone"
+    },
+    {
+     "name": "The Eligibles (Stan Farber, Ron Hicklin, Ron Rolla, Bob Zwirn)",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "106",
+     "masters": [
+      "32173-8"
+     ],
+     "title": "Big Fat Saturday Night",
+     "writers": [
+      "Don Covay",
+      "John Bobby Berry",
+      "Luther Dixon"
+     ],
+     "albums": [
+      "T 1342",
+      "ST 1342"
+     ],
+     "cds": [
+      "BCD 16257-4/28",
+      "BCD 16257-5/8"
+     ]
+    },
+    {
+     "number": "107",
+     "masters": [
+      "32174-8"
+     ],
+     "title": "Wild Cat",
+     "writers": [
+      "Aaron Schroeder",
+      "Wally Gold"
+     ],
+     "singles": [
+      "F 4313"
+     ],
+     "cds": [
+      "BCD 16257-4/29"
+     ]
+    },
+    {
+     "number": "107A",
+     "masters": [
+      "32174"
+     ],
+     "title": "Wild Cat (version 2) (Stereo)",
+     "writers": [
+      "Aaron Schroeder",
+      "Wally Gold"
+     ],
+     "cds": [
+      "CD 7-94593-2 (UK)",
+      "BCD 16257-5/9"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "32175-12"
+     ],
+     "title": "Hot Dollar",
+     "writers": [
+      "Ollie Jones"
+     ],
+     "albums": [
+      "T 1342",
+      "ST 1342"
+     ],
+     "cds": [
+      "BCD 16257-4/30",
+      "BCD 16257-5/10"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "32176-7"
+     ],
+     "title": "Right Here On Earth (version 1) (Mono)",
+     "writers": [
+      "Charles Singleton"
+     ],
+     "singles": [
+      "F 4313"
+     ],
+     "cds": [
+      "BCD 16257-4/31"
+     ]
+    },
+    {
+     "number": "109A",
+     "masters": [
+      "32176-5"
+     ],
+     "title": "Right Here On Earth (version 2) (Stereo)",
+     "writers": [
+      "Charles Singleton"
+     ],
+     "cds": [
+      "CD 7-94593-2 (UK)",
+      "BCD 16257-5/11"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 6, 1959",
+   "details": "Session 7881: 14:00-17:00",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Gerald Lee 'Jerry' Merritt",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Dwight A. 'Whitey' Pullen",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "John Lee Parker",
+     "role": "bass"
+    },
+    {
+     "name": "Sander 'Sandy' Nelson",
+     "role": "drums"
+    },
+    {
+     "name": "James A. 'Jimmy' Pruett",
+     "role": "piano"
+    },
+    {
+     "name": "John Joseph 'Jackie Kelso' Kelson, jr",
+     "role": "tenor saxophone"
+    },
+    {
+     "name": "The Eligibles (Stan Farber, Ron Hicklin, Ron Rolla, Bob Zwirn)",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "110",
+     "masters": [
+      "32187-6"
+     ],
+     "title": "Blue Eyes Crying In The Rain",
+     "writers": [
+      "Fred Rose"
+     ],
+     "albums": [
+      "T 1342",
+      "ST 1342"
+     ],
+     "cds": [
+      "BCD 16257-4/32",
+      "BCD 16257-5/12"
+     ]
+    },
+    {
+     "number": "111",
+     "masters": [
+      "32188-12"
+     ],
+     "title": "Everybody's Got A Date But Me",
+     "writers": [
+      "Whitey Pullen"
+     ],
+     "albums": [
+      "T 1342",
+      "ST 1342"
+     ],
+     "cds": [
+      "BCD 16257-4/33",
+      "BCD 16257-5/13"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "32189-15"
+     ],
+     "title": "Mitchiko From Tokyo",
+     "writers": [
+      "Bobbie Carrol",
+      "Kirk Hansard"
+     ],
+     "albums": [
+      "T 1342",
+      "ST 1342"
+     ],
+     "cds": [
+      "BCD 16257-4/34",
+      "BCD 16257-5/14"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 11, 1960",
+   "details": "Session 9463",
+   "place": "EMI Abbey Road Studio, 3 Abbey Road, London NW 8, England",
+   "producer": "Norrie Paramor",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "The Beat Boys",
+     "role": "Colin Green: lead guitar"
+    },
+    {
+     "name": "Vince Cooze",
+     "role": "bass"
+    },
+    {
+     "name": "Red Reece",
+     "role": "drums"
+    },
+    {
+     "name": "Georgie Fame",
+     "role": "piano"
+    },
+    {
+     "name": "Billy McVay",
+     "role": "tenor saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "113",
+     "masters": [
+      "33863"
+     ],
+     "title": "Pistol Packin' Mama*",
+     "writers": [
+      "Al Dexter"
+     ],
+     "singles": [
+      "F 4442"
+     ],
+     "cds": [
+      "BCD 16257-5/15"
+     ]
+    },
+    {
+     "number": "114",
+     "masters": [
+      "33864"
+     ],
+     "title": "Weeping Willow**",
+     "writers": [
+      "Debra Lynn"
+     ],
+     "singles": [
+      "CL 15136 (UK)"
+     ],
+     "albums": [
+      "T 20453 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-5/16"
+     ]
+    }
+   ],
+   "overdubs": [
+    {
+     "heading": "Titles marked **",
+     "personnel": [
+      {
+       "name": "Gene Vincent",
+       "role": "vocal"
+      },
+      {
+       "name": "The Norrie Paramor Orchestra and Chorus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 10, 1961",
+   "details": "Session 9874: 20:00-23:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Karl Engerman",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Jimmie Haskell",
+     "role": "leader/contractor"
+    },
+    {
+     "name": "Allan J. Reuss",
+     "role": "guitar"
+    },
+    {
+     "name": "Graham Morrison 'Scotty Turner' Turnbull",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifford A. Hils",
+     "role": "bass"
+    },
+    {
+     "name": "Allen Reid Breneman",
+     "role": "drums"
+    },
+    {
+     "name": "Raymond L. Johnson",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "115",
+     "masters": [
+      "35187-9"
+     ],
+     "title": "Crazy Beat",
+     "writers": [
+      "Johnny Fallin",
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "CL 15307 (UK)"
+     ],
+     "albums": [
+      "T 20453 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-5/17"
+     ]
+    },
+    {
+     "number": "116",
+     "masters": [
+      "35188-13"
+     ],
+     "title": "I'm Gonna Catch Me A Rat",
+     "writers": [
+      "Jesse Mae Robinson"
+     ],
+     "albums": [
+      "T 20453 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-5/18"
+     ]
+    },
+    {
+     "number": "117",
+     "masters": [
+      "35189-13"
+     ],
+     "title": "It's Been Nice",
+     "writers": [
+      "Doc Pomus",
+      "Mort Shuman"
+     ],
+     "albums": [
+      "T 20453 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-5/19"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "35190-14"
+     ],
+     "title": "That's The Trouble With Love",
+     "writers": [
+      "Joe M. Huling",
+      "Bob Chiltern"
+     ],
+     "albums": [
+      "T 20453 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-5/20"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 11, 1961",
+   "details": "Session 9875: 13:00-16:30",
+   "place": "Capitol Recording Studios, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Karl Engermann",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Jimmie Haskell",
+     "role": "leader/contractor"
+    },
+    {
+     "name": "William K. Pitman",
+     "role": "guitar"
+    },
+    {
+     "name": "Graham Morrison 'Scotty Turner' Turnbull",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifford A. Hils",
+     "role": "bass"
+    },
+    {
+     "name": "Allen Reid Breneman",
+     "role": "drums"
+    },
+    {
+     "name": "Raymond L. Johnson",
+     "role": "piano"
+    },
+    {
+     "name": "Victor Arno",
+     "role": "violin"
+    },
+    {
+     "name": "Israel Baker",
+     "role": "violin"
+    },
+    {
+     "name": "John Santulis",
+     "role": "violin"
+    },
+    {
+     "name": "Gerald Vinci",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "119",
+     "masters": [
+      "35191-14"
+     ],
+     "title": "Good Lovin'",
+     "writers": [
+      "Calaban",
+      "Rorie"
+     ],
+     "albums": [
+      "T 20453 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-5/21"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "35192-7"
+     ],
+     "title": "Mister Loneliness",
+     "writers": [
+      "Bradford Boobis",
+      "Robert Stephens",
+      "Neil Nephew"
+     ],
+     "singles": [
+      "F 4525"
+     ],
+     "cds": [
+      "BCD 16257-5/22"
+     ]
+    },
+    {
+     "number": "121",
+     "masters": [
+      "35193-18"
+     ],
+     "title": "Teardrops",
+     "writers": [
+      "Dick Glasser"
+     ],
+     "albums": [
+      "T 20453 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-5/23"
+     ]
+    },
+    {
+     "number": "122",
+     "masters": [
+      "35194-19"
+     ],
+     "title": "If You Want My Lovin'",
+     "writers": [
+      "Scott Turner",
+      "John Marascalco"
+     ],
+     "singles": [
+      "F 4525"
+     ],
+     "cds": [
+      "BCD 16257-5/24"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 27, 1961",
+   "details": "Session 10482",
+   "place": "EMI Abbey Road Studio, 3 Abbey Road, London NW 8, England",
+   "producer": "Norrie Paramor",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Sounds Incorporated",
+     "role": "John St. John: lead guitar"
+    },
+    {
+     "name": "Wes Hunter",
+     "role": "bass"
+    },
+    {
+     "name": "Tony Newman",
+     "role": "drums"
+    },
+    {
+     "name": "Barrie Cameron",
+     "role": "keyboards/baritone saxophone"
+    },
+    {
+     "name": "Alan Holmes",
+     "role": "tenor saxophone"
+    },
+    {
+     "name": "Griff West",
+     "role": "tenor saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "123",
+     "masters": [
+      "37022"
+     ],
+     "title": "I'm Goin' Home (To See My Baby)",
+     "writers": [
+      "Bob Bain"
+     ],
+     "singles": [
+      "CL 15215 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-5/25"
+     ]
+    },
+    {
+     "number": "124",
+     "masters": [
+      "37023"
+     ],
+     "title": "Love Of A Man",
+     "writers": [
+      "Ed Newman"
+     ],
+     "singles": [
+      "CL 15215 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-5/26"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 18, 1961",
+   "details": "Session 10321: 09:00-12:00",
+   "place": "Capitol Recording Studio A, Capitol Tower, 1750 North Vine Street, Hollywood, California",
+   "producer": "Nick Venet",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Glen Campbell",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Jerry 'Jerry Cole' Kolbrak",
+     "role": "Fender bass"
+    },
+    {
+     "name": "Jesse J. Sailes",
+     "role": "drums"
+    },
+    {
+     "name": "Jim Pierce",
+     "role": "piano"
+    },
+    {
+     "name": "Derry Weaver (Nick Venet)",
+     "role": "contractor"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "125",
+     "masters": [
+      "36590-28/27"
+     ],
+     "title": "Baby Don't Believe Him",
+     "writers": [
+      "Clyde Pitts"
+     ],
+     "singles": [
+      "F 4665"
+     ],
+     "cds": [
+      "BCD 16257-5/27"
+     ]
+    },
+    {
+     "number": "126",
+     "masters": [
+      "36591-23/22"
+     ],
+     "title": "Lucky Star",
+     "writers": [
+      "Dave Burgess"
+     ],
+     "singles": [
+      "F 4665"
+     ],
+     "cds": [
+      "BCD 16257-5/28"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 30, 1961",
+   "place": "EMI Abbey Road Studio, 3 Abbey Road, London NW 8, England",
+   "producer": "Norrie Paramor",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Sounds Incorporated",
+     "role": "John St. John: lead guitar"
+    },
+    {
+     "name": "Wes Hunter",
+     "role": "bass"
+    },
+    {
+     "name": "Tony Newman",
+     "role": "drums"
+    },
+    {
+     "name": "Barrie Cameron",
+     "role": "keyboards/baritone saxophone"
+    },
+    {
+     "name": "Alan Holmes",
+     "role": "tenor saxophone"
+    },
+    {
+     "name": "Griff West",
+     "role": "tenor saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "127",
+     "masters": [
+      "36385-31/34"
+     ],
+     "title": "Spaceship To Mars",
+     "writers": [
+      "Milton Subotsky",
+      "Norrie Paramor"
+     ],
+     "singles": [
+      "EAP1-20448 (F)"
+     ],
+     "cds": [
+      "BCD 16257-6/1"
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "36386-8"
+     ],
+     "title": "There I Go Again (Whoops I'm Dreaming)",
+     "writers": [
+      "John Gillard"
+     ],
+     "singles": [
+      "EAP1-20448 (F)"
+     ],
+     "cds": [
+      "BCD 16257-6/2"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 3, 1962",
+   "place": "EMI Abbey Road Studio, 3 Abbey Road, London NW 8, England",
+   "producer": "Norrie Paramor",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "The Charles Blackwell Orchestra & Chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "129",
+     "masters": [
+      "37947-7"
+     ],
+     "title": "King Of Fools",
+     "writers": [
+      "Bob Barratt"
+     ],
+     "singles": [
+      "CL 15264 (UK)"
+     ],
+     "albums": [
+      "SRS 5177 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/3"
+     ]
+    },
+    {
+     "number": "130",
+     "masters": [
+      "37948-10"
+     ],
+     "title": "You're Still In My Heart",
+     "writers": [
+      "Bob Barratt"
+     ],
+     "singles": [
+      "CL 15290 (UK)"
+     ],
+     "albums": [
+      "SRS 5177 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/4"
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "37949-2"
+     ],
+     "title": "Held For Questioning",
+     "writers": [
+      "Charles Blackwell"
+     ],
+     "singles": [
+      "CL 15290 (UK)"
+     ],
+     "albums": [
+      "SRS 5177 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/5"
+     ]
+    },
+    {
+     "number": "132",
+     "masters": [
+      "37994-2"
+     ],
+     "title": "Be-Bop-A-Lula '62",
+     "writers": [
+      "Gene Vincent",
+      "Bill Davis"
+     ],
+     "singles": [
+      "CL 15264 (UK)"
+     ],
+     "albums": [
+      "SRS 5177 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/6"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 14, 1963",
+   "place": "Olympic Sound Studio, 6-8 Carton Place, London, W1, England",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "The Bill Shepherd Orchestra"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "133",
+     "masters": [
+      "27216-4"
+     ],
+     "title": "Temptation Baby",
+     "writers": [
+      "Joe Meeks"
+     ],
+     "singles": [
+      "DB 7174 (UK)"
+     ],
+     "albums": [
+      "SRS 5177 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/7"
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "27215-6"
+     ],
+     "title": "Where Have You Been All My Life",
+     "writers": [
+      "Barry Mann",
+      "Cynthia Weil"
+     ],
+     "singles": [
+      "DB 7174 (UK)"
+     ],
+     "albums": [
+      "SRS 5177 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/8"
+     ]
+    },
+    {
+     "number": "135",
+     "masters": [
+      "27515-6"
+     ],
+     "title": "The Beginning Of The End",
+     "writers": [
+      "Dwayne Detroit (Bob Barratt)"
+     ],
+     "singles": [
+      "DB 7293 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/9"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 1963",
+   "place": "Olympic Sound Studio, 6-8 Carton Place, London, W1, England",
+   "producer": "Bob Barratt",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "The Ivor Raymonde Orchestra"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "136",
+     "masters": [
+      "27514"
+     ],
+     "title": "La Den Da Den Da Da",
+     "writers": [
+      "Dale Hawkins"
+     ],
+     "singles": [
+      "DB 7293 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/10"
+     ]
+    },
+    {
+     "number": "137",
+     "masters": [
+      "27274"
+     ],
+     "title": "Humpity Dumpity",
+     "writers": [
+      "Ivor Raymonde",
+      "M. Hawker"
+     ],
+     "singles": [
+      "DB 7218 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/11"
+     ]
+    },
+    {
+     "number": "138",
+     "title": "A Love 'em And Leave 'em Kinda Guy",
+     "writers": [
+      "Joy Byers"
+     ],
+     "singles": [
+      "DB 7218 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/12"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 16, 1964",
+   "place": "Olympic Sound Studio, 6-8 Carton Place, London, W1, England",
+   "producer": "Bob Barratt",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "The Shouts",
+     "role": "Tim Bates: lead guitar"
+    },
+    {
+     "name": "John Reece",
+     "role": "bass"
+    },
+    {
+     "name": "Victor Clark",
+     "role": "drums"
+    },
+    {
+     "name": "Eric Baker",
+     "role": "piano/organ/celeste"
+    },
+    {
+     "name": "Jim Field",
+     "role": "tenor sax"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "139",
+     "title": "Love Love Love",
+     "writers": [
+      "Theodore McRae",
+      "Sidney J. Wyche"
+     ],
+     "albums": [
+      "33SX 1646 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/13"
+     ]
+    },
+    {
+     "number": "140",
+     "title": "Lavender Blue",
+     "writers": [
+      "Larry Morey",
+      "Eliot Daniel"
+     ],
+     "albums": [
+      "33SX 1646 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/14"
+     ]
+    },
+    {
+     "number": "141",
+     "title": "You Are My Sunshine",
+     "writers": [
+      "Jimmie Davis",
+      "Charles Mitchell"
+     ],
+     "singles": [
+      "DB 7343 (UK)"
+     ],
+     "albums": [
+      "33SX 1646 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/15"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 15, 1964",
+   "place": "Olympic Sound Studio, 6-8 Carton Place, London, W1, England",
+   "producer": "Bob Barratt",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "The Shouts",
+     "role": "Tim Bates: lead guitar"
+    },
+    {
+     "name": "John Reece",
+     "role": "bass"
+    },
+    {
+     "name": "Victor Clark",
+     "role": "drums"
+    },
+    {
+     "name": "Eric Baker",
+     "role": "piano/organ/celeste"
+    },
+    {
+     "name": "Jim Field",
+     "role": "tenor sax"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "142",
+     "title": "Slippin' And Slidin'",
+     "writers": [
+      "Richard Penniman",
+      "Albert Collins",
+      "Edwin Bocage",
+      "James Smith"
+     ],
+     "albums": [
+      "33SX 1646 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/16"
+     ]
+    },
+    {
+     "number": "143",
+     "title": "Private Detective",
+     "writers": [
+      "Sheri Ann"
+     ],
+     "singles": [
+      "DB 7343 (UK)"
+     ],
+     "albums": [
+      "33SX 1646 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/17",
+      "CD 7-94593-2 (UK)"
+     ]
+    },
+    {
+     "number": "144",
+     "title": "Shimmy Shammy Shingle",
+     "writers": [
+      "Robert Romaine"
+     ],
+     "albums": [
+      "33SX 1646 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/18"
+     ]
+    },
+    {
+     "number": "145",
+     "title": "Long Tall Sally",
+     "writers": [
+      "Enotris Johnson",
+      "Richard Penniman",
+      "Robert Blackwell"
+     ],
+     "albums": [
+      "33SX 1646 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/19"
+     ]
+    },
+    {
+     "number": "146",
+     "title": "Good Golly Miss Molly",
+     "writers": [
+      "Robert Blackwell",
+      "John Marascalco"
+     ],
+     "albums": [
+      "33SX 1646 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/20"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 23, 1964",
+   "place": "Olympic Sound Studio, 6-8 Carton Place, London, W1, England",
+   "producer": "Bob Barratt",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "The Shouts",
+     "role": "Tim Bates: lead guitar"
+    },
+    {
+     "name": "John Reece",
+     "role": "bass"
+    },
+    {
+     "name": "Victor Clark",
+     "role": "drums"
+    },
+    {
+     "name": "Eric Baker",
+     "role": "piano/organ/celeste"
+    },
+    {
+     "name": "Jim Field",
+     "role": "tenor sax"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "147",
+     "title": "Send Me Some Lovin'",
+     "writers": [
+      "Leo Price",
+      "John S. Marascalco"
+     ],
+     "albums": [
+      "33SX 1646 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/21"
+     ]
+    },
+    {
+     "number": "148",
+     "title": "Hey Hey Hey Hey",
+     "writers": [
+      "Richard Penniman"
+     ],
+     "albums": [
+      "33SX 1646 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/22"
+     ]
+    },
+    {
+     "number": "149",
+     "title": "Another Saturday Night",
+     "writers": [
+      "Sam Cooke"
+     ],
+     "albums": [
+      "33SX 1646 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/23"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 24, 1964",
+   "place": "Olympic Sound Studio, 6-8 Carton Place, London, W1, England",
+   "producer": "Bob Barratt",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "The Shouts",
+     "role": "Tim Bates: lead guitar"
+    },
+    {
+     "name": "John Reece",
+     "role": "bass"
+    },
+    {
+     "name": "Victor Clark",
+     "role": "drums"
+    },
+    {
+     "name": "Eric Baker",
+     "role": "piano/organ/celeste"
+    },
+    {
+     "name": "Jim Field",
+     "role": "tenor sax"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "150",
+     "title": "Someday (You'll Want Me To Want You)",
+     "writers": [
+      "Jimmy Hodges"
+     ],
+     "albums": [
+      "33SX 1646 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/24"
+     ]
+    },
+    {
+     "number": "151",
+     "title": "Baby Blue",
+     "writers": [
+      "Gene Vincent",
+      "Bobby Jones"
+     ],
+     "albums": [
+      "33SX 1646 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/25"
+     ]
+    },
+    {
+     "number": "152",
+     "title": "Suzie-Q",
+     "writers": [
+      "Dale Hawkins",
+      "Stanley J. Lewis"
+     ],
+     "albums": [
+      "33SX 1646 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-6/25"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The CD position is printed 6/25, the same as no. 151. On Bear Family’s data sheet Suzie-Q is disc 6, track 26."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 30, 1966",
+   "details": "13:00-17:00",
+   "place": "Sunset Sound Recorders, Studio A, 6650 Sunset Boulevard, Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Glen Campbell",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Louie Shelton",
+     "role": "guitar"
+    },
+    {
+     "name": "Joe Osborn",
+     "role": "Fender bass"
+    },
+    {
+     "name": "Dash Crofts",
+     "role": "drums"
+    },
+    {
+     "name": "Lawrence 'Larry' Knechtel",
+     "role": "organ/harpsichord/harmonica"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "153",
+     "masters": [
+      "1339"
+     ],
+     "title": "Bird Doggin'",
+     "writers": [
+      "Keith Colley"
+     ]
+    },
+    {
+     "number": "154",
+     "masters": [
+      "1340"
+     ],
+     "title": "Ain't That Too Much",
+     "writers": [
+      "Baker Knight",
+      "Jerry Fuller"
+     ],
+     "albums": [
+      "HC 12004"
+     ]
+    },
+    {
+     "number": "155",
+     "masters": [
+      "1341"
+     ],
+     "title": "Lonely Street",
+     "writers": [
+      "Carl Belew",
+      "Kenny Sowder",
+      "W. S. Stevenson"
+     ],
+     "albums": [
+      "CBR 1006 (UK)"
+     ]
+    },
+    {
+     "number": "156",
+     "masters": [
+      "1342"
+     ],
+     "title": "I've Got My Eyes On You",
+     "writers": [
+      "Dave Burgess"
+     ]
+    },
+    {
+     "number": "157",
+     "masters": [
+      "1343"
+     ],
+     "title": "Love Is A Bird",
+     "writers": [
+      "Jimmy Seals"
+     ],
+     "albums": [
+      "HC 12004"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 1, 1966",
+   "details": "13:00-17:00",
+   "place": "Sunset Sound Recorders, Studio A, 6650 Sunset Boulevard, Hollywood, California",
+   "producer": "Joe Johnson & Dave Burgess",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Glen Campbell",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Louie Shelton",
+     "role": "guitar"
+    },
+    {
+     "name": "Joe Osborn",
+     "role": "Fender bass"
+    },
+    {
+     "name": "Dash Crofts",
+     "role": "drums"
+    },
+    {
+     "name": "Lawrence 'Larry' Knechtel",
+     "role": "organ/harpsichord/harmonica"
+    },
+    {
+     "name": "Jimmy Seals",
+     "role": "saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "158",
+     "masters": [
+      "1339 RE"
+     ],
+     "title": "Bird Doggin'",
+     "writers": [
+      "Keith Colley"
+     ],
+     "singles": [
+      "Challenge 59337"
+     ],
+     "albums": [
+      "London HAH 8333 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-7/1"
+     ]
+    },
+    {
+     "number": "159",
+     "masters": [
+      "1340 RE"
+     ],
+     "title": "Ain't That Too Much",
+     "writers": [
+      "Baker Knight",
+      "Jerry Fuller"
+     ],
+     "singles": [
+      "Challenge 59337"
+     ],
+     "albums": [
+      "London HAH 8333 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-7/2"
+     ]
+    },
+    {
+     "number": "160",
+     "masters": [
+      "1341 RE"
+     ],
+     "title": "Lonely Street",
+     "writers": [
+      "Carl Belew",
+      "Kenny Sowder",
+      "W. S. Stevenson"
+     ],
+     "singles": [
+      "Challenge 59347"
+     ],
+     "albums": [
+      "London HAH 8333 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-7/3"
+     ]
+    },
+    {
+     "number": "161",
+     "masters": [
+      "1342 RE"
+     ],
+     "title": "I've Got My Eyes On You",
+     "writers": [
+      "Dave Burgess"
+     ],
+     "singles": [
+      "Challenge 59347"
+     ],
+     "albums": [
+      "London HAH 8333 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-7/4"
+     ]
+    },
+    {
+     "number": "162",
+     "masters": [
+      "1343 RE"
+     ],
+     "title": "Love Is A Bird",
+     "writers": [
+      "Jimmy Seals"
+     ],
+     "albums": [
+      "London HAH 8333 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-7/5"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "It is not clear which masters have been used from the above two sessions, we guess that the masters from the second sessions have been used."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 7, 1967",
+   "details": "13:00-17:00",
+   "place": "Western Recorders, 6000 Sunset Boulevard, Hollywood, California",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "David Gates",
+     "role": "leader"
+    },
+    {
+     "name": "Alvin W. 'Al' Casey",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry 'Jerry Cole' Kolbrak",
+     "role": "guitar"
+    },
+    {
+     "name": "Lawrence 'Larry' Knechtel",
+     "role": "Fender bass"
+    },
+    {
+     "name": "Gene P. Estes",
+     "role": "percussion"
+    },
+    {
+     "name": "Jimmy Troxel",
+     "role": "drums"
+    },
+    {
+     "name": "Lincoln R. Mayorga",
+     "role": "piano"
+    },
+    {
+     "name": "Robert Enevoldson",
+     "role": "trombone"
+    },
+    {
+     "name": "Dick Hyde",
+     "role": "trombone"
+    },
+    {
+     "name": "Roy V. Caton",
+     "role": "trumpet"
+    },
+    {
+     "name": "Virgil P. Evans",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "163",
+     "masters": [
+      "1405"
+     ],
+     "title": "Born To Be A Rolling Stone",
+     "writers": [
+      "Jerry Merritt"
+     ],
+     "singles": [
+      "Challenge 59365"
+     ],
+     "albums": [
+      "London HAH 8333 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-7/6"
+     ]
+    },
+    {
+     "number": "163A",
+     "masters": [
+      "1405-alt"
+     ],
+     "title": "Born To Be A Rolling Stone",
+     "writers": [
+      "Jerry Merritt"
+     ],
+     "albums": [
+      "HC 12004"
+     ]
+    },
+    {
+     "number": "164",
+     "masters": [
+      "1406"
+     ],
+     "title": "Hurtin' For You Baby",
+     "writers": [
+      "Jerry Merritt"
+     ],
+     "singles": [
+      "Challenge 59365"
+     ],
+     "albums": [
+      "London HAH 8333 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-7/7"
+     ]
+    },
+    {
+     "number": "164A",
+     "masters": [
+      "1406 alt"
+     ],
+     "title": "Hurtin' For You Baby",
+     "writers": [
+      "Jerry Merritt"
+     ],
+     "albums": [
+      "HC 12004"
+     ]
+    },
+    {
+     "number": "165",
+     "masters": [
+      "1407"
+     ],
+     "title": "Hi-Lili Hi Lo",
+     "writers": [
+      "H. Deutsch",
+      "B. Kaper"
+     ],
+     "albums": [
+      "London HAH 8333 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-7/8"
+     ]
+    },
+    {
+     "number": "165A",
+     "masters": [
+      "1407 alt"
+     ],
+     "title": "Hi-Lili Hi Lo",
+     "writers": [
+      "H. Deutsch",
+      "B. Kaper"
+     ],
+     "albums": [
+      "HC 12004"
+     ]
+    },
+    {
+     "number": "166",
+     "masters": [
+      "1408"
+     ],
+     "title": "Poor Man's Prison",
+     "writers": [
+      "Knox Henderson",
+      "Keith Colley"
+     ],
+     "albums": [
+      "London HAH 8333 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-7/9"
+     ]
+    },
+    {
+     "number": "166A",
+     "masters": [
+      "1408 alt"
+     ],
+     "title": "Poor Man's Prison",
+     "writers": [
+      "Henderson",
+      "Keith Colley"
+     ],
+     "albums": [
+      "HC 12004"
+     ]
+    },
+    {
+     "number": "167",
+     "masters": [
+      "1409"
+     ],
+     "title": "I'm A Lonesome Fugitive",
+     "writers": [
+      "Liz Anderson",
+      "Casey Anderson"
+     ],
+     "albums": [
+      "London HAH 8333 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-7/10"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 13, 1967",
+   "producer": "Joe Johnson",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "168",
+     "masters": [
+      "1418"
+     ],
+     "title": "Words And Music",
+     "writers": [
+      "Dave Burgess",
+      "Jerry Fuller"
+     ],
+     "albums": [
+      "London HAH 8333 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-7/11"
+     ]
+    },
+    {
+     "number": "169",
+     "masters": [
+      "1419"
+     ],
+     "title": "Am I That Easy To Forget",
+     "writers": [
+      "Carl Belew",
+      "W. S. Stevenson",
+      "Shelby Singleton"
+     ],
+     "albums": [
+      "London HAH 8333 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-7/12"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Possibly vocal overdubs on existing backing tracks."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 25, 1968",
+   "details": "10:00-13:00",
+   "place": "Hollywood Sound Recorders, 6367 Selma Avenue, Hollywood, California",
+   "producer": "Jim Pewter",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Alvin W. 'Al' Casey",
+     "role": "guitar"
+    },
+    {
+     "name": "Lou Morrell",
+     "role": "guitar"
+    },
+    {
+     "name": "Joe Osborn",
+     "role": "Fender bass"
+    },
+    {
+     "name": "Jimmy Troxel",
+     "role": "drums"
+    },
+    {
+     "name": "John F. Hammond",
+     "role": "piano"
+    },
+    {
+     "name": "John d'Andrea",
+     "role": "saxophone/leader"
+    },
+    {
+     "name": "Larry McGuire",
+     "role": "trumpet"
+    },
+    {
+     "name": "Jackie Frisco",
+     "role": "vocal chorus*"
+    },
+    {
+     "name": "Joel Porter",
+     "role": "vocal chorus*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "170",
+     "masters": [
+      "R 2075"
+     ],
+     "title": "Pickin' Poppies*",
+     "writers": [
+      "Gene Vincent",
+      "Jackie Frisco"
+     ],
+     "singles": [
+      "Playground P 100"
+     ],
+     "cds": [
+      "BCD 16257-7/13"
+     ]
+    },
+    {
+     "number": "170A",
+     "masters": [
+      "R 2075"
+     ],
+     "title": "Pickin' Poppies*",
+     "writers": [
+      "Gene Vincent",
+      "Jackie Frisco"
+     ],
+     "singles": [
+      "Forever FR 6001"
+     ],
+     "cds": [
+      "BCD 16257-7/14"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The CD position is printed 7/14. On Bear Family’s data sheet the different mix of Pickin' Poppies is disc 7, track 27, and track 14 is Story Of The Rockers."
+      }
+     ]
+    },
+    {
+     "number": "171",
+     "masters": [
+      "R 2076"
+     ],
+     "title": "Story Of The Rockers",
+     "writers": [
+      "Jim Pewter"
+     ],
+     "singles": [
+      "Playground P 100"
+     ],
+     "cds": [
+      "BCD 16257-7/28"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The CD position is printed 7/28 for both nos. 171 and 171A. On Bear Family’s data sheet Story Of The Rockers is disc 7, track 14, and the different mix is track 28."
+      }
+     ]
+    },
+    {
+     "number": "171A",
+     "masters": [
+      "R 2076"
+     ],
+     "title": "Story Of The Rockers",
+     "writers": [
+      "Jim Pewter"
+     ],
+     "singles": [
+      "Forever FR 6001"
+     ],
+     "cds": [
+      "BCD 16257-7/28"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The Playground and Forever issues are different mixes of the same recording."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 21, 1969",
+   "details": "14:00-17:00",
+   "place": "Elektra Sound Studios, 962 North La Cienega Boulevard, Los Angeles, California",
+   "producer": "Kim Fowley",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Jim Fowley",
+     "role": "leader"
+    },
+    {
+     "name": "Jim Fonseca",
+     "role": "guitar"
+    },
+    {
+     "name": "Dennis 'Mars Bonfire' McCrohan",
+     "role": "guitar"
+    },
+    {
+     "name": "Skip Battin",
+     "role": "Fender bass"
+    },
+    {
+     "name": "James Beck Gordon",
+     "role": "drums"
+    },
+    {
+     "name": "Grant Johnson",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "172",
+     "title": "Be Bop A Lula '69",
+     "writers": [
+      "Gene Vincent",
+      "Bill Davis"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "173",
+     "title": "Rockin' Robin",
+     "writers": [
+      "J. Thomas"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 28, 1969",
+   "details": "18:00-21:00 & 21:30-00:30",
+   "place": "Elektra Sound Studios, 962 North La Cienega Boulevard, Los Angeles, California",
+   "producer": "Kim Fowley",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Jim Fowley",
+     "role": "leader"
+    },
+    {
+     "name": "Dennis 'Mars Bonfire' McCrohan",
+     "role": "guitar"
+    },
+    {
+     "name": "Skip Battin",
+     "role": "Fender bass"
+    },
+    {
+     "name": "James Beck Gordon",
+     "role": "drums"
+    },
+    {
+     "name": "Johnny Meeks",
+     "role": "guitar"
+    },
+    {
+     "name": "Grant Johnson",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "174",
+     "title": "In The Pines",
+     "writers": [
+      "PD"
+     ],
+     "albums": [
+      "D9-102"
+     ],
+     "cds": [
+      "BCD 16257-7/15"
+     ]
+    },
+    {
+     "number": "175",
+     "title": "Ruby Baby",
+     "writers": [
+      "Jerry Leiber",
+      "Milke Stoller"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "176",
+     "title": "White Lightnin'",
+     "writers": [
+      "George Jones",
+      "J. P. Richardson"
+     ],
+     "singles": [
+      "Dandelion S 4974 (UK)"
+     ],
+     "albums": [
+      "D9-102"
+     ],
+     "cds": [
+      "BCD 16257-7/16"
+     ]
+    },
+    {
+     "number": "177",
+     "title": "Lotta Lovin'",
+     "writers": [
+      "Bernice Bedwell"
+     ],
+     "albums": [
+      "D9-102"
+     ],
+     "cds": [
+      "BCD 16257-7/17"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 2, 1969",
+   "details": "13:00-17:00",
+   "place": "Elektra Sound Studios, 962 North La Cienega Boulevard, Los Angeles, California",
+   "producer": "Kim Fowley",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Jim Fowley",
+     "role": "leader"
+    },
+    {
+     "name": "Dennis 'Mars Bonfire' McCrohan",
+     "role": "guitar"
+    },
+    {
+     "name": "Skip Battin",
+     "role": "Fender bass"
+    },
+    {
+     "name": "James Beck Gordon",
+     "role": "drums"
+    },
+    {
+     "name": "Red Rhodes",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Grant Johnson",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "178",
+     "title": "Circle Never Broken",
+     "writers": [
+      "PD"
+     ],
+     "albums": [
+      "D9-102"
+     ],
+     "cds": [
+      "BCD 16257-7/18"
+     ]
+    },
+    {
+     "number": "179",
+     "title": "Black Letter",
+     "writers": [
+      "Redd Stewart",
+      "Ernest Tubb"
+     ],
+     "albums": [
+      "D9-102"
+     ],
+     "cds": [
+      "BCD 16257-7/19"
+     ]
+    },
+    {
+     "number": "180",
+     "title": "Rainbow At Midnight",
+     "writers": [
+      "Ernest Tubb"
+     ],
+     "albums": [
+      "D9-102"
+     ],
+     "cds": [
+      "BCD 16257-7/20"
+     ]
+    },
+    {
+     "number": "181",
+     "title": "(I Heard That) Lonesome Whistle",
+     "writers": [
+      "Jimmie Davis",
+      "Hank Williams"
+     ],
+     "albums": [
+      "D9-102"
+     ],
+     "cds": [
+      "BCD 16257-7/21"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 2, 1969",
+   "details": "17:00-20:00",
+   "place": "Elektra Sound Studios, 962 North La Cienega Boulevard, Los Angeles, California",
+   "producer": "Kim Fowley",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Jim Fowley",
+     "role": "leader"
+    },
+    {
+     "name": "Dennis 'Mars Bonfire' McCrohan",
+     "role": "guitar"
+    },
+    {
+     "name": "Skip Battin",
+     "role": "Fender bass"
+    },
+    {
+     "name": "James Beck Gordon",
+     "role": "drums"
+    },
+    {
+     "name": "Johnny Meeks",
+     "role": "guitar"
+    },
+    {
+     "name": "Red Rhodes",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Grant Johnson",
+     "role": "piano"
+    },
+    {
+     "name": "Linda Ronstadt",
+     "role": "vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "182",
+     "title": "Sexy Ways",
+     "writers": [
+      "Hank Ballard"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "183",
+     "title": "Scarlet Ribbons*",
+     "writers": [
+      "E. Danzig",
+      "J. Segal"
+     ],
+     "singles": [
+      "Dandelion S 4974 (UK)"
+     ],
+     "albums": [
+      "D9-102"
+     ],
+     "cds": [
+      "BCD 16257-7/21"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The CD position is printed 7/21, the same as no. 181. On Bear Family’s data sheet Scarlet Ribbons is disc 7, track 22."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 2, 1969",
+   "details": "21:00-24:00",
+   "place": "Elektra Sound Studios, 962 North La Cienega Boulevard, Los Angeles, California",
+   "producer": "Kim Fowley",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Jim Fowley",
+     "role": "leader"
+    },
+    {
+     "name": "Dennis 'Mars Bonfire' McCrohan",
+     "role": "guitar"
+    },
+    {
+     "name": "Skip Battin",
+     "role": "Fender bass"
+    },
+    {
+     "name": "James Beck Gordon",
+     "role": "drums"
+    },
+    {
+     "name": "Johnny Meeks",
+     "role": "guitar"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "184",
+     "title": "Rockin' Robin",
+     "writers": [
+      "J. Thomas"
+     ],
+     "albums": [
+      "D9-102"
+     ],
+     "cds": [
+      "BCD 16257-7/23"
+     ]
+    },
+    {
+     "number": "185",
+     "title": "Ruby Baby",
+     "writers": [
+      "Jerry Leiber",
+      "Milke Stoller"
+     ],
+     "singles": [
+      "Dandelion S 4996 (UK)"
+     ],
+     "albums": [
+      "D9-102"
+     ],
+     "cds": [
+      "BCD 16257-7/24"
+     ]
+    },
+    {
+     "number": "186",
+     "title": "Sexy Ways",
+     "writers": [
+      "Hank Ballard"
+     ],
+     "albums": [
+      "D9-102"
+     ],
+     "cds": [
+      "BCD 16257-7/25"
+     ]
+    },
+    {
+     "number": "187",
+     "title": "Be Bop A Lula '69",
+     "writers": [
+      "Gene Vincent",
+      "Bill Davis"
+     ],
+     "singles": [
+      "Dandelion S 4996 (UK)"
+     ],
+     "albums": [
+      "D9-102"
+     ],
+     "cds": [
+      "BCD 16257-7/26"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The last Dandelion session probably was an overdub session on the previously recorded masters."
+      },
+      {
+       "from": "source",
+       "text": "A few pressings of the Dandelion LP were pressed by mistake on the Elektra label."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 5–8, 1970",
+   "place": "Sound Factory, 6357 Selma, Hollywood, California",
+   "producer": "Tom Ayres",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Herbert 'Skip' Maxfeldt",
+     "role": "guitar"
+    },
+    {
+     "name": "poss. Max 'Scotty McKay' Lipscomb",
+     "role": "rhythm guitar/vocal chorus"
+    },
+    {
+     "name": "Bob Rafkin",
+     "role": "guitar"
+    },
+    {
+     "name": "Harvey Kagan",
+     "role": "Fender bass"
+    },
+    {
+     "name": "Johnny 'JP' Perez",
+     "role": "drums"
+    },
+    {
+     "name": "Atwood Allen",
+     "role": "piano/vocal chorus*"
+    },
+    {
+     "name": "Chris Darrow",
+     "role": "fiddle**"
+    },
+    {
+     "name": "Augie Meyers",
+     "role": "organ"
+    },
+    {
+     "name": "Jackie Frisco",
+     "role": "vocal chorus*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "188",
+     "title": "Sunshine",
+     "writers": [
+      "Mickey Newbury"
+     ],
+     "singles": [
+      "K 514"
+     ],
+     "albums": [
+      "KSBS 2019"
+     ],
+     "cds": [
+      "BCD 16257-8/1"
+     ]
+    },
+    {
+     "number": "189",
+     "title": "I Need Woman's Love",
+     "writers": [
+      "Scotty McKay"
+     ],
+     "albums": [
+      "KSBS 2019"
+     ],
+     "cds": [
+      "BCD 16257-8/2"
+     ]
+    },
+    {
+     "number": "190",
+     "title": "Slow Times Comin'",
+     "writers": [
+      "Augie Meyers"
+     ],
+     "albums": [
+      "KSBS 2019"
+     ],
+     "cds": [
+      "BCD 16257-8/3"
+     ]
+    },
+    {
+     "number": "191",
+     "title": "Danse Colinda**",
+     "writers": [
+      "PD"
+     ],
+     "albums": [
+      "KSBS 2019"
+     ],
+     "cds": [
+      "BCD 16257-8/4"
+     ]
+    },
+    {
+     "number": "192",
+     "title": "Geese*",
+     "writers": [
+      "Gene Vincent",
+      "Jackie Frisco"
+     ],
+     "singles": [
+      "K 514"
+     ],
+     "albums": [
+      "KSBS 2019"
+     ],
+     "cds": [
+      "BCD 16257-8/5"
+     ]
+    },
+    {
+     "number": "193",
+     "title": "500 Miles Away From Home",
+     "writers": [
+      "Hedy West",
+      "Charlie Williams",
+      "Bobby Bare"
+     ],
+     "albums": [
+      "KSBS 2019"
+     ],
+     "cds": [
+      "BCD 16257-8/6"
+     ]
+    },
+    {
+     "number": "194",
+     "title": "Listen To The Music",
+     "writers": [
+      "Herbert Maxfeld, jr"
+     ],
+     "albums": [
+      "KSBS 2019"
+     ],
+     "cds": [
+      "BCD 16257-8/7"
+     ]
+    },
+    {
+     "number": "195",
+     "title": "If Only You Could See Me Today",
+     "writers": [
+      "Augie Meyers"
+     ],
+     "albums": [
+      "KSBS 2019"
+     ],
+     "cds": [
+      "BCD 16257-8/8"
+     ]
+    },
+    {
+     "number": "196",
+     "title": "A Million Shades Of Blue*",
+     "writers": [
+      "Gene Vincent",
+      "Jackie Frisco"
+     ],
+     "albums": [
+      "KSBS 2019"
+     ],
+     "cds": [
+      "BCD 16257-8/9"
+     ]
+    },
+    {
+     "number": "197",
+     "title": "Tush Hog",
+     "writers": [
+      "Herbert Maxfeldt, jr"
+     ],
+     "albums": [
+      "KSBS 2019"
+     ],
+     "cds": [
+      "BCD 16257-8/10"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "The AfoM reports are missing for the above session. The 'Rolling Stone' reported on May 28, 1970: \"He sounded like he was testifying.\" The session was cut at Sound Factory in Hollywood with the above musicians."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 24, 1970",
+   "details": "12:00-14:30",
+   "place": "Crystal Sound Studio, 1014 North Vine Street, Hollywood, CA 90028",
+   "producer": "Tom Ayres",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Richard Bennett",
+     "role": "guitar"
+    },
+    {
+     "name": "Alvin W. 'Al' Casey",
+     "role": "guitar"
+    },
+    {
+     "name": "Mark Dorinson",
+     "role": "Fender bass/leader"
+    },
+    {
+     "name": "Jack Ranelli",
+     "role": "drums"
+    },
+    {
+     "name": "Lawrence 'Larry' Knechtel",
+     "role": "piano"
+    },
+    {
+     "name": "Jackie Frisco",
+     "role": "vocal chorus*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "198",
+     "title": "How I Love Them Old Songs",
+     "writers": [
+      "Mickey Newbury"
+     ],
+     "singles": [
+      "KA 518"
+     ],
+     "albums": [
+      "KSBS 2027"
+     ],
+     "cds": [
+      "BCD 16257-8/11"
+     ]
+    },
+    {
+     "number": "199",
+     "title": "High On Life*",
+     "writers": [
+      "Ronnie Self"
+     ],
+     "albums": [
+      "KSBS 2027"
+     ],
+     "cds": [
+      "BCD 16257-8/12"
+     ]
+    },
+    {
+     "number": "200",
+     "title": "You Can Make It If You Try",
+     "writers": [
+      "T. Jarrett"
+     ],
+     "albums": [
+      "KSBS 2027"
+     ],
+     "cds": [
+      "BCD 16257-8/13"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 24, 1970",
+   "details": "15:00-17:30",
+   "place": "Crystal Sound Studio, 1014 North Vine Street, Hollywood, CA 90028",
+   "producer": "Tom Ayres",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Richard Bennett",
+     "role": "guitar"
+    },
+    {
+     "name": "Alvin W. 'Al' Casey",
+     "role": "guitar"
+    },
+    {
+     "name": "Mark Dorinson",
+     "role": "Fender bass/leader"
+    },
+    {
+     "name": "Jack Ranelli",
+     "role": "drums"
+    },
+    {
+     "name": "Lawrence 'Larry' Knechtel",
+     "role": "piano"
+    },
+    {
+     "name": "Jackie Frisco",
+     "role": "vocal chorus*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "201",
+     "title": "There Is Something On Your Mind",
+     "writers": [
+      "Cecil 'Big Jay' McNeely"
+     ],
+     "albums": [
+      "KSBS 2027"
+     ],
+     "cds": [
+      "BCD 16257-8/14"
+     ]
+    },
+    {
+     "number": "202",
+     "title": "North Carolina Line*",
+     "writers": [
+      "Gene Vincent"
+     ],
+     "albums": [
+      "KSBS 2027"
+     ],
+     "cds": [
+      "BCD 16257-8/15"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 27, 1970",
+   "details": "12:00-14:30",
+   "place": "Crystal Sound Studio, 1014 North Vine Street, Hollywood, CA 90028",
+   "producer": "Tom Ayres",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Richard Bennett",
+     "role": "guitar"
+    },
+    {
+     "name": "Alvin W. 'Al' Casey",
+     "role": "guitar"
+    },
+    {
+     "name": "Mark Dorinson",
+     "role": "Fender bass/leader"
+    },
+    {
+     "name": "Jack Ranelli",
+     "role": "drums"
+    },
+    {
+     "name": "Don Randi",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "203",
+     "title": "Our Souls",
+     "writers": [
+      "Jackie Frisco"
+     ],
+     "albums": [
+      "KSBS 2027"
+     ],
+     "cds": [
+      "BCD 16257-8/16"
+     ]
+    },
+    {
+     "number": "204",
+     "title": "Oh Lonesome Me",
+     "writers": [
+      "Don Gibson"
+     ],
+     "albums": [
+      "KSBS 2027"
+     ],
+     "cds": [
+      "BCD 16257-8/17"
+     ]
+    },
+    {
+     "number": "205",
+     "title": "Boppin' The Blues",
+     "writers": [
+      "Carl Perkins",
+      "Curly Griffin"
+     ],
+     "albums": [
+      "KSBS 2027"
+     ],
+     "cds": [
+      "BCD 16257-8/18"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 27, 1970",
+   "details": "15:00-17:30",
+   "place": "Crystal Sound Studio, 1014 North Vine Street, Hollywood, CA 90028",
+   "producer": "Tom Ayres",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "Richard Bennett",
+     "role": "guitar"
+    },
+    {
+     "name": "Alvin W. 'Al' Casey",
+     "role": "guitar"
+    },
+    {
+     "name": "Mark Dorinson",
+     "role": "Fender bass/leader"
+    },
+    {
+     "name": "Jack Ranelli",
+     "role": "drums"
+    },
+    {
+     "name": "Don Randi",
+     "role": "piano/celeste*"
+    },
+    {
+     "name": "Jackie Frisco",
+     "role": "vocal chorus**"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "206",
+     "title": "The Day The World Turned Blue*/**",
+     "writers": [
+      "Gene Vincent"
+     ],
+     "singles": [
+      "KA 518"
+     ],
+     "albums": [
+      "KSBS 2027"
+     ],
+     "cds": [
+      "BCD 16257-8/19"
+     ]
+    },
+    {
+     "number": "207",
+     "title": "The Woman In Black",
+     "writers": [
+      "Gene Vincent"
+     ],
+     "albums": [
+      "KSBS 2027"
+     ],
+     "cds": [
+      "BCD 16257-8/20"
+     ]
+    },
+    {
+     "number": "208",
+     "title": "Looking Back*",
+     "writers": [
+      "Clyde Otis",
+      "Brook Benton",
+      "Bobby Hendricks"
+     ],
+     "albums": [
+      "KSBS 2027"
+     ],
+     "cds": [
+      "BCD 16257-8/21"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 30, 1971",
+   "place": "Morgan Sound Studio, London, United Kingdom",
+   "producer": "Donnie Marchand",
+   "personnel": [
+    {
+     "name": "Gene Vincent",
+     "role": "vocal"
+    },
+    {
+     "name": "The Houseshakers",
+     "role": "Terry Clemson: guitar"
+    },
+    {
+     "name": "Jimmy Wallis",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Les 'Hot Pants' Warren",
+     "role": "drums"
+    },
+    {
+     "name": "John Earl",
+     "role": "saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "209",
+     "title": "Say Mama '71",
+     "writers": [
+      "Johnny Meeks",
+      "Johnny Earl"
+     ],
+     "albums": [
+      "B&C BCM 103 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-8/22"
+     ]
+    },
+    {
+     "number": "210",
+     "title": "I'm Movin' On",
+     "writers": [
+      "Hank Snow"
+     ],
+     "albums": [
+      "B&C BCM 103 (UK)"
+     ],
+     "cds": [
+      "BCD 16257-8/23"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "T 764": "Bluejean Bop!",
+  "T 811": "Gene Vincent And The Blue Caps",
+  "T 970": "Gene Vincent Rocks! And The Blue Caps Roll",
+  "T 1009": "Teenage Rock (various artists)",
+  "T 1059": "A Gene Vincent Record Date",
+  "T 1207": "Sounds Like Gene Vincent",
+  "T 1342": "Crazy Times! (mono)",
+  "ST 1342": "Crazy Times! (stereo)",
+  "T 20453 (UK)": "The Crazy Beat Of Gene Vincent",
+  "SRS 5177 (UK)": "King Of Fools: Pioneers Of Rock, Vol. 4",
+  "33SX 1646 (UK)": "Shakin' Up A Storm",
+  "HC 12004": "Ain't That Too Much: Challenge Sessions",
+  "London HAH 8333 (UK)": "Gene Vincent",
+  "D9-102": "I'm Back And I'm Proud",
+  "KSBS 2019": "Gene Vincent",
+  "KSBS 2027": "The Day The World Turned Blue",
+  "BCD 16257": "The Road Is Rocky: The Complete Studio Masters 1956-1971",
+  "DCD 70198": "The Lost Dallas Sessions 1957-58",
+  "CD 7-94593-2 (UK)": "EMI box set"
+ }
+}

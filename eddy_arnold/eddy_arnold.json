@@ -1,0 +1,4193 @@
+{
+ "title": "Eddy Arnold",
+ "page": "https://pkeane.github.io/discographies/eddy_arnold/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "The Tennessee Plowboy And His Guitar",
+   "number": "BCD 15726",
+   "period": "1944–1950",
+   "compilers": [
+    "Richard Weize"
+   ]
+  },
+  {
+   "title": "Cattle Call / Thereby Hangs A Tale",
+   "number": "BCD 15441",
+   "period": "1959–1962",
+   "compilers": [
+    "Richard Weize"
+   ]
+  }
+ ],
+ "labels": {
+  "20-": "RCA Victor single, 20 and 21 on 78 rpm, 47 and 48 on 45 rpm",
+  "21-": "RCA Victor single, 20 and 21 on 78 rpm, 47 and 48 on 45 rpm",
+  "37-": "RCA Victor single, 20 and 21 on 78 rpm, 47 and 48 on 45 rpm",
+  "47-": "RCA Victor single, 20 and 21 on 78 rpm, 47 and 48 on 45 rpm",
+  "48-": "RCA Victor single, 20 and 21 on 78 rpm, 47 and 48 on 45 rpm",
+  "61-": "RCA Victor single, 20 and 21 on 78 rpm, 47 and 48 on 45 rpm",
+  "P": "RCA Victor album set, 78 rpm",
+  "WP": "RCA Victor album set, 45 rpm",
+  "EPA": "RCA Victor EP",
+  "EPB": "RCA Victor EP",
+  "LPM": "RCA Victor LP",
+  "LSP": "RCA Victor LP",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "December 4, 1944",
+   "place": "WSM Studio, Nashville, Tennessee",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Herbert 'Butterball' McBryde Paige",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Gaylord B. 'Gabe' Tucker",
+     "role": "bass/trumpet"
+    },
+    {
+     "name": "James Howard 'Speedy' McNatt",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "masters": [
+      "D4-AB 0517-1"
+     ],
+     "title": "Mother's Prayer",
+     "writers": [
+      "Wallace Fowler"
+     ],
+     "singles": [
+      "Bluebird 33-0520"
+     ],
+     "cds": [
+      "BCD 15726-1/1"
+     ]
+    },
+    {
+     "number": "002",
+     "masters": [
+      "D4-AB 0518-1"
+     ],
+     "title": "Mommy Please Stay Home With Me",
+     "writers": [
+      "Eddy Arnold",
+      "Wallace Fowler",
+      "Hall"
+     ],
+     "singles": [
+      "Bluebird 33-0520",
+      "20-1871"
+     ],
+     "cds": [
+      "BCD 15726-1/2"
+     ]
+    },
+    {
+     "number": "003",
+     "masters": [
+      "D4-AB 0519-1"
+     ],
+     "title": "The Cattle Call",
+     "writers": [
+      "Tex Owens"
+     ],
+     "singles": [
+      "Bluebird 33-0527",
+      "20-2128"
+     ],
+     "cds": [
+      "BCD 15726-1/3"
+     ]
+    },
+    {
+     "number": "004",
+     "masters": [
+      "D4-AB 0520-1"
+     ],
+     "title": "Each Minute Seems A Million Years",
+     "writers": [
+      "Alton Watson"
+     ],
+     "singles": [
+      "Bluebird 33-0527",
+      "20-2067"
+     ],
+     "cds": [
+      "BCD 15726-1/4"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Cattle Call D4-AB-0519-1 was rerecorded on September 14, 1949, as D4-AB-0519-2. Both recordings were issued on Vi 20-2128."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "July 9, 1945",
+   "details": "16:00-17:00",
+   "place": "Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Herbert 'Butterball' McBryde Paige",
+     "role": "guitar"
+    },
+    {
+     "name": "Dempsey Thurman Watts",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Golden Pringe Stewart",
+     "role": "bass"
+    },
+    {
+     "name": "James Howard 'Speedy' McNatt",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "005",
+     "masters": [
+      "D5-AB 0493-1"
+     ],
+     "title": "Did You See My Daddy Over There",
+     "writers": [
+      "Bill Showmet"
+     ],
+     "singles": [
+      "Bluebird 33-0535"
+     ],
+     "cds": [
+      "BCD 15726-1/5"
+     ]
+    },
+    {
+     "number": "006",
+     "masters": [
+      "D5-AB 0494-1"
+     ],
+     "title": "Many Tears Ago",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "Bluebird 33-0540",
+      "20-1871"
+     ],
+     "cds": [
+      "BCD 15726-1/6"
+     ]
+    },
+    {
+     "number": "007",
+     "masters": [
+      "D5-AB 0495-1"
+     ],
+     "title": "I Walk Alone",
+     "writers": [
+      "Herbert W. Wilson"
+     ],
+     "singles": [
+      "Bluebird 33-0535",
+      "20-2128"
+     ],
+     "cds": [
+      "BCD 15726-1/7"
+     ]
+    },
+    {
+     "number": "008",
+     "masters": [
+      "D5-AB 0496-1"
+     ],
+     "title": "You Must Walk The Line",
+     "writers": [
+      "Eddy Arnold",
+      "Wallace Fowler",
+      "Hall"
+     ],
+     "singles": [
+      "Bluebird 33-0540",
+      "20-2067"
+     ],
+     "cds": [
+      "BCD 15726-1/8"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Both Many Tears Ago and I Walk Alone D5-AB-0494-1 / D5-AB-0495-1 were rerecorded on December 22, 1948, as D5-AB-0494-2 / D5-AB-0495-2. In both cases both recordings were issued on Vi 20-1871 and Vi 20-2128."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "November 21, 1945",
+   "details": "13:00-16:00",
+   "place": "RCA Victor Studio A, Chicago, Illinois",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Herbert McBryde 'Butterball' Paige",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Oscar 'Rollin' Sullivan",
+     "role": "electric mandolin"
+    },
+    {
+     "name": "Dempsey Thurman Watts",
+     "role": "bass"
+    },
+    {
+     "name": "James Howard 'Speedy' McNatt",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "009",
+     "masters": [
+      "D5-AB 1218-1"
+     ],
+     "title": "(I'll Have To) Live And Learn",
+     "writers": [
+      "Zeke Clements"
+     ],
+     "singles": [
+      "20-1801"
+     ],
+     "cds": [
+      "BCD 15726-1/9"
+     ]
+    },
+    {
+     "number": "010",
+     "masters": [
+      "D5-AB 1219-1"
+     ],
+     "title": "Be Sure There's No Mistake",
+     "writers": [
+      "Eddy Arnold",
+      "Alton Watson"
+     ],
+     "singles": [
+      "20-2058/48-0199"
+     ],
+     "cds": [
+      "BCD 15726-1/10"
+     ]
+    },
+    {
+     "number": "011",
+     "masters": [
+      "D5-AB 1220-1"
+     ],
+     "title": "I Couldn't Believe It Was True",
+     "writers": [
+      "Eddy Arnold",
+      "Alton Watson"
+     ],
+     "singles": [
+      "20-2241/48-0198"
+     ],
+     "cds": [
+      "BCD 15726-1/11"
+     ]
+    },
+    {
+     "number": "012",
+     "masters": [
+      "D5-AB 1221-1"
+     ],
+     "title": "I Talk To Myself About You",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "20-1801"
+     ],
+     "cds": [
+      "BCD 15726-1/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "March 20, 1946",
+   "details": "13:45-17:45",
+   "place": "RCA Victor Studio A, Chicago, Illinois",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "John Y. 'Johnny' Sullivan",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lloyd L. George",
+     "role": "bass"
+    },
+    {
+     "name": "Oscar 'Rollin' Sullivan",
+     "role": "electric mandolin"
+    },
+    {
+     "name": "James Howard 'Speedy' McNatt",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Owen Bradley",
+     "role": "piano"
+    },
+    {
+     "name": "Trio",
+     "role": "vocal*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "013",
+     "masters": [
+      "D6-VB 1870-1"
+     ],
+     "title": "All Alone In This World Without You",
+     "writers": [
+      "Vic McAlpin",
+      "Owen Bradley",
+      "Wade"
+     ],
+     "singles": [
+      "20-1855"
+     ],
+     "cds": [
+      "BCD 15726-1/13"
+     ]
+    },
+    {
+     "number": "014",
+     "masters": [
+      "D6-VB 1871-1"
+     ],
+     "title": "Can't Win, Can't Place, Can't Show*",
+     "writers": [
+      "Paul Westmoreland"
+     ],
+     "singles": [
+      "20-1855"
+     ],
+     "cds": [
+      "BCD 15726-1/14"
+     ]
+    },
+    {
+     "number": "015",
+     "masters": [
+      "D6-VB 1872-1"
+     ],
+     "title": "What Is Life Without Love",
+     "writers": [
+      "Eddy Arnold",
+      "Vic McAlpin",
+      "Owen Bradley"
+     ],
+     "singles": [
+      "20-2058/48-0199"
+     ],
+     "cds": [
+      "BCD 15726-1/15"
+     ]
+    },
+    {
+     "number": "016",
+     "masters": [
+      "D6-VB 1873-1"
+     ],
+     "title": "That's How Much I Love You",
+     "writers": [
+      "Eddy Arnold",
+      "Wallace Fowler",
+      "Hall"
+     ],
+     "singles": [
+      "20-1948",
+      "P 3027",
+      "EPB 3027"
+     ],
+     "albums": [
+      "LPM 3027",
+      "LPM 1224"
+     ],
+     "cds": [
+      "BCD 15726-1/16"
+     ]
+    },
+    {
+     "number": "017",
+     "masters": [
+      "D6-VB 1874-1"
+     ],
+     "title": "Why Didn't You Take That Too",
+     "writers": [
+      "Shep Sessions",
+      "Mel Butler"
+     ],
+     "cds": [
+      "BCD 15726-1/17"
+     ]
+    },
+    {
+     "number": "018",
+     "masters": [
+      "D6-VB 1875-1"
+     ],
+     "title": "Chained To A Memory",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "20-1948"
+     ],
+     "cds": [
+      "BCD 15726-1/18"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Chained To A Memory D6-VB-1875-1 was rerecorded on September 14, 1949, as D6-VB-1875-2. Both recordings were issued on Vi 20-1948."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "September 24, 1946",
+   "details": "13:30-18:00",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "John Y. 'Johnny' Sullivan",
+     "role": "guitar"
+    },
+    {
+     "name": "Eddie McMullen",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lloyd L. George",
+     "role": "bass"
+    },
+    {
+     "name": "Oscar 'Rollin' Sullivan",
+     "role": "electric mandolin"
+    },
+    {
+     "name": "James Howard 'Speedy' McNatt",
+     "role": "fiddle"
+    },
+    {
+     "name": "Harold Spierer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "019",
+     "masters": [
+      "D6-VB 2890-1"
+     ],
+     "title": "What A Fool I Was",
+     "writers": [
+      "Stu Davis"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    },
+    {
+     "number": "020",
+     "masters": [
+      "D6-VB 2891-1"
+     ],
+     "title": "Easy Rockin' Chair",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "20-2481/48-0197"
+     ],
+     "cds": [
+      "BCD 15726-1/19"
+     ]
+    },
+    {
+     "number": "021",
+     "masters": [
+      "D6-VB 2892-1"
+     ],
+     "title": "To My Sorrow",
+     "writers": [
+      "Vic McAlpin"
+     ],
+     "singles": [
+      "20-2481/48-0197"
+     ],
+     "cds": [
+      "BCD 15726-1/20"
+     ]
+    },
+    {
+     "number": "022",
+     "masters": [
+      "D6-VB 2893-1"
+     ],
+     "title": "It's A Sin",
+     "writers": [
+      "Fred Rose",
+      "Zeb Turner"
+     ],
+     "singles": [
+      "20-2241/48-0198",
+      "P 3027",
+      "EPB 3027"
+     ],
+     "albums": [
+      "LPM 3027",
+      "LPM 1224"
+     ],
+     "cds": [
+      "BCD 15726-1/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "May 18, 1947",
+   "details": "12:30-15:30",
+   "place": "RCA Victor Studio, Chicago, Illinois",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "James V. Swinney",
+     "role": "bass"
+    },
+    {
+     "name": "Oscar 'Rollin' Sullivan",
+     "role": "electric mandolin"
+    },
+    {
+     "name": "Adrian McDowell",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Owen Bradley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "023",
+     "masters": [
+      "D7-VB 0728-1"
+     ],
+     "title": "I'm Somebody Nobody Loves",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "cds": [
+      "BCD 15726-1/22"
+     ]
+    },
+    {
+     "number": "024",
+     "masters": [
+      "D7-VB 0729-1"
+     ],
+     "title": "That Little Boy Of Mine",
+     "writers": [
+      "Benny Meroff",
+      "Wayne King",
+      "Walter Hirsch"
+     ],
+     "cds": [
+      "BCD 15726-1/23"
+     ]
+    },
+    {
+     "number": "025",
+     "masters": [
+      "D7-VB 0730-1"
+     ],
+     "title": "Don't Bother To Cry",
+     "writers": [
+      "Bob Merrill"
+     ],
+     "singles": [
+      "20-2332/48-0030"
+     ],
+     "cds": [
+      "BCD 15726-1/24"
+     ]
+    },
+    {
+     "number": "026",
+     "masters": [
+      "D7-VB 0731-1"
+     ],
+     "title": "Me Too",
+     "writers": [
+      "Fred Rose"
+     ],
+     "cds": [
+      "BCD 15726-1/25"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "May 18, 1947",
+   "details": "16:30-19:45",
+   "place": "RCA Victor Studio, Chicago, Illinois",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "James V. Swinney",
+     "role": "bass"
+    },
+    {
+     "name": "Oscar 'Rollin' Sullivan",
+     "role": "electric mandolin"
+    },
+    {
+     "name": "Adrian McDowell",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Owen Bradley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "027",
+     "masters": [
+      "D7-VB 0732-1"
+     ],
+     "title": "I'll Hold You In My Heart",
+     "writers": [
+      "Eddy Arnold",
+      "Hal Horton",
+      "Tommy Dilbeck"
+     ],
+     "singles": [
+      "20-2332/48-0030",
+      "P 3027",
+      "EPB 3027"
+     ],
+     "albums": [
+      "LPM 3027",
+      "LPM 1224"
+     ],
+     "cds": [
+      "BCD 15726-2/1"
+     ]
+    },
+    {
+     "number": "028",
+     "masters": [
+      "D7-VB 0733-1"
+     ],
+     "title": "Bouquet Of Roses",
+     "writers": [
+      "Steve Nelson",
+      "Bob Hilliard"
+     ],
+     "singles": [
+      "20-2806/48-0001",
+      "P 3027",
+      "EPB 3027"
+     ],
+     "albums": [
+      "LPM 3027",
+      "LPM 1224"
+     ],
+     "cds": [
+      "BCD 15726-2/2"
+     ]
+    },
+    {
+     "number": "029",
+     "masters": [
+      "D7-VB 0734-1"
+     ],
+     "title": "What A Fool I Was",
+     "writers": [
+      "Stu Davis"
+     ],
+     "singles": [
+      "20-2700/48-0002"
+     ],
+     "cds": [
+      "BCD 15726-2/3"
+     ]
+    },
+    {
+     "number": "030",
+     "masters": [
+      "D7-VB 0735-2"
+     ],
+     "title": "Little Angel With The Dirty Face",
+     "writers": [
+      "Dale Parker"
+     ],
+     "cds": [
+      "BCD 15726-2/4"
+     ]
+    },
+    {
+     "number": "031",
+     "masters": [
+      "D7-VB 0736-1"
+     ],
+     "title": "Wondering What To Do",
+     "writers": [
+      "Eddy Arnold",
+      "Snooks Homesley"
+     ],
+     "cds": [
+      "BCD 15726-2/5"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "August 19, 1947",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Oscar 'Rollin' Sullivan",
+     "role": "electric mandolin"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jack Kelly",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "032",
+     "masters": [
+      "D7-VB 1525-1"
+     ],
+     "title": "The Prisoner's Song",
+     "writers": [
+      "Guy Massey"
+     ],
+     "singles": [
+      "P 195",
+      "WP 195",
+      "EPB 3031"
+     ],
+     "albums": [
+      "LPM 3031",
+      "LPM 1223"
+     ],
+     "cds": [
+      "BCD 15726-2/6"
+     ]
+    },
+    {
+     "number": "033",
+     "masters": [
+      "D7-VB 1526-1"
+     ],
+     "title": "Rockin' Alone In An Old Rockin' Chair",
+     "writers": [
+      "Bob Miller"
+     ],
+     "singles": [
+      "P 195",
+      "WP 195",
+      "EPB 3031"
+     ],
+     "albums": [
+      "LPM 3031",
+      "LPM 1224"
+     ],
+     "cds": [
+      "BCD 15726-2/7"
+     ]
+    },
+    {
+     "number": "034",
+     "masters": [
+      "D7-VB 1527-1"
+     ],
+     "title": "It Makes No Difference Now",
+     "writers": [
+      "Jimmie Davis",
+      "Floyd Tillman"
+     ],
+     "singles": [
+      "P 195",
+      "WP 195",
+      "EPB 3031"
+     ],
+     "albums": [
+      "LPM 3031",
+      "LPM 1223"
+     ],
+     "cds": [
+      "BCD 15726-2/8"
+     ]
+    },
+    {
+     "number": "035",
+     "masters": [
+      "D7-VB 1528-1"
+     ],
+     "title": "Will The Circle Be Unbroken",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "P 195",
+      "EPB 3031"
+     ],
+     "albums": [
+      "LPM 3031",
+      "LPM 1224"
+     ],
+     "cds": [
+      "BCD 15726-2/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "August 19, 1947",
+   "details": "13:45-16:45",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Oscar 'Rollin' Sullivan",
+     "role": "electric mandolin"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jack Kelly",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "036",
+     "masters": [
+      "D7-VB 1529-1"
+     ],
+     "title": "Seven Years With The Wrong Woman",
+     "writers": [
+      "Bob Miller"
+     ],
+     "singles": [
+      "P 195",
+      "WP 195",
+      "EPB 3031"
+     ],
+     "albums": [
+      "LPM 3031",
+      "LPM 1223"
+     ],
+     "cds": [
+      "BCD 15726-2/10"
+     ]
+    },
+    {
+     "number": "037",
+     "masters": [
+      "D7-VB 1530-1"
+     ],
+     "title": "Molly Darling",
+     "writers": [
+      "Will S. Hays"
+     ],
+     "singles": [
+      "P 195",
+      "WP 195",
+      "EPB 3031"
+     ],
+     "albums": [
+      "LPM 3031",
+      "LPM 1224"
+     ],
+     "cds": [
+      "BCD 15726-2/11"
+     ]
+    },
+    {
+     "number": "038",
+     "masters": [
+      "D7-VB 1531-1"
+     ],
+     "title": "I'm Thinking Tonight Of My Blue Eyes",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "P 195",
+      "WP 195",
+      "EPB 3031"
+     ],
+     "albums": [
+      "LPM 3031",
+      "LPM 1223"
+     ],
+     "cds": [
+      "BCD 15726-2/12"
+     ]
+    },
+    {
+     "number": "039",
+     "masters": [
+      "D7-VB 1532-1"
+     ],
+     "title": "Who At My Door Is Standing",
+     "writers": [
+      "M.B.C. Slade",
+      "A.B. Everett"
+     ],
+     "singles": [
+      "P 195",
+      "EPB 3031"
+     ],
+     "albums": [
+      "LPM 3031",
+      "LPM 1224"
+     ],
+     "cds": [
+      "BCD 15726-2/13"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "WP 195 is printed for six of the eight P 195 titles, not for nos. 035 and 039. Praguefrank gives the 78 numbers of the P 195 set as 20-2488 to 20-2491, with 035 and 039 together on 20-2491. The book does not give those numbers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "August 20, 1947",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Oscar 'Rollin' Sullivan",
+     "role": "electric mandolin"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jack Kelly",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "040",
+     "masters": [
+      "D7-VB 1534-1"
+     ],
+     "title": "Then I Turned And Walked Slowly Away",
+     "writers": [
+      "Red Fortner"
+     ],
+     "singles": [
+      "20-3174/48-0025"
+     ],
+     "cds": [
+      "BCD 15726-2/14"
+     ]
+    },
+    {
+     "number": "041",
+     "masters": [
+      "D7-VB 1535-1"
+     ],
+     "title": "Texarkana Baby",
+     "writers": [
+      "Cottonseed Clark",
+      "Fred Rose"
+     ],
+     "singles": [
+      "20-2806/48-0001",
+      "P 3027",
+      "EPB 3027"
+     ],
+     "albums": [
+      "LPM 3027",
+      "LPM 1224"
+     ],
+     "cds": [
+      "BCD 15726-2/15"
+     ]
+    },
+    {
+     "number": "042",
+     "masters": [
+      "D7-VB 1536-1"
+     ],
+     "title": "(In The) Hills Of Tomorrow",
+     "writers": [
+      "Eddy Arnold",
+      "Owen Bradley",
+      "Beasley"
+     ],
+     "singles": [
+      "21-0161/48-0167",
+      "EPA 261"
+     ],
+     "cds": [
+      "BCD 15726-2/16"
+     ]
+    },
+    {
+     "number": "043",
+     "masters": [
+      "D7-VB 1537-1"
+     ],
+     "title": "My Daddy Is Only A Picture",
+     "writers": [
+      "Tommy Dilbeck"
+     ],
+     "singles": [
+      "20-3013/48-0026"
+     ],
+     "cds": [
+      "BCD 15726-2/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "August 20, 1947",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Oscar 'Rollin' Sullivan",
+     "role": "electric mandolin"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jack Kelly",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "044",
+     "masters": [
+      "D7-VB 1538-1"
+     ],
+     "title": "Say You'll Be Mine",
+     "writers": [
+      "Eddy Arnold",
+      "Jimmy Selph"
+     ],
+     "cds": [
+      "BCD 15726-2/18"
+     ]
+    },
+    {
+     "number": "045",
+     "masters": [
+      "D7-VB 1539-1"
+     ],
+     "title": "There's Not A Thing (I Wouldn't Do For You)",
+     "writers": [
+      "Billy Hughes"
+     ],
+     "singles": [
+      "21-0002/48-0042"
+     ],
+     "cds": [
+      "BCD 15726-2/19"
+     ]
+    },
+    {
+     "number": "046",
+     "masters": [
+      "D7-VB 1540-1"
+     ],
+     "title": "I've Got A Lifetime To Forget",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "cds": [
+      "BCD 15726-2/20"
+     ]
+    },
+    {
+     "number": "047",
+     "masters": [
+      "D7-VB 1541-1"
+     ],
+     "title": "Anytime",
+     "writers": [
+      "Herbert 'Happy' Lawson"
+     ],
+     "singles": [
+      "20-2700/48-0002",
+      "P 3027",
+      "EPB 3027"
+     ],
+     "albums": [
+      "LPM 3027",
+      "LPM 1224"
+     ],
+     "cds": [
+      "BCD 15726-2/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "December 17, 1947",
+   "details": "09:30-12:30",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Oscar 'Rollin' Sullivan",
+     "role": "electric mandolin"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Sam Liner",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "048",
+     "masters": [
+      "D7-VB 2821-1"
+     ],
+     "title": "A Heart Full Of Love",
+     "writers": [
+      "Eddy Arnold",
+      "Steve Nelson",
+      "Roy Soehnel"
+     ],
+     "singles": [
+      "20-3174/48-0025",
+      "P 3027",
+      "EPB 3027"
+     ],
+     "albums": [
+      "LPM 3027",
+      "LPM 1224"
+     ],
+     "cds": [
+      "BCD 15726-2/22"
+     ]
+    },
+    {
+     "number": "049",
+     "masters": [
+      "D7-VB 2822-1"
+     ],
+     "title": "My Heart Cries For You",
+     "writers": [
+      "Cindy Walker"
+     ],
+     "cds": [
+      "BCD 15726-2/23"
+     ]
+    },
+    {
+     "number": "050",
+     "masters": [
+      "D7-VB 2823-1"
+     ],
+     "title": "I've Got Other Fish To Fry",
+     "writers": [
+      "Eddy Arnold",
+      "Jimmy Rule"
+     ],
+     "cds": [
+      "BCD 15726-2/24"
+     ]
+    },
+    {
+     "number": "051",
+     "masters": [
+      "D7-VB 2824-1"
+     ],
+     "title": "This Is The Thanks I Get (For Loving You)",
+     "writers": [
+      "Tommy Dilbeck"
+     ],
+     "cds": [
+      "BCD 15726-2/25"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book credits Tommy Dilbeck alone here, and Eddy Arnold and Tommy Dilbeck for the remake, no. 051A."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "December 17, 1947",
+   "details": "13:30-16:30",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Oscar 'Rollin' Sullivan",
+     "role": "electric mandolin"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Sam Liner",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "052",
+     "masters": [
+      "D7-VB 2825-1"
+     ],
+     "title": "You Know How Talk Gets Around",
+     "writers": [
+      "Fred Rose"
+     ],
+     "singles": [
+      "21-0134/48-0137"
+     ],
+     "cds": [
+      "BCD 15726-3/1"
+     ]
+    },
+    {
+     "number": "053",
+     "masters": [
+      "D7-VB 2826-1"
+     ],
+     "title": "Just A Little Lovin'",
+     "writers": [
+      "Eddy Arnold",
+      "Zeke Clements"
+     ],
+     "singles": [
+      "20-3013/48-0026",
+      "21-0135/48-0138",
+      "EPA 260"
+     ],
+     "cds": [
+      "BCD 15726-3/2"
+     ]
+    },
+    {
+     "number": "054",
+     "masters": [
+      "D7-VB 2827-1"
+     ],
+     "title": "Till The End Of The World",
+     "writers": [
+      "Vaughn Horton"
+     ],
+     "cds": [
+      "BCD 15726-3/3"
+     ]
+    },
+    {
+     "number": "055",
+     "masters": [
+      "D7-VB 2828-1"
+     ],
+     "title": "Save A Little Corner In Your Heart",
+     "writers": [
+      "Rex Allen",
+      "David Boehme"
+     ],
+     "cds": [
+      "BCD 15726-3/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "December 20, 1948",
+   "details": "09:30-12:30",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jack Pleis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "056",
+     "masters": [
+      "D8-VB 4082-1"
+     ],
+     "title": "M-O-T-H-E-R",
+     "writers": [
+      "Howard Johnson",
+      "Theodore Morse"
+     ],
+     "singles": [
+      "21-0009/48-0174",
+      "EPA 239"
+     ],
+     "cds": [
+      "BCD 15726-3/5"
+     ]
+    },
+    {
+     "number": "057",
+     "masters": [
+      "D8-VB 4083-1"
+     ],
+     "title": "I Wouldn't Trade The Silver In My Mother's Hair",
+     "writers": [
+      "'Little' Jack Little",
+      "J. Fred Coots"
+     ],
+     "singles": [
+      "21-0011/48-0176",
+      "EPA 239"
+     ],
+     "cds": [
+      "BCD 15726-3/6"
+     ]
+    },
+    {
+     "number": "058",
+     "masters": [
+      "D8-VB 4084-1"
+     ],
+     "title": "That Wonderful Mother Of Mine",
+     "writers": [
+      "Clyde Hager",
+      "Walter Goodwin"
+     ],
+     "singles": [
+      "21-0009/48-0174",
+      "EPA 239"
+     ],
+     "cds": [
+      "BCD 15726-3/7"
+     ]
+    },
+    {
+     "number": "059",
+     "masters": [
+      "D8-VB 4085-1"
+     ],
+     "title": "Bring Your Roses To Her Now",
+     "writers": [
+      "John Ennis",
+      "Lem Giles",
+      "Freddie Large"
+     ],
+     "singles": [
+      "21-0010/48-0175"
+     ],
+     "cds": [
+      "BCD 15726-3/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "December 20, 1948",
+   "details": "13:30-16:30",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes & Charles R. Grean",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jack Pleis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "060",
+     "masters": [
+      "D8-VB 4086-1"
+     ],
+     "title": "I Wish I Had A Girl Like You Mother",
+     "writers": [
+      "Steve Nelson",
+      "Ed Nelson, jr",
+      "Eddy Arnold"
+     ],
+     "singles": [
+      "21-0010/48-0175"
+     ],
+     "cds": [
+      "BCD 15726-3/9"
+     ]
+    },
+    {
+     "number": "061",
+     "masters": [
+      "D8-VB 4087-1"
+     ],
+     "title": "My Mother's Sweet Voice",
+     "writers": [
+      "Dale Parker"
+     ],
+     "singles": [
+      "21-0011/48-0176",
+      "EPA 239"
+     ],
+     "cds": [
+      "BCD 15726-3/10"
+     ]
+    },
+    {
+     "number": "062",
+     "masters": [
+      "D8-VB 4088-1"
+     ],
+     "title": "There's No Wings On My Angel",
+     "writers": [
+      "Cy Coben",
+      "Doug Melsher",
+      "Eddy Arnold"
+     ],
+     "singles": [
+      "21-0134/48-0137"
+     ],
+     "cds": [
+      "BCD 15726-3/11"
+     ]
+    },
+    {
+     "number": "063",
+     "masters": [
+      "D8-VB 4089-1"
+     ],
+     "title": "The Echo Of Your Footsteps",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "21-0051/48-0083"
+     ],
+     "cds": [
+      "BCD 15726-3/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "December 21, 1948",
+   "details": "09:30-12:30",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jack Pleis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "017A",
+     "masters": [
+      "D6-VB 1874-2"
+     ],
+     "title": "Why Didn't You Take That Too",
+     "writers": [
+      "Shep Sessions",
+      "Mel Butler"
+     ],
+     "cds": [
+      "BCD 15726-3/13"
+     ]
+    },
+    {
+     "number": "024A",
+     "masters": [
+      "D7-VB 0729-2"
+     ],
+     "title": "That Little Boy Of Mine",
+     "writers": [
+      "Benny Meroff",
+      "Wayne King",
+      "Walter Hirsch"
+     ],
+     "cds": [
+      "BCD 15726-3/14"
+     ]
+    },
+    {
+     "number": "049A",
+     "masters": [
+      "D7-VB 2822-2"
+     ],
+     "title": "My Heart Cries For You",
+     "writers": [
+      "Cindy Walker"
+     ],
+     "cds": [
+      "BCD 15726-3/15"
+     ]
+    },
+    {
+     "number": "051A",
+     "masters": [
+      "D7-VB 2824-2"
+     ],
+     "title": "This Is The Thanks I Get (For Loving You)",
+     "writers": [
+      "Eddy Arnold",
+      "Tommy Dilbeck"
+     ],
+     "singles": [
+      "20-5805"
+     ],
+     "cds": [
+      "BCD 15726-3/16"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The other side of 20-5805 is not in the book. Praguefrank lists this recording as unissued before the CD set, and gives 47-5805 to a later remake, master D7-VB-2824-6, coupled with Hep Cat Baby."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "December 21, 1948",
+   "details": "13:30-16:30",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jack Pleis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "064",
+     "masters": [
+      "D8-VB 4096-1"
+     ],
+     "title": "Don't Rob Another Man's Castle",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "21-0002/48-0042",
+      "P 3027",
+      "EPB 3027"
+     ],
+     "albums": [
+      "LPM 3027",
+      "LPM 1224"
+     ],
+     "cds": [
+      "BCD 15726-3/17"
+     ]
+    },
+    {
+     "number": "026A",
+     "masters": [
+      "D7-VB 0731-2"
+     ],
+     "title": "Me Too",
+     "writers": [
+      "Fred Rose"
+     ],
+     "cds": [
+      "BCD 15726-3/18"
+     ]
+    },
+    {
+     "number": "030A",
+     "masters": [
+      "D7-VB 0735-3"
+     ],
+     "title": "Little Angel With The Dirty Face",
+     "writers": [
+      "Dale Parker"
+     ],
+     "singles": [
+      "21/48-0300"
+     ],
+     "cds": [
+      "BCD 15726-3/19"
+     ]
+    },
+    {
+     "number": "050A",
+     "masters": [
+      "D7-VB 2823-2"
+     ],
+     "title": "I've Got Other Fish To Fry",
+     "writers": [
+      "Eddy Arnold",
+      "Jimmy Rule"
+     ],
+     "cds": [
+      "BCD 15726-3/20"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "December 22, 1948",
+   "details": "09:30-12:30",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jack Pleis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "006A",
+     "masters": [
+      "D5-AB 0494-2"
+     ],
+     "title": "Many Tears Ago",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "20-1871"
+     ],
+     "cds": [
+      "BCD 15726-3/21"
+     ]
+    },
+    {
+     "number": "007A",
+     "masters": [
+      "D5-AB 0495-2"
+     ],
+     "title": "I Walk Alone",
+     "writers": [
+      "Herbert W. Wilson"
+     ],
+     "singles": [
+      "20-2128"
+     ],
+     "cds": [
+      "BCD 15726-3/22"
+     ]
+    },
+    {
+     "number": "065",
+     "masters": [
+      "D8-VB 4104-1"
+     ],
+     "title": "Show Me The Way Back To Your Heart",
+     "writers": [
+      "Steve Nelson",
+      "Roy Soehnel",
+      "Eddy Arnold"
+     ],
+     "singles": [
+      "21-0083/48-0080"
+     ],
+     "cds": [
+      "BCD 15726-3/23"
+     ]
+    },
+    {
+     "number": "066",
+     "masters": [
+      "D8-VB 4105-1"
+     ],
+     "title": "Homesick, Lonesome And Sorry",
+     "writers": [
+      "Vaughn Horton"
+     ],
+     "cds": [
+      "BCD 15726-3/24"
+     ]
+    },
+    {
+     "number": "067",
+     "masters": [
+      "D8-VB 4106-1"
+     ],
+     "title": "One Kiss Too Many",
+     "writers": [
+      "Steve Nelson",
+      "Ed Nelson, jr",
+      "Eddy Arnold"
+     ],
+     "singles": [
+      "21-0051/48-0083"
+     ],
+     "cds": [
+      "BCD 15726-3/25"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Both Many Tears Ago and I Walk Alone D5-AB-0494-2 / D5-AB-0495-2 were previously recorded on July 9, 1945, as D5-AB-0494-1 / D5-AB-0495-1. In both cases both recordings were issued on Vi 20-1871 and Vi 20-2128."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "December 22, 1948",
+   "details": "13:30-16:30",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jack Pleis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "068",
+     "masters": [
+      "D8-VB 4107-1"
+     ],
+     "title": "I Was Foolish When I Fell In Love With You",
+     "writers": [
+      "Herbert 'Happy' Lawson"
+     ],
+     "cds": [
+      "BCD 15726-4/1"
+     ]
+    },
+    {
+     "number": "069",
+     "masters": [
+      "D8-VB 4108-1"
+     ],
+     "title": "Something Old, Something New, Something Borrowed, Something Blue",
+     "writers": [
+      "Eddy Arnold",
+      "Cy Coben",
+      "Charles R. Grean"
+     ],
+     "cds": [
+      "BCD 15726-4/2"
+     ]
+    },
+    {
+     "number": "070",
+     "masters": [
+      "D8-VB 4109-1"
+     ],
+     "title": "I Tied A Little String Around My Finger",
+     "writers": [
+      "Steve Nelson",
+      "Gene Douglas",
+      "Eddy Arnold"
+     ],
+     "cds": [
+      "BCD 15726-4/3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "April 5, 1949",
+   "details": "12:30-16:30",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Danny Perri",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jack Pleis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "071",
+     "masters": [
+      "D9-VB 1237-1"
+     ],
+     "title": "I'm Throwing Rice",
+     "writers": [
+      "Steve Nelson",
+      "Ed Nelson, jr",
+      "Eddy Arnold"
+     ],
+     "singles": [
+      "21-0083/48-0080",
+      "21-0135/48-0138",
+      "EPA 260"
+     ],
+     "cds": [
+      "BCD 15726-4/4"
+     ]
+    },
+    {
+     "number": "072",
+     "masters": [
+      "D9-VB 1238-1"
+     ],
+     "title": "Shepherd Of My Heart",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "20/47-4787"
+     ],
+     "cds": [
+      "BCD 15726-4/5"
+     ]
+    },
+    {
+     "number": "073",
+     "masters": [
+      "D9-VB 1239-1"
+     ],
+     "title": "Why Should I Cry",
+     "writers": [
+      "Zeke Clements"
+     ],
+     "singles": [
+      "21/48-0300"
+     ],
+     "cds": [
+      "BCD 15726-4/6"
+     ]
+    },
+    {
+     "number": "074",
+     "masters": [
+      "D9-VB 1240-1"
+     ],
+     "title": "C-H-R-I-S-T-M-A-S",
+     "writers": [
+      "Jenny Lou Carson",
+      "Eddy Arnold"
+     ],
+     "singles": [
+      "21-0124/48-0127"
+     ],
+     "cds": [
+      "BCD 15726-4/7"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "C-H-R-I-S-T-M-A-S D9-VB-1240-1 was rerecorded on April 27, 1950, as D9-VB-1240-2. Both recordings were issued on Vi 21-0124/48-0127"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "September 13, 1949",
+   "details": "09:30-12:30",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Danny Perri",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jack Pleis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "075",
+     "masters": [
+      "D9-VB 2232-1"
+     ],
+     "title": "To The Last Beat Of My Heart",
+     "writers": [
+      "Dale Parker",
+      "Eddy Arnold"
+     ],
+     "cds": [
+      "BCD 15726-4/8"
+     ]
+    },
+    {
+     "number": "076",
+     "masters": [
+      "D9-VB 2233-1"
+     ],
+     "title": "Take Me In Your Arms And Hold Me",
+     "writers": [
+      "Cindy Walker"
+     ],
+     "singles": [
+      "21-0146/48-0150"
+     ],
+     "cds": [
+      "BCD 15726-4/9"
+     ]
+    },
+    {
+     "number": "077",
+     "masters": [
+      "D9-VB 2235-1"
+     ],
+     "title": "Evil Tempt Me Not",
+     "writers": [
+      "Dale Parker",
+      "Eddy Arnold"
+     ],
+     "singles": [
+      "21-0159/48-0165"
+     ],
+     "cds": [
+      "BCD 15726-4/10"
+     ]
+    },
+    {
+     "number": "078",
+     "masters": [
+      "D9-VB 2236-1"
+     ],
+     "title": "When Jesus Beckons Me Home",
+     "writers": [
+      "Gene Arnold"
+     ],
+     "singles": [
+      "21-0160/48-0166",
+      "EPA 261"
+     ],
+     "cds": [
+      "BCD 15726-4/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "September 13, 1949",
+   "details": "13:30-16:30",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Danny Perri",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jack Pleis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "079",
+     "masters": [
+      "D9-VB 2237-1"
+     ],
+     "title": "Will Santy Come To Shanty Town",
+     "writers": [
+      "Steve Nelson",
+      "Ed Nelson, jr",
+      "Eddy Arnold"
+     ],
+     "singles": [
+      "21-0124/48-0127",
+      "EPA 473"
+     ],
+     "cds": [
+      "BCD 15726-4/12"
+     ]
+    },
+    {
+     "number": "080",
+     "masters": [
+      "D9-VB 2238-1"
+     ],
+     "title": "Beautiful Isle Of Somewhere",
+     "writers": [
+      "Jessie Pounds",
+      "John S. Fearis"
+     ],
+     "singles": [
+      "21-0160/48-0166",
+      "EPA 261"
+     ],
+     "cds": [
+      "BCD 15726-4/13"
+     ]
+    },
+    {
+     "number": "081",
+     "masters": [
+      "D9-VB 2239-1"
+     ],
+     "title": "The Lily Of The Valley",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "21-0159/48-0165"
+     ],
+     "cds": [
+      "BCD 15726-4/14"
+     ]
+    },
+    {
+     "number": "082",
+     "masters": [
+      "D9-VB 2240-1"
+     ],
+     "title": "Softly And Tenderly",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "21-0161/48-0167",
+      "EPA 261"
+     ],
+     "cds": [
+      "BCD 15726-4/15"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "September 14, 1949",
+   "details": "09:45-12:45",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Danny Perri",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jack Pleis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "083",
+     "masters": [
+      "D9-VB 2241-1"
+     ],
+     "title": "Mama And Daddy Broke My Heart",
+     "writers": [
+      "Spade Cooley"
+     ],
+     "singles": [
+      "21-0146/48-0150"
+     ],
+     "cds": [
+      "BCD 15726-4/16"
+     ]
+    },
+    {
+     "number": "084",
+     "masters": [
+      "D9-VB 2243-1"
+     ],
+     "title": "You Touched Me",
+     "writers": [
+      "Dwight Butcher",
+      "Eddy Arnold"
+     ],
+     "cds": [
+      "BCD 15726-4/17"
+     ]
+    },
+    {
+     "number": "003A",
+     "masters": [
+      "D4-AB 0519-2"
+     ],
+     "title": "The Cattle Call",
+     "writers": [
+      "Tex Owens"
+     ],
+     "singles": [
+      "21-0133/48-0136",
+      "20-2128",
+      "EPA 260"
+     ],
+     "cds": [
+      "BCD 15726-4/18"
+     ]
+    },
+    {
+     "number": "018A",
+     "masters": [
+      "D6-VB 1875-2"
+     ],
+     "title": "Chained To A Memory",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "20-1948"
+     ],
+     "cds": [
+      "BCD 15726-4/19"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Cattle Call D4-AB-0519-2 was previously recorded on December 4, 1944, as D4-AB-0519-1. Both recordings were issued on Vi 20-2128."
+      },
+      {
+       "from": "source",
+       "text": "Chained To A Memory D6-VB-1875-2 was prviously recorded on March 20, 1946, as D6-VB-1875-1. Both recordings were issued on Vi 20-1948."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "September 14, 1949",
+   "details": "14:00-15:30",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Danny Perri",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Charles R. Grean",
+     "role": "bass"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jack Pleis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "085",
+     "masters": [
+      "D9-VB 2242-1"
+     ],
+     "title": "The Nearest Thing To Heaven",
+     "writers": [
+      "Bene Russell",
+      "Al Jolson"
+     ],
+     "singles": [
+      "21-0133/48-0136",
+      "EPA 260"
+     ],
+     "cds": [
+      "BCD 15726-4/20"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book puts master 2242 in the afternoon session and 2243 (no. 084) in the morning. Praguefrank puts 2242 in the morning session, and nos. 003A and 018A in the afternoon."
+      }
+     ]
+    },
+    {
+     "number": "069A",
+     "masters": [
+      "D8-VB 4108-2"
+     ],
+     "title": "Something Old, Something New, Something Borrowed, Something Blue",
+     "writers": [
+      "Eddy Arnold",
+      "Cy Coben",
+      "Charles R. Grean"
+     ],
+     "cds": [
+      "BCD 15726-4/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "April 26, 1950",
+   "details": "13:30-19:30",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Danny Perri",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "L. Braun",
+     "role": "bass"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "'Skeeter' Willis",
+     "role": "fiddle"
+    },
+    {
+     "name": "Vic Willis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "086",
+     "masters": [
+      "E0-VB 4267-1"
+     ],
+     "title": "A Prison Without Walls",
+     "writers": [
+      "Steve Nelson",
+      "Jack Rollins"
+     ],
+     "singles": [
+      "21/48-0382"
+     ],
+     "cds": [
+      "BCD 15726-4/22"
+     ]
+    },
+    {
+     "number": "087",
+     "masters": [
+      "E0-VB 4268-1"
+     ],
+     "title": "Cuddle Buggin' Baby",
+     "writers": [
+      "Red Rowe"
+     ],
+     "singles": [
+      "21/48-0342"
+     ],
+     "cds": [
+      "BCD 15726-4/23"
+     ]
+    },
+    {
+     "number": "088",
+     "masters": [
+      "E0-VB 4269-1"
+     ],
+     "title": "Enclosed, One Broken Heart",
+     "writers": [
+      "Sadie Sallis",
+      "Eddy Arnold"
+     ],
+     "singles": [
+      "21/48-0342"
+     ],
+     "cds": [
+      "BCD 15726-4/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "April 27, 1950",
+   "details": "13:00-17:00",
+   "place": "RCA Victor Studio 1, New York, New York",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Danny Perri",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "L. Braun",
+     "role": "bass"
+    },
+    {
+     "name": "Benjamin 'Buck' Lambert",
+     "role": "fiddle"
+    },
+    {
+     "name": "'Skeeter' Willis",
+     "role": "fiddle"
+    },
+    {
+     "name": "Vic Willis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "089",
+     "masters": [
+      "E0-VB 4270-1"
+     ],
+     "title": "Tie Me To Your Apron Strings Again",
+     "writers": [
+      "Joe Goodwin",
+      "Larry Shay"
+     ],
+     "singles": [
+      "21/48-0412"
+     ],
+     "cds": [
+      "BCD 15726-5/1"
+     ]
+    },
+    {
+     "number": "090",
+     "masters": [
+      "E0-VB 4284-1"
+     ],
+     "title": "Behind The Clouds",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "cds": [
+      "BCD 15726-5/2"
+     ]
+    },
+    {
+     "number": "091",
+     "masters": [
+      "E0-VB 4285-1"
+     ],
+     "title": "A Million Miles From Your Heart",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "21/48-0444"
+     ],
+     "cds": [
+      "BCD 15726-5/3"
+     ]
+    },
+    {
+     "number": "092",
+     "masters": [
+      "E0-VB 4292-1"
+     ],
+     "title": "At The Close Of A Long, Long Day",
+     "writers": [
+      "Billy Moll",
+      "Johnny Marvin"
+     ],
+     "cds": [
+      "BCD 15726-5/4"
+     ]
+    },
+    {
+     "number": "074A",
+     "masters": [
+      "D9-VB 1240-2"
+     ],
+     "title": "C-H-R-I-S-T-M-A-S",
+     "writers": [
+      "Jenny Lou Carson",
+      "Eddy Arnold"
+     ],
+     "singles": [
+      "21-0124/48-0127",
+      "EPA 473"
+     ],
+     "cds": [
+      "BCD 15726-5/5"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "C-H-R-I-S-T-M-A-S D9-VB-1240-2 was previously recorded on April 5, 1949, as D9-VB-1240-1. Both recordings were issued on Vi 21-0124/48-0127."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "August 20, 1950",
+   "details": "09:00-13:30",
+   "place": "Brown Radio Productions, 240 1/2 4th Avenue North, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "James Ulysis 'Guy' Willis",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "R. 'Chuck' Wright",
+     "role": "bass"
+    },
+    {
+     "name": "'Skeeter' Willis",
+     "role": "fiddle"
+    },
+    {
+     "name": "Vic Willis",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "093",
+     "masters": [
+      "E0-VB 5500-1"
+     ],
+     "title": "If I Never Get To Heaven",
+     "writers": [
+      "Jenny Lou Carson",
+      "Roy Botkin"
+     ],
+     "cds": [
+      "BCD 15726-5/6"
+     ]
+    },
+    {
+     "number": "094",
+     "masters": [
+      "E0-VB 5501-1"
+     ],
+     "title": "The Lovebug Itch",
+     "writers": [
+      "Jenny Lou Carson",
+      "Roy Botkin"
+     ],
+     "singles": [
+      "21/48-0382"
+     ],
+     "cds": [
+      "BCD 15726-5/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "August 21, 1950",
+   "details": "14:00-17:00",
+   "place": "Brown Radio Productions, 240 1/2 4th Avenue North, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "James Ulysis 'Guy' Willis",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "R. 'Chuck' Wright",
+     "role": "bass"
+    },
+    {
+     "name": "'Skeeter' Willis",
+     "role": "fiddle"
+    },
+    {
+     "name": "Vic Willis",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "095",
+     "masters": [
+      "E0-VB 5502-1"
+     ],
+     "title": "White Christmas",
+     "writers": [
+      "Irving Berlin"
+     ],
+     "singles": [
+      "21/48-0390",
+      "EPA 473"
+     ],
+     "cds": [
+      "BCD 15726-5/8"
+     ]
+    },
+    {
+     "number": "096",
+     "masters": [
+      "E0-VB 5503-1"
+     ],
+     "title": "Santa Claus Is Comin' To Town",
+     "writers": [
+      "Haven Gillespie",
+      "J. Fred Coots"
+     ],
+     "singles": [
+      "21/48-0390",
+      "EPA 473"
+     ],
+     "cds": [
+      "BCD 15726-5/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "November 9, 1950",
+   "details": "10:30-13:30/14:30-18:00",
+   "place": "Brown Radio Productions, 240 1/2 4th Avenue North, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "James Ulysis 'Guy' Willis",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "R. 'Chuck' Wright",
+     "role": "bass"
+    },
+    {
+     "name": "'Skeeter' Willis",
+     "role": "fiddle"
+    },
+    {
+     "name": "Vic Willis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "097",
+     "masters": [
+      "E0-VB 5839-1"
+     ],
+     "title": "There's Been A Change In Me",
+     "writers": [
+      "Cy Coben"
+     ],
+     "singles": [
+      "21/48-0412"
+     ],
+     "cds": [
+      "BCD 15726-5/10"
+     ]
+    },
+    {
+     "number": "098",
+     "masters": [
+      "E0-VB 5840-2"
+     ],
+     "title": "Precious Little Baby",
+     "writers": [
+      "Lee Roberts"
+     ],
+     "cds": [
+      "BCD 15726-5/11"
+     ]
+    },
+    {
+     "number": "099",
+     "masters": [
+      "E0-VB 5841-2"
+     ],
+     "title": "Through A Stranger's Eyes",
+     "writers": [
+      "Jessie Mae Robinson"
+     ],
+     "cds": [
+      "BCD 15726-5/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "November 10, 1950",
+   "details": "09:00-12:00",
+   "place": "Brown Radio Productions, 240 1/2 4th Avenue North, Nashville, Tennessee",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "James Ulysis 'Guy' Willis",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "R. 'Chuck' Wright",
+     "role": "bass"
+    },
+    {
+     "name": "'Skeeter' Willis",
+     "role": "fiddle"
+    },
+    {
+     "name": "Vic Willis",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "100",
+     "masters": [
+      "E0-VB 5844-1"
+     ],
+     "title": "Open Thy Merciful Arms",
+     "writers": [
+      "Don Whiston"
+     ],
+     "cds": [
+      "BCD 15726-5/13"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "E0-VB 5845-1"
+     ],
+     "title": "Jesus And The Atheist",
+     "writers": [
+      "Billy Austine",
+      "Happy Richards"
+     ],
+     "cds": [
+      "BCD 15726-5/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "December 13, 1950",
+   "details": "09:00-13:00",
+   "place": "RCA Victor Studio, New York, New York",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "James Ulysis 'Guy' Willis",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "R. 'Chuck' Wright",
+     "role": "bass"
+    },
+    {
+     "name": "'Skeeter' Willis",
+     "role": "fiddle"
+    },
+    {
+     "name": "Vic Willis",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "090A",
+     "masters": [
+      "E0-VB 4284-2"
+     ],
+     "title": "Behind The Clouds",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "cds": [
+      "BCD 15726-5/15"
+     ]
+    },
+    {
+     "number": "098A",
+     "masters": [
+      "E0-VB 5840-3"
+     ],
+     "title": "Precious Little Baby",
+     "writers": [
+      "Lee Roberts"
+     ],
+     "cds": [
+      "BCD 15726-5/16"
+     ]
+    },
+    {
+     "number": "102",
+     "masters": [
+      "E0-VB 6279-1"
+     ],
+     "title": "Kentucky Waltz",
+     "writers": [
+      "Bill Monroe"
+     ],
+     "singles": [
+      "21/48-0444"
+     ],
+     "cds": [
+      "BCD 15726-5/17"
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "E0-VB 6280-1"
+     ],
+     "title": "Something Old, Something New, Something Borrowed, Something Blue",
+     "writers": [
+      "Eddy Arnold",
+      "Cy Coben",
+      "Charles R. Grean"
+     ],
+     "singles": [
+      "21/48-0476"
+     ],
+     "cds": [
+      "BCD 15726-5/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "date": "December 13, 1950",
+   "details": "18:00-22:30",
+   "place": "RCA Victor Studio, New York, New York",
+   "producer": "Stephen H. Sholes",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "James Ulysis 'Guy' Willis",
+     "role": "guitar"
+    },
+    {
+     "name": "Ivan LeRoy 'Little Roy' Wiggins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "R. 'Chuck' Wright",
+     "role": "bass"
+    },
+    {
+     "name": "'Skeeter' Willis",
+     "role": "fiddle"
+    },
+    {
+     "name": "Vic Willis",
+     "role": "piano"
+    },
+    {
+     "name": "R. Rio",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "101A",
+     "masters": [
+      "E0-VB 5845-2"
+     ],
+     "title": "Jesus And The Atheist",
+     "writers": [
+      "Billy Austine",
+      "Happy Richards"
+     ],
+     "singles": [
+      "21/48-0495"
+     ],
+     "cds": [
+      "BCD 15726-5/19"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "E0-VB 6281-1"
+     ],
+     "title": "May The Good Lord Bless And Keep You",
+     "writers": [
+      "Meredith Willson"
+     ],
+     "singles": [
+      "21/48-0425"
+     ],
+     "cds": [
+      "BCD 15726-5/20"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "E0-VB 6282-1"
+     ],
+     "title": "I'm Writing A Letter To The Lord",
+     "writers": [
+      "Jimmy Kennedy",
+      "Alstone"
+     ],
+     "singles": [
+      "21/48-0425"
+     ],
+     "cds": [
+      "BCD 15726-5/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Cattle Call / Thereby Hangs A Tale, 1959–1962",
+   "date": "April 27, 1959",
+   "details": "09:30-12:30",
+   "place": "RCA Victor Studio, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "John D. Loudermilk",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Jerry Byrd",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr.",
+     "role": "drums"
+    },
+    {
+     "name": "Douglas G. Kirkham",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "masters": [
+      "K2-WB-0526"
+     ],
+     "title": "Tennessee Stud",
+     "writers": [
+      "Jimmie Driftwood"
+     ],
+     "singles": [
+      "47/61-7542"
+     ],
+     "albums": [
+      "LPM/LSP 2036"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Cattle Call / Thereby Hangs A Tale, 1959–1962",
+   "date": "July 13, 1959",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/banjo/leader"
+    },
+    {
+     "name": "John D. Loudermilk",
+     "role": "guitar"
+    },
+    {
+     "name": "Velma Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr.",
+     "role": "drums"
+    },
+    {
+     "name": "Louis D. Nunley, William G. Wright, Jr.",
+     "role": "chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "002",
+     "masters": [
+      "K2-WB-1419"
+     ],
+     "title": "Jesse James",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "LPM/LSP 2036"
+     ],
+     "cds": [
+      "BCD 15441"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book lists this title on LPM/LSP 2036. The Both Sides Now track list for that LP has eleven titles and does not include it. Praguefrank also gives LSP 2036."
+      }
+     ]
+    },
+    {
+     "number": "003",
+     "masters": [
+      "K2-WB-1420"
+     ],
+     "title": "Johnny Reb (That's Me)",
+     "writers": [
+      "Bill Graham"
+     ],
+     "singles": [
+      "47-7661"
+     ],
+     "albums": [
+      "LPM/LSP 2036"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    },
+    {
+     "number": "004",
+     "masters": [
+      "K2-WB-1421"
+     ],
+     "title": "Tom Dooley",
+     "writers": [
+      "coll., adapt & arranged: Frank Warner",
+      "John A. Lomax",
+      "Alan Lomax"
+     ],
+     "albums": [
+      "LPM/LSP 2036"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    },
+    {
+     "number": "005",
+     "masters": [
+      "K2-WB-1422"
+     ],
+     "title": "Nellie Sits A-Waitin'",
+     "writers": [
+      "Jerry Crutchfield",
+      "Gerald Nelson"
+     ],
+     "albums": [
+      "LPM/LSP 2036"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Cattle Call / Thereby Hangs A Tale, 1959–1962",
+   "date": "July 21, 1959",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Velma Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "John D. Loudermilk",
+     "role": "harmonica"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr.",
+     "role": "drums"
+    },
+    {
+     "name": "Anita Kerr, Dorothy Dillard, Louis D. Nunley, William G. Wright, Jr.",
+     "role": "chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "006",
+     "masters": [
+      "K2-WB-1426"
+     ],
+     "title": "The Wreck Of The Old 97",
+     "writers": [
+      "Henry Whitter",
+      "Charles Noell",
+      "Fred Lewey"
+     ],
+     "albums": [
+      "LPM/LSP 2036"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    },
+    {
+     "number": "007",
+     "masters": [
+      "K2-WB-1427"
+     ],
+     "title": "Boot Hill",
+     "writers": [
+      "Marge Crumbaker",
+      "Pat Wilson"
+     ],
+     "singles": [
+      "47-7661"
+     ],
+     "albums": [
+      "LPM/LSP 2036"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    },
+    {
+     "number": "008",
+     "masters": [
+      "K2-WB-1428"
+     ],
+     "title": "Riders In The Sky",
+     "writers": [
+      "Stan Jones"
+     ],
+     "albums": [
+      "LPM/LSP 2036"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Cattle Call / Thereby Hangs A Tale, 1959–1962",
+   "date": "July 24, 1959",
+   "details": "10:00-13:00",
+   "place": "RCA Victor Studio, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Velma Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr.",
+     "role": "drums"
+    },
+    {
+     "name": "Anita Kerr, Dorothy Dillard, Louis D. Nunley, William G. Wright, Jr.",
+     "role": "chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "009",
+     "masters": [
+      "K2-WB-1434"
+     ],
+     "title": "The Battle Of Little Big Man",
+     "writers": [
+      "Nancy Chase"
+     ],
+     "albums": [
+      "LPM/LSP 2036"
+     ],
+     "cds": [
+      "BCD 15441"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Probable misprint for The Battle Of Little Big Horn, the title in the 1944-1950 book's advertisement for this CD, at Both Sides Now and at Praguefrank."
+      }
+     ]
+    },
+    {
+     "number": "010",
+     "masters": [
+      "K2-WB-1435"
+     ],
+     "title": "The Red Headed Stranger",
+     "writers": [
+      "Edith Lindeman",
+      "Carl Stutz"
+     ],
+     "albums": [
+      "LPM/LSP 2036"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    },
+    {
+     "number": "011",
+     "masters": [
+      "K2-WB-1436"
+     ],
+     "title": "The Battle Of Davy Crockett",
+     "writers": [
+      "Tom Blackburn",
+      "George Bruns"
+     ],
+     "albums": [
+      "LPM/LSP 2036"
+     ],
+     "cds": [
+      "BCD 15441"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Probable misprint for The Ballad Of Davy Crockett, the title at Both Sides Now and Praguefrank."
+      }
+     ]
+    },
+    {
+     "number": "012",
+     "masters": [
+      "K2-WB-1437"
+     ],
+     "title": "Partners",
+     "writers": [
+      "Danny Dill"
+     ],
+     "albums": [
+      "LPM/LSP 2036"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Cattle Call / Thereby Hangs A Tale, 1959–1962",
+   "date": "February 8, 1961",
+   "details": "10:00-13:30",
+   "place": "RCA Victor Studio, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Velma Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr.",
+     "role": "drums"
+    },
+    {
+     "name": "William W. Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "Brenton B. Banks",
+     "role": "viola"
+    },
+    {
+     "name": "Lillian V. Hunt",
+     "role": "violin"
+    },
+    {
+     "name": "Wilda Tinsley",
+     "role": "violin"
+    },
+    {
+     "name": "Dorothy Walker",
+     "role": "violin"
+    },
+    {
+     "name": "Anita Kerr, Dorothy Dillard, Louis D. Nunley, William G. Wright, Jr.",
+     "role": "chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "013",
+     "masters": [
+      "M2-WW-0538"
+     ],
+     "title": "(Jim) I Wore A Tie Today",
+     "writers": [
+      "Cindy Walker"
+     ],
+     "singles": [
+      "37/47-7861"
+     ],
+     "albums": [
+      "LPM/LSP 2578"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Cattle Call / Thereby Hangs A Tale, 1959–1962",
+   "date": "September 19, 1961",
+   "details": "18:30-21:00",
+   "place": "RCA Victor Studio, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal"
+    },
+    {
+     "name": "Little Roy Wiggins",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Velma Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Murray M. 'Buddy' Harman, Jr.",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr, Dorothy Dillard, Louis D. Nunley, William G. Wright, Jr.",
+     "role": "chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "014",
+     "masters": [
+      "M2-WW-0961"
+     ],
+     "title": "Cattle Call",
+     "writers": [
+      "Tex Owens"
+     ],
+     "albums": [
+      "LPM/LSP 2578"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Cattle Call / Thereby Hangs A Tale, 1959–1962",
+   "date": "February 5, 1962",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Velma Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Louis Dunn",
+     "role": "drums"
+    },
+    {
+     "name": "Louis D. Nunley, William G. Wright, Jr.",
+     "role": "chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "015",
+     "masters": [
+      "N2-WW-0555"
+     ],
+     "title": "Ole Faithful",
+     "writers": [
+      "Jimmy Kennedy",
+      "Michael Carr"
+     ],
+     "albums": [
+      "LPM/LSP 2578"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    },
+    {
+     "number": "016",
+     "masters": [
+      "N2-WW-0556"
+     ],
+     "title": "A Cowboy's Dream",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "LPM/LSP 2578"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    },
+    {
+     "number": "017",
+     "masters": [
+      "N2-WW-0557"
+     ],
+     "title": "Sierra Sue",
+     "writers": [
+      "Joseph B. Carey"
+     ],
+     "albums": [
+      "LPM/LSP 2578"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    },
+    {
+     "number": "018",
+     "masters": [
+      "N2-WW-0558"
+     ],
+     "title": "Tumbling Tumbleweeds",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "albums": [
+      "LPM/LSP 2578"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Cattle Call / Thereby Hangs A Tale, 1959–1962",
+   "date": "February 23, 1962",
+   "details": "09:00-12:00",
+   "place": "RCA Victor Studio, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Velma Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Marray M. 'Buddy' Harman, Jr.",
+     "role": "drums"
+    },
+    {
+     "name": "Louis D. Nunley, William G. Wright, Jr.",
+     "role": "chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "019",
+     "masters": [
+      "N2-WW-0620"
+     ],
+     "title": "The Wayward Wind",
+     "writers": [
+      "Herb Newman",
+      "Stan Lebowsky"
+     ],
+     "albums": [
+      "LPM/LSP 2578"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    },
+    {
+     "number": "020",
+     "masters": [
+      "N2-WW-0621"
+     ],
+     "title": "Carry Me Back To The Lone Prairie",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "LPM/LSP 2578"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    },
+    {
+     "number": "021",
+     "masters": [
+      "N2-WW-0622"
+     ],
+     "title": "Cowpoke",
+     "writers": [
+      "Stan Jones"
+     ],
+     "albums": [
+      "LPM/LSP 2578"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    },
+    {
+     "number": "022",
+     "masters": [
+      "N2-WW-0623"
+     ],
+     "title": "Where The Mountains Meet The Sky",
+     "writers": [
+      "Aston Williams",
+      "Sammy Kaye"
+     ],
+     "albums": [
+      "LPM/LSP 2578"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Cattle Call / Thereby Hangs A Tale, 1959–1962",
+   "date": "March 5, 1962",
+   "details": "14:00-17:00",
+   "place": "RCA Victor Studio, Nashville, Tennessee",
+   "producer": "Chester B. Atkins",
+   "personnel": [
+    {
+     "name": "Eddy Arnold",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Velma Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Henry P. Strzelecki",
+     "role": "bass"
+    },
+    {
+     "name": "Douglas G. Kirkham",
+     "role": "drums"
+    },
+    {
+     "name": "Louis D. Nunley, William G. Wright, Jr.",
+     "role": "chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "023",
+     "masters": [
+      "N2-WW-0637"
+     ],
+     "title": "Streets Of Laredo",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "LPM/LSP 2578"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    },
+    {
+     "number": "024",
+     "masters": [
+      "N2-WW-0638"
+     ],
+     "title": "Cool Water",
+     "writers": [
+      "Bob Nolan"
+     ],
+     "albums": [
+      "LPM/LSP 2578"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    },
+    {
+     "number": "025",
+     "masters": [
+      "N2-WW-0639"
+     ],
+     "title": "Leanin' On The Old Top Rail",
+     "writers": [
+      "Nick Kenny",
+      "Charles Kenny"
+     ],
+     "albums": [
+      "LPM/LSP 2578"
+     ],
+     "cds": [
+      "BCD 15441"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "LPM 3027": "Country Classics",
+  "LPM 3031": "All Time Hits From The Hills",
+  "LPM 1223": "All-Time Favorites",
+  "LPM 1224": "Anytime",
+  "LPM/LSP 2036": "Thereby Hangs A Tale",
+  "LPM/LSP 2578": "Cattle Call",
+  "BCD 15726": "The Tennessee Plowboy And His Guitar",
+  "BCD 15441": "Cattle Call / Thereby Hangs A Tale"
+ },
+ "parts": [
+  {
+   "heading": "The Tennessee Plowboy And His Guitar, 1944–1950",
+   "short": "1944–1950"
+  },
+  {
+   "heading": "Cattle Call / Thereby Hangs A Tale, 1959–1962",
+   "short": "1959–1962"
+  }
+ ]
+}

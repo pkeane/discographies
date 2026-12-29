@@ -1,0 +1,8434 @@
+{
+ "title": "Tennessee Ernie Ford",
+ "page": "https://pkeane.github.io/discographies/tennessee_ernie_ford/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Portrait Of An American Singer",
+   "number": "BCD 17332",
+   "period": "1949–1960",
+   "compilers": [
+    "Russ Wapensky",
+    "Richard Weize"
+   ]
+  },
+  {
+   "title": "Classic Trio Albums, 1964 & 1975",
+   "number": "BCD 17541",
+   "period": "1964 and 1975",
+   "compilers": [
+    "Russell Wapensky",
+    "Detlev Hoegen"
+   ]
+  }
+ ],
+ "labels": {
+  "F": "Capitol single",
+  "four digits": "Capitol single",
+  "five digits": "Capitol single",
+  "57-": "Capitol single",
+  "EAP": "Capitol EP",
+  "DAP": "Capitol EP",
+  "CASF": "Capitol EP",
+  "H": "Capitol LP",
+  "T": "Capitol LP",
+  "ST": "Capitol LP",
+  "STAO": "Capitol LP",
+  "BCD": "Bear Family CD",
+  "CL": "Capitol single (UK)"
+ },
+ "sessions": [
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "January 21, 1949",
+   "details": "Session 1168, 14:30-18:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "leader/guitar"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Harold Glenn Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "accordion"
+    },
+    {
+     "name": "Don Uhey",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "3893"
+     ],
+     "title": "I've Got The Milk 'Em In The Morning Blues",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "15400"
+     ],
+     "albums": [
+      "T 1380"
+     ],
+     "cds": [
+      "BCD 17332-1/1"
+     ]
+    },
+    {
+     "number": "2",
+     "masters": [
+      "3894-2"
+     ],
+     "title": "Tennessee Border",
+     "writers": [
+      "Jimmy Work"
+     ],
+     "singles": [
+      "15400"
+     ],
+     "cds": [
+      "BCD 17332-1/2"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Split session with Eddie Kirk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "February 18, 1949",
+   "details": "Session 1205, 18:15-23:15",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "leader/guitar"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "guitar"
+    },
+    {
+     "name": "Alvino Rey",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Allan J. Williams",
+     "role": "bass"
+    },
+    {
+     "name": "Harold Glenn Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "accordion"
+    },
+    {
+     "name": "Aubrey M. 'Moon' Mullican",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "3",
+     "masters": [
+      "3982"
+     ],
+     "title": "Philadelphia Lawyer",
+     "writers": [
+      "Woody Guthrie"
+     ],
+     "singles": [
+      "15430"
+     ],
+     "albums": [
+      "T 1380"
+     ],
+     "cds": [
+      "BCD 17332-1/3"
+     ]
+    },
+    {
+     "number": "4",
+     "masters": [
+      "3983-3"
+     ],
+     "title": "Country Junction",
+     "writers": [
+      "Tennessee Ernie Ford",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "15430",
+      "F 2179"
+     ],
+     "albums": [
+      "T 1380"
+     ],
+     "cds": [
+      "BCD 17332-1/4"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Split session with Wesley & Marilyn Tuttle & Eddie Kirk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "June 21, 1949",
+   "details": "Session 1377, 18:30-24:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Smokey Rogers",
+     "role": "guitar"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Harold Glenn Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Wade Ray",
+     "role": "fiddle"
+    },
+    {
+     "name": "Marvin Stone",
+     "role": "fiddle"
+    },
+    {
+     "name": "Edward 'Billy' Liebert",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "5",
+     "masters": [
+      "4601-4"
+     ],
+     "title": "Smokey Mountain Boogie",
+     "writers": [
+      "Tennessee Ernie Ford",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "57-/F 40212",
+      "F 2179",
+      "EAP1 413"
+     ],
+     "albums": [
+      "T 1380"
+     ],
+     "cds": [
+      "BCD 17332-1/5"
+     ]
+    },
+    {
+     "number": "6",
+     "masters": [
+      "4602-2"
+     ],
+     "title": "You'll Find Her Name Written There",
+     "writers": [
+      "Harold Hensley"
+     ],
+     "singles": [
+      "57-40212"
+     ],
+     "cds": [
+      "BCD 17332-1/6"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Split session with Ramblin' Jimmie Dolan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "October 10, 1949",
+   "details": "Session 1496, 20:00-23:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold Glenn Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "Edward 'Billy' Liebert",
+     "role": "accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "7",
+     "masters": [
+      "5061-4"
+     ],
+     "title": "Put Your Arms Around Me",
+     "writers": [
+      "Cindy Walker"
+     ],
+     "singles": [
+      "F 2042"
+     ],
+     "cds": [
+      "BCD 17332-1/7"
+     ]
+    },
+    {
+     "number": "8",
+     "masters": [
+      "5062-3"
+     ],
+     "title": "Anticipation Blues",
+     "writers": [
+      "Cliffie Stone",
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "57-/54-40258",
+      "F 1626",
+      "EAP-1 413"
+     ],
+     "albums": [
+      "T 1380"
+     ],
+     "cds": [
+      "BCD 17332-1/8"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "October 11, 1949",
+   "details": "Session 1497, 12:00-15:00",
+   "place": "Capitol Recording Studio, 5515 Melrose Avenue, Hollywood, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Wesley 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "vocal/bass/leader"
+    },
+    {
+     "name": "Harold Glen Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William 'Billy' Liebert",
+     "role": "piano/accordion*"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "9",
+     "masters": [
+      "5063-2"
+     ],
+     "title": "Blues Stay Away From Me*",
+     "writers": [
+      "Alton & Rabon Delmore",
+      "Wayne Raney",
+      "Henry Glover"
+     ],
+     "singles": [
+      "57-40254"
+     ],
+     "cds": [
+      "BCD 15637",
+      "BCD 17332-1/9"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "5064-3"
+     ],
+     "title": "Philosophy",
+     "writers": [
+      "Al Trace",
+      "Oakley Haldeman",
+      "Lew Mitchell",
+      "Teepee Porter"
+     ],
+     "singles": [
+      "57-40254"
+     ],
+     "cds": [
+      "BCD 15637",
+      "BCD 17332-1/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "October 18, 1949",
+   "details": "Session 1510, 10:30-13:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "guitar/whip sound effect (exhalation of air through pursed lips)"
+    },
+    {
+     "name": "Fred Tavares",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "leader/bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "11",
+     "masters": [
+      "5108-2"
+     ],
+     "title": "Mule Train",
+     "writers": [
+      "Fred Glickman",
+      "Johnny Lange",
+      "Hy Heath"
+     ],
+     "singles": [
+      "57-/54-40258",
+      "F 1695"
+     ],
+     "albums": [
+      "T 1380"
+     ],
+     "cds": [
+      "BCD 17332-1/11"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "December 23, 1949",
+   "details": "Session 1580, 14:30-17:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Rivers",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Harold Glen Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William 'Billy' Liebert",
+     "role": "piano/accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "12",
+     "masters": [
+      "5350"
+     ],
+     "title": "The Cry Of The Wild Goose",
+     "writers": [
+      "Terry Gilkyson"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    },
+    {
+     "number": "13",
+     "masters": [
+      "5351"
+     ],
+     "title": "The Donkey Serenade",
+     "writers": [
+      "Rudolf Friml",
+      "Herbert Stothart"
+     ],
+     "singles": [
+      "unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "December 30, 1949",
+   "details": "Session 1582, 14:30-19:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Rivers",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Harold Glen Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William 'Billy' Liebert",
+     "role": "piano/accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "14",
+     "masters": [
+      "5358-6"
+     ],
+     "title": "The Donkey Serenade",
+     "writers": [
+      "Rudolf Friml",
+      "Herbert Stothart"
+     ],
+     "singles": [
+      "F 40280"
+     ],
+     "cds": [
+      "BCD 17332-1/12"
+     ]
+    },
+    {
+     "number": "15",
+     "masters": [
+      "5359"
+     ],
+     "title": "The Cry Of The Wild Goose",
+     "writers": [
+      "Terry Gilkyson"
+     ],
+     "singles": [
+      "F 40280",
+      "F 1695"
+     ],
+     "albums": [
+      "T 1380"
+     ],
+     "cds": [
+      "BCD 17332-1/13"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "March 1, 1950",
+   "details": "Session 1649, 17:00-21:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Benny Garcia",
+     "role": "guitar"
+    },
+    {
+     "name": "Eddie M. Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "William 'Billy' Liebert",
+     "role": "piano/accordion"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "16",
+     "masters": [
+      "5598-1"
+     ],
+     "title": "My Hobby",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "F 985"
+     ],
+     "cds": [
+      "BCD 17332-1/14"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank dates session 1649 January 3, 1950."
+      }
+     ]
+    },
+    {
+     "number": "0",
+     "masters": [
+      "5599-1"
+     ],
+     "title": "Always A Bridesmaid (But Never A Bride)",
+     "writers": [
+      "Eddie Kirk"
+     ],
+     "singles": [
+      "unissued"
+     ]
+    },
+    {
+     "number": "17",
+     "masters": [
+      "5600-3"
+     ],
+     "title": "I've Got The Feed 'Em In The Mornin' (Change 'Em) Feed 'Em In The Evenin' Blues",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "F 985"
+     ],
+     "cds": [
+      "BCD 17332-1/15"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "A vocal overdub on master 5599 has not been recorded."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "March 24, 1950",
+   "details": "Session 1691, 14:30-19:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Don Whitaker",
+     "role": "bass"
+    },
+    {
+     "name": "William 'Billy' Liebert",
+     "role": "leader/piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "18",
+     "masters": [
+      "5623-1"
+     ],
+     "title": "Slow Down",
+     "writers": [
+      "Norman Kaye"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17332-1/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "June 28, 1950",
+   "details": "Session 1789, 15:00-18:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford & Kay Starr",
+     "role": "vocal duet"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Glenn Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "19",
+     "masters": [
+      "6168-5"
+     ],
+     "title": "I'll Never Be Free",
+     "writers": [
+      "Bennie Benjamin",
+      "George Weiss"
+     ],
+     "singles": [
+      "1124",
+      "F 1623",
+      "EAP1-621"
+     ],
+     "albums": [
+      "T 1801"
+     ],
+     "cds": [
+      "BCD 17332-1/17"
+     ]
+    },
+    {
+     "number": "20",
+     "masters": [
+      "6169-5"
+     ],
+     "title": "Ain't Nobody's Business But My Own",
+     "writers": [
+      "Irving Taylor"
+     ],
+     "singles": [
+      "1124",
+      "F 1623",
+      "EAP1-621"
+     ],
+     "cds": [
+      "BCD 17332-1/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "July 14, 1950",
+   "details": "Session 1842, 15:30-19:40",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Glenn Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "21",
+     "masters": [
+      "6385-3"
+     ],
+     "title": "The Lord's Lariat",
+     "writers": [
+      "Tennessee Ernie Ford",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "F 1159"
+     ],
+     "cds": [
+      "BCD 17332-1/19"
+     ]
+    },
+    {
+     "number": "22",
+     "masters": [
+      "6386-3"
+     ],
+     "title": "What This Country Needs (Is A Good Old Fashioned Talk With The Lord)",
+     "writers": [
+      "Tim Spencer",
+      "Red Rowe"
+     ],
+     "singles": [
+      "F 1159"
+     ],
+     "cds": [
+      "BCD 17332-1/20"
+     ]
+    },
+    {
+     "number": "23",
+     "masters": [
+      "6387-3"
+     ],
+     "title": "Bright Lights And Blonde Haired Women",
+     "writers": [
+      "Eddie Kirk"
+     ],
+     "singles": [
+      "F 1174"
+     ],
+     "albums": [
+      "T 1380"
+     ],
+     "cds": [
+      "BCD 17332-1/21"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The label of F 1174 pictured in the book credits “Tennessee Ernie and The Starlighters”. The personnel line does not name them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "July 27, 1950",
+   "details": "Session 1867, 20:30-00:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal/vocal duet"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader/vocal duet*"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Max Fidler",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "24",
+     "masters": [
+      "6457-3"
+     ],
+     "title": "I Ain't Gonna Let It Happen No More",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "F 1295"
+     ],
+     "cds": [
+      "BCD 17332-1/22"
+     ]
+    },
+    {
+     "number": "25",
+     "masters": [
+      "6458-2"
+     ],
+     "title": "The Shotgun Boogie",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "F 1295",
+      "F 1626",
+      "EAP1-413"
+     ],
+     "albums": [
+      "H-9107",
+      "T 1380"
+     ],
+     "cds": [
+      "BCD 17332-1/23"
+     ]
+    },
+    {
+     "number": "26",
+     "masters": [
+      "6459-2"
+     ],
+     "title": "The Blue Canadian Rockies*",
+     "writers": [
+      "Cindy Walker"
+     ],
+     "singles": [
+      "F 1167"
+     ],
+     "cds": [
+      "BCD 17332-1/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "August 7, 1950",
+   "details": "Session 1833, 18:30-20:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "The Starlighters",
+     "role": "vocal chorus"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "27",
+     "masters": [
+      "6358-1"
+     ],
+     "title": "It's The Talk Of The Town",
+     "writers": [
+      "Larry Livingston",
+      "Marty Symes",
+      "Al J. Neiburg"
+     ],
+     "cds": [
+      "C2-30292",
+      "BCD 17332-1/25"
+     ]
+    },
+    {
+     "number": "28",
+     "masters": [
+      "6359-5"
+     ],
+     "title": "Cincinnati Dancing Pig",
+     "writers": [
+      "Guy Wood",
+      "Al Lewis"
+     ],
+     "singles": [
+      "F 1174"
+     ],
+     "cds": [
+      "BCD 17332-1/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "September 25, 1950",
+   "details": "Session 1919, 15:00-18:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Ivy 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Glenn Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "accordion"
+    },
+    {
+     "name": "Paul Sells",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "29",
+     "masters": [
+      "6629-10"
+     ],
+     "title": "Leetle Juan Pedro",
+     "writers": [
+      "Bob Cecil",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "F 1275"
+     ],
+     "cds": [
+      "BCD 17332-1/27"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "This was part of a Cliffie Stone Session."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "October 24, 1950",
+   "details": "Session 1956, 20:00-23:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Merle Travis",
+     "role": "guitar"
+    },
+    {
+     "name": "'Red' Roundtree",
+     "role": "banjo"
+    },
+    {
+     "name": "Jack Ryan",
+     "role": "bass"
+    },
+    {
+     "name": "Sam Weiss",
+     "role": "drums"
+    },
+    {
+     "name": "Louis Ferdinand 'Joe Fingers Carr' Busch",
+     "role": "piano/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "30",
+     "masters": [
+      "6767-15"
+     ],
+     "title": "Tailor Made Woman",
+     "writers": [
+      "Jimmy Bryant",
+      "Bill Kemp"
+     ],
+     "singles": [
+      "F 1349"
+     ],
+     "cds": [
+      "BCD 17332-1/28"
+     ]
+    },
+    {
+     "number": "31",
+     "masters": [
+      "6768-10"
+     ],
+     "title": "Stack-O-Lee",
+     "writers": [
+      "Louis F. Busch"
+     ],
+     "singles": [
+      "F 1349"
+     ],
+     "cds": [
+      "BCD 17332-1/29"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "January 18, 1951",
+   "details": "Session 2029, 3 hours",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Tex Williams",
+     "role": "vocal"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Glenn Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "32",
+     "masters": [
+      "7017-5"
+     ],
+     "title": "I'm A Bad Man",
+     "writers": [
+      "Harold Stanley"
+     ],
+     "cds": [
+      "C2-30292",
+      "BCD 17332-1/30"
+     ]
+    },
+    {
+     "number": "33",
+     "masters": [
+      "7018"
+     ],
+     "title": "You Can Tell A Texan Everytime",
+     "writers": [
+      "Roger Davenport"
+     ],
+     "cds": [
+      "C2-30292",
+      "BCD 17332-1/31"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "March 15, 1951",
+   "details": "Session 2103, 21:00-24:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "34",
+     "masters": [
+      "7308-7"
+     ],
+     "title": "The Strange Little Girl",
+     "writers": [
+      "Jerry Ross",
+      "Richard Adler"
+     ],
+     "singles": [
+      "F 1470"
+     ],
+     "cds": [
+      "BCD 17332-1/32"
+     ]
+    },
+    {
+     "number": "35",
+     "masters": [
+      "7309-10"
+     ],
+     "title": "Kentucky Waltz",
+     "writers": [
+      "Bill Monroe"
+     ],
+     "singles": [
+      "F 1470"
+     ],
+     "cds": [
+      "BCD 17332-1/33"
+     ]
+    },
+    {
+     "number": "36",
+     "masters": [
+      "7310-10"
+     ],
+     "title": "She's My Baby",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "F 1521"
+     ],
+     "cds": [
+      "BCD 17332-2/1"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "April 5, 1951",
+   "details": "Session 2123, 21:10-00:10",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "Harold Glenn Hensley",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "37",
+     "masters": [
+      "7402-27"
+     ],
+     "title": "Mister And Mississippi",
+     "writers": [
+      "Irving Gordon"
+     ],
+     "singles": [
+      "F 1521"
+     ],
+     "cds": [
+      "BCD 17332-2/2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank dates session 2123 April 9, 1951."
+      }
+     ]
+    },
+    {
+     "number": "38",
+     "masters": [
+      "7403-11"
+     ],
+     "title": "Christmas Dinner",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "F 1830"
+     ],
+     "cds": [
+      "BCD 17332-2/3"
+     ]
+    },
+    {
+     "number": "39",
+     "masters": [
+      "7404"
+     ],
+     "title": "A Rootin' Tootin' Santa Claus",
+     "writers": [
+      "Oakley Haldeman",
+      "Peter Tinturin"
+     ],
+     "singles": [
+      "F 1830"
+     ],
+     "cds": [
+      "BCD 17332-2/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "May 7, 1951",
+   "details": "Session 2160, 14:00-17:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford & Kay Starr",
+     "role": "duet vocal"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "40",
+     "masters": [
+      "7537"
+     ],
+     "title": "Oceans Of Tears",
+     "writers": [
+      "Hope Ryder",
+      "Lida Dolan"
+     ],
+     "singles": [
+      "F 1567",
+      "EAP1-621"
+     ],
+     "cds": [
+      "BCD 17332-2/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank gives the session number as 2140."
+      }
+     ]
+    },
+    {
+     "number": "41",
+     "masters": [
+      "7538"
+     ],
+     "title": "You're My Sugar",
+     "writers": [
+      "Irving Taylor",
+      "Hal Stanley"
+     ],
+     "singles": [
+      "F 1567",
+      "EAP1-621"
+     ],
+     "cds": [
+      "BCD 17332-2/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "August 14, 1951",
+   "details": "Session 2284, 14:00-17:30/18:00-21:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "The Dinning Sisters (Lou, Ginger & Jean)",
+     "role": "vocal"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "42",
+     "masters": [
+      "7922-26"
+     ],
+     "title": "Rock City Boogie",
+     "writers": [
+      "Joe Allison",
+      "Anita Kerr"
+     ],
+     "singles": [
+      "F 1911"
+     ],
+     "cds": [
+      "BCD 17332-2/7"
+     ]
+    },
+    {
+     "number": "43",
+     "masters": [
+      "7923-2"
+     ],
+     "title": "Streamlined Cannonball",
+     "writers": [
+      "Roy Acuff"
+     ],
+     "singles": [
+      "F 1911"
+     ],
+     "cds": [
+      "BCD 17332-2/8"
+     ]
+    },
+    {
+     "number": "44",
+     "masters": [
+      "7924-24"
+     ],
+     "title": "Kissin' Bug Boogie",
+     "writers": [
+      "Allan Roberts",
+      "Robert Allen"
+     ],
+     "singles": [
+      "F 1775"
+     ],
+     "cds": [
+      "BCD 17332-2/9"
+     ]
+    },
+    {
+     "number": "45",
+     "masters": [
+      "7925-19"
+     ],
+     "title": "Woman Is A Five Letter Word",
+     "writers": [
+      "Hy Zaret",
+      "Lou Singer",
+      "Arnold Shaw"
+     ],
+     "singles": [
+      "F 1775"
+     ],
+     "cds": [
+      "BCD 17332-2/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "September 17, 1951",
+   "details": "Session 2310, 13:30-17:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford & Helen O'Connell",
+     "role": "duet vocal"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Milton Curtis 'Muddy' Berry",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    },
+    {
+     "name": "Darol Rice",
+     "role": "clarinet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "46",
+     "masters": [
+      "7995"
+     ],
+     "title": "Hey, Good Lookin'",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "F 1809"
+     ],
+     "albums": [
+      "H 9102"
+     ],
+     "cds": [
+      "BCD 17332-2/11"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank gives the session number as 2210."
+      }
+     ]
+    },
+    {
+     "number": "47",
+     "masters": [
+      "9023"
+     ],
+     "title": "Cool, Cool Kisses",
+     "writers": [
+      "Cal Martin",
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "F 1809"
+     ],
+     "cds": [
+      "BCD 17332-2/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "February 25, 1952",
+   "details": "Session 2542, 15:00-18:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal/duet vocal*"
+    },
+    {
+     "name": "Bucky Tibbs",
+     "role": "duet vocal*"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "48",
+     "masters": [
+      "9776-20"
+     ],
+     "title": "Hambone*",
+     "writers": [
+      "Rod Saunders",
+      "Leon Washington"
+     ],
+     "singles": [
+      "F 2017"
+     ],
+     "cds": [
+      "BCD 17332-2/13"
+     ]
+    },
+    {
+     "number": "49",
+     "masters": [
+      "9777-10"
+     ],
+     "title": "The Gandy Dancer's Ball",
+     "writers": [
+      "Paul Weston",
+      "Paul Mason Howard"
+     ],
+     "singles": [
+      "F 2017"
+     ],
+     "cds": [
+      "BCD 17332-2/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "March 6, 1952",
+   "details": "Session 2558, 15:00-19:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward M. 'Eddie' Kirk",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Paul Mason Howard",
+     "role": "zither"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "50",
+     "masters": [
+      "9830-12"
+     ],
+     "title": "Everybody's Got A Girl But Me",
+     "writers": [
+      "Mike Di Napoli",
+      "Sherm Feller"
+     ],
+     "singles": [
+      "F 2042"
+     ],
+     "cds": [
+      "BCD 17332-2/15"
+     ]
+    },
+    {
+     "number": "51",
+     "masters": [
+      "9831"
+     ],
+     "title": "Fatback, Louisiana, USA",
+     "writers": [
+      "Stan Freberg"
+     ],
+     "singles": [
+      "F 2066"
+     ],
+     "cds": [
+      "BCD 17332-2/16"
+     ]
+    },
+    {
+     "number": "52",
+     "masters": [
+      "9832"
+     ],
+     "title": "Snow Shoe Thompson",
+     "writers": [
+      "Paul Mason Howard",
+      "Buddy Ebsen"
+     ],
+     "singles": [
+      "F 2066"
+     ],
+     "cds": [
+      "BCD 17332-2/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "July 9, 1952",
+   "details": "Session 2700, 15:00-18:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford & Ella Mae Morse",
+     "role": "duet vocal*"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "53",
+     "masters": [
+      "10392-11"
+     ],
+     "title": "I'm Hog Tied Over You",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "F 2215"
+     ],
+     "albums": [
+      "H 9109"
+     ],
+     "cds": [
+      "BCD 17332-2/18"
+     ]
+    },
+    {
+     "number": "54",
+     "masters": [
+      "10393-17"
+     ],
+     "title": "False Hearted Girl",
+     "writers": [
+      "Alton Delmore",
+      "Rabon Delmore"
+     ],
+     "singles": [
+      "F 2215"
+     ],
+     "cds": [
+      "BCD 17332-2/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "July 10, 1952",
+   "details": "Session 2686, 17:00-20:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "55",
+     "masters": [
+      "10307-17"
+     ],
+     "title": "Tennessee Local",
+     "writers": [
+      "Steve & Ed G. Nelson",
+      "Jimmy Dupree"
+     ],
+     "singles": [
+      "F 2170"
+     ],
+     "cds": [
+      "BCD 17332-2/20"
+     ]
+    },
+    {
+     "number": "56",
+     "masters": [
+      "10308-18"
+     ],
+     "title": "Blackberry Boogie",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "F 2170",
+      "EAP1-413"
+     ],
+     "albums": [
+      "T 1380"
+     ],
+     "cds": [
+      "BCD 17332-2/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "December 23, 1952",
+   "details": "Session 2860, 14:00-17:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "57",
+     "masters": [
+      "10943-10"
+     ],
+     "title": "I Don't Know",
+     "writers": [
+      "Willie Mabon",
+      "Joe Thomas"
+     ],
+     "singles": [
+      "F 2338"
+     ],
+     "cds": [
+      "BCD 17332-2/22"
+     ]
+    },
+    {
+     "number": "58",
+     "masters": [
+      "10944-6"
+     ],
+     "title": "Sweet Temptation",
+     "writers": [
+      "Merle Travis",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "F 2338"
+     ],
+     "cds": [
+      "BCD 17332-2/23"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "February 26, 1953",
+   "details": "Session 2940, 17:00-20:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford & Molly Bee",
+     "role": "duet vocal"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin Ash",
+     "role": "piano"
+    },
+    {
+     "name": "Warren Smith",
+     "role": "trombone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "59",
+     "masters": [
+      "11160-6"
+     ],
+     "title": "Don't Start Courtin' In A Hot Rod",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "F 2473"
+     ],
+     "cds": [
+      "BCD 17332-2/24"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank dates session 2940 February 27, 1953."
+      }
+     ]
+    },
+    {
+     "number": "60",
+     "masters": [
+      "11161-21"
+     ],
+     "title": "We're A-Growin' Up",
+     "writers": [
+      "Kay Twomey",
+      "Fred Wise",
+      "Ben Weisman"
+     ],
+     "singles": [
+      "F 2473"
+     ],
+     "cds": [
+      "BCD 17332-2/25"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "March 18, 1953",
+   "details": "Session 2955, 14:30-17:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Buddy Cole",
+     "role": "organ/leader"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "61",
+     "masters": [
+      "11225-11"
+     ],
+     "title": "Deliverance Will Come",
+     "writers": [
+      "Reverend J.B. Matthias"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "printed_in_red": "sacred",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives the same session number, 2955, for March 18 and March 19. Praguefrank gives 2953 for March 18."
+      }
+     ]
+    },
+    {
+     "number": "62",
+     "masters": [
+      "11226-3"
+     ],
+     "title": "The Ninety And Nine",
+     "writers": [
+      "Ira D. Sankey",
+      "Elizabeth Cecelia Clephane"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "March 19, 1953",
+   "details": "Session 2955, 14:30-16:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "63",
+     "masters": [
+      "11227-6"
+     ],
+     "title": "Hey! Mr. Cotton Picker",
+     "writers": [
+      "Dok Stanford",
+      "Bob Mitchum"
+     ],
+     "singles": [
+      "F 2443"
+     ],
+     "cds": [
+      "BCD 17332-2/26"
+     ]
+    },
+    {
+     "number": "64",
+     "masters": [
+      "11228-27"
+     ],
+     "title": "Three Things (A Man Should Do)",
+     "writers": [
+      "Ervin Drake",
+      "Jimmy Shirl"
+     ],
+     "singles": [
+      "F 2443"
+     ],
+     "cds": [
+      "BCD 17332-2/27"
+     ]
+    },
+    {
+     "number": "65",
+     "masters": [
+      "11373-6"
+     ],
+     "title": "Celebratin'",
+     "writers": [
+      "Harry Woods"
+     ],
+     "singles": [
+      "CL 13909 (GB)"
+     ],
+     "cds": [
+      "CD 7-95291-2",
+      "BCD 17332-2/28"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "August 19, 1953",
+   "details": "Session 3104, 14:30-17:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clifford G. 'Cliffie Stone' Snyder",
+     "role": "bass/leader"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano"
+    },
+    {
+     "name": "Larry Tise",
+     "role": "clarinet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "66",
+     "masters": [
+      "11688"
+     ],
+     "title": "Kiss Me Big",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "F 2602"
+     ],
+     "cds": [
+      "BCD 17332-2/29"
+     ]
+    },
+    {
+     "number": "67",
+     "masters": [
+      "11709-16"
+     ],
+     "title": "Catfish Boogie",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "F 2602"
+     ],
+     "albums": [
+      "T 1380"
+     ],
+     "cds": [
+      "BCD 17332-3/1"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "March 3, 1954",
+   "details": "Session 3360, 19:00-22:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford & Betty Hutton",
+     "role": "duet vocal"
+    },
+    {
+     "name": "Billy May",
+     "role": "leader"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joe Mandragon",
+     "role": "bass"
+    },
+    {
+     "name": "Alvin Stoller",
+     "role": "drums"
+    },
+    {
+     "name": "Paul Smith",
+     "role": "piano"
+    },
+    {
+     "name": "Fred Falensby, Chuck Gentry, Skeets Herfurt, Ted Nash, Wilbur Schwartz",
+     "role": "saxophones"
+    },
+    {
+     "name": "Ed Kusby, Murray McEachern, Tommy Pederson, Si Zentner",
+     "role": "trombones"
+    },
+    {
+     "name": "John Best, Conrad Gozzo, Mannie Klein, Uan Rasey",
+     "role": "trumpets"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "68",
+     "masters": [
+      "12454-26"
+     ],
+     "title": "This Must Be The Place!",
+     "writers": [
+      "Ed Pola",
+      "Allan Copeland"
+     ],
+     "singles": [
+      "F 2809"
+     ],
+     "cds": [
+      "BCD 17332-3/2"
+     ]
+    },
+    {
+     "number": "69",
+     "masters": [
+      "12455-19"
+     ],
+     "title": "The Honeymoon's Over",
+     "writers": [
+      "Vaughn Horton",
+      "Charles Pat McCarthy",
+      "Sammy Mysels"
+     ],
+     "singles": [
+      "F 2809"
+     ],
+     "cds": [
+      "BCD 17332-3/3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "March 31, 1954",
+   "details": "Session 3352, 20:30-23:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "with Billy May and his Orchestra",
+     "role": "Billy May: arranger/conductor"
+    },
+    {
+     "name": "Al Hendrickson",
+     "role": "guitar"
+    },
+    {
+     "name": "Meyer Rubin",
+     "role": "bass"
+    },
+    {
+     "name": "Lou Singer",
+     "role": "drums"
+    },
+    {
+     "name": "Paul Smith",
+     "role": "piano"
+    },
+    {
+     "name": "Kathryn Thompson",
+     "role": "harp"
+    },
+    {
+     "name": "Cy Bernard, Joseph Saxon",
+     "role": "cello"
+    },
+    {
+     "name": "David Sterkin, Abraham Weiss",
+     "role": "viola"
+    },
+    {
+     "name": "Harry Bluestone, Ivan Eppinoff, Jacques Gasselin, Erno Neufeld, Mischa Russell, Marshall Sosson",
+     "role": "violin"
+    },
+    {
+     "name": "Arthur Fleming, Jules Jacob, Jules Kinsler, Wilbur Schwartz",
+     "role": "saxophone"
+    },
+    {
+     "name": "Ed Kusby, Tommy Pederson",
+     "role": "trombone"
+    },
+    {
+     "name": "Mannie Klein",
+     "role": "trumpet"
+    },
+    {
+     "name": "John Graas",
+     "role": "frh"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "70",
+     "masters": [
+      "12422-3"
+     ],
+     "title": "There Is Beauty In Everything",
+     "writers": [
+      "Marjorie Thrasher"
+     ],
+     "singles": [
+      "F 2939",
+      "EAP1-639"
+     ],
+     "albums": [
+      "T 1042"
+     ],
+     "cds": [
+      "BCD 17332-3/4"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Both Sides Now lists this title, nos. 71 and 82 on T 1042 as by Mary Ford. The book lists T 1042 for Ford’s recordings."
+      }
+     ]
+    },
+    {
+     "number": "71",
+     "masters": [
+      "12423-7/9"
+     ],
+     "title": "Somebody Bigger Than You And I",
+     "writers": [
+      "Johnny Lange",
+      "Hy Heath",
+      "Sonny Burke"
+     ],
+     "singles": [
+      "F 2939",
+      "EAP1-639"
+     ],
+     "albums": [
+      "T 1042"
+     ],
+     "cds": [
+      "BCD 17332-3/5"
+     ]
+    },
+    {
+     "number": "72",
+     "masters": [
+      "12424-11"
+     ],
+     "title": "Have You Seen Her**",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "F 3553"
+     ],
+     "cds": [
+      "BCD 17332-3/6"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book lists F 3553 both here and for the 1956 recording, no. 119. So does Praguefrank, who also dates the overdub November 11, 1955."
+      }
+     ]
+    },
+    {
+     "number": "0",
+     "masters": [
+      "12425"
+     ],
+     "title": "My Mother's Eyes",
+     "singles": [
+      "unissued"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "**An overdub (Session #3352-B) took place on November 22, 1955."
+      },
+      {
+       "from": "source",
+       "text": "A vocal overdub on master 12425 has not been recorded."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "April 22, 1954",
+   "details": "Session 3407, 21:00-00:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "with Billy May and his Orchestra",
+     "role": "Billy May: arranger/conductor"
+    },
+    {
+     "name": "Al Heldrickson",
+     "role": "guitar"
+    },
+    {
+     "name": "George 'Red' Callender",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph Hansell",
+     "role": "drums"
+    },
+    {
+     "name": "Paul Smith",
+     "role": "piano"
+    },
+    {
+     "name": "Cy Bernard, Eleanor Slatkin",
+     "role": "cellos"
+    },
+    {
+     "name": "Paul Robyn, David Sterkin",
+     "role": "violas"
+    },
+    {
+     "name": "Ivan Eppinoff, Erno Neufeld, Mischa Russell, Eudice Shapiro, Paul Shure, Felix Slatkin",
+     "role": "violin"
+    },
+    {
+     "name": "Arthur Fleming, Jules Jacob, Harry Klee, Wilbur Schwartz",
+     "role": "saxophone"
+    },
+    {
+     "name": "Ed Kusby, Si Zentner",
+     "role": "trombone"
+    },
+    {
+     "name": "Mannie Klein",
+     "role": "trumpet"
+    },
+    {
+     "name": "Vincent De Rosa",
+     "role": "frh"
+    },
+    {
+     "name": "The Jud Conlon Chorus",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "73",
+     "masters": [
+      "12588-7"
+     ],
+     "title": "Give Me Your Word",
+     "writers": [
+      "Irving Taylor"
+     ],
+     "singles": [
+      "F 2810",
+      "EAP1 693"
+     ],
+     "albums": [
+      "T 841"
+     ],
+     "cds": [
+      "BCD 17332-3/7"
+     ]
+    },
+    {
+     "number": "74",
+     "masters": [
+      "12589-12"
+     ],
+     "title": "River Of No Return",
+     "writers": [
+      "Lionel Newman"
+     ],
+     "singles": [
+      "F 2810",
+      "EAP1 693"
+     ],
+     "albums": [
+      "T 841"
+     ],
+     "cds": [
+      "BCD 17332-3/8"
+     ]
+    },
+    {
+     "number": "75",
+     "masters": [
+      "12590-6"
+     ],
+     "title": "Eins, Zwei, Drei",
+     "writers": [
+      "Fred Spielman",
+      "Kermit Goell"
+     ],
+     "singles": [
+      "F 2876"
+     ],
+     "cds": [
+      "BCD 17332-3/9"
+     ]
+    },
+    {
+     "number": "76",
+     "masters": [
+      "12591-6"
+     ],
+     "title": "Losing You",
+     "writers": [
+      "Norman Kaye"
+     ],
+     "singles": [
+      "F 2876"
+     ],
+     "cds": [
+      "BCD 17332-3/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "February 7, 1955",
+   "details": "Session 3689, 18:00-21:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Ivy J. 'Jimmy' Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Wesley Webb 'Speedy' West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "William Edward 'Billy' Liebert",
+     "role": "piano/leader"
+    },
+    {
+     "name": "Ray Merrill Singers",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "77",
+     "masters": [
+      "13544-10"
+     ],
+     "title": "The Ballad Of Davy Crockett",
+     "writers": [
+      "Tom Blackburn",
+      "George Bruns"
+     ],
+     "singles": [
+      "F 3058",
+      "F 32173"
+     ],
+     "cds": [
+      "BCD 17332-3/11"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book lists CASF 3229 only for no. 78, but the sleeve of CASF 3229 pictured on the same page is titled “Ballad Of Davy Crockett”. Praguefrank lists both titles on it."
+      }
+     ]
+    },
+    {
+     "number": "78",
+     "masters": [
+      "13545-7"
+     ],
+     "title": "Farewell",
+     "writers": [
+      "Tom Blackburn",
+      "George Bruns"
+     ],
+     "singles": [
+      "F 3058",
+      "CASF 3229",
+      "F 32173"
+     ],
+     "cds": [
+      "BCD 17332-3/12"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "April 20, 1955",
+   "details": "Session 3749",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "other details unknown"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "79",
+     "masters": [
+      "13734-1"
+     ],
+     "title": "The Death Hug / The Ballad Of Davy Crockett / A Sensible Varmint",
+     "writers": [
+      "Davy Crockett",
+      "George Bruns"
+     ],
+     "singles": [
+      "DAP1-3235"
+     ],
+     "cds": [
+      "BCD 17332-3/13"
+     ]
+    },
+    {
+     "number": "80",
+     "masters": [
+      "13735"
+     ],
+     "title": "Crockett's Opinion Of A Thunderstorm / Farewell",
+     "writers": [
+      "Davy Crockett"
+     ],
+     "singles": [
+      "DAP1-3235"
+     ],
+     "cds": [
+      "BCD 17332-3/14"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "May 4, 1955",
+   "details": "Session 3771, 15:30-18:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Billy May",
+     "role": "leader"
+    },
+    {
+     "name": "Tony Rizzi",
+     "role": "guitar"
+    },
+    {
+     "name": "Ed Gilbert",
+     "role": "bass"
+    },
+    {
+     "name": "Nick Fatool",
+     "role": "drums"
+    },
+    {
+     "name": "Paul Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "81",
+     "masters": [
+      "13813"
+     ],
+     "title": "I Am A Pilgrim",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "3135",
+      "EAP1 639"
+     ],
+     "cds": [
+      "BCD 17332-3/15"
+     ]
+    },
+    {
+     "number": "82",
+     "masters": [
+      "13814-10"
+     ],
+     "title": "His Hands",
+     "writers": [
+      "Stuart Hamblen"
+     ],
+     "singles": [
+      "3135",
+      "EAP1 639",
+      "EAP 1-1042"
+     ],
+     "albums": [
+      "T 1042"
+     ],
+     "cds": [
+      "BCD 17332-3/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "September 20, 1955",
+   "details": "Session 3932, 15:00-18:00",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice, Larry Tise",
+     "role": "reeds"
+    },
+    {
+     "name": "Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "83",
+     "masters": [
+      "14296-4"
+     ],
+     "title": "Sixteen Tons",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "F 3262",
+      "EAP1 693"
+     ],
+     "albums": [
+      "T 1380"
+     ],
+     "cds": [
+      "BCD 17332-3/17"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The cover of T 841 pictured in the book lists Sixteen Tons, but the book does not give T 841 here. Both Sides Now and Praguefrank also list it on T 841."
+      }
+     ]
+    },
+    {
+     "number": "84",
+     "masters": [
+      "14297"
+     ],
+     "title": "You Don't Have To Be A Baby To Cry",
+     "writers": [
+      "Bob Merrill",
+      "Terry Shand"
+     ],
+     "singles": [
+      "F 3262",
+      "EAP1 693"
+     ],
+     "albums": [
+      "T 841"
+     ],
+     "cds": [
+      "BCD 17332-3/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "November 22, 1955",
+   "details": "Session 4076, 13:30-16:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice",
+     "role": "reeds"
+    },
+    {
+     "name": "Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "85",
+     "masters": [
+      "14723-7"
+     ],
+     "title": "Nine Pound Hammer",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "EAP2-700"
+     ],
+     "albums": [
+      "T 700"
+     ],
+     "cds": [
+      "BCD 17332-3/19"
+     ]
+    },
+    {
+     "number": "86",
+     "masters": [
+      "14724"
+     ],
+     "title": "Trouble In Mind",
+     "writers": [
+      "Richard M. Jones"
+     ],
+     "singles": [
+      "EAP1-700"
+     ],
+     "albums": [
+      "T 700"
+     ],
+     "cds": [
+      "BCD 17332-3/20"
+     ]
+    },
+    {
+     "number": "87",
+     "masters": [
+      "14725-2"
+     ],
+     "title": "That's All",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "F 3343"
+     ],
+     "albums": [
+      "T 841"
+     ],
+     "cds": [
+      "BCD 17332-3/21"
+     ]
+    },
+    {
+     "number": "88",
+     "masters": [
+      "14726"
+     ],
+     "title": "John Henry",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "F 3421",
+      "EAP1-700"
+     ],
+     "albums": [
+      "T 700"
+     ],
+     "cds": [
+      "BCD 17332-3/22"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "December 14, 1955",
+   "details": "Session 4112, 16:30-19:40",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice",
+     "role": "reeds"
+    },
+    {
+     "name": "Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "89",
+     "masters": [
+      "14831"
+     ],
+     "title": "Chicken Road",
+     "writers": [
+      "Joe Greene"
+     ],
+     "singles": [
+      "EAP3-700"
+     ],
+     "albums": [
+      "T 700"
+     ],
+     "cds": [
+      "BCD 17332-3/23"
+     ]
+    },
+    {
+     "number": "90",
+     "masters": [
+      "14832"
+     ],
+     "title": "Dark As A Dungeon",
+     "writers": [
+      "Merle Travis"
+     ],
+     "singles": [
+      "EAP2-700"
+     ],
+     "albums": [
+      "T 700"
+     ],
+     "cds": [
+      "BCD 17332-3/24"
+     ]
+    },
+    {
+     "number": "91",
+     "masters": [
+      "14833"
+     ],
+     "title": "I Gave My Love A Cherry",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-700"
+     ],
+     "albums": [
+      "T 700"
+     ],
+     "cds": [
+      "BCD 17332-3/25"
+     ]
+    },
+    {
+     "number": "92",
+     "masters": [
+      "14834"
+     ],
+     "title": "Gaily The Troubadour",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP1-700"
+     ],
+     "albums": [
+      "T 700"
+     ],
+     "cds": [
+      "BCD 17332-3/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "January 5, 1956",
+   "details": "Session 4008, 13:30-16:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Milton Holland",
+     "role": "drums"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice",
+     "role": "reeds"
+    },
+    {
+     "name": "Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "93",
+     "masters": [
+      "14589"
+     ],
+     "title": "The Rovin' Gambler",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "F 3421",
+      "EAP3-700"
+     ],
+     "albums": [
+      "T 700"
+     ],
+     "cds": [
+      "BCD 17332-3/27"
+     ]
+    },
+    {
+     "number": "94",
+     "masters": [
+      "14590"
+     ],
+     "title": "The Last Letter",
+     "writers": [
+      "Rex Griffin"
+     ],
+     "singles": [
+      "EAP1-700"
+     ],
+     "albums": [
+      "T 700"
+     ],
+     "cds": [
+      "BCD 17332-3/28"
+     ]
+    },
+    {
+     "number": "95",
+     "masters": [
+      "14591"
+     ],
+     "title": "Who Will Shoe Your Pretty Little Feet",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-700"
+     ],
+     "albums": [
+      "T 700"
+     ],
+     "cds": [
+      "BCD 17332-3/29"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The cover of T 700 and the British label pictured in the book have “Who Will Shoe Your Pretty Little Foot”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "January 10, 1956",
+   "details": "Session 4013, 13:30-16:30",
+   "place": "Capitol Studio, 5515 Melrose Ave., Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Milton Holland",
+     "role": "drums"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice",
+     "role": "reeds"
+    },
+    {
+     "name": "Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "96",
+     "masters": [
+      "14609"
+     ],
+     "title": "False Hearted Girl",
+     "writers": [
+      "Alton Delmore",
+      "Rabon Delmore"
+     ],
+     "singles": [
+      "F 3700",
+      "EAP2-700"
+     ],
+     "albums": [
+      "T 700"
+     ],
+     "cds": [
+      "BCD 17332-4/1"
+     ]
+    },
+    {
+     "number": "97",
+     "masters": [
+      "14610"
+     ],
+     "title": "In The Pines",
+     "writers": [
+      "Alan Riggs"
+     ],
+     "singles": [
+      "EAP3-700"
+     ],
+     "albums": [
+      "T 700"
+     ],
+     "cds": [
+      "BCD 17332-4/2"
+     ]
+    },
+    {
+     "number": "98",
+     "masters": [
+      "14611"
+     ],
+     "title": "Bright Lights And Blonde Haired Women",
+     "writers": [
+      "Eddie Kirk"
+     ],
+     "singles": [
+      "F 3343"
+     ],
+     "cds": [
+      "BCD 17332-4/3"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "April 6, 1956",
+   "details": "Session 4393, 14:30-19:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Max Albright",
+     "role": "drums"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice, Johnny Rotella",
+     "role": "reeds"
+    },
+    {
+     "name": "Joe Colvin, Marshall Cram, Vernon Friley",
+     "role": "trombone"
+    },
+    {
+     "name": "Charles Griffard, Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "99",
+     "masters": [
+      "15517"
+     ],
+     "title": "The Rock, Roll Boogie",
+     "writers": [
+      "Abner Silver",
+      "Roy Alfred"
+     ],
+     "singles": [
+      "F 3474"
+     ],
+     "cds": [
+      "BCD 17332-4/4"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank dates session 4393 June 4, 1956."
+      }
+     ]
+    },
+    {
+     "number": "100",
+     "masters": [
+      "15518"
+     ],
+     "title": "Call Me Darlin', Call Me Sweetheart, Call Me Dear",
+     "writers": [
+      "Bert Reisfeld",
+      "Mart Fryberg",
+      "Rolf Marbot"
+     ],
+     "singles": [
+      "F 3474"
+     ],
+     "albums": [
+      "T 841"
+     ],
+     "cds": [
+      "BCD 17332-4/5"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "15519"
+     ],
+     "title": "First Born",
+     "writers": [
+      "Johnny Lehman"
+     ],
+     "singles": [
+      "F 3553"
+     ],
+     "albums": [
+      "T 841"
+     ],
+     "cds": [
+      "BCD 17332-4/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "July 16, 1956",
+   "details": "Session 4466, 14:30-18:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice",
+     "role": "reeds"
+    },
+    {
+     "name": "Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "102",
+     "masters": [
+      "15693"
+     ],
+     "title": "Noah Found Grace In The Eyes Of The Lord",
+     "writers": [
+      "Robert Schmertz"
+     ],
+     "singles": [
+      "EAP2-818"
+     ],
+     "albums": [
+      "T 818"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "103",
+     "masters": [
+      "15694"
+     ],
+     "title": "Take My Hand Precious Lord",
+     "writers": [
+      "Thomas A. Dorsey"
+     ],
+     "singles": [
+      "EAP3-818"
+     ],
+     "albums": [
+      "T 818"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "104",
+     "masters": [
+      "15695"
+     ],
+     "title": "When God Dips His Love In My Heart",
+     "writers": [
+      "Cleavant Derricks"
+     ],
+     "singles": [
+      "EAP3-818"
+     ],
+     "albums": [
+      "T 818"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "105",
+     "masters": [
+      "15696"
+     ],
+     "title": "Peace In The Valley",
+     "writers": [
+      "Thomas A. Dorsey"
+     ],
+     "singles": [
+      "EAP1-818"
+     ],
+     "albums": [
+      "T 818"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "July 23, 1956",
+   "details": "Session 4473, 14:30-17:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "106",
+     "masters": [
+      "15716"
+     ],
+     "title": "Let The Lower Lights Be Burning",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "EAP3-756"
+     ],
+     "albums": [
+      "T 756"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "107",
+     "masters": [
+      "15717"
+     ],
+     "title": "Sweet Hour Of Prayer",
+     "writers": [
+      "William Bradbury",
+      "W.W. Walford/PD"
+     ],
+     "singles": [
+      "EAP2-756"
+     ],
+     "albums": [
+      "T 756"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "108",
+     "masters": [
+      "15718"
+     ],
+     "title": "Ivory Palaces",
+     "writers": [
+      "Henry Barraclough"
+     ],
+     "singles": [
+      "EAP3-756"
+     ],
+     "albums": [
+      "T 756"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "109",
+     "masters": [
+      "15719"
+     ],
+     "title": "Just A Closer Walk With Thee",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP1-818"
+     ],
+     "albums": [
+      "T 818"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "July 30, 1956",
+   "details": "Session 4483, 14:30-18:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "percussion"
+    },
+    {
+     "name": "Buddy Cole",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "110",
+     "masters": [
+      "15715"
+     ],
+     "title": "(This Is) My Task",
+     "singles": [
+      "EAP?-756"
+     ],
+     "albums": [
+      "T 756"
+     ],
+     "printed_in_red": "sacred",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book has “EAP?-756” for nos. 110–113. Praguefrank has part 3 for nos. 110 and 112, part 1 for no. 111 and part 2 for no. 113. With these, each of the three EPs has four titles."
+      }
+     ]
+    },
+    {
+     "number": "111",
+     "masters": [
+      "15731"
+     ],
+     "title": "Softly And Tenderly",
+     "singles": [
+      "EAP?-756"
+     ],
+     "albums": [
+      "T 756"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "112",
+     "masters": [
+      "15732"
+     ],
+     "title": "Others",
+     "singles": [
+      "EAP?-756"
+     ],
+     "albums": [
+      "T 756"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "113",
+     "masters": [
+      "15733"
+     ],
+     "title": "When They Ring The Golden Bells",
+     "singles": [
+      "EAP?-756"
+     ],
+     "albums": [
+      "T 756"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "August 6, 1956",
+   "details": "Session 4491, 14:00-17:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Ralph Hansell",
+     "role": "percussion"
+    },
+    {
+     "name": "Buddy Cole",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "114",
+     "masters": [
+      "15755"
+     ],
+     "title": "Rock Of Ages",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "EAP1-756"
+     ],
+     "albums": [
+      "T 756"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "115",
+     "masters": [
+      "15756"
+     ],
+     "title": "In The Garden",
+     "writers": [
+      "C. Austin Miles"
+     ],
+     "singles": [
+      "EAP2-756"
+     ],
+     "albums": [
+      "T 756"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "116",
+     "masters": [
+      "15757"
+     ],
+     "title": "Who At My Door Is Standing",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "EAP1-756"
+     ],
+     "albums": [
+      "T 756"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "117",
+     "masters": [
+      "15758"
+     ],
+     "title": "The Ninety And Nine",
+     "writers": [
+      "Ira D. Sankey",
+      "Elizabeth Cecelia Clephane"
+     ],
+     "singles": [
+      "EAP1-756"
+     ],
+     "albums": [
+      "T 756"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "118",
+     "masters": [
+      "15759"
+     ],
+     "title": "The Old Rugged Cross",
+     "writers": [
+      "Reverend George Bennard"
+     ],
+     "singles": [
+      "EAP2-756"
+     ],
+     "albums": [
+      "T 756"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "September 12, 1956",
+   "details": "Session 4522, 15:30-18:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader/piano"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "119",
+     "masters": [
+      "15883"
+     ],
+     "title": "Have You Seen Her",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "F 3553"
+     ],
+     "albums": [
+      "T 841"
+     ],
+     "cds": [
+      "BCD 17332-4/7"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "15884"
+     ],
+     "title": "I Know The Lord Laid His Hands On Me",
+     "writers": [
+      "Jack Fascinato",
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "EAP1-818"
+     ],
+     "albums": [
+      "T 818"
+     ],
+     "printed_in_red": "sacred",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book puts five titles on EAP1-818 (nos. 105, 109, 120, 121, 124) and three on EAP2-818 (nos. 102, 122, 126). Praguefrank’s EP list has four on each: nos. 105, 109, 122 and 126 on part 1, and nos. 102, 120, 121 and 124 on part 2."
+      }
+     ]
+    },
+    {
+     "number": "121",
+     "masters": [
+      "15885"
+     ],
+     "title": "He'll Understand And Say 'Well Done'",
+     "writers": [
+      "Roger Wilson"
+     ],
+     "singles": [
+      "EAP1-818"
+     ],
+     "albums": [
+      "T 818"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "122",
+     "masters": [
+      "15886"
+     ],
+     "title": "Were You There",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "EAP2-818"
+     ],
+     "albums": [
+      "T 818"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "September 17, 1956",
+   "details": "Session 4548, 14:00-17:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "123",
+     "masters": [
+      "15818"
+     ],
+     "title": "Get On Board, Little Children",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "EAP3-818"
+     ],
+     "albums": [
+      "T 818"
+     ],
+     "printed_in_red": "sacred",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank gives the session number as 4522, the same as September 12."
+      }
+     ]
+    },
+    {
+     "number": "124",
+     "masters": [
+      "15819"
+     ],
+     "title": "I Want To Be Ready",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "EAP1-818"
+     ],
+     "albums": [
+      "T 818"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "125",
+     "masters": [
+      "15820"
+     ],
+     "title": "Stand By Me",
+     "writers": [
+      "Ernest Tubb"
+     ],
+     "singles": [
+      "EAP3-818"
+     ],
+     "albums": [
+      "T 818"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "126",
+     "masters": [
+      "15821"
+     ],
+     "title": "Wayfaring Pilgrim",
+     "writers": [
+      "PD"
+     ],
+     "singles": [
+      "EAP2-818"
+     ],
+     "albums": [
+      "T 818"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "January 25, 1957",
+   "details": "Session 4774, 14:00-17:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice",
+     "role": "reeds"
+    },
+    {
+     "name": "Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "127",
+     "masters": [
+      "16510"
+     ],
+     "title": "One Suit",
+     "writers": [
+      "Charles Singleton",
+      "Larry Coleman"
+     ],
+     "singles": [
+      "F 3649"
+     ],
+     "albums": [
+      "T 841"
+     ],
+     "cds": [
+      "BCD 17332-4/8"
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "16511"
+     ],
+     "title": "The Watermelon Song",
+     "writers": [
+      "Bill 'Roy' Eustrom"
+     ],
+     "singles": [
+      "F 3649"
+     ],
+     "albums": [
+      "T 841"
+     ],
+     "cds": [
+      "BCD 17332-4/9"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "March 15, 1957",
+   "details": "Session 4863, 14:30-17:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Jerry Adler",
+     "role": "harmonica"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice, Johnny Rotella",
+     "role": "reeds"
+    },
+    {
+     "name": "Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "129",
+     "masters": [
+      "16697"
+     ],
+     "title": "The Lonely Man",
+     "writers": [
+      "Nathan Van Cleave",
+      "Jack Brooks"
+     ],
+     "singles": [
+      "F 3700"
+     ],
+     "cds": [
+      "BCD 17332-4/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "June 8, 1957",
+   "details": "Session 6062, 13:00-16:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader/piano"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Bill Pitman",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Ray Martinez",
+     "role": "drums"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice, Johnny Rotella",
+     "role": "reeds"
+    },
+    {
+     "name": "Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "130",
+     "masters": [
+      "17144"
+     ],
+     "title": "Blackberry Boogie",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "EAP2-888"
+     ],
+     "albums": [
+      "T 888"
+     ],
+     "cds": [
+      "BCD 17332-4/11"
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "17145"
+     ],
+     "title": "She's My Baby",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "EAP2-888"
+     ],
+     "albums": [
+      "T 888"
+     ],
+     "cds": [
+      "BCD 17332-4/12"
+     ]
+    },
+    {
+     "number": "132",
+     "masters": [
+      "17146"
+     ],
+     "title": "Kiss Me Big",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "EAP2-888"
+     ],
+     "albums": [
+      "T 888"
+     ],
+     "cds": [
+      "BCD 17332-4/13"
+     ]
+    },
+    {
+     "number": "133",
+     "masters": [
+      "17147"
+     ],
+     "title": "Kiss Me Big",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "see note below"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "It appears that 17146 and 17147 are identical recordings."
+      },
+      {
+       "from": "editor",
+       "text": "Praguefrank lists 17147 as an unissued alternate."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "June 15, 1957",
+   "details": "Session 6085, 13:25-16:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader/piano"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Bill Pitman",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Ray Martinez",
+     "role": "drums"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice, Johnny Rotella",
+     "role": "reeds"
+    },
+    {
+     "name": "Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "134",
+     "masters": [
+      "16967"
+     ],
+     "title": "Catfish Boogie",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "EAP1-888"
+     ],
+     "albums": [
+      "T 888"
+     ],
+     "cds": [
+      "BCD 17332-4/14"
+     ]
+    },
+    {
+     "number": "135",
+     "masters": [
+      "16968"
+     ],
+     "title": "Smokey Mountain Boogie",
+     "writers": [
+      "Tennessee Ernie Ford",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "EAP3-888"
+     ],
+     "albums": [
+      "T 888"
+     ],
+     "cds": [
+      "BCD 17332-4/15"
+     ]
+    },
+    {
+     "number": "136",
+     "masters": [
+      "16969"
+     ],
+     "title": "Anticipation Blues",
+     "writers": [
+      "Cliffie Stone",
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "EAP1-888"
+     ],
+     "albums": [
+      "T 888"
+     ],
+     "cds": [
+      "BCD 17332-4/16"
+     ]
+    },
+    {
+     "number": "137",
+     "masters": [
+      "17166"
+     ],
+     "title": "Shotgun Boogie",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "EAP2-888"
+     ],
+     "albums": [
+      "T 888"
+     ],
+     "cds": [
+      "BCD 17332-4/17"
+     ]
+    },
+    {
+     "number": "138",
+     "masters": [
+      "17176"
+     ],
+     "title": "I've Got The Milk 'Em In The Morning Blues",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "EAP1-888"
+     ],
+     "albums": [
+      "T 888"
+     ],
+     "cds": [
+      "BCD 17332-4/18"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "June 21, 1957",
+   "details": "Session 6106, 13:00-16:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Dorothy Gill",
+     "role": "vocal*"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader/piano"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Bill Pitman",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Ray Martinez",
+     "role": "drums"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice, Johnny Rotella",
+     "role": "reeds"
+    },
+    {
+     "name": "Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "139",
+     "masters": [
+      "17228"
+     ],
+     "title": "Ain't Nobody's Business Taylor But My Own*",
+     "writers": [
+      "Irving Taylor"
+     ],
+     "singles": [
+      "EAP3-888"
+     ],
+     "albums": [
+      "T 888"
+     ],
+     "cds": [
+      "BCD 17332-4/19"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“Taylor” in the title is apparently a misprint, taken from the writer’s name. No. 20 is the same song without it."
+      }
+     ]
+    },
+    {
+     "number": "140",
+     "masters": [
+      "17229"
+     ],
+     "title": "I Ain't Gonna Let It Happen No More",
+     "writers": [
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "EAP3-888"
+     ],
+     "albums": [
+      "T 888"
+     ],
+     "cds": [
+      "BCD 17332-4/20"
+     ]
+    },
+    {
+     "number": "141",
+     "masters": [
+      "17230"
+     ],
+     "title": "Country Junction",
+     "writers": [
+      "Tennessee Ernie Ford",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "EAP1-888"
+     ],
+     "albums": [
+      "T 888"
+     ],
+     "cds": [
+      "BCD 17332-4/21"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "June 22, 1957",
+   "details": "Session 6108, 13:00-17:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader/piano"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Bill Pitman",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Ray Martinez",
+     "role": "drums"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice, Johnny Rotella",
+     "role": "reeds"
+    },
+    {
+     "name": "Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "142",
+     "masters": [
+      "17236"
+     ],
+     "title": "The Lord's Lariat",
+     "writers": [
+      "Tennessee Ernie Ford",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "EAP3-888"
+     ],
+     "albums": [
+      "T 888"
+     ],
+     "cds": [
+      "BCD 17332-4/22"
+     ]
+    },
+    {
+     "number": "143",
+     "masters": [
+      "17237-10"
+     ],
+     "title": "In The Of An Island",
+     "writers": [
+      "Ted Varnick",
+      "Nick Acquaviva",
+      "Hubert Ithier"
+     ],
+     "singles": [
+      "F 3762"
+     ],
+     "cds": [
+      "BCD 17332-4/23"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "A word is missing: the Bear Family track list and Praguefrank have “In The Middle Of An Island”."
+      }
+     ]
+    },
+    {
+     "number": "144",
+     "masters": [
+      "17238"
+     ],
+     "title": "Ivy League",
+     "writers": [
+      "Tennessee Ernie Ford",
+      "Jack Fascinato"
+     ],
+     "singles": [
+      "F 3762"
+     ],
+     "cds": [
+      "BCD 17332-4/24"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "December 6, 1957",
+   "details": "Session 6444, 14:00-17:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Harry Geller",
+     "role": "leader"
+    },
+    {
+     "name": "Bob Bain",
+     "role": "guitar"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Lou Singer",
+     "role": "drums"
+    },
+    {
+     "name": "Ray Sherman",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "145",
+     "masters": [
+      "18050"
+     ],
+     "title": "Down Deep",
+     "writers": [
+      "Larry Coleman"
+     ],
+     "singles": [
+      "F 3868"
+     ],
+     "cds": [
+      "BCD 17332-4/25"
+     ]
+    },
+    {
+     "number": "146",
+     "masters": [
+      "18051"
+     ],
+     "title": "Bless Your Pea Pickin' Heart",
+     "writers": [
+      "Harry Geller",
+      "Shirley Henry"
+     ],
+     "singles": [
+      "F 3868"
+     ],
+     "cds": [
+      "BCD 17332-4/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "February 10, 1958",
+   "details": "Session 6580, 18:30-21:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Harry Geller",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Morty Corb",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph Hansell",
+     "role": "drums"
+    },
+    {
+     "name": "Victor Piemonte",
+     "role": "piano/organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "147",
+     "masters": [
+      "18405"
+     ],
+     "title": "Now The Day Is Over",
+     "writers": [
+      "Joseph Barnby",
+      "Sabine Baring-Gould"
+     ],
+     "singles": [
+      "EAP2-1005"
+     ],
+     "albums": [
+      "T 1005"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "148",
+     "masters": [
+      "18406"
+     ],
+     "title": "Sweet Peace The Gift Of God's Love",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-1005"
+     ],
+     "albums": [
+      "T 1005"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "149",
+     "masters": [
+      "18407"
+     ],
+     "title": "God Be With You",
+     "writers": [
+      "William G. Tomer",
+      "Jeremiah E. Rankin"
+     ],
+     "singles": [
+      "EAP3-1005"
+     ],
+     "albums": [
+      "T 1005"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "150",
+     "masters": [
+      "18408"
+     ],
+     "title": "Nearer My God To Thee",
+     "writers": [
+      "Lowell Mason",
+      "Sarah T. Adams"
+     ],
+     "singles": [
+      "EAP2-1005"
+     ],
+     "albums": [
+      "T 1005"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "February 12, 1958",
+   "details": "Session 6586, 17:00-20:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Harry Geller",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph Hansell",
+     "role": "drums"
+    },
+    {
+     "name": "Victor Piemonte",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "151",
+     "masters": [
+      "18429"
+     ],
+     "title": "Take Time To Be Holy",
+     "writers": [
+      "Stebbins",
+      "Longstaff"
+     ],
+     "singles": [
+      "EAP3-1005"
+     ],
+     "albums": [
+      "T 1005"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "152",
+     "masters": [
+      "18430"
+     ],
+     "title": "Lord, I'm Coming Home",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-1005"
+     ],
+     "albums": [
+      "T 1005"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "153",
+     "masters": [
+      "18431"
+     ],
+     "title": "I Need Thee Every Hour",
+     "writers": [
+      "Robert Lowry",
+      "Annie S. Hawkes"
+     ],
+     "singles": [
+      "EAP3-1005"
+     ],
+     "albums": [
+      "T 1005"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "154",
+     "masters": [
+      "18432"
+     ],
+     "title": "What A Friend We Have In Jesus",
+     "writers": [
+      "Charles Crozat Converse",
+      "Joseph Scriven"
+     ],
+     "singles": [
+      "EAP1-1005"
+     ],
+     "albums": [
+      "T 1005"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "February 14, 1958",
+   "details": "Session 6593, 14:00-17:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Harry Geller",
+     "role": "leader"
+    },
+    {
+     "name": "Al Hendrickson",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Ralph Hansell",
+     "role": "drums"
+    },
+    {
+     "name": "Victor Piemonte",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "155",
+     "masters": [
+      "18443"
+     ],
+     "title": "His Eye Is On The Sparrow",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP1-1005"
+     ],
+     "albums": [
+      "T 1005"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "156",
+     "masters": [
+      "18444"
+     ],
+     "title": "Beautiful Isle Of Somewhere",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP1-1005"
+     ],
+     "albums": [
+      "T 1005"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "157",
+     "masters": [
+      "18445"
+     ],
+     "title": "Jesus Saviour Pilot Me",
+     "writers": [
+      "John E. Gould",
+      "Edward Hopper"
+     ],
+     "singles": [
+      "EAP1-1005"
+     ],
+     "albums": [
+      "T 1005"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "158",
+     "masters": [
+      "18446"
+     ],
+     "title": "Whispering Hope",
+     "writers": [
+      "Alice Hawthorne"
+     ],
+     "singles": [
+      "EAP2-1005"
+     ],
+     "albums": [
+      "T 1005"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "April 7, 1958",
+   "details": "Session 6729, 18:30-21:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Harry Geller",
+     "role": "leader"
+    },
+    {
+     "name": "Sam Cheifetz",
+     "role": "bass"
+    },
+    {
+     "name": "Irv Cottler",
+     "role": "drums"
+    },
+    {
+     "name": "Lou Singer",
+     "role": "percussion"
+    },
+    {
+     "name": "Mary Jane Barton",
+     "role": "harp"
+    },
+    {
+     "name": "Victor Piemonte",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "159",
+     "masters": [
+      "18756"
+     ],
+     "title": "O Little Town Of Bethlehem",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP1-1071"
+     ],
+     "albums": [
+      "T 1071"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "160",
+     "masters": [
+      "18757"
+     ],
+     "title": "O Holy Night",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "T 1071"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "161",
+     "masters": [
+      "18758"
+     ],
+     "title": "Silent Night",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-1071"
+     ],
+     "albums": [
+      "T 1071"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "162",
+     "masters": [
+      "18759"
+     ],
+     "title": "God Rest Ye Merry Gentlemen",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-1071"
+     ],
+     "albums": [
+      "T 1071"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "April 9, 1958",
+   "details": "Session 6739, 18:30-21:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Harry Geller",
+     "role": "leader"
+    },
+    {
+     "name": "Mike Rubin",
+     "role": "bass"
+    },
+    {
+     "name": "Max Albright",
+     "role": "drums"
+    },
+    {
+     "name": "Ralph Hansell",
+     "role": "percussion"
+    },
+    {
+     "name": "Ann Stockton",
+     "role": "harp"
+    },
+    {
+     "name": "Victor Piemonte",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "163",
+     "masters": [
+      "18785"
+     ],
+     "title": "Joy To The World",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP1-1071"
+     ],
+     "albums": [
+      "T 1071"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "164",
+     "masters": [
+      "18786"
+     ],
+     "title": "It Came Upon A Midnight Clear",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "T 2176"
+     ],
+     "printed_in_red": "sacred",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives only T 2176. Both Sides Now and Praguefrank also list this title on T 1071."
+      }
+     ]
+    },
+    {
+     "number": "165",
+     "masters": [
+      "18787"
+     ],
+     "title": "The Star Carol",
+     "writers": [
+      "Alfred A. Burt",
+      "Wihla Hutson"
+     ],
+     "singles": [
+      "EAP1-1071"
+     ],
+     "albums": [
+      "T 1071"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "166",
+     "masters": [
+      "18788"
+     ],
+     "title": "Hark! The Herald Angel Sing",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP1-1071"
+     ],
+     "albums": [
+      "T 1071"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "April 18, 1958",
+   "details": "Session 6781, 18:30-21:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Harry Geller",
+     "role": "leader"
+    },
+    {
+     "name": "Sam Cheifetz",
+     "role": "bass"
+    },
+    {
+     "name": "Max Albright",
+     "role": "drums"
+    },
+    {
+     "name": "Bernie Mattinson",
+     "role": "percussion"
+    },
+    {
+     "name": "Elizabeth Ershoff",
+     "role": "harp"
+    },
+    {
+     "name": "Victor Piemonte",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "167",
+     "masters": [
+      "18854"
+     ],
+     "title": "Adele Fideles",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-1071"
+     ],
+     "albums": [
+      "T 1071"
+     ],
+     "printed_in_red": "sacred",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Misprint for “Adeste Fideles”, the title in Praguefrank."
+      }
+     ]
+    },
+    {
+     "number": "168",
+     "masters": [
+      "18855"
+     ],
+     "title": "Sleep My Little Lord Jesus",
+     "writers": [
+      "Virginia Taylor",
+      "Lionel Taylor"
+     ],
+     "singles": [
+      "EAP3-1071"
+     ],
+     "albums": [
+      "T 1071"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "169",
+     "masters": [
+      "18856"
+     ],
+     "title": "O Hearken Ye",
+     "singles": [
+      "EAP2-1071"
+     ],
+     "albums": [
+      "T 1071"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "May 21, 1958",
+   "details": "Session 6866, 18:30-21:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Harry Geller",
+     "role": "leader"
+    },
+    {
+     "name": "Sam Cheifetz",
+     "role": "bass"
+    },
+    {
+     "name": "Max Albright",
+     "role": "drums"
+    },
+    {
+     "name": "Bernie Mattinson",
+     "role": "percussion"
+    },
+    {
+     "name": "Kathryn Julye",
+     "role": "harp"
+    },
+    {
+     "name": "Victor Piemonte",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "170",
+     "masters": [
+      "19170"
+     ],
+     "title": "The First Noel",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-1071"
+     ],
+     "albums": [
+      "T 1071"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "171",
+     "masters": [
+      "19171"
+     ],
+     "title": "Some Children See Him",
+     "writers": [
+      "Alfred S. Burt",
+      "Wihla Hutson"
+     ],
+     "singles": [
+      "EAP2-1071"
+     ],
+     "albums": [
+      "T 1071"
+     ],
+     "printed_in_red": "sacred",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The first writer is Alfred S. Burt here and Alfred A. Burt at no. 165."
+      }
+     ]
+    },
+    {
+     "number": "172",
+     "masters": [
+      "19172"
+     ],
+     "title": "We Three Kings Of Orient Are",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-1071"
+     ],
+     "albums": [
+      "T 1071"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "May 23, 1958",
+   "details": "Session 6869, 10:00-14:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Bob Bain",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Jack Marshall",
+     "role": "guitar"
+    },
+    {
+     "name": "Red Callender",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Alvin Stoller",
+     "role": "drums"
+    },
+    {
+     "name": "Eddie Beal",
+     "role": "piano"
+    },
+    {
+     "name": "Justin Gordon",
+     "role": "saxophone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "173",
+     "masters": [
+      "19182"
+     ],
+     "title": "A-Sleepin' At The Foot Of The Bed",
+     "writers": [
+      "Happy Wilson",
+      "Luther Patrick"
+     ],
+     "singles": [
+      "F 4107"
+     ],
+     "cds": [
+      "BCD 17332-4/27"
+     ]
+    },
+    {
+     "number": "174",
+     "masters": [
+      "19183"
+     ],
+     "title": "Love Makes The World Go Round",
+     "writers": [
+      "Ollie Jones"
+     ],
+     "singles": [
+      "F 3997"
+     ],
+     "cds": [
+      "BCD 17332-4/28"
+     ]
+    },
+    {
+     "number": "175",
+     "masters": [
+      "19184"
+     ],
+     "title": "Sunday Barbecue",
+     "writers": [
+      "Ira Cook",
+      "Mort Greene"
+     ],
+     "singles": [
+      "F 3997"
+     ],
+     "cds": [
+      "BCD 17332-4/29"
+     ]
+    },
+    {
+     "number": "176",
+     "masters": [
+      "19185"
+     ],
+     "title": "Glad Rags",
+     "writers": [
+      "Johnny Bond"
+     ],
+     "singles": [
+      "F 4107"
+     ],
+     "cds": [
+      "BCD 17332-4/30"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "November 5, 1958",
+   "details": "Session 7378, 11:30-14:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "George Van Eps",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Milt Bernhart",
+     "role": "trombone"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "177",
+     "masters": [
+      "30513-1"
+     ],
+     "title": "Toys For Tots (short version)",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17332-4/31"
+     ]
+    },
+    {
+     "number": "178",
+     "masters": [
+      "30513-2"
+     ],
+     "title": "Toys For Tots (long version)",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17332-4/32"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "February 20, 1959",
+   "details": "Session 7603, 16:00-19:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Milton Holland",
+     "role": "drums"
+    },
+    {
+     "name": "Justin DiTullio",
+     "role": "cello"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice",
+     "role": "reeds"
+    },
+    {
+     "name": "Bob Pring",
+     "role": "trombone"
+    },
+    {
+     "name": "Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "179",
+     "masters": [
+      "31209"
+     ],
+     "title": "Browns Ferry Blues",
+     "writers": [
+      "Alton Delmore"
+     ],
+     "singles": [
+      "EAP1-1227"
+     ],
+     "albums": [
+      "ST 1227"
+     ],
+     "cds": [
+      "BCD 17332-5/1"
+     ]
+    },
+    {
+     "number": "180",
+     "masters": [
+      "31210"
+     ],
+     "title": "Black Is The Color Of My True Love's Hair",
+     "writers": [
+      "John Jacob Niles"
+     ],
+     "singles": [
+      "EAP1-1227"
+     ],
+     "albums": [
+      "ST 1227"
+     ],
+     "cds": [
+      "BCD 17332-5/2"
+     ]
+    },
+    {
+     "number": "181",
+     "masters": [
+      "31211"
+     ],
+     "title": "My Grandfather's Clock",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-1227"
+     ],
+     "albums": [
+      "ST 1227"
+     ],
+     "cds": [
+      "BCD 17332-5/3"
+     ]
+    },
+    {
+     "number": "182",
+     "masters": [
+      "31212"
+     ],
+     "title": "Code Of The Mountains",
+     "writers": [
+      "Karl & Harty",
+      "Frederick McAdory"
+     ],
+     "singles": [
+      "4173"
+     ],
+     "cds": [
+      "BCD 17332-5/4"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "February 25, 1959",
+   "details": "Session 7607, 17:00-20:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Morty Corb",
+     "role": "bass"
+    },
+    {
+     "name": "Milton Holland",
+     "role": "drums"
+    },
+    {
+     "name": "Armand Kaproff",
+     "role": "cello"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice",
+     "role": "reeds"
+    },
+    {
+     "name": "Bob Pring",
+     "role": "trombone"
+    },
+    {
+     "name": "Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "183",
+     "masters": [
+      "31221"
+     ],
+     "title": "Small World",
+     "writers": [
+      "Jule Styne",
+      "Stephen Sondheim"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 17332-5/5"
+     ]
+    },
+    {
+     "number": "184",
+     "masters": [
+      "31222"
+     ],
+     "title": "I Left My Gal In The Mountains",
+     "writers": [
+      "Carson J. Robison"
+     ],
+     "singles": [
+      "EAP3-1227"
+     ],
+     "albums": [
+      "ST 1227"
+     ],
+     "cds": [
+      "BCD 17332-5/6"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "February 27, 1959",
+   "details": "Session 7613, 16:00-19:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Morty Corb",
+     "role": "bass"
+    },
+    {
+     "name": "Milton Holland",
+     "role": "drums"
+    },
+    {
+     "name": "Armand Kaproff",
+     "role": "cello"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice",
+     "role": "reeds"
+    },
+    {
+     "name": "Bob Pring",
+     "role": "trombone"
+    },
+    {
+     "name": "Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "185",
+     "masters": [
+      "31245"
+     ],
+     "title": "Blackeyed Susie",
+     "writers": [
+      "Tennessee Ernie Ford",
+      "Jack Fascinato"
+     ],
+     "singles": [
+      "F 4173"
+     ],
+     "cds": [
+      "BCD 17332-5/7"
+     ]
+    },
+    {
+     "number": "186",
+     "masters": [
+      "31246"
+     ],
+     "title": "Pretty Little Pink",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-1227"
+     ],
+     "albums": [
+      "ST 1227"
+     ],
+     "cds": [
+      "BCD 17332-5/8"
+     ]
+    },
+    {
+     "number": "187",
+     "masters": [
+      "31247"
+     ],
+     "title": "Look Down (That Lonesome Road)",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-1227"
+     ],
+     "albums": [
+      "ST 1227"
+     ],
+     "cds": [
+      "BCD 17332-5/9"
+     ]
+    },
+    {
+     "number": "188",
+     "masters": [
+      "31248"
+     ],
+     "title": "Love Is The Only Thing",
+     "writers": [
+      "Dick Stewart"
+     ],
+     "singles": [
+      "4302"
+     ],
+     "cds": [
+      "BCD 17332-5/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "March 10, 1959",
+   "details": "Session 7634, 16:00-19:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Red Mitchell",
+     "role": "bass"
+    },
+    {
+     "name": "Milton Holland",
+     "role": "drums"
+    },
+    {
+     "name": "Armand Kaproff",
+     "role": "cello"
+    },
+    {
+     "name": "Henry Mandel, Darol Rice",
+     "role": "reeds"
+    },
+    {
+     "name": "Bob Pring",
+     "role": "trombone"
+    },
+    {
+     "name": "Charles Parlato",
+     "role": "trumpet"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "189",
+     "masters": [
+      "31312"
+     ],
+     "title": "Darby's Ram",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-1227"
+     ],
+     "albums": [
+      "ST 1227"
+     ],
+     "cds": [
+      "BCD 17332-5/11"
+     ]
+    },
+    {
+     "number": "190",
+     "masters": [
+      "31313"
+     ],
+     "title": "Freight Train Blues",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP1-1227"
+     ],
+     "albums": [
+      "ST 1227"
+     ],
+     "cds": [
+      "BCD 17332-5/12"
+     ]
+    },
+    {
+     "number": "191",
+     "masters": [
+      "31314"
+     ],
+     "title": "Barbara Allen",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-1227"
+     ],
+     "albums": [
+      "ST 1227"
+     ],
+     "cds": [
+      "BCD 17332-5/13"
+     ]
+    },
+    {
+     "number": "192",
+     "masters": [
+      "31315"
+     ],
+     "title": "Twenty One Years",
+     "writers": [
+      "Bob Miller"
+     ],
+     "singles": [
+      "EAP3-1227"
+     ],
+     "albums": [
+      "ST 1227"
+     ],
+     "cds": [
+      "BCD 17332-5/14"
+     ]
+    },
+    {
+     "number": "193",
+     "masters": [
+      "31316"
+     ],
+     "title": "Old Blue",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP1-1227"
+     ],
+     "albums": [
+      "ST 1227"
+     ],
+     "cds": [
+      "BCD 17332-5/15"
+     ]
+    },
+    {
+     "number": "194",
+     "masters": [
+      "31317"
+     ],
+     "title": "The Night Herding Song",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-1227"
+     ],
+     "albums": [
+      "ST 1227"
+     ],
+     "cds": [
+      "BCD 17332-5/16"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "March 17, 1959",
+   "details": "Session 7639, 17:00-21:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "The Jordanaires",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "195",
+     "masters": [
+      "31330"
+     ],
+     "title": "No Tears In Heaven",
+     "writers": [
+      "Robert S. Arnold"
+     ],
+     "singles": [
+      "EAP1-1272"
+     ],
+     "albums": [
+      "ST 1272"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "196",
+     "masters": [
+      "31331"
+     ],
+     "title": "My Jesus As Thou Wilt",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-1272"
+     ],
+     "albums": [
+      "ST 1272"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "197",
+     "masters": [
+      "31332"
+     ],
+     "title": "Where Could I Go But To The Lord",
+     "writers": [
+      "J.B. Coats"
+     ],
+     "singles": [
+      "EAP2-1272"
+     ],
+     "albums": [
+      "ST 1272"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "198",
+     "masters": [
+      "31333"
+     ],
+     "title": "Life's Railway To Heaven",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "March 18, 1959",
+   "details": "Session 7640, 17:00-20:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob Stone",
+     "role": "bass"
+    },
+    {
+     "name": "The Jordanaires",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "199",
+     "masters": [
+      "31334"
+     ],
+     "title": "Precious Memories",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP1-1272"
+     ],
+     "albums": [
+      "ST 1272"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "200",
+     "masters": [
+      "31335"
+     ],
+     "title": "Drifting Too Far From The Shore",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-1272"
+     ],
+     "albums": [
+      "ST 1272"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "201",
+     "masters": [
+      "31336"
+     ],
+     "title": "When I Reach That City",
+     "writers": [
+      "R.E. Winsett"
+     ],
+     "singles": [
+      "EAP1-1272"
+     ],
+     "albums": [
+      "ST 1272"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "202",
+     "masters": [
+      "31337"
+     ],
+     "title": "An Empty Mansion",
+     "writers": [
+      "C.A. Luttrell",
+      "Mrs. J.B. Karnes"
+     ],
+     "singles": [
+      "EAP1-1272"
+     ],
+     "albums": [
+      "ST 1272"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "March 20, 1959",
+   "details": "Session 7645, 17:30-21:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "The Jordanaires",
+     "role": "vocal chorus"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "198A",
+     "masters": [
+      "31333"
+     ],
+     "title": "Life's Railway To Heaven (remade)",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-1272"
+     ],
+     "albums": [
+      "ST 1272"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "203",
+     "masters": [
+      "31354"
+     ],
+     "title": "Hold To God's Unchanging Hands",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-1272"
+     ],
+     "albums": [
+      "ST 1272"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "204",
+     "masters": [
+      "31355"
+     ],
+     "title": "Good Night And Good Morning",
+     "writers": [
+      "Homer A. Rodeheaver",
+      "Lizzie De Ramond"
+     ],
+     "singles": [
+      "EAP3-1272"
+     ],
+     "albums": [
+      "ST 1272"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "205",
+     "masters": [
+      "31356"
+     ],
+     "title": "Wondrous Love",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-1272"
+     ],
+     "albums": [
+      "ST 1272"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "206",
+     "masters": [
+      "31357"
+     ],
+     "title": "O Come Angel Band",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-1272"
+     ],
+     "albums": [
+      "ST 1272"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "October 13, 1959",
+   "details": "Session 7981, 18:00-19:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Al Hendrickson",
+     "role": "guitar"
+    },
+    {
+     "name": "Allen Reuss",
+     "role": "guitar"
+    },
+    {
+     "name": "Tommy Tedesco",
+     "role": "guitar"
+    },
+    {
+     "name": "Ernest Tavares",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joe Mondragon",
+     "role": "bass"
+    },
+    {
+     "name": "Mel Lewis",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "207",
+     "masters": [
+      "32521"
+     ],
+     "title": "Sunny Side Of Heaven",
+     "writers": [
+      "Danny Di Minno"
+     ],
+     "singles": [
+      "4302"
+     ],
+     "cds": [
+      "BCD 17332-5/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "December 8, 1959",
+   "details": "Session 9119, 16:00-19:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Vince Terri",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Hugh Anderson",
+     "role": "drums"
+    },
+    {
+     "name": "Maurice Ellenhorn",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "208",
+     "masters": [
+      "32851"
+     ],
+     "title": "When The Roll Is Called Up Yonder",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP1-1332"
+     ],
+     "albums": [
+      "STAO 1332"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "209",
+     "masters": [
+      "32852"
+     ],
+     "title": "Jesus Loves Me",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-1332"
+     ],
+     "albums": [
+      "STAO 1332"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "210",
+     "masters": [
+      "32853"
+     ],
+     "title": "All Hail The Power",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-1332"
+     ],
+     "albums": [
+      "STAO 1332"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "211",
+     "masters": [
+      "32854"
+     ],
+     "title": "Oh How I Love Jesus",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-1332"
+     ],
+     "albums": [
+      "STAO 1332"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "212",
+     "masters": [
+      "32855"
+     ],
+     "title": "Onward Christian Soldiers",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-1332"
+     ],
+     "albums": [
+      "STAO 1332"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "213",
+     "masters": [
+      "32856"
+     ],
+     "title": "Shall We Gather At The River",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP1-1332"
+     ],
+     "albums": [
+      "STAO 1332"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "December 14, 1959",
+   "details": "Session 9135, 15:00-18:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Vince Terri",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Hugh Anderson",
+     "role": "drums"
+    },
+    {
+     "name": "Maurice Ellenhorn",
+     "role": "organ"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "214",
+     "masters": [
+      "32901"
+     ],
+     "title": "Brighten The Corner Where You Are",
+     "writers": [
+      "Charles H. Gabriel",
+      "Ina Duley-Ogdon"
+     ],
+     "singles": [
+      "EAP1-1332"
+     ],
+     "albums": [
+      "STAO 1332"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "215",
+     "masters": [
+      "32902"
+     ],
+     "title": "Count Your Blessings",
+     "writers": [
+      "E.O. Excell",
+      "Rev. J. Oatman"
+     ],
+     "singles": [
+      "EAP3-1332"
+     ],
+     "albums": [
+      "STAO 1332"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "216",
+     "masters": [
+      "32903"
+     ],
+     "title": "Bringing In The Sheaves",
+     "writers": [
+      "George A. Minor",
+      "Knowles Shaw"
+     ],
+     "singles": [
+      "EAP3-1332"
+     ],
+     "albums": [
+      "STAO 1332"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "217",
+     "masters": [
+      "32904"
+     ],
+     "title": "There Is Power In The Blood",
+     "writers": [
+      "L.E. Jones"
+     ],
+     "singles": [
+      "EAP1-1332"
+     ],
+     "albums": [
+      "STAO 1332"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "December 14, 1959",
+   "details": "Session 9135, 18:00-21:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Vince Terri",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Hugh Anderson",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "218",
+     "masters": [
+      "32909"
+     ],
+     "title": "The Home Over There",
+     "writers": [
+      "Tullius C. O'Kane",
+      "Rev. D.W.C. Huntingdon"
+     ],
+     "singles": [
+      "EAP3-1332"
+     ],
+     "albums": [
+      "STAO 1332"
+     ],
+     "printed_in_red": "sacred",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives the session number 9135 to both sessions of December 14. Praguefrank lists nos. 214–221 as one session."
+      }
+     ]
+    },
+    {
+     "number": "219",
+     "masters": [
+      "32910"
+     ],
+     "title": "I Love To Tell A Story",
+     "writers": [
+      "William G. Fisher",
+      "Katherine Hankey"
+     ],
+     "singles": [
+      "EAP2-1332"
+     ],
+     "albums": [
+      "STAO 1332"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "220",
+     "masters": [
+      "32911"
+     ],
+     "title": "The Church In The Wildwood",
+     "singles": [
+      "EAP2-1332"
+     ],
+     "albums": [
+      "STAO 1332"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "221",
+     "masters": [
+      "32912"
+     ],
+     "title": "What A Friend We Have In Jesus",
+     "writers": [
+      "Charles Crozat Converse",
+      "Joseph Scriven"
+     ],
+     "singles": [
+      "EAP1-1332"
+     ],
+     "albums": [
+      "STAO 1332"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "May 13, 1960",
+   "details": "Session 9455, 16:30-18:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Vince Terri",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Hugh Anderson",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "222",
+     "masters": [
+      "33824"
+     ],
+     "title": "Old Time Religion",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP1-1434"
+     ],
+     "albums": [
+      "STAO 1434"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "223",
+     "masters": [
+      "33825"
+     ],
+     "title": "Roll, Jordan, Roll",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-1332"
+     ],
+     "albums": [
+      "STAO 1434"
+     ],
+     "printed_in_red": "sacred",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "EAP2-1332 here and at no. 227, and EAP3-1332 at no. 225, are probably misprints for EAP2-1434 and EAP3-1434. The LP is STAO 1434, Praguefrank has the 1434 numbers, and with them each of the three EPs has four titles."
+      }
+     ]
+    },
+    {
+     "number": "224",
+     "masters": [
+      "33826"
+     ],
+     "title": "Hold On, Keep Your Hands On The Plow",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "STAO 1434"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "225",
+     "masters": [
+      "33827"
+     ],
+     "title": "Joshua Fit The Battle Of Jericho",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-1332"
+     ],
+     "albums": [
+      "STAO 1434"
+     ],
+     "printed_in_red": "sacred",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank also lists Capitol 4416, with nos. 225 and 235. The book does not have this single."
+      }
+     ]
+    },
+    {
+     "number": "226",
+     "masters": [
+      "33828"
+     ],
+     "title": "I Know The Lord's Laid His Hands On Me",
+     "writers": [
+      "Jack Fascinato",
+      "Tennessee Ernie Ford"
+     ],
+     "singles": [
+      "EAP1-1434"
+     ],
+     "albums": [
+      "STAO 1434"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "227",
+     "masters": [
+      "33829"
+     ],
+     "title": "Go Down Moses",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-1332"
+     ],
+     "albums": [
+      "STAO 1434"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "May 13, 1960",
+   "details": "Session 9457, 19:30-23:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "producer": "Arrangement: Jack Fascinato",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Vince Terri",
+     "role": "guitar"
+    },
+    {
+     "name": "Bob Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Hugh Anderson",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "228",
+     "masters": [
+      "33830"
+     ],
+     "title": "I Want To Be Ready",
+     "singles": [
+      "EAP1-1434"
+     ],
+     "albums": [
+      "STAO 1434"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "229",
+     "masters": [
+      "33831"
+     ],
+     "title": "Ain't Gonna Study War No More",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-1434"
+     ],
+     "albums": [
+      "STAO 1434"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "230",
+     "masters": [
+      "33832"
+     ],
+     "title": "Steal Away",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-1434"
+     ],
+     "albums": [
+      "STAO 1434"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "231",
+     "masters": [
+      "33833"
+     ],
+     "title": "Swing Low Sweet Chariot",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP2-1434"
+     ],
+     "albums": [
+      "STAO 1434"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "232",
+     "masters": [
+      "33834"
+     ],
+     "title": "Were You There",
+     "singles": [
+      "EAP3-1434"
+     ],
+     "albums": [
+      "STAO 1434"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "233",
+     "masters": [
+      "33835"
+     ],
+     "title": "Nobody Knows The Trouble I've Seen",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP3-1434"
+     ],
+     "albums": [
+      "STAO 1434"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "234",
+     "masters": [
+      "33841"
+     ],
+     "title": "Standin' In The Need Of Prayer",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "STAO 1434"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "235",
+     "masters": [
+      "33842"
+     ],
+     "title": "O Mary, Don't You Weep",
+     "writers": [
+      "traditional"
+     ],
+     "singles": [
+      "EAP1-1434"
+     ],
+     "albums": [
+      "STAO 1434"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "1960",
+   "details": "LP release date: December 1, 1960",
+   "place": "Live",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "236",
+     "title": "Indiana",
+     "albums": [
+      "ST 1473"
+     ],
+     "printed_in_red": "sacred",
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank gives September 2, 3 and 4, 1960, Indiana State Fair, session 9624."
+      }
+     ]
+    },
+    {
+     "number": "237",
+     "title": "Bill Bailey Won't You Please Come Home",
+     "writers": [
+      "traditional"
+     ],
+     "albums": [
+      "ST 1473"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "238",
+     "title": "Medley: Your Cheatin' Heart/He'll Have To Go/You're Nobody Till Somebody Loves You",
+     "writers": [
+      "Hank Williams",
+      "J.&A. Allison"
+     ],
+     "albums": [
+      "ST 1473"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "239",
+     "title": "Tennessee Waltz",
+     "writers": [
+      "Pee Wee King",
+      "Redd Stewart"
+     ],
+     "albums": [
+      "ST 1473"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "240",
+     "title": "Sixteen Tons",
+     "writers": [
+      "Merle Travis"
+     ],
+     "albums": [
+      "ST 1473"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "241",
+     "title": "I Asked God (Poem)",
+     "albums": [
+      "ST 1473"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "242",
+     "title": "Take My Hand Precious Lord",
+     "writers": [
+      "Thomas A. Dorsey"
+     ],
+     "albums": [
+      "ST 1473"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "243",
+     "title": "If I Can Help Somebody",
+     "writers": [
+      "A. Bazel Androzzo"
+     ],
+     "albums": [
+      "ST 1473"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "August 16, 1960",
+   "details": "Session 9601, 13:00-17:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Irv Cottler",
+     "role": "drums"
+    },
+    {
+     "name": "Caesar Giovannini",
+     "role": "piano"
+    },
+    {
+     "name": "Hugh Anderson",
+     "role": "vibes"
+    },
+    {
+     "name": "Cappy Lewis",
+     "role": "harmonica/trumpet"
+    },
+    {
+     "name": "Jim Decker, John Graas",
+     "role": "French horn"
+    },
+    {
+     "name": "Howard Davis, Jerry Kasper, Henry Mandel",
+     "role": "reeds"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "244",
+     "masters": [
+      "34341"
+     ],
+     "title": "Little Klinker",
+     "writers": [
+      "Thomas Lolakos"
+     ],
+     "singles": [
+      "4446"
+     ],
+     "cds": [
+      "BCD 17332-5/18"
+     ]
+    },
+    {
+     "number": "245",
+     "masters": [
+      "34342-12"
+     ],
+     "title": "Jingle-O-The Brownie",
+     "writers": [
+      "Dick Reynolds"
+     ],
+     "singles": [
+      "4446"
+     ],
+     "cds": [
+      "BCD 17332-5/19"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "October 7, 1960",
+   "details": "Session 9711, 13:00-17:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader/piano"
+    },
+    {
+     "name": "Roland Bundock",
+     "role": "bass"
+    },
+    {
+     "name": "Elizabeth Ershoff",
+     "role": "harp"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "246",
+     "masters": [
+      "34660"
+     ],
+     "title": "The Lord Of All Creation",
+     "writers": [
+      "Jerry Bock",
+      "Sheldon Harnick"
+     ],
+     "singles": [
+      "4468"
+     ],
+     "printed_in_red": "sacred"
+    },
+    {
+     "number": "247",
+     "masters": [
+      "34661"
+     ],
+     "title": "Bless This Land",
+     "writers": [
+      "Jerry Bock",
+      "Sheldon Harnick"
+     ],
+     "singles": [
+      "4468"
+     ],
+     "printed_in_red": "sacred"
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "November 21, 1960",
+   "details": "Session 9789, 14:00-18:00",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Bobby Gibbons",
+     "role": "guitar"
+    },
+    {
+     "name": "Alvino Rey",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Lunham",
+     "role": "bass"
+    },
+    {
+     "name": "Irv Cottler",
+     "role": "drums"
+    },
+    {
+     "name": "Bill Calkins, Gene Cipriano, Buddy Collette, Henry Mandel, Warren Webb",
+     "role": "reeds"
+    },
+    {
+     "name": "Bob Pring, Tom Shepard, Ken Shroyer",
+     "role": "trombone"
+    },
+    {
+     "name": "Dick Cathcart, Cappy Lewis, Charles Parlato",
+     "role": "trumpets"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "248",
+     "masters": [
+      "34926"
+     ],
+     "title": "Jealous Heart",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "albums": [
+      "ST 1542"
+     ],
+     "cds": [
+      "BCD 17332-5/20"
+     ]
+    },
+    {
+     "number": "249",
+     "masters": [
+      "34927"
+     ],
+     "title": "I Forgot More Than You'll Ever Know",
+     "writers": [
+      "Cecil A. Null"
+     ],
+     "albums": [
+      "ST 1542"
+     ],
+     "cds": [
+      "BCD 17332-5/21"
+     ]
+    },
+    {
+     "number": "250",
+     "masters": [
+      "34928"
+     ],
+     "title": "I Really Don't Want To Know",
+     "writers": [
+      "Don Robertson",
+      "Howard Barnes"
+     ],
+     "albums": [
+      "ST 1542"
+     ],
+     "cds": [
+      "BCD 17332-5/22"
+     ]
+    },
+    {
+     "number": "251",
+     "masters": [
+      "34929"
+     ],
+     "title": "Molly Darling",
+     "writers": [
+      "Eddy Arnold"
+     ],
+     "albums": [
+      "ST 1542"
+     ],
+     "cds": [
+      "BCD 17332-5/23"
+     ]
+    },
+    {
+     "number": "252",
+     "masters": [
+      "34930"
+     ],
+     "title": "Don't Rob Another Man's Castle",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "albums": [
+      "ST 1542"
+     ],
+     "cds": [
+      "BCD 17332-5/24"
+     ]
+    },
+    {
+     "number": "253",
+     "masters": [
+      "34931"
+     ],
+     "title": "I Can't Help It",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "ST 1542"
+     ],
+     "cds": [
+      "BCD 17332-5/25"
+     ]
+    },
+    {
+     "number": "254",
+     "masters": [
+      "34932"
+     ],
+     "title": "Take Me In Your Arms And Hold Me",
+     "writers": [
+      "Cindy Walker"
+     ],
+     "albums": [
+      "ST 1542"
+     ],
+     "cds": [
+      "BCD 17332-5/26"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "The Recordings, 1949–1960",
+   "date": "November 22, 1960",
+   "details": "Session 9790, 15:30-18:30",
+   "place": "Capitol Tower Studio, 1750 Vine Street, Hollywood, California",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Jack Fascinato",
+     "role": "leader"
+    },
+    {
+     "name": "Al Hendrickson",
+     "role": "guitar"
+    },
+    {
+     "name": "Alvino Rey",
+     "role": "guitar"
+    },
+    {
+     "name": "Lloyd Lunham",
+     "role": "bass"
+    },
+    {
+     "name": "Irv Cottler",
+     "role": "drums"
+    },
+    {
+     "name": "Bill Calkins, Gene Cipriano, Buddy Collette, Justin Gordon, Henry Mandel",
+     "role": "reeds"
+    },
+    {
+     "name": "Bob Pring, Tom Shepard, Ken Shroyer",
+     "role": "trombone"
+    },
+    {
+     "name": "Dick Cathcart, Cappy Lewis, Charles Parlato",
+     "role": "trumpets"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "255",
+     "masters": [
+      "34934"
+     ],
+     "title": "I Gotta Have My Baby Back",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "ST 1542"
+     ],
+     "cds": [
+      "BCD 17332-5/27"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank also lists Capitol 4577. Its other side, Little Red Riding Hood, was recorded in 1961, after the period of the book."
+      }
+     ]
+    },
+    {
+     "number": "256",
+     "masters": [
+      "34935"
+     ],
+     "title": "Bouquet Of Roses",
+     "writers": [
+      "Steve Nelson",
+      "Bob Hilliard"
+     ],
+     "albums": [
+      "ST 1542"
+     ],
+     "cds": [
+      "BCD 17332-5/28"
+     ]
+    },
+    {
+     "number": "257",
+     "masters": [
+      "34936"
+     ],
+     "title": "Cold, Cold Heart",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "ST 1542"
+     ],
+     "cds": [
+      "BCD 17332-5/29"
+     ]
+    },
+    {
+     "number": "258",
+     "masters": [
+      "34937"
+     ],
+     "title": "I Love You So Much It Hurts",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "ST 1542"
+     ],
+     "cds": [
+      "BCD 17332-5/30"
+     ]
+    },
+    {
+     "number": "259",
+     "masters": [
+      "34938"
+     ],
+     "title": "Half As Much",
+     "writers": [
+      "Curley Williams"
+     ],
+     "albums": [
+      "ST 1542"
+     ],
+     "cds": [
+      "BCD 17332-5/31"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Classic Trio Albums, 1964 and 1975",
+   "date": "February 26, 1964",
+   "place": "Coast Recorders, 960 Bush Street, San Francisco, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "acoustic guitar/leader"
+    },
+    {
+     "name": "John Mosher",
+     "role": "upright bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "01",
+     "masters": [
+      "51611"
+     ],
+     "title": "Born To Lose",
+     "writers": [
+      "Ted Daffan"
+     ],
+     "albums": [
+      "T 2097"
+     ],
+     "cds": [
+      "BCD 17541/3"
+     ]
+    },
+    {
+     "number": "02",
+     "masters": [
+      "51612"
+     ],
+     "title": "Don't Rob Another Man's Castle",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "albums": [
+      "T 2097"
+     ],
+     "cds": [
+      "BCD 17541/4"
+     ]
+    },
+    {
+     "number": "03",
+     "masters": [
+      "51613"
+     ],
+     "title": "Tears On My Pillow",
+     "writers": [
+      "Fred Rose",
+      "Gene Autry"
+     ],
+     "albums": [
+      "T 2097"
+     ],
+     "cds": [
+      "BCD 17541/11"
+     ]
+    },
+    {
+     "number": "04",
+     "masters": [
+      "51614"
+     ],
+     "title": "No Letter Today",
+     "writers": [
+      "Frankie Brown"
+     ],
+     "albums": [
+      "T 2097"
+     ],
+     "cds": [
+      "BCD 17541/2"
+     ]
+    },
+    {
+     "number": "05",
+     "masters": [
+      "51615"
+     ],
+     "title": "Take Me Back And Try Me One More Time",
+     "writers": [
+      "Ernest Tubb"
+     ],
+     "albums": [
+      "T 2097"
+     ],
+     "cds": [
+      "BCD 17541/1"
+     ]
+    },
+    {
+     "number": "06",
+     "masters": [
+      "51616"
+     ],
+     "title": "May You Never Be Alone",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "T 2097"
+     ],
+     "cds": [
+      "BCD 17541/12"
+     ]
+    },
+    {
+     "number": "07",
+     "masters": [
+      "51617"
+     ],
+     "title": "There'll Be No Teardrops Tonight",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "T 2097"
+     ],
+     "cds": [
+      "BCD 17541/5"
+     ]
+    },
+    {
+     "number": "08",
+     "masters": [
+      "51618"
+     ],
+     "title": "No One Will Ever Know",
+     "writers": [
+      "Mel Foree",
+      "Fred Rose"
+     ],
+     "albums": [
+      "T 2097"
+     ],
+     "cds": [
+      "BCD 17541/8"
+     ]
+    },
+    {
+     "number": "09",
+     "masters": [
+      "51655"
+     ],
+     "title": "Worried Mind",
+     "writers": [
+      "Ted Daffan",
+      "Jimmie Davis"
+     ],
+     "albums": [
+      "T 2097"
+     ],
+     "cds": [
+      "BCD 17541/7"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Classic Trio Albums, 1964 and 1975",
+   "date": "March 9, 1964",
+   "place": "Coast Recorders, 960 Bush Street, San Francisco, California",
+   "producer": "Lee Gillette",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "acoustic guitar/leader"
+    },
+    {
+     "name": "John Mosher",
+     "role": "upright bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "10",
+     "masters": [
+      "TEF-1000"
+     ],
+     "title": "Funny How Time Slips Away",
+     "writers": [
+      "Willie Nelson"
+     ],
+     "albums": [
+      "T 2097"
+     ],
+     "cds": [
+      "BCD 17541/9"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives a second master number for nos. 11 and 12 but not for this title. Praguefrank gives 51660."
+      }
+     ]
+    },
+    {
+     "number": "11",
+     "masters": [
+      "TEF-1001",
+      "51661"
+     ],
+     "title": "I Don't Hurt Anymore",
+     "writers": [
+      "Jack Rollins",
+      "Don Robertson"
+     ],
+     "albums": [
+      "T 2097"
+     ],
+     "cds": [
+      "BCD 17541/6"
+     ]
+    },
+    {
+     "number": "12",
+     "masters": [
+      "TEF-1002",
+      "51662"
+     ],
+     "title": "Sweet Dreams",
+     "writers": [
+      "Don Gibson"
+     ],
+     "albums": [
+      "T 2097"
+     ],
+     "cds": [
+      "BCD 17541/10"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Classic Trio Albums, 1964 and 1975",
+   "date": "February 24, 1975",
+   "place": "Capitol Studios, 1750 North Vine Street, Hollywood, California",
+   "producer": "Steve Stone",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Glen Campbell",
+     "role": "acoustic guitar/leader"
+    },
+    {
+     "name": "Chuck Domanico",
+     "role": "upright bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "13",
+     "masters": [
+      "91923"
+     ],
+     "title": "There Goes My Everything",
+     "writers": [
+      "Dallas Frazier"
+     ],
+     "albums": [
+      "ST 11389"
+     ],
+     "cds": [
+      "BCD 17541/16"
+     ]
+    },
+    {
+     "number": "14",
+     "masters": [
+      "91924"
+     ],
+     "title": "(I'd Be) A Legend In My Time",
+     "writers": [
+      "Don Gibson"
+     ],
+     "albums": [
+      "ST 11389"
+     ],
+     "cds": [
+      "BCD 17541/14"
+     ]
+    },
+    {
+     "number": "15",
+     "masters": [
+      "91925"
+     ],
+     "title": "I Really Don't Want To Know",
+     "writers": [
+      "Howard Barnes",
+      "Don Robertson"
+     ],
+     "albums": [
+      "ST 11389"
+     ],
+     "cds": [
+      "BCD 17541/21"
+     ]
+    },
+    {
+     "number": "16",
+     "masters": [
+      "91926"
+     ],
+     "title": "For The Good Times",
+     "writers": [
+      "Kris Kristofferson"
+     ],
+     "albums": [
+      "ST 11389"
+     ],
+     "cds": [
+      "BCD 17541/22"
+     ]
+    },
+    {
+     "number": "17",
+     "masters": [
+      "91927"
+     ],
+     "title": "She Called Me Baby",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "albums": [
+      "ST 11389"
+     ],
+     "cds": [
+      "BCD 17541/17"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "Classic Trio Albums, 1964 and 1975",
+   "date": "February 25, 1975",
+   "place": "Capitol Studios, 1750 North Vine Street, Hollywood, California",
+   "producer": "Steve Stone",
+   "personnel": [
+    {
+     "name": "Tennessee Ernie Ford",
+     "role": "vocal"
+    },
+    {
+     "name": "Glen Campbell",
+     "role": "acoustic guitar/leader"
+    },
+    {
+     "name": "Chuck Domanico",
+     "role": "upright bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "18",
+     "masters": [
+      "91928"
+     ],
+     "title": "Nobody Wins",
+     "writers": [
+      "Kris Kristofferson"
+     ],
+     "albums": [
+      "ST 11389"
+     ],
+     "cds": [
+      "BCD 17541/19"
+     ]
+    },
+    {
+     "number": "19",
+     "masters": [
+      "91929"
+     ],
+     "title": "Loving Her Was Easier",
+     "writers": [
+      "Kris Kristofferson"
+     ],
+     "albums": [
+      "ST 11389"
+     ],
+     "cds": [
+      "BCD 17541/20"
+     ]
+    },
+    {
+     "number": "20",
+     "masters": [
+      "91930"
+     ],
+     "title": "Here Comes My Baby Back Again",
+     "writers": [
+      "Dottie West",
+      "Bill West"
+     ],
+     "albums": [
+      "ST 11389"
+     ],
+     "cds": [
+      "BCD 17541/15"
+     ]
+    },
+    {
+     "number": "21",
+     "masters": [
+      "91931"
+     ],
+     "title": "I Gotta Have My Baby Back",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "ST 11389"
+     ],
+     "cds": [
+      "BCD 17541/18"
+     ]
+    },
+    {
+     "number": "22",
+     "masters": [
+      "91932"
+     ],
+     "title": "Trouble In Mind",
+     "writers": [
+      "Richard Jones"
+     ],
+     "albums": [
+      "ST 11389"
+     ],
+     "cds": [
+      "BCD 17541/13"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "H 9102": "Today's Top Hits By Today's Top Artists, Volume II",
+  "H-9107": "All Time Favorites (Country & Hillbilly)",
+  "H 9109": "8 Top Pops",
+  "T 700": "This Lusty Land!",
+  "T 756": "Hymns",
+  "T 818": "Spirituals",
+  "T 841": "Tennessee Ernie Ford Favorites",
+  "T 888": "Ol' Rockin' Ern",
+  "T 1005": "Nearer The Cross",
+  "T 1042": "Let's Go To Church",
+  "T 1071": "The Star Carol",
+  "ST 1227": "Gather 'Round",
+  "ST 1272": "A Friend We Have",
+  "STAO 1332": "Sing A Hymn With Me",
+  "T 1380": "Sixteen Tons",
+  "STAO 1434": "Sing-A-Spiritual-With-Me",
+  "ST 1473": "Come To The Fair",
+  "ST 1542": "Ernie Looks At Love",
+  "T 1801": "Our Best To You",
+  "T 2097": "Country Hits… Feelin' Blue",
+  "T 2176": "The Favorite Songs Of Christmas",
+  "ST 11389": "Ernie Sings & Glen Picks",
+  "BCD 15637": "Merle Travis: Guitar Rags And A Too Fast Past",
+  "C2-30292": "Masters 1949-1976",
+  "CD 7-95291-2": "Capitol Collectors Series",
+  "BCD 17332": "Portrait Of An American Singer",
+  "BCD 17541": "Classic Trio Albums, 1964 & 1975"
+ },
+ "parts": [
+  {
+   "heading": "The Recordings, 1949–1960",
+   "short": "1949"
+  },
+  {
+   "heading": "Classic Trio Albums, 1964 and 1975",
+   "short": "1964"
+  }
+ ]
+}

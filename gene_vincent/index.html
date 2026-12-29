@@ -76,6 +76,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Gene Vincent</h1>
 <p>Discography, 1956–1971: Capitol, Columbia (UK), Challenge, Playground, Forever, Dandelion, Kama Sutra and B&amp;C. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters.</p>
+<p><a href="gene_vincent.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -94,6 +95,7 @@ T|number|masters (;)|title|writers|singles (;)|LPs (;)|CDs (;)
 N|note printed in the book
 E|note added by this page's editor
 A|LP or CD number|album title                              (end of file)
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 S|May 4, 1956|Session 4270|Bradley Film & Recording Studio, 804 16th Avenue South, Nashville, Tennessee|Ken Nelson
@@ -483,6 +485,13 @@ A|KSBS 2027|The Day The World Turned Blue
 A|BCD 16257|The Road Is Rocky: The Complete Studio Masters 1956-1971
 A|DCD 70198|The Lost Dallas Sessions 1957-58
 A|CD 7-94593-2 (UK)|EMI box set
+L|F|Capitol single
+L|CL|Capitol single (UK)
+L|EAP|Capitol EP
+L|DB|Columbia single (UK)
+L|K, KA|Kama Sutra
+L|T, ST|Capitol LP
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -521,6 +530,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

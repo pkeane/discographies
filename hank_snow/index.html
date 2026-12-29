@@ -77,6 +77,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Hank Snow</h1>
 <p>Discography, 1949–1975: the recordings for RCA Victor on the three Singing Ranger CD sets of Bear Family Records. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters. From web sources, without the booklets (see Notes).</p>
+<p><a href="hank_snow.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -96,6 +97,7 @@ N|note taken from the list
 E|note added by the editor
 A|LP or CD number|album title                (end of file)
 Several values in one field: separated by "; ". Writers: separated by " - ".
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|Volume 1: I’m Movin’ On, 1949–1953 (BCD 15426)|Volume 1
@@ -1045,6 +1047,14 @@ A|LSP 4379|Cure For The Blues
 A|LSP 4798|The Best Of Hank Snow Vol. 2
 A|VPL1-0011|Hank Snow Sings To His Friends In New Zealand
 A|VPS 6017|Best Of Today’s Country Hits (various artists)
+L|20-, 21-, 47-, 48-, 74-, PB|RCA Victor single
+L|420-, 447-|RCA Victor single, reissue
+L|EPA|RCA Victor EP
+L|EPB|RCA Victor double EP
+L|547-|RCA Victor, single disc of a double EP
+L|LPM, LSP, APL, AHL, ANL|RCA Victor LP
+L|CAL, CAS, ACL|RCA Camden LP
+L|BCD|Bear Family CD
 </script>
 
 <script>
@@ -1079,6 +1089,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), by:f[7], s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }

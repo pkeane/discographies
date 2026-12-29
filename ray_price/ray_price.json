@@ -1,0 +1,8852 @@
+{
+ "title": "Ray Price",
+ "page": "https://pkeane.github.io/discographies/ray_price/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "The Honky Tonk Years 1950–1966",
+   "number": "BCD 15843",
+   "period": "1950–1966",
+   "compilers": [
+    "Richard Weize",
+    "Rich Kienzle"
+   ]
+  }
+ ],
+ "labels": {
+  "Columbia EP": "Columbia EP",
+  "CL": "Columbia LP",
+  "CS": "Columbia LP",
+  "HL": "Harmony LP",
+  "Rou SS": "Rounder LP",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "date": "c. January 1950",
+   "place": "poss. Jim Beck Studio, 1101 Ross Avenue, Dallas, Texas",
+   "producer": "Jim Beck",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "The Frontiersmen"
+    },
+    {
+     "name": "Hi \"Highpockets\" Busse",
+     "role": "accordion"
+    },
+    {
+     "name": "Eddie Martin",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Don Poole",
+     "role": "bass"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "1",
+     "masters": [
+      "none"
+     ],
+     "title": "Jealous Lies",
+     "writers": [
+      "Rogers"
+     ],
+     "singles": [
+      "Bullet 701"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "2",
+     "masters": [
+      "none"
+     ],
+     "title": "Your Wedding Corsage",
+     "writers": [
+      "Gregory"
+     ],
+     "singles": [
+      "Bullet 701"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 15, 1951",
+   "details": "14:45-",
+   "place": "Jim Beck Studio, 1101 Ross Avenue, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Unknown",
+     "role": "lead guitar"
+    },
+    {
+     "name": "B.D. 'Buddy' Griffin",
+     "role": "rhythm guitar/vocal"
+    },
+    {
+     "name": "Unknown",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Unknown",
+     "role": "fiddle"
+    },
+    {
+     "name": "Unknown",
+     "role": "fiddle"
+    },
+    {
+     "name": "Unknown",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "3",
+     "masters": [
+      "JB 13",
+      "CO 45595"
+     ],
+     "title": "If You're Ever Lonely Darling",
+     "writers": [
+      "Lefty Frizzell"
+     ],
+     "singles": [
+      "Columbia 20810"
+     ],
+     "albums": [
+      "HL 7372"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "4",
+     "masters": [
+      "JB 14",
+      "CO 45596"
+     ],
+     "title": "I Saw My Castles Fall Today",
+     "writers": [
+      "Rex Griffin"
+     ],
+     "singles": [
+      "Columbia 20833"
+     ],
+     "albums": [
+      "HL 7372"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "5",
+     "masters": [
+      "JB 15",
+      "CO 45597"
+     ],
+     "title": "You've Got My Troubles Now",
+     "writers": [
+      "Ray Price"
+     ],
+     "singles": [
+      "Columbia 20810"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "6",
+     "masters": [
+      "JB 16",
+      "CO 45598"
+     ],
+     "title": "I Get The Short End Every Time",
+     "writers": [
+      "Elsie Johnson"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "c. May 1951",
+   "place": "Jim Beck Studio, 1101 Ross Avenue, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "B.D. 'Buddy' Griffin",
+     "role": "rhythm guitar/vocal"
+    },
+    {
+     "name": "Unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Leonard McBride",
+     "role": "fiddle/vocal"
+    },
+    {
+     "name": "Mrs. Leonard McBride",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "7",
+     "masters": [
+      "JB",
+      "CO 45926"
+     ],
+     "title": "Hey La La",
+     "writers": [
+      "Leonard McBride"
+     ],
+     "singles": [
+      "Columbia 20833"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints the prefix JB without a number."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 6, 1951",
+   "details": "15:00-18:00",
+   "place": "Jim Beck Studio, 1101 Ross Avenue, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Unknown",
+     "role": "lead guitar"
+    },
+    {
+     "name": "B.D. 'Buddy' Griffin",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Unknown",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Unknown",
+     "role": "fiddle"
+    },
+    {
+     "name": "Unknown",
+     "role": "fiddle"
+    },
+    {
+     "name": "Unknown",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "8",
+     "masters": [
+      "JB 53",
+      "CO 46859"
+     ],
+     "title": "The Answer To 'The Last Letter'",
+     "writers": [
+      "Rex Griffin"
+     ],
+     "albums": [
+      "HL 7440"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "9",
+     "masters": [
+      "JB 54",
+      "CO 46860"
+     ],
+     "title": "Untill Death Do Us Part",
+     "writers": [
+      "Stu Davis"
+     ],
+     "singles": [
+      "Columbia 20863"
+     ],
+     "albums": [
+      "HL 7440"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "10",
+     "masters": [
+      "JB 55",
+      "CO 46861"
+     ],
+     "title": "Beyond The Last Mile",
+     "writers": [
+      "Rex Griffin"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "11",
+     "masters": [
+      "JB 56",
+      "CO 46862"
+     ],
+     "title": "Heart Aching Blues",
+     "writers": [
+      "Ray Price",
+      "Jimmy Fields",
+      "Ray Pulley"
+     ],
+     "singles": [
+      "Columbia 20863"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 16, 1951",
+   "details": "22:30-01:30",
+   "place": "Jim Beck Studio, 1101 Ross Avenue, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Unknown",
+     "role": "guitar"
+    },
+    {
+     "name": "Unknown",
+     "role": "mandolin"
+    },
+    {
+     "name": "Unknown",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Unknown",
+     "role": "fiddle"
+    },
+    {
+     "name": "Unknown",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "12",
+     "masters": [
+      "JB 65",
+      "CO 46990"
+     ],
+     "title": "Weary Blues (From Waiting)",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Columbia 20883"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "13",
+     "masters": [
+      "JB 66",
+      "CO 46991"
+     ],
+     "title": "I Made A Mistake And I'm Sorry",
+     "writers": [
+      "Shorty Long",
+      "Sam Braverman",
+      "Frank Davis",
+      "Joe Deane"
+     ],
+     "singles": [
+      "Columbia 20883"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "14",
+     "masters": [
+      "JB 67",
+      "CO 46992"
+     ],
+     "title": "We Crossed Our Heart",
+     "writers": [
+      "Helen Kaye"
+     ],
+     "albums": [
+      "HL 7440"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "15",
+     "masters": [
+      "JB 68",
+      "CO 46993"
+     ],
+     "title": "Your Heart Is Too Crowded",
+     "writers": [
+      "Carl Smith"
+     ],
+     "albums": [
+      "HL 7440"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 8, 1952",
+   "details": "14:00-17:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Samuel 'Sammy' Pruett",
+     "role": "electric guitar"
+    },
+    {
+     "name": "poss. Chester B. 'Chet' Atkins",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Donald H. 'Don' Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Howard 'Cedric Rainwater' Watts",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "16",
+     "masters": [
+      "NASH 1411",
+      "CO 47673"
+     ],
+     "title": "Talk To Your Heart",
+     "writers": [
+      "C.M. Bradley",
+      "Louise Ulrich"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    },
+    {
+     "number": "17",
+     "masters": [
+      "NASH 1412",
+      "CO 47674"
+     ],
+     "title": "I Know I'll Never Win Your Love Again",
+     "writers": [
+      "Helms",
+      "Price"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    },
+    {
+     "number": "18",
+     "masters": [
+      "NASH 1413",
+      "CO 47675"
+     ],
+     "title": "I Lost The Only Love I Knew",
+     "writers": [
+      "Williams",
+      "Helms"
+     ],
+     "singles": [
+      "Columbia 21025"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "19",
+     "masters": [
+      "NASH 1414",
+      "CO 47676"
+     ],
+     "title": "The Road Of No Return",
+     "writers": [
+      "C.M. Bradley"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 14, 1952",
+   "details": "14:00-17:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Samuel 'Sammy' Pruett",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Donald H. 'Don' Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Howard 'Cedric Rainwater' Watts",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "poss. Owen Bradley",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "20",
+     "masters": [
+      "NASH 1427",
+      "CO 47677"
+     ],
+     "title": "I've Got To Hurry, Hurry, Hurry",
+     "writers": [
+      "C.M. Bradley",
+      "Louise Ulrich"
+     ],
+     "singles": [
+      "Columbia 20913"
+     ],
+     "albums": [
+      "HL 9020"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "21",
+     "masters": [
+      "NASH 1428",
+      "CO 47673-2"
+     ],
+     "title": "Talk To Your Heart",
+     "writers": [
+      "C.M. Bradley",
+      "Louise Ulrich"
+     ],
+     "singles": [
+      "Columbia 20913"
+     ],
+     "albums": [
+      "HL 9020",
+      "HL 7372"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "22",
+     "masters": [
+      "NASH 1429",
+      "CO 47674-2"
+     ],
+     "title": "I Know I'll Never Win Your Love Again",
+     "writers": [
+      "Helms",
+      "Price"
+     ],
+     "singles": [
+      "Columbia 20963"
+     ],
+     "albums": [
+      "HL 9020",
+      "HL 7372"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "23",
+     "masters": [
+      "NASH 1430-1",
+      "CO 47676-2"
+     ],
+     "title": "The Road Of No Return",
+     "writers": [
+      "C.M. Bradley"
+     ],
+     "singles": [
+      "Columbia 20963"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 8, 1952",
+   "details": "18:00-21:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Samuel 'Sammy' Pruett",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Donald H. 'Don' Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Howard 'Cedric Rainwater' Watts",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "poss. Owen Bradley or 'Papa' John Gordy",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "24",
+     "masters": [
+      "NASH 1508-1",
+      "CO 48216"
+     ],
+     "title": "You're Under Arrest (For Stealing My Heart)",
+     "writers": [
+      "Autry Inman",
+      "Bob Foster"
+     ],
+     "singles": [
+      "Columbia 21053",
+      "Columbia EP B 2809"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "25",
+     "masters": [
+      "NASH 1509-3",
+      "CO 48217"
+     ],
+     "title": "Move On In And Stay",
+     "writers": [
+      "Carl Smith"
+     ],
+     "albums": [
+      "HL 7440"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "26",
+     "masters": [
+      "NASH 1510-2",
+      "CO 48218"
+     ],
+     "title": "I Can't Escape From You",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Columbia 21015"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "27",
+     "masters": [
+      "NASH 1511-1",
+      "CO 48219"
+     ],
+     "title": "Won't You Please Be Mine (Just For Today)",
+     "writers": [
+      "Buddy Killen"
+     ],
+     "singles": [
+      "Columbia 21015"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 16, 1952",
+   "details": "10:30-13:30",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Samuel 'Sammy' Pruett",
+     "role": "electric guitar"
+    },
+    {
+     "name": "Donald H. 'Don' Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Howard 'Cedric Rainwater' Watts",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "'Papa' John Gordy",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "28",
+     "masters": [
+      "NASH 1558-2",
+      "CO 48382"
+     ],
+     "title": "Don't Let The Stars Get In Your Eyes",
+     "writers": [
+      "Slim Willett"
+     ],
+     "singles": [
+      "Columbia 21025"
+     ],
+     "albums": [
+      "CL 1257",
+      "HL 7372"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "29",
+     "masters": [
+      "NASH 1559-1",
+      "CO 48383"
+     ],
+     "title": "My Old Scrapbook",
+     "writers": [
+      "Scrivner"
+     ],
+     "singles": [
+      "Columbia 21053"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 15, 1953",
+   "details": "18:00-21:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Loren Otis 'Jack' Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald H. 'Don' Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "30",
+     "masters": [
+      "NASH 1608",
+      "CO 48998"
+     ],
+     "title": "The Price For Loving You",
+     "writers": [
+      "Marie Wilson",
+      "Ray Price"
+     ],
+     "singles": [
+      "Columbia 21089"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "31",
+     "masters": [
+      "NASH 1609",
+      "CO 48999"
+     ],
+     "title": "That's What I Get For Loving You",
+     "writers": [
+      "Don Helms",
+      "Estelle Evins"
+     ],
+     "singles": [
+      "Columbia 21089"
+     ],
+     "albums": [
+      "HL 7372"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "32",
+     "masters": [
+      "NASH 1610-2",
+      "CO 49000"
+     ],
+     "title": "Cold Shoulder",
+     "writers": [
+      "Helen Hudgins"
+     ],
+     "singles": [
+      "Columbia 21117"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "33",
+     "masters": [
+      "NASH 1611",
+      "CO 49001"
+     ],
+     "title": "You Weren't Ashamed To Kiss Me Last Night",
+     "writers": [
+      "Felice Bryant",
+      "Boudleaux Bryant"
+     ],
+     "singles": [
+      "Columbia 21117"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank's discography has CO 49901. The book's CO 49001 follows nos. 30 to 32 in order."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 15, 1953",
+   "details": "14:00-18:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward 'Eddie' Hill",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald H. 'Don' Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "34",
+     "masters": [
+      "NASH 1665-2",
+      "CO 49437"
+     ],
+     "title": "The Wrong Side Of Town",
+     "writers": [
+      "Ray Price",
+      "Don Helms"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "35",
+     "masters": [
+      "NASH 1666-1",
+      "CO 49438"
+     ],
+     "title": "Time",
+     "writers": [
+      "Leon Payne"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "36",
+     "masters": [
+      "NASH 1667-1",
+      "CO 49439"
+     ],
+     "title": "Start The Music",
+     "writers": [
+      "Ruth Coletharp"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "37",
+     "masters": [
+      "NASH 1668-1",
+      "CO 49440"
+     ],
+     "title": "Gone Again",
+     "writers": [
+      "Helen Carter",
+      "Chet Atkins"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 18, 1953",
+   "details": "19:00-22:30",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Chester B. 'Chet' Atkins",
+     "role": "guitar"
+    },
+    {
+     "name": "Edward 'Eddie' Hill",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald H. 'Don' Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Ernest 'Ernie' Newton",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "38",
+     "masters": [
+      "NASH 1697-1",
+      "CO 49546"
+     ],
+     "title": "The Way You've Treated Me",
+     "writers": [
+      "Don Helms",
+      "Ray Price"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "39",
+     "masters": [
+      "NASH 1698-3",
+      "CO 49547"
+     ],
+     "title": "Time",
+     "writers": [
+      "Leon Payne"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "40",
+     "masters": [
+      "NASH 1699-1",
+      "CO 49548"
+     ],
+     "title": "The Wrong Side Of Town",
+     "writers": [
+      "Don Helms",
+      "Ray Price"
+     ],
+     "singles": [
+      "Columbia 21149"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "41",
+     "masters": [
+      "NASH 1700",
+      "CO 49549"
+     ],
+     "title": "Who Stole That Train",
+     "writers": [
+      "Hy Heath"
+     ],
+     "singles": [
+      "Columbia 21149"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 19, 1953",
+   "details": "14:00-19:00",
+   "place": "Jim Beck Studio, 1101 Ross Avenue, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Johnny Bond",
+     "role": "guitar"
+    },
+    {
+     "name": "Jimmy Rollins",
+     "role": "guitar"
+    },
+    {
+     "name": "Leon Rhodes",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald H. 'Don' Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Howard 'Cedric Rainwater' Watts",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Harald Carmack",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "42",
+     "masters": [
+      "JB 63",
+      "CO 49768"
+     ],
+     "title": "Let Your Heart Decide",
+     "writers": [
+      "Eddie Skelton",
+      "Ray King"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book also gives JB 65 to 68 to nos. 12 to 15 (October 16, 1951), so JB 65 and JB 66 appear twice. Praguefrank's discography has the same numbers."
+      }
+     ]
+    },
+    {
+     "number": "43",
+     "masters": [
+      "JB 64",
+      "CO 49769"
+     ],
+     "title": "You Always Get By",
+     "writers": [
+      "Don Helms",
+      "Ray Price"
+     ],
+     "singles": [
+      "Columbia 21173"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "44",
+     "masters": [
+      "JB 65",
+      "CO 49770"
+     ],
+     "title": "Leave Her Alone",
+     "writers": [
+      "Sid Kessel",
+      "Dusty Collins"
+     ],
+     "singles": [
+      "Columbia 21173"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "45",
+     "masters": [
+      "JB 66",
+      "CO 49771"
+     ],
+     "title": "The Wall Around Your Heart",
+     "writers": [
+      "Herb Wiener",
+      "Cy Crane"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 28, 1953",
+   "details": "20:00-23:30",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "'Rusty' Gabbard",
+     "role": "guitar"
+    },
+    {
+     "name": "Samuel Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald H. 'Don' Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "46",
+     "masters": [
+      "NASH 1755",
+      "CO 50698"
+     ],
+     "title": "Release Me",
+     "writers": [
+      "Eddie Miller",
+      "Dub Williams",
+      "Robert Yount"
+     ],
+     "singles": [
+      "Columbia 21214"
+     ],
+     "albums": [
+      "CL 1566"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "47",
+     "masters": [
+      "NASH 1756-2",
+      "CO 50699"
+     ],
+     "title": "I'll Be There (If You Ever Want Me)",
+     "writers": [
+      "Ray Price",
+      "Rusty Gabbard"
+     ],
+     "singles": [
+      "Columbia 21214"
+     ],
+     "albums": [
+      "CL 1257"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "48",
+     "masters": [
+      "NASH 1757",
+      "CO 50700"
+     ],
+     "title": "The Last Letter",
+     "writers": [
+      "Rex Griffin"
+     ],
+     "singles": [
+      "Columbia EP B 2812"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 6, 1954",
+   "details": "14:00-17:00",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Sherman Collins",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Arthur 'Rusty' Gabbard",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald H. 'Don' Helms",
+     "role": "steel guitar/leader"
+    },
+    {
+     "name": "Kenneth 'Kenny' Carlisle",
+     "role": "bass"
+    },
+    {
+     "name": "Jerry Rivers",
+     "role": "fiddle"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "49",
+     "masters": [
+      "NASH 1790-2",
+      "CO 51089"
+     ],
+     "title": "Much Too Young To Die",
+     "writers": [
+      "Rusty Gabbard"
+     ],
+     "singles": [
+      "Columbia 21249"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "50",
+     "masters": [
+      "NASH 1791-2",
+      "CO 51090"
+     ],
+     "title": "I Love You So Much I Let You Go",
+     "writers": [
+      "Carl Stutz",
+      "Carl Barefoot",
+      "Ray Kennedy"
+     ],
+     "singles": [
+      "Columbia 21249"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "51",
+     "masters": [
+      "NASH 1792-1",
+      "CO 51091"
+     ],
+     "title": "I Could Love You More",
+     "writers": [
+      "Rusty Gabbard"
+     ],
+     "singles": [
+      "Columbia 21299"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "52",
+     "masters": [
+      "NASH 1793-1",
+      "CO 51092"
+     ],
+     "title": "What If He Don't Love You (Like I Do)",
+     "writers": [
+      "Rusty Gabbard",
+      "Don Helms"
+     ],
+     "singles": [
+      "Columbia 21299"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 28, 1954",
+   "details": "08:00-11:30",
+   "place": "Castle Studio at the Tulane Hotel, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "John Thomas 'Tommy' Hill",
+     "role": "guitar"
+    },
+    {
+     "name": "Herman Bland 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas 'Tom' Pritchard",
+     "role": "bass"
+    },
+    {
+     "name": "Jimmy Dennis",
+     "role": "drums"
+    },
+    {
+     "name": "James 'Jim' Biggar",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Kenneth 'Big Red' Hayes",
+     "role": "fiddle"
+    },
+    {
+     "name": "Bob Heppler",
+     "role": "fiddle"
+    },
+    {
+     "name": "Milburn Winston 'Bernie' Annett",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "53",
+     "masters": [
+      "NASH 1894",
+      "CO 51868"
+     ],
+     "title": "If You Don't, Somebody Else Will",
+     "writers": [
+      "Johnny Mathis",
+      "Jimmy Fautheree",
+      "Geraldine Hamilton"
+     ],
+     "singles": [
+      "Columbia 21315"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "54",
+     "masters": [
+      "NASH 1895",
+      "CO 51869"
+     ],
+     "title": "I'm Alone Because I Love You",
+     "writers": [
+      "Joe Young"
+     ],
+     "singles": [
+      "Columbia 21354"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "55",
+     "masters": [
+      "NASH 1896",
+      "CO 51870"
+     ],
+     "title": "Oh Yes Darling",
+     "writers": [
+      "Jerry Organ",
+      "Ray Price"
+     ],
+     "singles": [
+      "Columbia 21315"
+     ],
+     "albums": [
+      "HL 7372"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "56",
+     "masters": [
+      "NASH 1897",
+      "CO 51871"
+     ],
+     "title": "One Broken Heart (Don't Mean A Thing)",
+     "writers": [
+      "Buddy Killen"
+     ],
+     "singles": [
+      "Columbia 21354"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 27, 1955",
+   "details": "16:00-22:00",
+   "place": "Jim Beck Studio, 1101 Ross Avenue, Dallas, Texas",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Clifton Howard 'Van Howard' Vandevender",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "Donald H. 'Don' Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Paul Buskirk",
+     "role": "mandolin"
+    },
+    {
+     "name": "Eddie Duncan",
+     "role": "bass"
+    },
+    {
+     "name": "Jimmy Dennis",
+     "role": "drums"
+    },
+    {
+     "name": "Jimmy Belken",
+     "role": "fiddle"
+    },
+    {
+     "name": "Johnny Gimble",
+     "role": "fiddle"
+    },
+    {
+     "name": "Johnny Manson",
+     "role": "fiddle"
+    },
+    {
+     "name": "Milburn Winston 'Bernie' Annett",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "57",
+     "masters": [
+      "JB 286-1",
+      "CO 53367"
+     ],
+     "title": "Sweet Little Miss Blue Eyes",
+     "writers": [
+      "Don Helms",
+      "Merle Taylor"
+     ],
+     "singles": [
+      "Columbia 21402"
+     ],
+     "albums": [
+      "HL 7372"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "58",
+     "masters": [
+      "JB 287-2",
+      "CO 53368"
+     ],
+     "title": "The Way She Got Away",
+     "writers": [
+      "Red Murrell"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "59",
+     "masters": [
+      "JB 288-3",
+      "CO 53369"
+     ],
+     "title": "Let Me Talk To You",
+     "writers": [
+      "Danny Dill",
+      "Don Davis"
+     ],
+     "singles": [
+      "Columbia 21402"
+     ],
+     "albums": [
+      "HL 7372"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "60",
+     "masters": [
+      "JB 289-1",
+      "CO 53370"
+     ],
+     "title": "Call The Lord And He'll Be There",
+     "writers": [
+      "Van Howard"
+     ],
+     "singles": [
+      "Columbia 21404"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "61",
+     "masters": [
+      "JB 290-2",
+      "CO 53371"
+     ],
+     "title": "A Man Called Peter",
+     "writers": [
+      "Charles Tobias",
+      "Max Stein",
+      "Ken Sloan"
+     ],
+     "singles": [
+      "Columbia 21404"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 8, 1955",
+   "details": "12:00-15:00 & 15:30-17:30",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Clifton Howard 'Van Howard' Vandevender",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "Herman Bland 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "Earl Scruggs",
+     "role": "banjo (1 session only)"
+    },
+    {
+     "name": "Donald H. 'Don' Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Floyd T. 'Lightnin'' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Jimmy Dennis",
+     "role": "drums"
+    },
+    {
+     "name": "Gene Gasaway",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Johnny Manson",
+     "role": "fiddle"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Milburn Winston 'Bernie' Annett",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "62",
+     "masters": [
+      "OB 1018",
+      "CO 53709"
+     ],
+     "title": "As Strange As It Seems (I Still Love You)",
+     "writers": [
+      "Don Helms",
+      "Merle Taylor"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "63",
+     "masters": [
+      "OB 1019",
+      "CO 53710"
+     ],
+     "title": "I Can't Go Home Like This",
+     "writers": [
+      "Nellie Wallace"
+     ],
+     "singles": [
+      "Columbia 21442"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "64",
+     "masters": [
+      "OB 1020",
+      "CO 53711"
+     ],
+     "title": "Don't You Know Me Any More",
+     "writers": [
+      "Vik Luker"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "65",
+     "masters": [
+      "OB 1021",
+      "CO 53712"
+     ],
+     "title": "I Don't Want It On My Conscience",
+     "writers": [
+      "Vernon Claud",
+      "Jerry Organ"
+     ],
+     "singles": [
+      "Columbia 21442"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 28, 1955",
+   "details": "20:30-23:00; 20:30-00:30*",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader*"
+    },
+    {
+     "name": "Clifton Howard 'Van Howard' Vandevender",
+     "role": "guitar*"
+    },
+    {
+     "name": "Herman Bland 'Pete' Wade",
+     "role": "guitar*"
+    },
+    {
+     "name": "Donald H. 'Don' Helms",
+     "role": "steel guitar*"
+    },
+    {
+     "name": "William Doyce 'Buddy' Killen",
+     "role": "bass*"
+    },
+    {
+     "name": "Jimmy Dennis",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle*"
+    },
+    {
+     "name": "Gordon Terry",
+     "role": "fiddle"
+    },
+    {
+     "name": "Gordon Stoker",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "66",
+     "masters": [
+      "OB 1054",
+      "CO 54147"
+     ],
+     "title": "Run Boy",
+     "writers": [
+      "Hy Heath"
+     ],
+     "singles": [
+      "Columbia 21474"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "67",
+     "masters": [
+      "OB 1055",
+      "CO 54148"
+     ],
+     "title": "You Never Will Be True",
+     "writers": [
+      "Ray Price"
+     ],
+     "singles": [
+      "Columbia 21474"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "68",
+     "masters": [
+      "OB 1056",
+      "CO 54149"
+     ],
+     "title": "Don't Tempt Me",
+     "writers": [
+      "Felice & Boudleaux Bryant"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "69",
+     "masters": [
+      "OB 1057",
+      "CO 54150"
+     ],
+     "title": "Slowly Dying",
+     "writers": [
+      "Al Horn"
+     ],
+     "albums": [
+      "Rou SS 22"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book gives the second time of this session as 20:30-00:30*. Praguefrank's discography has 23:30-00:30."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 1, 1956",
+   "details": "22:30-01:30",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Jack H. Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton Howard 'Van Howard' Vandevender",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "Herman Bland 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "William Doyce 'Buddy' Killen",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "70",
+     "masters": [
+      "OB 1086",
+      "CO 55807"
+     ],
+     "title": "Crazy Arms",
+     "writers": [
+      "Charles Seals",
+      "Ralph Mooney"
+     ],
+     "singles": [
+      "Columbia 21510"
+     ],
+     "albums": [
+      "CL 1257",
+      "CL 1566",
+      "CL 2339"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Tracks from CL 2339 are on disc 9 of the CD set, which has Crazy Arms a second time. The book has no separate entry for that LP track."
+      }
+     ]
+    },
+    {
+     "number": "71",
+     "masters": [
+      "OB 1087",
+      "CO 55808"
+     ],
+     "title": "You Done Me Wrong",
+     "writers": [
+      "Ray Price",
+      "Shirley Jones"
+     ],
+     "singles": [
+      "Columbia 21510"
+     ],
+     "albums": [
+      "CL 1566"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "72",
+     "masters": [
+      "OB 1088",
+      "CO 55809"
+     ],
+     "title": "Wild And Wicked World",
+     "writers": [
+      "J.D. Miller"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 22, 1956",
+   "details": "21:30-01:30",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Charles 'Charlie' Louvin",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton Howard 'Van Howard' Vandevender",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "Herman Bland 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "William Jackson 'Jack' Evins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "William Doyce 'Buddy' Killen",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas C. 'T. Tommy' Cutrer",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "73",
+     "masters": [
+      "OB 1142",
+      "CO 56463"
+     ],
+     "title": "Crazy",
+     "writers": [
+      "Benny Martin",
+      "Del Wood"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "74",
+     "masters": [
+      "OB 1143",
+      "CO 56464"
+     ],
+     "title": "Are You Wasting My Time",
+     "writers": [
+      "Ira & Charles Louvin"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "75",
+     "masters": [
+      "OB 1144",
+      "CO 56465"
+     ],
+     "title": "Fallin', Fallin', Fallin'",
+     "writers": [
+      "Deckelman",
+      "Miller",
+      "Gouillot"
+     ],
+     "albums": [
+      "Rou SS 22"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "76",
+     "masters": [
+      "OB 1145",
+      "CO 56466"
+     ],
+     "title": "Wasted Words",
+     "writers": [
+      "Don Gibson"
+     ],
+     "singles": [
+      "Columbia 21562"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 3, 1956",
+   "details": "22:00-01:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton Howard 'Van Howard' Vandevender",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "William Jackson 'Jack' Evins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "William Doyce 'Buddy' Killen",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "fiddle/mandolin"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "fiddle"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "77",
+     "masters": [
+      "OB 1162",
+      "CO 56465-2"
+     ],
+     "title": "Fallin', Fallin', Fallin'",
+     "writers": [
+      "Deckelman",
+      "Miller",
+      "Gouillot"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "78",
+     "masters": [
+      "OB 1163",
+      "CO 56466-2"
+     ],
+     "title": "Wasted Words",
+     "writers": [
+      "Don Gibson"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 3, 1956",
+   "details": "19:00-22:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Samuel Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton Howard 'Van Howard' Vandevender",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald H. 'Don' Helms",
+     "role": "steel guitar"
+    },
+    {
+     "name": "William Doyce 'Buddy' Killen",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "79",
+     "masters": [
+      "OB 1167",
+      "CO 56853"
+     ],
+     "title": "I've Got A New Heartache",
+     "writers": [
+      "Wayne Walker"
+     ],
+     "singles": [
+      "Columbia 21562"
+     ],
+     "albums": [
+      "CL 1257",
+      "CL 1566"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "80",
+     "masters": [
+      "OB 1168",
+      "CO 56854"
+     ],
+     "title": "Don't Do This To Me",
+     "writers": [
+      "Webb Pierce",
+      "Ray Price"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank's discography gives CO 56863 and CO 56864 for nos. 79 and 80. The book prints CO 56853 and CO 56854. Not resolved."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 13, 1957",
+   "details": "19:00-23:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Clifton Howard 'Van Howard' Vandevender",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "William Jackson 'Jack' Evins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "William Doyce 'Buddy' Killen",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "81",
+     "masters": [
+      "OB 1285",
+      "CO 57487"
+     ],
+     "title": "Letters Have No Arms",
+     "writers": [
+      "Arbie Gibson",
+      "Ernest Tubb"
+     ],
+     "singles": [
+      "Columbia EP B 1015-2"
+     ],
+     "albums": [
+      "CL 1015"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "82",
+     "masters": [
+      "OB 1286",
+      "CO 57488"
+     ],
+     "title": "I'll Sail My Ship Alone",
+     "writers": [
+      "Moon Mullican"
+     ],
+     "singles": [
+      "Columbia EP B 1015-3"
+     ],
+     "albums": [
+      "CL 1015"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "83",
+     "masters": [
+      "OB 1287",
+      "CO 57489"
+     ],
+     "title": "A Mansion On The Hill",
+     "writers": [
+      "Fred Rose",
+      "Hank Williams"
+     ],
+     "singles": [
+      "Columbia EP B 1015-3"
+     ],
+     "albums": [
+      "CL 1015"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "84",
+     "masters": [
+      "OB 1288",
+      "CO 57490"
+     ],
+     "title": "I Can't Help It",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "Columbia EP B 1015-3"
+     ],
+     "albums": [
+      "CL 1015"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "85",
+     "masters": [
+      "OB 1289",
+      "CO 57491"
+     ],
+     "title": "Remember Me (I'm The One Who Loves You)",
+     "writers": [
+      "Stuart Hamblen"
+     ],
+     "singles": [
+      "Columbia EP B 1015-2"
+     ],
+     "albums": [
+      "CL 1015"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "86",
+     "masters": [
+      "OB 1290",
+      "CO 57492"
+     ],
+     "title": "I Saw My Castles Fall Today",
+     "writers": [
+      "Ray Price",
+      "Rex Griffin"
+     ],
+     "singles": [
+      "Columbia EP B 1015-2"
+     ],
+     "albums": [
+      "CL 1015"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "87",
+     "masters": [
+      "OB 1291",
+      "CO 57493"
+     ],
+     "title": "Let Me Talk To You",
+     "writers": [
+      "Danny Dill",
+      "Don Davis"
+     ],
+     "singles": [
+      "Columbia EP B 1015-1"
+     ],
+     "albums": [
+      "CL 1015"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "88",
+     "masters": [
+      "OB 1292",
+      "CO 57494"
+     ],
+     "title": "Please Don't Leave Me",
+     "writers": [
+      "Wayne Walker"
+     ],
+     "singles": [
+      "Columbia 40889"
+     ],
+     "albums": [
+      "HL 7440"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 6, 1957",
+   "details": "20:00-24:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Clifton Howard 'Van Howard' Vandevender",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "James Edward Selph",
+     "role": "guitar"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "William Jackson 'Jack' Evins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "William Doyce 'Buddy' Killen",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "89",
+     "masters": [
+      "OB 1308",
+      "CO 57618"
+     ],
+     "title": "Blues Stay Away From Me",
+     "writers": [
+      "A. Delmore",
+      "R. Delmore",
+      "Raney",
+      "Glover"
+     ],
+     "singles": [
+      "Columbia EP B 1015-1"
+     ],
+     "albums": [
+      "CL 1015"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "90",
+     "masters": [
+      "OB 1309",
+      "CO 57619"
+     ],
+     "title": "Pins And Needles (In My Heart)",
+     "writers": [
+      "Floyd Jenkins"
+     ],
+     "singles": [
+      "Columbia EP B 1015-3"
+     ],
+     "albums": [
+      "CL 1015"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "91",
+     "masters": [
+      "OB 1310",
+      "CO 57620"
+     ],
+     "title": "I Love You Because",
+     "writers": [
+      "Leon Payne"
+     ],
+     "singles": [
+      "Columbia EP B 1015-1"
+     ],
+     "albums": [
+      "CL 1015"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "92",
+     "masters": [
+      "OB 1311",
+      "CO 57621"
+     ],
+     "title": "Many Tears Ago",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "Columbia EP B 1015-1"
+     ],
+     "albums": [
+      "CL 1015"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 7, 1957",
+   "details": "19:30-01:30",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton Howard 'Van Howard' Vandevender",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "93",
+     "masters": [
+      "OB 1312",
+      "CO 57622"
+     ],
+     "title": "I'll Be There (When You Get Lonely)",
+     "writers": [
+      "Dave Burgess"
+     ],
+     "singles": [
+      "Columbia 40889"
+     ],
+     "albums": [
+      "CL 1566"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "94",
+     "masters": [
+      "OB 1313",
+      "CO 57623"
+     ],
+     "title": "It's All Your Fault",
+     "writers": [
+      "Wayne Walker"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "95",
+     "masters": [
+      "OB 1314",
+      "CO 57624"
+     ],
+     "title": "My Shoes Keep Walking Back To You",
+     "writers": [
+      "Lee Ross",
+      "Bob Wills"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "96",
+     "masters": [
+      "OB 1315",
+      "CO 57625"
+     ],
+     "title": "Faded Love",
+     "writers": [
+      "John Wills",
+      "Bob Wills"
+     ],
+     "singles": [
+      "Columbia EP B 1015-2"
+     ],
+     "albums": [
+      "CL 1015"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 22, 1957",
+   "details": "23:00-02:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton Howard 'Van Howard' Vandevender",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Floyd T. 'Lightnin'' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Farris Coursey",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "97",
+     "masters": [
+      "OB 1351",
+      "CO 58217"
+     ],
+     "title": "Gone",
+     "writers": [
+      "Smokey Rogers"
+     ],
+     "singles": [
+      "Columbia EP B 2137"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "98",
+     "masters": [
+      "OB 1352",
+      "CO 58218"
+     ],
+     "title": "Bye Bye Love",
+     "writers": [
+      "Boudleaux & Felice Bryant"
+     ],
+     "singles": [
+      "Columbia EP B 2137"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "99",
+     "masters": [
+      "OB 1353",
+      "CO 58219"
+     ],
+     "title": "Four Walls",
+     "writers": [
+      "Marvin Moore",
+      "George Campbell"
+     ],
+     "singles": [
+      "Columbia EP B 2137"
+     ],
+     "albums": [
+      "HL 7372"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "100",
+     "masters": [
+      "OB 1354",
+      "CO 58220"
+     ],
+     "title": "A Fallen Star",
+     "writers": [
+      "James Joiner"
+     ],
+     "singles": [
+      "Columbia EP B 2137"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 24, 1957",
+   "details": "23:00-02:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton Howard 'Van Howard' Vandevender",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "James 'Spider' Wilson",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Floyd T. 'Lightnin'' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Douglas G. Kirkham",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "101",
+     "masters": [
+      "OB 1359",
+      "CO 58250"
+     ],
+     "title": "It's All Your Fault",
+     "writers": [
+      "Wayne Walker"
+     ],
+     "singles": [
+      "Columbia 41105"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "102",
+     "masters": [
+      "OB 1360",
+      "CO 58251"
+     ],
+     "title": "My Shoes Keep Walking Back To You",
+     "writers": [
+      "Lee Ross",
+      "Bob Wills"
+     ],
+     "singles": [
+      "Columbia 40951"
+     ],
+     "albums": [
+      "CL 1566"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "OB 1361",
+      "CO 58252"
+     ],
+     "title": "Don't Do This To Me",
+     "writers": [
+      "George Jones"
+     ],
+     "singles": [
+      "Columbia 40951"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The writer differs from no. 80, a recording with the same title credited to Webb Pierce and Ray Price."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 11, 1957",
+   "details": "20:00-23:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Clifton Howard 'Van Howard' Vandevender",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Floyd T. 'Lightnin'' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "104",
+     "masters": [
+      "OB 1462",
+      "CO 60041"
+     ],
+     "title": "Wall Of Tears",
+     "writers": [
+      "Wayne Walker"
+     ],
+     "singles": [
+      "Columbia 41374"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "105",
+     "masters": [
+      "OB 1463",
+      "CO 60042"
+     ],
+     "title": "Curtain In The Window",
+     "writers": [
+      "Lee Ross"
+     ],
+     "singles": [
+      "Columbia 41105"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "106",
+     "masters": [
+      "OB 1464",
+      "CO 60043"
+     ],
+     "title": "Talk To Your Conscience",
+     "writers": [
+      "Glen Parks"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 4, 1958",
+   "details": "19:00-22:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Benny Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton Howard 'Van Howard' Vandevender",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Floyd T. 'Lightnin'' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "107",
+     "masters": [
+      "OB 1490",
+      "CO 60187"
+     ],
+     "title": "There'll Be No Teardrops Tonight",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CL 1148"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "OB 1491",
+      "CO 60188"
+     ],
+     "title": "Driftwood On The River",
+     "writers": [
+      "John Klenner",
+      "Bob Miller"
+     ],
+     "albums": [
+      "CL 1148"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "109",
+     "masters": [
+      "OB 1492",
+      "CO 60189"
+     ],
+     "title": "Deep Water",
+     "writers": [
+      "Fred Rose"
+     ],
+     "albums": [
+      "CL 1148"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "110",
+     "masters": [
+      "OB 1493",
+      "CO 60190"
+     ],
+     "title": "I'll Keep On Loving You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "CL 1148",
+      "HL 7440"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 4, 1958",
+   "details": "22:15-01:15",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton Howard 'Van Howard' Vandevender",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Floyd T. 'Lightnin'' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Benny Martin",
+     "role": "fiddle"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "111",
+     "masters": [
+      "OB 1494",
+      "CO 60191"
+     ],
+     "title": "I Love You So Much, It Hurts",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "CL 1148"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "OB 1495",
+      "CO 60192"
+     ],
+     "title": "I Told You So",
+     "writers": [
+      "Rex Griffin",
+      "Jimmie Davis"
+     ],
+     "albums": [
+      "CL 1148"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "113",
+     "masters": [
+      "OB 1496",
+      "CO 60193"
+     ],
+     "title": "Ice Cold Heart",
+     "writers": [
+      "Benny Martin"
+     ],
+     "albums": [
+      "CL 1148"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "114",
+     "masters": [
+      "OB 1497",
+      "CO 60194"
+     ],
+     "title": "I've Gotta Have My Baby Back",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "CL 1148",
+      "HL 7440"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 5, 1958",
+   "details": "01:30-04:30",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Clifton Howard 'Van Howard' Vandevender",
+     "role": "guitar/harmony vocal"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Floyd T. 'Lightnin'' Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Benny Martin",
+     "role": "fiddle"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "115",
+     "masters": [
+      "OB 1498",
+      "CO 60195"
+     ],
+     "title": "Please Don't Leave Me",
+     "writers": [
+      "Jesse Ashlock"
+     ],
+     "albums": [
+      "CL 1148"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The writer differs from no. 88, a recording with the same title credited to Wayne Walker."
+      }
+     ]
+    },
+    {
+     "number": "116",
+     "masters": [
+      "OB 1499",
+      "CO 60196"
+     ],
+     "title": "Talk To Your Heart",
+     "writers": [
+      "C.M. Bradley",
+      "Louise Ulrich"
+     ],
+     "albums": [
+      "CL 1148"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "117",
+     "masters": [
+      "OB 1500",
+      "CO 60197"
+     ],
+     "title": "I'm Tired",
+     "writers": [
+      "Ray Price",
+      "Mel Tillis"
+     ],
+     "albums": [
+      "CL 1148"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "OB 1501",
+      "CO 60198"
+     ],
+     "title": "Wondering",
+     "writers": [
+      "Joe Werner"
+     ],
+     "albums": [
+      "CL 1148"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 6, 1958",
+   "details": "22:00-01:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Roger Miller",
+     "role": "guitar"
+    },
+    {
+     "name": "Samuel Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Velma Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "William Jackson 'Jack' Evins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "119",
+     "masters": [
+      "OB 1565",
+      "CO 60871"
+     ],
+     "title": "Walkin' The Floor",
+     "writers": [
+      "Lance Guynes",
+      "Bobby Bare"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "OB 1566",
+      "CO 60872"
+     ],
+     "title": "Invitation To The Blues",
+     "writers": [
+      "Roger Miller"
+     ],
+     "singles": [
+      "Columbia 41191"
+     ],
+     "albums": [
+      "CL 1566"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "121",
+     "masters": [
+      "OB 1567",
+      "CO 60873"
+     ],
+     "title": "I've Got To Know",
+     "writers": [
+      "Roger Miller",
+      "Ray Price"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "122",
+     "masters": [
+      "OB 1568",
+      "CO 60874"
+     ],
+     "title": "Heartaches Must Be Your Name",
+     "writers": [
+      "Ray Price"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "Walkin' The Floor was rerecorded as I'm Walkin' Slow (And Thinking 'bout Her)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 29, 1958",
+   "details": "19:00-22:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Roger Miller",
+     "role": "guitar"
+    },
+    {
+     "name": "Samuel Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "123",
+     "masters": [
+      "OB 1585-3",
+      "CO 60840"
+     ],
+     "title": "City Lights",
+     "writers": [
+      "Bill Anderson"
+     ],
+     "singles": [
+      "Columbia 41191"
+     ],
+     "albums": [
+      "CS 8866/CL 1566"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "123A",
+     "masters": [
+      "OB 1585-26",
+      "CO 60840"
+     ],
+     "title": "City Lights",
+     "writers": [
+      "Bill Anderson"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 18, 1958",
+   "details": "23:00-03:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Velma Williams Smith",
+     "role": "guitar"
+    },
+    {
+     "name": "William Jackson 'Jack' Evins",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Grover 'Shorty' Lavender",
+     "role": "fiddle"
+    },
+    {
+     "name": "Dale Potter",
+     "role": "fiddle"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "124",
+     "masters": [
+      "OB 1709-24",
+      "CO 61853"
+     ],
+     "title": "Kissing Your Picture (Is So Cold)",
+     "writers": [
+      "Wayne Walker",
+      "Mel Tillis",
+      "Ray Price"
+     ],
+     "singles": [
+      "Columbia 41309"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "125",
+     "masters": [
+      "OB 1710-18",
+      "CO 61854"
+     ],
+     "title": "That's What Its Like To Be Lonesome",
+     "writers": [
+      "Bill Anderson"
+     ],
+     "singles": [
+      "Columbia 41309"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 29, 1959",
+   "details": "19:30-23:30",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Grover 'Shorty' Lavender",
+     "role": "fiddle"
+    },
+    {
+     "name": "Douglas G. 'Doug' Kirkham",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "126",
+     "masters": [
+      "OB 1753",
+      "CO 62219"
+     ],
+     "title": "Punish Me Tomorrow",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "127",
+     "masters": [
+      "OB 1754-11",
+      "CO 62220"
+     ],
+     "title": "Heartaches By The Number",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Columbia 41374"
+     ],
+     "albums": [
+      "CL 1566"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "OB 1755",
+      "CO 62221"
+     ],
+     "title": "Wild And Wicked World",
+     "writers": [
+      "J.D. Miller"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "129",
+     "masters": [
+      "OB 1756-10",
+      "CO 62222"
+     ],
+     "title": "Beyond The Last Mile",
+     "writers": [
+      "Rex Griffin"
+     ],
+     "albums": [
+      "HL 7440"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 31, 1959",
+   "details": "19:30-23:30",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Raymond 'Ray' Sanders",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Stephen F. 'Steve' Bess",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Grover 'Shorty' Lavender",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Williams",
+     "role": "fiddle"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "130",
+     "masters": [
+      "OB 1948-11",
+      "CO 62926"
+     ],
+     "title": "The Same Old Me",
+     "writers": [
+      "Fuzzy Owen"
+     ],
+     "singles": [
+      "Columbia 41477"
+     ],
+     "albums": [
+      "CS 8866/CL 1566"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "OB 1949-7",
+      "CO 62927"
+     ],
+     "title": "Under Your Spell Again",
+     "writers": [
+      "Buck Owens",
+      "Dusty Rhodes"
+     ],
+     "singles": [
+      "Columbia 41477"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "132",
+     "masters": [
+      "OB 1950-1",
+      "CO 63521"
+     ],
+     "title": "Broken Hearts Will Haunt Your Soul",
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "CO 63521 may be a misprint. The two titles before it are CO 62926 and CO 62927, and Praguefrank's discography has CO 62928."
+      },
+      {
+       "from": "editor",
+       "text": "The book prints empty brackets where the writer's name should be."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 3, 1960",
+   "details": "15:00-18:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Williams",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Grover 'Shorty' Lavender",
+     "role": "fiddle"
+    },
+    {
+     "name": "Stephen F. 'Steve' Bess",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "133",
+     "masters": [
+      "OB 2071-10",
+      "CO 64387"
+     ],
+     "title": "One More Time",
+     "writers": [
+      "Mel Tillis"
+     ],
+     "singles": [
+      "Columbia 41590"
+     ],
+     "albums": [
+      "CS 8866/CL 1566"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "OB 2072-9",
+      "CO 64388"
+     ],
+     "title": "Who'll Be The First",
+     "writers": [
+      "Vern Stovall",
+      "Bobby George"
+     ],
+     "singles": [
+      "Columbia 41590"
+     ],
+     "albums": [
+      "CS 8866/CL 1566"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 4, 1960",
+   "details": "19:00-01:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Sam Hollingworth",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Joan Marie Mack",
+     "role": "cello"
+    },
+    {
+     "name": "W.O. Collins",
+     "role": "viola"
+    },
+    {
+     "name": "Howard R. Carpenter",
+     "role": "violin"
+    },
+    {
+     "name": "Solie Isaac Fott",
+     "role": "violin"
+    },
+    {
+     "name": "Lillian Vann Hunt",
+     "role": "violin"
+    },
+    {
+     "name": "Wilda Tinsley",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "135",
+     "masters": [
+      "OB 2111-8",
+      "CO 64782"
+     ],
+     "title": "The Old Rugged Cross",
+     "writers": [
+      "George Bennard"
+     ],
+     "singles": [
+      "Columbia EP B 1494-2"
+     ],
+     "albums": [
+      "CL 1494/CS 8285"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "136",
+     "masters": [
+      "OB 2112-1",
+      "CO 64783"
+     ],
+     "title": "In The Garden",
+     "writers": [
+      "C.A. Miles"
+     ],
+     "singles": [
+      "Columbia EP B 1494-1"
+     ],
+     "albums": [
+      "CL 1494/CS 8285"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "137",
+     "masters": [
+      "OB 2113-6",
+      "CO 64784"
+     ],
+     "title": "How Big Is God",
+     "writers": [
+      "Stuart Hamblen"
+     ],
+     "singles": [
+      "Columbia EP B 1494-2"
+     ],
+     "albums": [
+      "CL 1494/CS 8285"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "138",
+     "masters": [
+      "OB 2114-11",
+      "CO 64785"
+     ],
+     "title": "Until Then",
+     "writers": [
+      "Stuart Hamblen"
+     ],
+     "singles": [
+      "Columbia EP B 1494-3"
+     ],
+     "albums": [
+      "CL 1494/CS 8285"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 9, 1960",
+   "details": "20:30-02:30",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Byron T. Bach",
+     "role": "cello"
+    },
+    {
+     "name": "Brenton Bolden Banks",
+     "role": "violin"
+    },
+    {
+     "name": "W.O. Collins",
+     "role": "viola"
+    },
+    {
+     "name": "Howard R. Carpenter",
+     "role": "violin"
+    },
+    {
+     "name": "Lillian Vann Hunt",
+     "role": "violin"
+    },
+    {
+     "name": "Vernal E. Richardson",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "139",
+     "masters": [
+      "OB 2126-13",
+      "CO 64792"
+     ],
+     "title": "Help Though My Unbelief",
+     "writers": [
+      "Suzy Hamblen"
+     ],
+     "singles": [
+      "Columbia EP B 1494-1"
+     ],
+     "albums": [
+      "CL 1494/CS 8285"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "140",
+     "masters": [
+      "OB 2127-13",
+      "CO 64793"
+     ],
+     "title": "When I Take My Vacation In Heaven",
+     "writers": [
+      "H. Buffum"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "141",
+     "masters": [
+      "OB 2128-12",
+      "CO 64794"
+     ],
+     "title": "Faith",
+     "writers": [
+      "Dick Glasser",
+      "Joe Johnson"
+     ],
+     "singles": [
+      "Columbia EP B 1494-1"
+     ],
+     "albums": [
+      "CL 1494/CS 8285"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "142",
+     "masters": [
+      "OB 2129-16",
+      "CO 64795"
+     ],
+     "title": "Rock Of Ages",
+     "writers": [
+      "Public Domain"
+     ],
+     "singles": [
+      "Columbia EP B 1494-1"
+     ],
+     "albums": [
+      "CL 1494/CS 8285"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 13, 1960",
+   "details": "22:30-04:30",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Walter L. 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Byron T. Bach",
+     "role": "cello"
+    },
+    {
+     "name": "W.O. Collins",
+     "role": "viola"
+    },
+    {
+     "name": "Brenton Bolden Banks",
+     "role": "violin"
+    },
+    {
+     "name": "Howard R. Carpenter",
+     "role": "violin"
+    },
+    {
+     "name": "Lillian Vann Hunt",
+     "role": "violin"
+    },
+    {
+     "name": "Vernal E. Richardson",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "143",
+     "masters": [
+      "OB 2138-6",
+      "CO 64804"
+     ],
+     "title": "Softy And Tenderly",
+     "writers": [
+      "Public Domain"
+     ],
+     "singles": [
+      "Columbia EP B 1494-3"
+     ],
+     "albums": [
+      "CL 1494/CS 8285"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "144",
+     "masters": [
+      "OB 2139-15",
+      "CO 64805"
+     ],
+     "title": "When The Roll Is Called Up Yonder",
+     "writers": [
+      "Public Domain"
+     ],
+     "singles": [
+      "Columbia EP B 1494-2"
+     ],
+     "albums": [
+      "CL 1494/CS 8285"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "145",
+     "masters": [
+      "OB 2140-8",
+      "CO 64806"
+     ],
+     "title": "Just As I Am",
+     "writers": [
+      "Public Domain"
+     ],
+     "singles": [
+      "Columbia EP B 1494-2"
+     ],
+     "albums": [
+      "CL 1494/CS 8285"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "146",
+     "masters": [
+      "OB 2141-13",
+      "CO 64807"
+     ],
+     "title": "Where He Leads Me (I Will Follow)",
+     "writers": [
+      "Public Domain"
+     ],
+     "singles": [
+      "Columbia EP B 1494-3"
+     ],
+     "albums": [
+      "CL 1494/CS 8285"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "147",
+     "masters": [
+      "OB 2142-13",
+      "CO 64808"
+     ],
+     "title": "Now The Day Is Over",
+     "writers": [
+      "Public Domain"
+     ],
+     "singles": [
+      "Columbia EP B 1494-3"
+     ],
+     "albums": [
+      "CL 1494/CS 8285"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 11, 1960",
+   "details": "19:30-22:30",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Samuel Pruett",
+     "role": "guitar"
+    },
+    {
+     "name": "Donald 'Donny Young' 'Johnny Paycheck' Lytle",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle/leader"
+    },
+    {
+     "name": "Stephen F. 'Steve' Bess",
+     "role": "drums"
+    },
+    {
+     "name": "Marvin H. Hughes",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "148",
+     "masters": [
+      "OB 2243-4",
+      "CO 65000"
+     ],
+     "title": "I Can't Run Away From Myself",
+     "writers": [
+      "Ray Price",
+      "Hank Cochran"
+     ],
+     "singles": [
+      "Columbia 41767"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "149",
+     "masters": [
+      "OB 2244-9",
+      "CO 65205"
+     ],
+     "title": "I Wish I Could Fall In Love Today",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Columbia 41767"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "CO 65205 does not follow no. 148 (CO 65000), although the OB numbers are consecutive. Praguefrank's discography has the same two numbers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 12, 1961",
+   "details": "19:30-23:30",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Donald 'Donny Young' 'Johnny Paycheck' Lytle",
+     "role": "guitar"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Grover 'Shorty' Lavender",
+     "role": "guitar"
+    },
+    {
+     "name": "Stephen F. 'Steve' Bess",
+     "role": "drums"
+    },
+    {
+     "name": "Hargus M. 'Pig' Robbins",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "150",
+     "masters": [
+      "OB 2377-4",
+      "CO 65993"
+     ],
+     "title": "Heart Over Mind",
+     "writers": [
+      "Mel Tillis"
+     ],
+     "singles": [
+      "Columbia 41947"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "151",
+     "masters": [
+      "OB 2378-9",
+      "CO 65994"
+     ],
+     "title": "The Twenty-Fourth Hour",
+     "writers": [
+      "Ray Price"
+     ],
+     "singles": [
+      "Columbia 41947"
+     ],
+     "albums": [
+      "CL 1971/CS 8771"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "152",
+     "masters": [
+      "OB 2379-1",
+      "CO 65995"
+     ],
+     "title": "I'm Walkin' Slow (And Thinking 'Bout Her)",
+     "writers": [
+      "Lance Guynes",
+      "Bobby Bare"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 12, 1961",
+   "details": "22:40-01:40 & 01:40-04:40",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Grady Martin & Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Walter 'Hank' 'Sugarfoot' Garland",
+     "role": "guitar (one session only)"
+    },
+    {
+     "name": "Willie H. Nelson",
+     "role": "guitar"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "Stephen F. 'Steve' Bess",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "153",
+     "masters": [
+      "OB 2563",
+      "CO 67543"
+     ],
+     "title": "Soft Rain",
+     "writers": [
+      "Ray Price"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "154",
+     "masters": [
+      "OB 2564",
+      "CO 67544"
+     ],
+     "title": "Here We Are Again",
+     "writers": [
+      "Wayne Walker"
+     ],
+     "singles": [
+      "Columbia 42132"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "155",
+     "masters": [
+      "OB 2565",
+      "CO 67545"
+     ],
+     "title": "You're Stronger Than Me",
+     "writers": [
+      "Hank Cochran",
+      "Jimmy Key"
+     ],
+     "albums": [
+      "CL 2189/CS 8989"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "156",
+     "masters": [
+      "OB 2566",
+      "CO 67546"
+     ],
+     "title": "This Cold War With You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 13, 1961",
+   "details": "20:30-03:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Grady Martin & Don Law",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Willie H. Nelson",
+     "role": "guitar"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob L. Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Stephen F. 'Steve' Bess",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "157",
+     "masters": [
+      "OB 2575",
+      "CO 67856"
+     ],
+     "title": "Soft Rain",
+     "writers": [
+      "Ray Price"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "157A",
+     "masters": [
+      "OB 2575",
+      "CO 67856"
+     ],
+     "title": "Soft Rain (harmony vocal overdub)",
+     "writers": [
+      "Ray Price"
+     ],
+     "singles": [
+      "Columbia 42132"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "158",
+     "masters": [
+      "OB 2576-17",
+      "CO 67857"
+     ],
+     "title": "Imagination's A Wonderful Thing",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "159",
+     "masters": [
+      "OB 2577-5",
+      "CO 67858"
+     ],
+     "title": "I'm Walkin' Slow (And Thinking 'Bout Her)",
+     "writers": [
+      "Lance Guynes",
+      "Bobby Bare"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 25, 1961",
+   "details": "14:00-18:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/contractor"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Willie H. Nelson",
+     "role": "guitar"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Cecil L. Brower",
+     "role": "fiddle (one session only)"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Stephen F. 'Steve' Bess",
+     "role": "drums"
+    },
+    {
+     "name": "Hargus M. 'Pig' Robbins",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "160",
+     "masters": [
+      "OB 2657-6",
+      "CO 68374"
+     ],
+     "title": "Whose Heart Are You Breaking Now",
+     "writers": [
+      "Floyd Jenkins"
+     ],
+     "albums": [
+      "CL 1756/CS 8556"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "161",
+     "masters": [
+      "OB 2658-2",
+      "CO 68375"
+     ],
+     "title": "Home In San Antone",
+     "writers": [
+      "Floyd Jenkins"
+     ],
+     "albums": [
+      "CL 1756/CS 8556"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "162",
+     "masters": [
+      "OB 2659-2",
+      "CO 68376"
+     ],
+     "title": "You Don't Care What Happens To Me",
+     "writers": [
+      "Fred Rose"
+     ],
+     "albums": [
+      "CL 1756/CS 8556"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "163",
+     "masters": [
+      "OB 2660-2",
+      "CO 68377"
+     ],
+     "title": "The Kind Of Love I Can't Forget",
+     "writers": [
+      "Jesse Ashlock"
+     ],
+     "albums": [
+      "CL 1756/CS 8556"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "164",
+     "masters": [
+      "OB 2661-4",
+      "CO 68378"
+     ],
+     "title": "A Maiden's Prayer",
+     "writers": [
+      "Bob Wills"
+     ],
+     "albums": [
+      "CL 1756/CS 8556"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "165",
+     "masters": [
+      "OB 2662",
+      "CO 68379"
+     ],
+     "title": "San Antonio Rose",
+     "writers": [
+      "Bob Wills"
+     ],
+     "albums": [
+      "CL 1756/CS 8556"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 25, 1961",
+   "details": "19:00-23:00",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/contractor"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Willie H. Nelson",
+     "role": "guitar"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Stephen F. 'Steve' Bess",
+     "role": "drums"
+    },
+    {
+     "name": "William Whitney 'Bill' Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "166",
+     "masters": [
+      "OB 2663-6",
+      "CO 68380"
+     ],
+     "title": "My Confession",
+     "writers": [
+      "Bob Wills"
+     ],
+     "albums": [
+      "CL 1756/CS 8556"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "167",
+     "masters": [
+      "OB 2664-3",
+      "CO 68381"
+     ],
+     "title": "Bubbles In My Beer",
+     "writers": [
+      "Cindy Walker",
+      "Bob Wills",
+      "Tommy Duncan"
+     ],
+     "albums": [
+      "CL 1756/CS 8556"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "168",
+     "masters": [
+      "OB 2665-6",
+      "CO 68382"
+     ],
+     "title": "Roly Poly",
+     "writers": [
+      "Fred Rose"
+     ],
+     "albums": [
+      "CL 1756/CS 8556"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "169",
+     "masters": [
+      "OB 2666-5",
+      "CO 68383"
+     ],
+     "title": "You Don't Love Me (But I'll Always Care)",
+     "writers": [
+      "Lou Wayne"
+     ],
+     "albums": [
+      "CL 1756/CS 8556"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "170",
+     "masters": [
+      "OB 2667-4",
+      "CO 68384"
+     ],
+     "title": "Time Changes Everything",
+     "writers": [
+      "Tommy Duncan"
+     ],
+     "albums": [
+      "CL 1756/CS 8556"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "171",
+     "masters": [
+      "OB 2668-6",
+      "CO 68385"
+     ],
+     "title": "Hang Your Head In Shame",
+     "writers": [
+      "Fred Rose",
+      "S. Nelson",
+      "E. Nelson"
+     ],
+     "albums": [
+      "CL 1756/CS 8556"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 7, 1962",
+   "details": "23:00-01:45/02:00-04:30",
+   "place": "Bradley Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Darrell McCall",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/contractor"
+    },
+    {
+     "name": "Willie H. Nelson",
+     "role": "guitar (one session only)"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Stephen F. 'Steve' Bess",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "172",
+     "masters": [
+      "OB 2754-10",
+      "CO 69305"
+     ],
+     "title": "I've Just Destroyed The World (I'm Living In)",
+     "writers": [
+      "Willie Nelson",
+      "Ray Price"
+     ],
+     "singles": [
+      "Columbia 42310"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "173",
+     "masters": [
+      "OB 2755-6",
+      "CO 69306"
+     ],
+     "title": "I'm Walkin' Slow (And Thinking 'Bout Her)",
+     "writers": [
+      "Lance Guynes",
+      "Bobby Bare"
+     ],
+     "singles": [
+      "Columbia 42518"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "174",
+     "masters": [
+      "OB 2756-9",
+      "CO 69307"
+     ],
+     "title": "Pride",
+     "writers": [
+      "Irene Stanton",
+      "Wayne Walker"
+     ],
+     "singles": [
+      "Columbia 42518"
+     ],
+     "albums": [
+      "CL 1971/CS 8771"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "175",
+     "masters": [
+      "OB 2757-2",
+      "CO 69308"
+     ],
+     "title": "Big Shoes",
+     "writers": [
+      "Justin Tubb"
+     ],
+     "singles": [
+      "Columbia 42310"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 26, 1962",
+   "details": "14:00-17:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar"
+    },
+    {
+     "name": "Arthur E. 'Art' Bishop",
+     "role": "guitar"
+    },
+    {
+     "name": "Darrell McCall",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Herman B. 'Pete' Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Jan Kurtis Skugstad",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Grover 'Shorty' Lavender",
+     "role": "fiddle"
+    },
+    {
+     "name": "Hargus M. 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Byron T. Bach",
+     "role": "violin"
+    },
+    {
+     "name": "Brenton Bolden Banks",
+     "role": "violin"
+    },
+    {
+     "name": "George T. Binkley III",
+     "role": "violin"
+    },
+    {
+     "name": "Cecil L. Brower",
+     "role": "violin"
+    },
+    {
+     "name": "Howard R. Carpenter",
+     "role": "violin"
+    },
+    {
+     "name": "Lillian Vann Hunt",
+     "role": "violin"
+    },
+    {
+     "name": "Vernal E. Richardson",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "176",
+     "masters": [
+      "CB 337-17",
+      "CO 76924"
+     ],
+     "title": "Walk Me To The Door",
+     "writers": [
+      "Conway Twitty"
+     ],
+     "singles": [
+      "Columbia 42658"
+     ],
+     "albums": [
+      "CL 2289/CS 9089"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints CS 9889 for this title and no. 177. The other entries for this LP have CS 9089, which is shown here and is the number in Both Sides Now's Columbia discography."
+      }
+     ]
+    },
+    {
+     "number": "177",
+     "masters": [
+      "CB 338-24",
+      "CO 76925"
+     ],
+     "title": "You Took Her Off My Hands",
+     "writers": [
+      "Wynn Stewart",
+      "Harlan Howard",
+      "Skeets McDonald"
+     ],
+     "singles": [
+      "Columbia 42658"
+     ],
+     "albums": [
+      "CL 2289/CS 9089"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 22, 1963",
+   "details": "19:00-21:30-22:00-01:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Arthur E. 'Art' Bishop",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Darrell McCall",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Grover 'Shorty' Lavender",
+     "role": "fiddle"
+    },
+    {
+     "name": "Hargus M. 'Pig' Robbins",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "178",
+     "masters": [
+      "CB 548-3",
+      "CO 77986"
+     ],
+     "title": "Lonely Street",
+     "writers": [
+      "Carl Belew",
+      "W.S. Stevenson",
+      "K. Sowder"
+     ],
+     "albums": [
+      "CL 1971/CS 8771"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "179",
+     "masters": [
+      "CB 549-3",
+      "CO 77987"
+     ],
+     "title": "The Wild Side Of Life",
+     "writers": [
+      "W. Warren",
+      "A.A. Carter"
+     ],
+     "albums": [
+      "CL 1971/CS 8771"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "180",
+     "masters": [
+      "CB 550-3",
+      "CO 77988"
+     ],
+     "title": "A Girl In The Night",
+     "writers": [
+      "Hank Thompson"
+     ],
+     "albums": [
+      "CL 1971/CS 8771"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "181",
+     "masters": [
+      "CB 551-3",
+      "CO 77989"
+     ],
+     "title": "Night Life",
+     "writers": [
+      "Willie Nelson"
+     ],
+     "albums": [
+      "CL 1971/CS 8771"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 24, 1963",
+   "details": "19:00-21:30-22:00-01:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Arthur E. 'Art' Bishop",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Grover 'Shorty' Lavender",
+     "role": "fiddle"
+    },
+    {
+     "name": "Hargus M. 'Pig' Robbins",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "182",
+     "masters": [
+      "CB 552-7",
+      "CO 77990"
+     ],
+     "title": "Sittin' And Thinkin'",
+     "writers": [
+      "Charlie Rich"
+     ],
+     "albums": [
+      "CL 1971/CS 8771"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "183",
+     "masters": [
+      "CB 553-8",
+      "CO 77991"
+     ],
+     "title": "There's No Fool Like A Young Fool",
+     "writers": [
+      "Bette Thomasson"
+     ],
+     "albums": [
+      "CL 1971/CS 8771"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "184",
+     "masters": [
+      "CB 554-1",
+      "CO 77992"
+     ],
+     "title": "This Cold War With You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "185",
+     "masters": [
+      "CB 555-8",
+      "CO 77993"
+     ],
+     "title": "Bright Lights And Blonde Haired Women",
+     "writers": [
+      "Eddie Kirk"
+     ],
+     "albums": [
+      "CL 1971/CS 8771"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "186",
+     "masters": [
+      "CB 556-4",
+      "CO 77994"
+     ],
+     "title": "If She Could See Me Now",
+     "writers": [
+      "Hank Cochran"
+     ],
+     "albums": [
+      "CL 1971/CS 8771"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "CB 554 was recorded as Iron Curtain."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 25, 1963",
+   "details": "23:00-02:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Arthur E. 'Art' Bishop",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Grover 'Shorty' Lavender",
+     "role": "fiddle"
+    },
+    {
+     "name": "Hargus M. 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Byron T. Bach",
+     "role": "violin"
+    },
+    {
+     "name": "Brenton Bolden Banks",
+     "role": "violin"
+    },
+    {
+     "name": "George T. Binkley III",
+     "role": "violin"
+    },
+    {
+     "name": "Cecil L. Brower",
+     "role": "violin"
+    },
+    {
+     "name": "Howard R. Carpenter",
+     "role": "violin"
+    },
+    {
+     "name": "Lillian Vann Hunt",
+     "role": "violin"
+    },
+    {
+     "name": "Vernal E. Richardson",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "187",
+     "masters": [
+      "CB 561-10",
+      "CO 77999"
+     ],
+     "title": "Are You Sure",
+     "writers": [
+      "Willie Nelson"
+     ],
+     "albums": [
+      "CL 1971/CS 8771",
+      "CL 2289/CS 9089"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book prints CL 2289/CS 9089 in the 45 rpm column, level with the lower line of this entry. It is an LP number and is shown here with the LPs. Both Sides Now's track list for that LP includes Are You Sure."
+      }
+     ]
+    },
+    {
+     "number": "188",
+     "masters": [
+      "CB 562-10",
+      "CO 78000"
+     ],
+     "title": "Let Me Talk To You",
+     "writers": [
+      "Danny Dill",
+      "Don Davis"
+     ],
+     "albums": [
+      "CL 1971/CS 8771"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 30, 1963",
+   "details": "23:15-02:45",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Darrell J. McCall",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Robert E. Preston",
+     "role": "drums"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Robert E. Preston",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Hargus M. 'Pig' Robbins",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "189",
+     "masters": [
+      "CB 642",
+      "CO 78594"
+     ],
+     "title": "Be A Good Girl",
+     "writers": [
+      "Baker Knight"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book lists Robert E. Preston twice in the personnel of this session."
+      }
+     ]
+    },
+    {
+     "number": "190",
+     "masters": [
+      "CB 643",
+      "CO 78595"
+     ],
+     "title": "Make The World Go Away",
+     "writers": [
+      "Hank Cochran"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "191",
+     "masters": [
+      "CB 644",
+      "CO 78596"
+     ],
+     "title": "A Way To Free Myself",
+     "writers": [
+      "Joe 'Red' Hayes"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 13, 1963",
+   "details": "14:00-17:00/17:00-19:15",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Hank Cochran",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter R. Haynes",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Robert E. Preston",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Grover 'Shorty' Lavender",
+     "role": "fiddle"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "192",
+     "masters": [
+      "CB 690-9",
+      "CO 78896"
+     ],
+     "title": "Make The World Go Away",
+     "writers": [
+      "Hank Cochran"
+     ],
+     "singles": [
+      "Columbia 42827"
+     ],
+     "albums": [
+      "CL 2289/CS 9089"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "193",
+     "masters": [
+      "CB 691-3",
+      "CO 78897"
+     ],
+     "title": "Let Me Talk To You",
+     "writers": [
+      "Danny Dill",
+      "Don Davis"
+     ],
+     "albums": [
+      "CL 2289/CS 9089"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "193A",
+     "masters": [
+      "CB 691-alt",
+      "CO 78897"
+     ],
+     "title": "Let Me Talk To You",
+     "writers": [
+      "Danny Dill",
+      "Don Davis"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "194",
+     "masters": [
+      "CB 692-7",
+      "CO 78898"
+     ],
+     "title": "A Way To Free Myself",
+     "writers": [
+      "Joe 'Red' Hayes"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "195",
+     "masters": [
+      "CB 693-5",
+      "CO 78899"
+     ],
+     "title": "I've Still Got Room (For One More Heartaches)",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank's discography has CO 78891. The book's CO 78899 follows nos. 192 to 194 in order."
+      },
+      {
+       "from": "source",
+       "text": "String section and vocal chorus overdubbed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 18, 1963",
+   "details": "19:00-22:30",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Jerry Glenn Kennedy",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "William Paul Ackerman",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Hargus M. 'Pig' Robbins",
+     "role": "piano"
+    },
+    {
+     "name": "Byron T. Bach",
+     "role": "violin"
+    },
+    {
+     "name": "Brenton Bolden Banks",
+     "role": "violin"
+    },
+    {
+     "name": "Cecil L. Brower",
+     "role": "violin"
+    },
+    {
+     "name": "Howard R. Carpenter",
+     "role": "violin"
+    },
+    {
+     "name": "Solie Isaac Fott",
+     "role": "violin"
+    },
+    {
+     "name": "Lillian Vann Hunt",
+     "role": "violin"
+    },
+    {
+     "name": "Martin Kathan",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "196",
+     "masters": [
+      "NCO 80094-3"
+     ],
+     "title": "That's All That Matters",
+     "writers": [
+      "Hank Cochran"
+     ],
+     "singles": [
+      "Columbia 42971"
+     ],
+     "albums": [
+      "CL 2289/CS 9089"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "197",
+     "masters": [
+      "NCO 80095-9"
+     ],
+     "title": "Burning Memories",
+     "writers": [
+      "Mel Tillis",
+      "Wayne Walker"
+     ],
+     "singles": [
+      "Columbia 42971"
+     ],
+     "albums": [
+      "CL 2289/CS 9089"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "198",
+     "masters": [
+      "NCO 80096-4"
+     ],
+     "title": "Each Time",
+     "writers": [
+      "Ray Price"
+     ],
+     "albums": [
+      "D/DS 157"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 6, 1964",
+   "details": "14:00-17:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Charles R. 'Charlie' Harris",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "John B. 'Johnny Bush' Shinn, III",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Jerry D. Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "199",
+     "masters": [
+      "NCO 80136-7"
+     ],
+     "title": "A Way To Free Myself",
+     "writers": [
+      "Joe 'Red' Hayes"
+     ],
+     "albums": [
+      "CL 2189/CS 8989"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "200",
+     "masters": [
+      "NCO 80137-3"
+     ],
+     "title": "How Long Is Forever",
+     "writers": [
+      "Willie Nelson"
+     ],
+     "albums": [
+      "CL 2189/CS 8989"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "201",
+     "masters": [
+      "NCO 80138-4"
+     ],
+     "title": "This Cold War With You",
+     "writers": [
+      "Floyd Tillman"
+     ],
+     "albums": [
+      "CL 2189/CS 8989",
+      "CL 2382/CS 9182"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 25, 1964",
+   "details": "18:00-21:00/22:00-01:00/01:30-04:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Charles R. 'Charlie' Harris",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "James Clayton 'Jimmy' Day",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "John B. 'Johnny Bush' Shinn, III",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Whitney 'Bill' Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "202",
+     "masters": [
+      "NCO 80180-4"
+     ],
+     "title": "Take Me As I Am (Or Let Me Go)",
+     "writers": [
+      "Boudleaux Bryant"
+     ],
+     "albums": [
+      "CL 2189/CS 8989"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "203",
+     "masters": [
+      "NCO 80181-6"
+     ],
+     "title": "All Right (I'll Sign The Papers)",
+     "writers": [
+      "Mel Tillis"
+     ],
+     "albums": [
+      "CL 2189/CS 8989"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "204",
+     "masters": [
+      "NCO 80182-6"
+     ],
+     "title": "I Fall To Pieces",
+     "writers": [
+      "Hank Cochran",
+      "Harlan Howard"
+     ],
+     "albums": [
+      "CL 2189/CS 8989"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "205",
+     "masters": [
+      "NCO 80183-2"
+     ],
+     "title": "Please Talk To My Heart",
+     "writers": [
+      "Johnny Mathis",
+      "Jimmy Fautheree"
+     ],
+     "singles": [
+      "Columbia 43086"
+     ],
+     "albums": [
+      "CL 2189/CS 8989"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "206",
+     "masters": [
+      "NCO 80184-2"
+     ],
+     "title": "Cold, Cold Heart",
+     "writers": [
+      "Hank Williams"
+     ],
+     "albums": [
+      "CL 2189/CS 8989"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "207",
+     "masters": [
+      "NCO 80185-10"
+     ],
+     "title": "Still",
+     "writers": [
+      "Bill Anderson"
+     ],
+     "albums": [
+      "CL 2189/CS 8989"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "208",
+     "masters": [
+      "NCO 80186-2"
+     ],
+     "title": "I Don't Know Why (I Keep Loving You)",
+     "writers": [
+      "Fred Carter, jr"
+     ],
+     "singles": [
+      "Columbia 43086"
+     ],
+     "albums": [
+      "CL 2189/CS 8989"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "209",
+     "masters": [
+      "NCO 80187-2"
+     ],
+     "title": "Same Old Memories",
+     "writers": [
+      "Tompall Glaser"
+     ],
+     "albums": [
+      "CL 2189/CS 8989"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 18, 1964",
+   "details": "14:00-17:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "John B. 'Johnny Bush' Shinn, III",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Byron T. Bach",
+     "role": "violin"
+    },
+    {
+     "name": "Brenton Bolden Banks",
+     "role": "violin"
+    },
+    {
+     "name": "Solie Isaac Fott",
+     "role": "violin"
+    },
+    {
+     "name": "Lillian Vann Hunt",
+     "role": "violin"
+    },
+    {
+     "name": "Martin Kathan",
+     "role": "violin"
+    },
+    {
+     "name": "Roby I. Story",
+     "role": "violin"
+    },
+    {
+     "name": "Wilda Tinsley",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "210",
+     "masters": [
+      "NCO 80684-5"
+     ],
+     "title": "Here Comes My Baby Back Again",
+     "writers": [
+      "Dottie West",
+      "Bill West"
+     ],
+     "singles": [
+      "Columbia 43162"
+     ],
+     "albums": [
+      "CL 2289/CS 9089"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "211",
+     "masters": [
+      "NCO 80685-6"
+     ],
+     "title": "Together Again",
+     "writers": [
+      "Buck Owens"
+     ],
+     "albums": [
+      "CL 2289/CS 9089"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 19, 1964",
+   "details": "14:00-17:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal/guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "John B. 'Johnny Bush' Shinn, III",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    },
+    {
+     "name": "Byron T. Bach",
+     "role": "violin"
+    },
+    {
+     "name": "Brenton Bolden Banks",
+     "role": "violin"
+    },
+    {
+     "name": "Solie Isaac Fott",
+     "role": "violin"
+    },
+    {
+     "name": "Lillian Vann Hunt",
+     "role": "violin"
+    },
+    {
+     "name": "Martin Kathan",
+     "role": "violin"
+    },
+    {
+     "name": "Roby I. Story",
+     "role": "violin"
+    },
+    {
+     "name": "Wilda Tinsley",
+     "role": "violin"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "212",
+     "masters": [
+      "NCO 80687-9"
+     ],
+     "title": "A Thing Called Sadness",
+     "writers": [
+      "Chuck Howard"
+     ],
+     "singles": [
+      "Columbia 43162"
+     ],
+     "albums": [
+      "CL 2289/CS 9089"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "213",
+     "masters": [
+      "NCO 80688-4"
+     ],
+     "title": "Soft Rain",
+     "writers": [
+      "Ray Price"
+     ],
+     "albums": [
+      "CL 2289/CS 9089"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "214",
+     "masters": [
+      "NCO 80689-5"
+     ],
+     "title": "Release Me",
+     "writers": [
+      "Eddie Miller"
+     ],
+     "albums": [
+      "CL 2289/CS 9089"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 7, 1964",
+   "details": "18:00-20:30/21:00-24:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "guitar or electric bass guitar"
+    },
+    {
+     "name": "Charles R. 'Charlie' Harris",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Pete Burke, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "John B. 'Johnny Bush' Shinn, III",
+     "role": "drums"
+    },
+    {
+     "name": "Francis Keith Coleman",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Wade Ray",
+     "role": "fiddle"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "215",
+     "masters": [
+      "NCO 80856-4"
+     ],
+     "title": "Devils's Dream",
+     "writers": [
+      "arr. Ray Price"
+     ],
+     "albums": [
+      "CL 2339/CS 9139"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "216",
+     "masters": [
+      "NCO 80857-3"
+     ],
+     "title": "Maiden's Prayer",
+     "writers": [
+      "arr. Ray Price"
+     ],
+     "albums": [
+      "CL 2339/CS 9139"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "217",
+     "masters": [
+      "NCO 80858-2"
+     ],
+     "title": "Linda Lou",
+     "writers": [
+      "Linda Price"
+     ],
+     "albums": [
+      "CL 2339/CS 9139"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "218",
+     "masters": [
+      "NCO 80859-6"
+     ],
+     "title": "Lil' Liza Jane",
+     "writers": [
+      "arr. Ray Price"
+     ],
+     "albums": [
+      "CL 2339/CS 9139"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "219",
+     "masters": [
+      "NCO 80860-3"
+     ],
+     "title": "Twinkle, Twinkle Little Star",
+     "writers": [
+      "arr. Ray Price"
+     ],
+     "albums": [
+      "CL 2339/CS 9139"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 8, 1964",
+   "details": "18:00-20:30/21:00-24:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Charles R. 'Charlie' Harris",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Pete Burke, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "John B. 'Johnny Bush' Shinn, III",
+     "role": "drums"
+    },
+    {
+     "name": "Francis Keith Coleman",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Wade Ray",
+     "role": "fiddle"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "220",
+     "masters": [
+      "NCO 80861-5"
+     ],
+     "title": "Rubber Dolly",
+     "writers": [
+      "arr. Ray Price"
+     ],
+     "albums": [
+      "CL 2339/CS 9139"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "221",
+     "masters": [
+      "NCO 80862-4"
+     ],
+     "title": "The Other Woman (In My Life)",
+     "writers": [
+      "Don Rollins"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    },
+    {
+     "number": "222",
+     "masters": [
+      "NCO 80863-2"
+     ],
+     "title": "Heart Of A Clown",
+     "writers": [
+      "Jack Rollins",
+      "Steve Nelson",
+      "Frances Kane"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    },
+    {
+     "number": "223",
+     "masters": [
+      "NCO 80864-2"
+     ],
+     "title": "Spanish Two Step",
+     "writers": [
+      "arr. Ray Price"
+     ],
+     "albums": [
+      "CL 2339/CS 9139"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "224",
+     "masters": [
+      "NCO 80865-2"
+     ],
+     "title": "Sing A Sad Song",
+     "writers": [
+      "Wynn Stewart"
+     ],
+     "albums": [
+      "CL 2339/CS 9139"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "225",
+     "masters": [
+      "NCO 80866"
+     ],
+     "title": "Grandfather's Clock",
+     "writers": [
+      "arr. Ray Price"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 9, 1964",
+   "details": "18:00-21:30",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "electric bass guitar"
+    },
+    {
+     "name": "Charles R. 'Charlie' Harris",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Pete Burke, Jr",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "John B. 'Johnny Bush' Shinn, III",
+     "role": "drums"
+    },
+    {
+     "name": "Francis Keith Coleman",
+     "role": "fiddle"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Wade Ray",
+     "role": "fiddle"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "226",
+     "masters": [
+      "NCO 80867-5"
+     ],
+     "title": "Burnt Fingers",
+     "writers": [
+      "R. Wright",
+      "C. Forrest"
+     ],
+     "albums": [
+      "CL 2339/CS 9139"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "227",
+     "masters": [
+      "NCO 80868-6"
+     ],
+     "title": "Liberty Bells",
+     "writers": [
+      "Tommy Jackson"
+     ],
+     "albums": [
+      "CL 2339/CS 9139"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "228",
+     "masters": [
+      "NCO 80869-2"
+     ],
+     "title": "Your Old Loveletters",
+     "writers": [
+      "Ray Price"
+     ],
+     "albums": [
+      "CL 2339/CS 9139"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "229",
+     "masters": [
+      "NCO 80870"
+     ],
+     "title": "Opening",
+     "writers": [
+      "C. Seals",
+      "R. Mooney"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    },
+    {
+     "number": "230",
+     "masters": [
+      "NCO 80871"
+     ],
+     "title": "Closing",
+     "writers": [
+      "C. Seals",
+      "R. Mooney"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 9, 1965",
+   "details": "18:00-22:30",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "acoustic rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "231",
+     "masters": [
+      "NCO 82627-3"
+     ],
+     "title": "The Other Woman",
+     "writers": [
+      "Don Rollins"
+     ],
+     "singles": [
+      "Columbia 43264"
+     ],
+     "albums": [
+      "CL 2382/CS 9182"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "232",
+     "masters": [
+      "NCO 82628-13"
+     ],
+     "title": "Tearful Earful",
+     "writers": [
+      "Don Rollins"
+     ],
+     "singles": [
+      "Columbia 43264"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 10, 1965",
+   "details": "18:00-21:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "poss. Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Whitney 'Bill' Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "233",
+     "masters": [
+      "NCO 82728-2"
+     ],
+     "title": "The Last Letter",
+     "writers": [
+      "Rex Griffin"
+     ],
+     "albums": [
+      "CL 2382/CS 9182"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "234",
+     "masters": [
+      "NCO 82729-3"
+     ],
+     "title": "Born To Lose",
+     "writers": [
+      "Frankie Brown"
+     ],
+     "albums": [
+      "CL 2382/CS 9182",
+      "HL 7440"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "235",
+     "masters": [
+      "NCO 82730-5"
+     ],
+     "title": "Just Call Me Lonesome",
+     "writers": [
+      "Rex Griffin"
+     ],
+     "albums": [
+      "CL 2382/CS 9182"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 10, 1965",
+   "details": "22:00-01:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "poss. Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Whitney 'Bill' Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "236",
+     "masters": [
+      "NCO 82731-4"
+     ],
+     "title": "Funny How Time Slips Away",
+     "writers": [
+      "Willie Nelson"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    },
+    {
+     "number": "237",
+     "masters": [
+      "NCO 82732-5"
+     ],
+     "title": "Punish Me Tomorrow",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    },
+    {
+     "number": "238",
+     "masters": [
+      "NCO 82733-2"
+     ],
+     "title": "Don't You Ever Get Tired Of Hurting Me",
+     "writers": [
+      "Hank Cochran"
+     ],
+     "singles": [
+      "Columbia 43427"
+     ],
+     "albums": [
+      "CL 2382/CS 9182"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 11, 1965",
+   "details": "18:00-21:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "poss. Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Whitney 'Bill' Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "239",
+     "masters": [
+      "NCO 82734-2"
+     ],
+     "title": "Funny How Time Slips Away",
+     "writers": [
+      "Willie Nelson"
+     ],
+     "albums": [
+      "CL 2382/CS 9182"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "240",
+     "masters": [
+      "NCO 82735-3"
+     ],
+     "title": "Rose Colored Glasses",
+     "writers": [
+      "Fred Carter, jr"
+     ],
+     "albums": [
+      "CL 2382/CS 9182"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "241",
+     "masters": [
+      "NCO 82736-5"
+     ],
+     "title": "Unloved, Unwanted",
+     "writers": [
+      "Irene Stanton",
+      "Wayne Walker"
+     ],
+     "singles": [
+      "Columbia 43427"
+     ],
+     "albums": [
+      "CL 2382/CS 9182"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "We have no details on the personnel on this session, but believe it is likely identical to May 10, 1965."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 11, 1965",
+   "details": "22:00-01:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "poss. Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Whitney 'Bill' Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "242",
+     "masters": [
+      "NCO 82737-10"
+     ],
+     "title": "An Eye For An Eye",
+     "writers": [
+      "Johnny Bush"
+     ],
+     "albums": [
+      "CL 2382/CS 9182"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "243",
+     "masters": [
+      "NCO 82738-3"
+     ],
+     "title": "Too Much Love Is Spoiling You",
+     "writers": [
+      "Fred Carter, jr"
+     ],
+     "albums": [
+      "CL 2382/CS 9182"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "244",
+     "masters": [
+      "NCO 82739"
+     ],
+     "title": "After Effects (From Loving You)",
+     "writers": [
+      "Hank Mills"
+     ],
+     "albums": [
+      "CL 2382/CS 9182"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "We have no details on the personnel on this session, but believe it is likely identical to May 10, 1965."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 10, 1965",
+   "details": "22:00-01:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Hargus M. 'Pig' Robbins",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "245",
+     "masters": [
+      "NCO 82908-7"
+     ],
+     "title": "Don't You Ever Get Tired Of Hurting Me",
+     "writers": [
+      "Hank Cochran"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 16, 1966",
+   "details": "18:00-21:30",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass"
+    },
+    {
+     "name": "poss. Douglas G. Kirkham",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Whitney 'Bill' Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "246",
+     "masters": [
+      "NCO 83201-9"
+     ],
+     "title": "Touch My Heart",
+     "writers": [
+      "Donny Young",
+      "Aubrey Mayhew"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    },
+    {
+     "number": "247",
+     "masters": [
+      "NCO 83202-4"
+     ],
+     "title": "I'm Not Crazy Yet",
+     "writers": [
+      "Don Rollins"
+     ],
+     "singles": [
+      "Columbia 43560"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "248",
+     "masters": [
+      "NCO 83203-2"
+     ],
+     "title": "A Way To Survive",
+     "writers": [
+      "Hank Cochran",
+      "Moneen Carpenter"
+     ],
+     "singles": [
+      "Columbia 43560"
+     ],
+     "albums": [
+      "CL 2606/CS 9406"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "February 22, 1966",
+   "details": "18:00-21:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "249",
+     "masters": [
+      "NCO 83230"
+     ],
+     "title": "Another Bridge To Burn",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    },
+    {
+     "number": "250",
+     "masters": [
+      "NCO 83231"
+     ],
+     "title": "When Two Worlds Collide",
+     "writers": [
+      "Roger Miller",
+      "Bill Anderson"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    },
+    {
+     "number": "251",
+     "masters": [
+      "NCO 83232"
+     ],
+     "title": "I Want To Go With You",
+     "writers": [
+      "Hank Cochran"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    },
+    {
+     "number": "252",
+     "masters": [
+      "NCO 83233"
+     ],
+     "title": "Divorce Me C.O.D.",
+     "writers": [
+      "Merle Travis",
+      "Cliffie Stone"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    },
+    {
+     "number": "253",
+     "masters": [
+      "NCO 83234"
+     ],
+     "title": "Danny Boy",
+     "writers": [
+      "Fred E. Weatherly"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 12, 1966",
+   "details": "18:00-21:30 / 22:00-01:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Kelton D. 'Kelso' Herston",
+     "role": "guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Whitney 'Bill' Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "254",
+     "masters": [
+      "NCO 83286"
+     ],
+     "title": "Another Bridge To Burn",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "albums": [
+      "CL 2528/CS 9328"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "255",
+     "masters": [
+      "NCO 83287"
+     ],
+     "title": "(I'd) A Legend In My Time",
+     "writers": [
+      "Don Gibson"
+     ],
+     "albums": [
+      "CL 2528/CS 9328"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Both Sides Now's track list for CL 2528 has (I'd Be) A Legend In My Time."
+      }
+     ]
+    },
+    {
+     "number": "256",
+     "masters": [
+      "NCO 83288"
+     ],
+     "title": "Take These Chains From My Heart",
+     "writers": [
+      "Fred Rose",
+      "Hy Heath"
+     ],
+     "albums": [
+      "CL 2528/CS 9328"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The book numbers this entry 269. It comes between nos. 255 and 257, and no. 269 is used again for Touch My Heart (August 11, 1966), so it is shown here as 256."
+      }
+     ]
+    },
+    {
+     "number": "257",
+     "masters": [
+      "NCO 83289"
+     ],
+     "title": "Don't Touch Me",
+     "writers": [
+      "Hank Cochran"
+     ],
+     "albums": [
+      "CL 2528/CS 9328"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "258",
+     "masters": [
+      "NCO 83290"
+     ],
+     "title": "Go Away",
+     "writers": [
+      "Willie Nelson"
+     ],
+     "albums": [
+      "CL 2528/CS 9328"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "259",
+     "masters": [
+      "NCO 83291"
+     ],
+     "title": "I'd Fight The World",
+     "writers": [
+      "Hank Cochran",
+      "Joe Allison"
+     ],
+     "albums": [
+      "CL 2528/CS 9328"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "260",
+     "masters": [
+      "NCO 83292"
+     ],
+     "title": "I Want To Hear It From You",
+     "writers": [
+      "Fred Carter, jr"
+     ],
+     "albums": [
+      "CL 2528/CS 9328"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "261",
+     "masters": [
+      "NCO 83293"
+     ],
+     "title": "It Should Be Easier Now",
+     "writers": [
+      "Willie Nelson"
+     ],
+     "singles": [
+      "Columbia 43795"
+     ],
+     "albums": [
+      "CL 2528/CS 9328"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 14, 1966",
+   "details": "18:00-22:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass"
+    },
+    {
+     "name": "Murrey M. 'Buddy' Harman, Jr",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Whitney 'Bill' Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "262",
+     "masters": [
+      "NCO 83408"
+     ],
+     "title": "Don't You Believe Her",
+     "writers": [
+      "Nat Stuckey"
+     ],
+     "albums": [
+      "CL 2528/CS 9328"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "263",
+     "masters": [
+      "NCO 83409"
+     ],
+     "title": "Healing Hands Of Time",
+     "writers": [
+      "Willie Nelson"
+     ],
+     "albums": [
+      "CL 2528/CS 9328"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "264",
+     "masters": [
+      "NCO 83410"
+     ],
+     "title": "Too Late",
+     "writers": [
+      "Jimmy Wakely"
+     ],
+     "albums": [
+      "CL 2528/CS 9328"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "265",
+     "masters": [
+      "NCO 83411"
+     ],
+     "title": "Danny Boy",
+     "writers": [
+      "Fred E. Weatherly"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "June 27, 1966",
+   "details": "18:00-21:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Len 'Snuffy' Miller",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Whitney 'Bill' Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "Jerry D. Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "266",
+     "masters": [
+      "NCO 80291-8"
+     ],
+     "title": "Touch My Heart",
+     "writers": [
+      "Donny Young",
+      "Aubrey Mayhew"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    },
+    {
+     "number": "267",
+     "masters": [
+      "NCO 80292-8"
+     ],
+     "title": "Each Time",
+     "writers": [
+      "Ray Price"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 11, 1966",
+   "details": "18:00-21:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "rhythm guitar"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Wayne Moss",
+     "role": "guitar"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "bass"
+    },
+    {
+     "name": "Len 'Snuffy' Miller",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Whitney 'Bill' Pursell",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "268",
+     "masters": [
+      "NCO 80357-11"
+     ],
+     "title": "Each Time",
+     "writers": [
+      "Ray Price"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "269",
+     "masters": [
+      "NCO 80358-6"
+     ],
+     "title": "Touch My Heart (3:34)",
+     "writers": [
+      "Donny Young",
+      "Aubrey Mayhew"
+     ],
+     "singles": [
+      "Columbia 43795"
+     ],
+     "albums": [
+      "CL 2606/CS 9406"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "269A",
+     "masters": [
+      "NCO 80358-alt"
+     ],
+     "title": "Touch My Heart (3:06)",
+     "writers": [
+      "Donny Young",
+      "Aubrey Mayhew"
+     ],
+     "albums": [
+      "CL 2606/CS 9406"
+     ],
+     "cds": [
+      "BCD 15843"
+     ],
+     "notes": [
+      {
+       "from": "source",
+       "text": "NCO 80358-alt was only issued on the first pressing of CL 2606/CS 9406"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 31, 1966",
+   "details": "18:00-20:30",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/nylon string guitar/leader"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass"
+    },
+    {
+     "name": "Unknown",
+     "role": "drums"
+    },
+    {
+     "name": "Unknown",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "270",
+     "masters": [
+      "NCO 80452-6"
+     ],
+     "title": "There Goes My Everything",
+     "writers": [
+      "Dallas Frazier"
+     ],
+     "albums": [
+      "CL 2606/CS 9406"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "271",
+     "masters": [
+      "NCO 80453-2"
+     ],
+     "title": "It's Only Love",
+     "writers": [
+      "Hank Cochran"
+     ],
+     "albums": [
+      "CL 2606/CS 9406"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "272",
+     "masters": [
+      "NCO 80454-2"
+     ],
+     "title": "You Took My Happy Away",
+     "writers": [
+      "Willie Nelson"
+     ],
+     "albums": [
+      "CL 2606/CS 9406"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "273",
+     "masters": [
+      "NCO 80455-4"
+     ],
+     "title": "I Lie A Lot",
+     "writers": [
+      "Hank Cochran"
+     ],
+     "albums": [
+      "CL 2606/CS 9406"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 31, 1966",
+   "details": "21:00-24:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/nylon string guitar/leader"
+    },
+    {
+     "name": "Buddy Gene Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass"
+    },
+    {
+     "name": "Unknown",
+     "role": "drums"
+    },
+    {
+     "name": "Unknown",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "274",
+     "masters": [
+      "NCO 80456-2"
+     ],
+     "title": "Enough To Lie",
+     "writers": [
+      "Jeannie Seely"
+     ],
+     "albums": [
+      "CL 2606/CS 9406"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "275",
+     "masters": [
+      "NCO 80457-9"
+     ],
+     "title": "Swinging Doors",
+     "writers": [
+      "Merle Haggard"
+     ],
+     "albums": [
+      "CL 2606/CS 9406"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "276",
+     "masters": [
+      "NCO 80458-7"
+     ],
+     "title": "Am I That Easy To Forget",
+     "writers": [
+      "Carl Belew",
+      "W.S. Stevenson"
+     ],
+     "albums": [
+      "CL 2606/CS 9406"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "277",
+     "masters": [
+      "NCO 80459-5"
+     ],
+     "title": "The Same Two Lips",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "CL 2606/CS 9406"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 1, 1966",
+   "details": "18:00-21:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass"
+    },
+    {
+     "name": "Unknown",
+     "role": "drums"
+    },
+    {
+     "name": "Thomas Lee 'Tommy' Jackson, Jr",
+     "role": "fiddle"
+    },
+    {
+     "name": "Unknown",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "278",
+     "masters": [
+      "NCO 80460-1"
+     ],
+     "title": "I'm Still Not Over You",
+     "writers": [
+      "Willie Nelson"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    },
+    {
+     "number": "279",
+     "masters": [
+      "NCO 80461-1"
+     ],
+     "title": "Just For The Record",
+     "writers": [
+      "Hank Cochran"
+     ],
+     "albums": [
+      "CL 2606/CS 9406"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "280",
+     "masters": [
+      "NCO 80462-3"
+     ],
+     "title": "I Let My Mind Wander",
+     "writers": [
+      "Willie Nelson"
+     ],
+     "singles": [
+      "Columbia unissued/lost"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 8, 1966",
+   "details": "18:00-21:00",
+   "place": "Columbia Studios, 804 16th Avenue South, Nashville, Tennessee",
+   "producer": "Don Law & Frank Jones",
+   "personnel": [
+    {
+     "name": "Ray Price",
+     "role": "vocal"
+    },
+    {
+     "name": "Thomas Grady Martin",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Pete Drake",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Harold Ray Bradley",
+     "role": "bass guitar"
+    },
+    {
+     "name": "Joseph S. Zinkan",
+     "role": "acoustic bass"
+    },
+    {
+     "name": "Farrell Morris",
+     "role": "percussion/vibes"
+    },
+    {
+     "name": "Norman Keith 'Buddy' Spicher",
+     "role": "fiddle"
+    },
+    {
+     "name": "William Whitney 'Bill' Pursell",
+     "role": "piano"
+    },
+    {
+     "name": "Cameron L. Mullins",
+     "role": "string arranger"
+    },
+    {
+     "name": "Unknown",
+     "role": "string orchestra"
+    },
+    {
+     "name": "Unknown",
+     "role": "vocal chorus (6)"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "281",
+     "masters": [
+      "NCO 80471-12"
+     ],
+     "title": "I'm Still Not Over You",
+     "writers": [
+      "Willie Nelson"
+     ],
+     "singles": [
+      "Columbia 44197"
+     ],
+     "albums": [
+      "CS 9606"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "282",
+     "masters": [
+      "NCO 80472-4"
+     ],
+     "title": "I Let My Mind Wander",
+     "writers": [
+      "Willie Nelson"
+     ],
+     "singles": [
+      "Columbia 44042"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    },
+    {
+     "number": "283",
+     "masters": [
+      "NCO 80473-3"
+     ],
+     "title": "Danny Boy",
+     "writers": [
+      "Fred E. Weatherly"
+     ],
+     "singles": [
+      "Columbia 44042"
+     ],
+     "albums": [
+      "CS 9477"
+     ],
+     "cds": [
+      "BCD 15843"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "HL 9020": "Current Country Hits, Volume IV (various artists, 10-inch LP)",
+  "CL 1015": "Ray Price Sings Heart Songs",
+  "CL 1148": "Talk To Your Heart",
+  "CL 1257": "Greatest Western Hits, Vol. 1 (various artists)",
+  "CL 1494/CS 8285": "Faith",
+  "CL 1566": "Ray Price's Greatest Hits",
+  "CS 8866/CL 1566": "Ray Price's Greatest Hits",
+  "CL 1756/CS 8556": "San Antonio Rose",
+  "CL 1971/CS 8771": "Night Life",
+  "CL 2189/CS 8989": "Love Life",
+  "CL 2289/CS 9089": "Burning Memories",
+  "CL 2339": "Western Strings",
+  "CL 2339/CS 9139": "Western Strings",
+  "CL 2382/CS 9182": "The Other Woman",
+  "CL 2528/CS 9328": "Another Bridge To Burn",
+  "CL 2606/CS 9406": "Touch My Heart",
+  "CS 9477": "Danny Boy",
+  "CS 9606": "Take Me As I Am",
+  "HL 7372": "Collector's Choice",
+  "HL 7440": "Born To Lose",
+  "D/DS 157": "The Same Old Me (Columbia Record Club)",
+  "Rou SS 22": "The Honky Tonk Years 1951-1953 (Rounder)",
+  "BCD 15843": "The Honky Tonk Years 1950-1966"
+ }
+}

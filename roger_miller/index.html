@@ -77,6 +77,7 @@ summary{cursor:pointer}
 <p class="home"><a href="../index.html">← All discographies</a></p>
 <h1>Roger Miller</h1>
 <p>Discography, 1957–1986: Starday, Decca, RCA Victor, Smash, Mercury, Columbia, MCA and others. Recording sessions, personnel, master numbers, singles, LP and CD releases, and songwriters. Sessions up to 1963 are from the booklets of two Bear Family CDs, later ones from a web list (see Notes).</p>
+<p><a href="roger_miller.json" download style="color:inherit">Download data (JSON)</a></p>
 </div></header>
 <div class="bar"><div class="wrap">
 <nav aria-label="Views"></nav>
@@ -96,6 +97,7 @@ N|note taken from the booklet or the list
 E|note added by the editor
 A|LP or CD number|album title                (end of file)
 Several values in one field: separated by "; ". Writers: separated by " - ".
+L|start of a release number|label (and kind)    (end of file; for the JSON file)
 -->
 <script type="text/plain" id="data">
 H|Starday and Decca, 1957–1960 (book: A Man Like Me)|Starday and Decca
@@ -709,6 +711,31 @@ A|PC 38013|Old Friends
 A|Warner Bros. LP|Superman III
 A|MCA-6147|Big River: The Adventures Of Huckleberry Finn
 A|MCA 5722|Roger Miller
+L|De|Decca
+L|47-, 37-, 61-|RCA Victor single
+L|S-|Smash single
+L|five digits|Mercury single
+L|4-, 3-10, 18-|Columbia single
+L|BH|Windsong single
+L|TC|20th Century Fox single
+L|E|Elektra single
+L|MU|Musicor single
+L|SEP|Smash EP
+L|MCA|MCA
+L|SLP|Starday LP
+L|NLP|Nashville LP
+L|VL|Vocalion LP
+L|CAL, CAS|RCA Camden LP
+L|SRS|Smash LP
+L|SR|Mercury LP
+L|SRW|Wing LP
+L|SPC|Pickwick LP
+L|JS|Hilltop LP
+L|KC, PC|Columbia LP
+L|BHL|Windsong LP
+L|T|20th Century Fox LP
+L|BCD|Bear Family CD
+L|526 993-2, 512 646-2, 848 977-2|Mercury CD
 </script>
 
 <script>
@@ -743,6 +770,7 @@ for (const line of $("#data").textContent.trim().split("\n")) {
     const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), by:f[7], s};
     s.items.push(t); tracks.push(t);
   }
+  else if (k === "L") {}
   else if (k === "A") albumTitle[f[0]] = f[1];
   else s.items.push({kind:k, text:f[0]});
 }
