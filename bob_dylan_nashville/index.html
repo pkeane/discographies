@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bob Dylan in Nashville, 1966–1970: discography</title>
+<meta name="description" content="Bob Dylan’s Nashville recording sessions, 1966–1970: Blonde On Blonde, John Wesley Harding, Nashville Skyline, the sessions with Johnny Cash, and Self Portrait, with studio hours and musicians.">
+<style>
+:root{--bg:#e8ecee;--card:#f8f9f9;--ink:#1b2024;--soft:#525c64;--blue:#1c3c80;--rule:#b48a45;--line:#ccd3d7;--red:#a3211d;--hit:#fff0b8;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#15191d;--card:#1d2328;--ink:#e6eaec;--soft:#a3aeb6;--blue:#9dbbf5;--rule:#94733c;--line:#343d44;--red:#f08a80;--hit:#4c4015;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-padding-top:8.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Avenir Next",Avenir,"Segoe UI",Roboto,sans-serif}
+a{color:var(--blue);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--rule);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+header{background:#23424a;color:#fff;padding:2.2rem 0 1.8rem;border-bottom:5px solid #c08a3e}
+h1,h2,h3,nav{font-family:"Avenir Next Condensed","Arial Narrow","Roboto Condensed","Segoe UI",sans-serif}
+h1{margin:0;font-size:clamp(2.3rem,7vw,3.7rem);line-height:1;font-weight:800}
+header p{margin:.6rem 0 0;color:#dbe4f7;max-width:62ch}
+header .home{margin:0 0 .7rem}
+header .home a{color:#fff}
+@media(max-width:760px){header .wrap{display:flex;flex-direction:column}header .home{order:1;margin:1rem 0 0}}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:.7rem 0}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center}
+nav{display:flex;gap:.2rem;overflow-x:auto;font-size:1.08rem;font-weight:600}
+nav a{padding:.3rem .65rem;border-radius:4px;text-decoration:none;white-space:nowrap}
+nav a[aria-current]{background:#23424a;color:#fff}
+#q{flex:1 1 13rem;font:inherit;padding:.4rem .7rem;border:1px solid var(--soft);border-radius:4px;background:var(--card);color:var(--ink);min-width:0}
+main.wrap{padding-top:1.2rem;padding-bottom:4rem;min-height:70vh}
+.status{color:var(--soft);margin:0 0 1rem}
+.years{display:flex;flex-wrap:wrap;gap:.1rem .9rem;margin:0 0 1.3rem}
+section.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1.1rem 1.2rem .8rem;margin:0 0 1.2rem}
+h2.era{margin:2rem 0 1rem;font-size:1.7rem;color:var(--ink)}
+h2{margin:0;font-size:1.4rem;line-height:1.2;color:var(--blue)}
+h2 small{font-size:1rem;font-weight:500;color:var(--soft)}
+.place{margin:.15rem 0 0;font-weight:600}
+.pers{margin:.5rem 0 0;color:var(--soft);font-size:.94rem;max-width:85ch}
+.pers b{color:var(--ink);font-weight:600}
+.tracks{margin-top:.8rem}
+.t{display:grid;grid-template-columns:3rem minmax(0,1fr) 8rem 8.5rem 9rem 7.5rem;gap:0 .8rem;border-top:1px solid var(--rule);padding:.45rem 0;font-size:.94rem}
+.t.head{border:0;color:var(--soft);font-size:.82rem;padding:0 0 .25rem}
+.t .num,.t .m,.t .cd{font-variant-numeric:tabular-nums}
+.title{font-weight:700;font-size:1.02rem}
+.w{color:var(--soft)}
+.by{font-weight:400;font-size:.92rem;color:var(--soft)}
+.t div>span.r{display:block}
+.note{font-style:italic;color:var(--soft);margin:.4rem 0 .5rem;font-size:.92rem}
+.ed{color:var(--red);font-size:.88rem;margin:.1rem 0 .5rem}
+.t:target,section:target{background:var(--hit)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1rem}
+.grid section.card{margin:0}
+ol.list,ul.list{list-style:none;margin:.6rem 0 0;padding:0}
+.list li{border-top:1px solid var(--line);padding:.35rem 0;display:flex;gap:.7rem}
+.list .num{flex:0 0 2.6rem;color:var(--soft);font-variant-numeric:tabular-nums}
+.sub{color:var(--soft);font-size:.92rem;margin:.2rem 0 0}
+.rows{background:var(--card);border:1px solid var(--line);border-radius:6px;margin:.6rem 0 2rem}
+.rows>*{padding:.5rem 1rem;border-top:1px solid var(--line)}
+.rows>*:first-child{border-top:0}
+summary{cursor:pointer}
+.prose{max-width:70ch}
+.prose h2{margin:1.6rem 0 .4rem}
+@media(max-width:760px){
+ .t{grid-template-columns:2.6rem minmax(0,1fr)}
+ .t.head{display:none}
+ .t>div:nth-child(n+3){grid-column:2}
+ .t>div:empty{display:none}
+ .t .m::before{content:"Master "}.t .s::before{content:"Single "}.t .l::before{content:"LP "}.t .cd::before{content:"CD "}
+ .t .m::before,.t .s::before,.t .l::before,.t .cd::before{color:var(--soft)}
+ .t div>span.r{display:inline}.t div>span.r+span.r::before{content:"; "}
+}
+@media print{.bar{display:none}section.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<p class="home"><a href="../index.html">← All discographies</a></p>
+<h1>Bob Dylan in Nashville</h1>
+<p>Discography, 1966–1970: Blonde On Blonde, John Wesley Harding, Nashville Skyline, the sessions with Johnny Cash, Self Portrait, and overdub sessions. Studio hours, personnel, takes, master numbers, singles, LP and CD releases, and songwriters. The session data is from web lists (see Notes).</p>
+</div></header>
+<div class="bar"><div class="wrap">
+<nav aria-label="Views"></nav>
+<input id="q" type="search" placeholder="Search titles, people, numbers, studios" aria-label="Search this view">
+</div></div>
+<main class="wrap"><noscript>This page needs JavaScript to display the discography.</noscript></main>
+
+<!--
+DATA. One record per line, fields separated by |
+H|heading|short label                        starts a part
+S|date|studio hours|studio, place|producer
+P|Name: role/role (hours, if not the whole session); Name: role
+B|hours|titles recorded in these hours
+T|number|masters|title|writers|45s|LPs|CDs|take
+     numbers are added here; Cutting Edge 18CD: 12/11 = disc 12, track 11
+N|note taken from the sources
+E|note added by the editor
+A|LP or CD name|album title                  (end of file)
+Several values in one field: separated by "; ". Writers: separated by " - ".
+-->
+<script type="text/plain" id="data">
+H|Blonde On Blonde, 1966|Blonde On Blonde
+S|February 14, 1966|2–6 pm and 6–9:30 pm|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/piano/harmonica; Charlie McCoy: guitar/bass/bass harmonica (on Fourth Time Around); Robbie Robertson: guitar; Wayne Moss: guitar; Jerry Kennedy: guitar (6–9:30 pm); Joe South: guitar/bass; Al Kooper: organ; Hargus Robbins: piano (6–9:30 pm); Bill Aikins: unknown (2–6 pm); Kenneth Buttrey: drums
+B|2–6 pm|Fourth Time Around; Visions Of Johanna
+B|6–9:30 pm|Leopard-Skin Pill-Box Hat
+N|Robbie Robertson is in Björner’s list for this session but not in Krogsgaard’s.
+T|001|NCO 83182|Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 12/11|take 1, rehearsal
+T|002||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 12/12|take 2, breakdown
+T|003||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 12/13|take 3, rehearsal
+T|004||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 12/13|take 4, rehearsal
+T|005||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 12/14|take 5, complete
+T|006||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 12/15|take 6, rehearsal
+T|007||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 12/15|take 7, rehearsal
+T|008||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 12/16|take 8, rehearsal
+T|009||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 12/17|take 9, false start
+T|010||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 12/17|take 10, false start
+T|011||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 13/1; Cutting Edge 6CD: 5/12|take 11, complete
+T|012||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 13/2|take 12, false start
+T|013||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 13/2|take 13, false start
+T|014||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 13/3|take 14, false start
+T|015||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 13/3|take 15, false start
+T|016||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 13/3|take 16, false start
+T|017||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 13/4|take 17, false start
+T|018||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 13/4|take 18, false start
+T|019||Fourth Time Around|Bob Dylan|||Cutting Edge 18CD: 13/5|take 19, breakdown
+T|020||Fourth Time Around|Bob Dylan||C2S 841|Cutting Edge 18CD: 13/6|take 19 again, released take
+T|021|NCO 83183|Visions Of Johanna|Bob Dylan|||Cutting Edge 18CD: 13/7|take 1, false start
+T|022||Visions Of Johanna|Bob Dylan|||Cutting Edge 18CD: 13/8|take 2, breakdown
+T|023||Visions Of Johanna|Bob Dylan|||Cutting Edge 18CD: 13/9|take 3, false start
+T|024||Visions Of Johanna|Bob Dylan||C2S 841|Cutting Edge 18CD: 13/10|take 4, released take
+T|025|NCO 83184|Leopard-Skin Pill-Box Hat|Bob Dylan|||Cutting Edge 18CD: 13/11|take 1, rehearsal
+T|026||Leopard-Skin Pill-Box Hat|Bob Dylan|||Cutting Edge 18CD: 13/11|take 2, rehearsal
+T|027||Leopard-Skin Pill-Box Hat|Bob Dylan|||Cutting Edge 18CD: 13/12; Cutting Edge 6CD: 5/13|take 3, complete
+T|028||Leopard-Skin Pill-Box Hat|Bob Dylan|||Cutting Edge 18CD: 13/13|take 4, rehearsal
+T|029||Leopard-Skin Pill-Box Hat|Bob Dylan|||Cutting Edge 18CD: 13/13|take 5, rehearsal
+T|030||Leopard-Skin Pill-Box Hat|Bob Dylan|||Cutting Edge 18CD: 13/14|take 6, breakdown
+T|031||Leopard-Skin Pill-Box Hat|Bob Dylan|||Cutting Edge 18CD: 13/15|take 6 again, rehearsal
+T|032||Leopard-Skin Pill-Box Hat|Bob Dylan|||Cutting Edge 18CD: 13/16; Cutting Edge 6CD: 5/14; Cutting Edge 2CD: 2/10|take 8, complete
+T|033||Leopard-Skin Pill-Box Hat|Bob Dylan|||Cutting Edge 18CD: 13/17|take 9, breakdown
+T|034||Leopard-Skin Pill-Box Hat|Bob Dylan|||Cutting Edge 18CD: 13/18|take 10, false start
+T|035||Leopard-Skin Pill-Box Hat|Bob Dylan|||Cutting Edge 18CD: 13/19|take 11, breakdown
+T|036||Leopard-Skin Pill-Box Hat|Bob Dylan|||Cutting Edge 18CD: 13/20|take 12, false start
+T|037||Leopard-Skin Pill-Box Hat|Bob Dylan|||Cutting Edge 18CD: 13/21|take 13, complete
+E|Krogsgaard has no take 8 of Leopard-Skin Pill-Box Hat but a complete take 7; the CD set has take 8 and no take 7.
+S|February 15–16, 1966|6–10 pm, 10 pm–1 am, 1–4 am and 4–5:30 am|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/harmonica; Charlie McCoy: guitar; Wayne Moss: guitar; Joe South: guitar/bass; Al Kooper: organ; Hargus Robbins: piano; Kenneth Buttrey: drums
+B|February 15, 6–10 pm and 10 pm–1 am|no songs recorded
+B|February 16, 1–4 am|I’ll Keep It With Mine (instrumental)
+B|February 16, 4–5:30 am|Sad-Eyed Lady Of The Lowlands
+N|Krogsgaard has “no songs recorded” until 4 am and adds that I’ll Keep It With Mine was probably recorded in these hours; Björner gives 1–4 am.
+N|On I’ll Keep It With Mine, Krogsgaard says that Dylan is probably not playing and that the harmonica is probably by Charlie McCoy; Björner gives the harmonica to Dylan.
+T|038|NCO 83185|I'll Keep It With Mine (instrumental)|Bob Dylan|||Cutting Edge 18CD: 13/22|take 1, rehearsal
+T|039||I'll Keep It With Mine (instrumental)|Bob Dylan|||Cutting Edge 18CD: 13/23|take 2, rehearsal
+T|040||I'll Keep It With Mine (instrumental)|Bob Dylan|||Cutting Edge 18CD: 13/24|take 3, rehearsal
+T|041||I'll Keep It With Mine (instrumental)|Bob Dylan|||Cutting Edge 18CD: 13/25|take 4, rehearsal
+T|042||I'll Keep It With Mine (instrumental)|Bob Dylan|||Cutting Edge 18CD: 13/26|take 5, rehearsal
+T|043||I'll Keep It With Mine (instrumental)|Bob Dylan|||Cutting Edge 18CD: 13/27|take 6, rehearsal
+T|044||I'll Keep It With Mine (instrumental)|Bob Dylan|||Cutting Edge 18CD: 13/27|take 7, rehearsal
+T|045||I'll Keep It With Mine (instrumental)|Bob Dylan|||Cutting Edge 18CD: 13/28|take 8, rehearsal
+T|046||I'll Keep It With Mine (instrumental)|Bob Dylan|||Cutting Edge 18CD: 13/29|take 8 again, complete
+T|047||I'll Keep It With Mine (instrumental)|Bob Dylan|||Cutting Edge 18CD: 13/30|take 9, complete
+T|048|NCO 83186|Sad-Eyed Lady Of The Lowlands|Bob Dylan|||Cutting Edge 18CD: 14/1; Cutting Edge 6CD: 6/15|take 1, complete
+T|049||Sad-Eyed Lady Of The Lowlands|Bob Dylan|||Cutting Edge 18CD: 14/2|take 2, rehearsal
+T|050||Sad-Eyed Lady Of The Lowlands|Bob Dylan|||Cutting Edge 18CD: 14/3|take 3, complete
+T|051||Sad-Eyed Lady Of The Lowlands|Bob Dylan||C2S 841|Cutting Edge 18CD: 14/4|take 4, released take
+S|February 16–17, 1966|6–10 pm, 10 pm–1 am, 1–4 am and 4–7 am|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/harmonica; Charlie McCoy: guitar/bass; Joe South: guitar/bass; Wayne Moss: guitar; Al Kooper: organ; Hargus Robbins: piano (10 pm–7 am); Henry Strzelecki: bass (10 pm–7 am); Bill Aikins: unknown (6–10 pm); Kenneth Buttrey: drums
+B|February 16, 6–10 pm and 10 pm–1 am|no songs recorded
+B|February 17, 1–4 am|no songs recorded
+B|February 17, 4–7 am|Stuck Inside Of Mobile With The Memphis Blues Again
+T|052|NCO 83187|Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 14/5; Cutting Edge 6CD: 6/1|take 1, rehearsal
+T|053||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 14/6; Cutting Edge 6CD: 6/2|rehearsal
+T|054||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 14/7|take 1, breakdown
+T|055||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 14/8|take 2, rehearsal
+T|056||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 14/8|take 3, rehearsal
+T|057||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 14/9|take 4, breakdown
+T|058||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 14/10|take 4 mis-slate, false start
+T|059||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 14/11; Cutting Edge 6CD: 6/3; No Direction Home: 2/9|take 5
+T|060||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 14/12|take 6, false start
+T|061||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 14/12|take 7, false start
+T|062||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 14/12|take 8, false start
+T|063||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 14/13|take 9, breakdown
+T|064||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 14/14|take 10, false start
+T|065||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 14/15|take 11, breakdown
+T|066||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 14/15|take 12, breakdown
+T|067||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 14/16; Cutting Edge 6CD: 6/4; Cutting Edge 2CD: 2/12|take 13, breakdown
+T|068||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan|||Cutting Edge 18CD: 15/1; Cutting Edge 6CD: 6/5|take 14, complete
+T|069||Stuck Inside Of Mobile With The Memphis Blues Again|Bob Dylan||C2S 841; KG 31120|Cutting Edge 18CD: 15/2|take 15, released take
+E|Krogsgaard lists 20 takes with other numbers and marks; the numbers here are those of the CD set.
+S|March 7–8, 1966|9:30 am–1 am and 1–4 am|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/harmonica; Charlie McCoy: guitar; Robbie Robertson: guitar (March 8); Wayne Moss: guitar (March 8); Joe South: guitar/bass; Al Kooper: organ; Hargus Robbins: piano; Henry Strzelecki: bass; Mae Caydon: unknown (March 7); Kenneth Buttrey: drums
+B|March 7, 9:30 am–1 am|no songs recorded
+B|March 8, 1–4 am|Absolutely Sweet Marie
+T|070|NCO 83259|Absolutely Sweet Marie|Bob Dylan|||Cutting Edge 18CD: 15/3|rehearsal
+T|071||Absolutely Sweet Marie|Bob Dylan|||Cutting Edge 18CD: 15/4; Cutting Edge 6CD: 6/6; Cutting Edge 2CD: 2/13|take 1, complete
+T|072||Absolutely Sweet Marie|Bob Dylan|||Cutting Edge 18CD: 15/5|take 2, false start
+T|073||Absolutely Sweet Marie|Bob Dylan||C2S 841|Cutting Edge 18CD: 15/6|take 3, released take
+T|074||Absolutely Sweet Marie|Bob Dylan|||Cutting Edge 18CD: 15/7|insert
+E|“9:30 am - 1 am” is as printed by Krogsgaard. It would be a booking of 15 and a half hours, so it may be a misprint for 9:30 pm.
+S|March 8, 1966|2–6 pm, 6–9 pm and 9 pm–midnight|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/harmonica; Charlie McCoy: guitar; Robbie Robertson: guitar (6 pm–midnight); Wayne Moss: guitar; Joe South: guitar/bass; Al Kooper: organ; Hargus Robbins: piano (2–6 pm and 9 pm–midnight); Henry Strzelecki: bass; Kenneth Buttrey: drums
+B|2–6 pm|Just Like A Woman, takes 1–4
+B|6–9 pm|Pledging My Time
+B|9 pm–midnight|Just Like A Woman, takes 5–18
+T|075|NCO 83264|Just Like A Woman|Bob Dylan|||Cutting Edge 18CD: 15/8; Cutting Edge 6CD: 6/7|take 1, complete
+T|076||Just Like A Woman|Bob Dylan|||Cutting Edge 18CD: 15/9|take 2, complete
+T|077||Just Like A Woman|Bob Dylan|||Cutting Edge 18CD: 15/10|take 3, complete
+T|078||Just Like A Woman|Bob Dylan|||Cutting Edge 18CD: 15/11; Cutting Edge 6CD: 6/8; Cutting Edge 2CD: 2/14|take 4, complete
+T|079|NCO 83265|Pledging My Time|Bob Dylan|||Cutting Edge 18CD: 15/12; Cutting Edge 6CD: 6/10; Cutting Edge 2CD: 2/15|take 1, breakdown
+T|080||Pledging My Time|Bob Dylan|||Cutting Edge 18CD: 15/13|rehearsal
+T|081||Pledging My Time|Bob Dylan|||Cutting Edge 18CD: 15/14|take 2, false start
+T|082||Pledging My Time|Bob Dylan|Co 4-43592|C2S 841|Cutting Edge 18CD: 15/15|take 3, released take
+T|083|NCO 83264|Just Like A Woman|Bob Dylan|||Cutting Edge 18CD: 15/16|take 5, false start
+T|084||Just Like A Woman|Bob Dylan|||Cutting Edge 18CD: 15/17|take 6, breakdown
+T|085||Just Like A Woman|Bob Dylan|||Cutting Edge 18CD: 16/1; Cutting Edge 6CD: 6/9|take 8, complete
+T|086||Just Like A Woman|Bob Dylan|||Cutting Edge 18CD: 16/2|take 9, false start
+T|087||Just Like A Woman|Bob Dylan|||Cutting Edge 18CD: 16/2|take 10, breakdown
+T|088||Just Like A Woman|Bob Dylan|||Cutting Edge 18CD: 16/3|take 11, rehearsal
+T|089||Just Like A Woman|Bob Dylan|||Cutting Edge 18CD: 16/3|take 12, rehearsal
+T|090||Just Like A Woman|Bob Dylan|||Cutting Edge 18CD: 16/4|take 13, breakdown
+T|091||Just Like A Woman|Bob Dylan|||Cutting Edge 18CD: 16/5|take 14, rehearsal
+T|092||Just Like A Woman|Bob Dylan|||Cutting Edge 18CD: 16/5|take 15, rehearsal
+T|093||Just Like A Woman|Bob Dylan|||Cutting Edge 18CD: 16/6|take 16, complete
+T|094||Just Like A Woman|Bob Dylan|||Cutting Edge 18CD: 16/7|take 17, breakdown
+T|095||Just Like A Woman|Bob Dylan|Co 4-43792|C2S 841; KCL 2663; C5X 38830|Cutting Edge 18CD: 16/8|take 18, released take
+E|Björner has take 7 of Just Like A Woman as missing.
+S|March 9–10, 1966|6–9 pm, 9 pm–midnight, midnight–3 am and 3–7 am|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/harmonica; Charlie McCoy: guitar/bass/trumpet/harmonica (on Obviously Five Believers); Robbie Robertson: guitar; Wayne Moss: guitar; Joe South: guitar/bass; Al Kooper: organ; Hargus Robbins: piano (9 pm–7 am); Henry Strzelecki: bass; Wayne Butler: trombone (midnight–3 am); Kenneth Buttrey: drums
+B|March 9, 6–9 pm|Most Likely You Go Your Way (And I’ll Go Mine)
+B|March 9, 9 pm–midnight|Temporary Like Achilles
+B|March 10, midnight–3 am|Rainy Day Women #12 & 35; Obviously Five Believers; Leopard-Skin Pill-Box Hat
+B|March 10, 3–7 am|I Want You
+N|Charlie McCoy’s trumpet and bass are on Most Likely You Go Your Way and Rainy Day Women. Björner does not list Robbie Robertson on Rainy Day Women and I Want You.
+N|Wayne Butler: Krogsgaard has trumpet, Björner has trombone. Wikipedia’s page on the album also has trombone.
+N|Tape box and CO cards: Rainy Day Women is “A Long Haired Mule And A Porkepine”, Obviously Five Believers is “Black Dog Blues”.
+T|096|NCO 83274|Most Likely You Go Your Way (And I'll Go Mine)|Bob Dylan|||Cutting Edge 18CD: 16/9; Cutting Edge 6CD: 6/11|take 1, complete
+T|097||Most Likely You Go Your Way (And I'll Go Mine)|Bob Dylan|||Cutting Edge 18CD: 16/10|take 2, rehearsal
+T|098||Most Likely You Go Your Way (And I'll Go Mine)|Bob Dylan|||Cutting Edge 18CD: 16/11|take 3, rehearsal
+T|099||Most Likely You Go Your Way (And I'll Go Mine)|Bob Dylan|||Cutting Edge 18CD: 16/12|take 4, rehearsal
+T|100||Most Likely You Go Your Way (And I'll Go Mine)|Bob Dylan|||Cutting Edge 18CD: 16/13|take 5, breakdown
+T|101||Most Likely You Go Your Way (And I'll Go Mine)|Bob Dylan|Co 4-44069|C2S 841|Cutting Edge 18CD: 16/14|take 6, released take
+T|102|NCO 83275|Temporary Like Achilles|Bob Dylan|||Cutting Edge 18CD: 16/15|take 1, complete
+T|103||Temporary Like Achilles|Bob Dylan|||Cutting Edge 18CD: 16/16|take 2, false start
+T|104||Temporary Like Achilles|Bob Dylan|||Cutting Edge 18CD: 16/17; Cutting Edge 6CD: 6/12|take 3, complete
+T|105||Temporary Like Achilles|Bob Dylan||C2S 841|Cutting Edge 18CD: 16/18|take 4, released take
+T|106|NCO 83276|Rainy Day Women #12 & 35|Bob Dylan|||Cutting Edge 18CD: 16/19; Cutting Edge 6CD: 5/15|rehearsal
+T|107||Rainy Day Women #12 & 35|Bob Dylan|Co 4-43592|C2S 841; KCL 2663|Cutting Edge 18CD: 16/20; Cutting Edge 6CD: 5/15|take 1, released take
+T|108|NCO 83277|Obviously Five Believers|Bob Dylan|||Cutting Edge 18CD: 17/1|take 1, false start
+T|109||Obviously Five Believers|Bob Dylan|||Cutting Edge 18CD: 17/2|take 2, breakdown
+T|110||Obviously Five Believers|Bob Dylan|||Cutting Edge 18CD: 17/3; Cutting Edge 6CD: 6/13|take 3, complete
+T|111||Obviously Five Believers|Bob Dylan|Co 4-43792|C2S 841|Cutting Edge 18CD: 17/4|take 4, released take
+T|112|NCO 83278|Leopard-Skin Pill-Box Hat|Bob Dylan|Co 4-44069|C2S 841|Cutting Edge 18CD: 17/5|take 1, released take
+T|113|NCO 83279|I Want You|Bob Dylan|||Cutting Edge 18CD: 17/6|rehearsal
+T|114||I Want You|Bob Dylan|||Cutting Edge 18CD: 17/7|take 1, complete
+T|115||I Want You|Bob Dylan|||Cutting Edge 18CD: 17/8|take 2, breakdown
+T|116||I Want You|Bob Dylan|||Cutting Edge 18CD: 17/9|take 3, rehearsal, false start
+T|117||I Want You|Bob Dylan|||Cutting Edge 18CD: 17/10; Cutting Edge 6CD: 6/14; Cutting Edge 2CD: 2/16|take 4, complete
+T|118||I Want You|Bob Dylan|Co 4-43683|C2S 841; KCL 2663; C5X 38830|Cutting Edge 18CD: 17/11|take 5, released take
+T|119||I Want You|Bob Dylan|||Cutting Edge 18CD: 17/12|take 5b, insert, guitar overdub
+E|Björner thinks that the released version of I Want You may be take 5b, not take 5, because of the level of the organ.
+S|June 16, 1966|overdub session; hours not known|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Charlie McCoy: harpsichord; Kenneth Buttrey: drums
+N|Overdub on the released take of February 14, 1966, made after the album was released. The studio diary for July 7, 1966, has only “Harpsichord rental”.
+T|120|NCO 83182|Fourth Time Around|Bob Dylan|unissued|||take 1, short false start
+T|121||Fourth Time Around|Bob Dylan|unissued|||take 2, short false start
+T|122||Fourth Time Around|Bob Dylan|unissued|||take 3, short false start
+T|123||Fourth Time Around|Bob Dylan|unissued|||take 4, complete
+E|No hours are given for this session, which Björner does not list.
+H|John Wesley Harding, 1967|John Wesley Harding
+S|October 17, 1967|9 pm–midnight|Studio A, Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/harmonica; Charlie McCoy: bass; Kenneth Buttrey: drums
+T|124|NCO 120927|Drifter's Escape|Bob Dylan|||Travelin' Thru: 1/1|take 1, complete
+T|125||Drifter's Escape|Bob Dylan|Co 4-44826|CS 9604||take 2, complete
+T|126||Drifter's Escape|Bob Dylan||||take 3, short false start
+T|127||Drifter's Escape|Bob Dylan||||take 4, short false start
+T|128||Drifter's Escape|Bob Dylan||||take 5, complete
+T|129|NCO 120928|I Dreamed I Saw St. Augustine|Bob Dylan||||take 1, long false start
+T|130||I Dreamed I Saw St. Augustine|Bob Dylan|||Travelin' Thru: 1/2|take 2, complete
+T|131||I Dreamed I Saw St. Augustine|Bob Dylan||||take 3, complete
+T|132||I Dreamed I Saw St. Augustine|Bob Dylan||CS 9604||take 4, complete
+T|133|NCO 120929|The Ballad Of Frankie Lee And Judas Priest|Bob Dylan||CS 9604||take 1, complete
+S|November 6, 1967|6–9:30 pm|Studio A, Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/harmonica; Charlie McCoy: bass; Kenneth Buttrey: drums
+T|134|NCO 120955|All Along The Watchtower|Bob Dylan||||take 1, short false start
+T|135||All Along The Watchtower|Bob Dylan||||take 2, complete
+T|136||All Along The Watchtower|Bob Dylan||CS 9604; KG 31120|Travelin' Thru: 1/3|take 3, complete
+E|The album version is a splice of take 3 and take 2 of the insert (no. 138). Björner has take 2, not take 3, on Travelin’ Thru; the set itself and Wikipedia have take 3.
+T|137||All Along The Watchtower|Bob Dylan||||insert, take 1, short false start
+T|138||All Along The Watchtower|Bob Dylan||CS 9604; KG 31120||insert, take 2, complete
+T|139|NCO 120956|John Wesley Harding|Bob Dylan|||Travelin' Thru: 1/4|take 1, complete
+T|140||John Wesley Harding|Bob Dylan||CS 9604||take 2, complete
+T|141|NCO 120957|As I Went Out One Morning|Bob Dylan|||Travelin' Thru: 1/5|take 1, complete
+T|142||As I Went Out One Morning|Bob Dylan||||take 2, complete
+T|143||As I Went Out One Morning|Bob Dylan||||take 3, long false start
+T|144||As I Went Out One Morning|Bob Dylan||||take 4, short false start
+T|145||As I Went Out One Morning|Bob Dylan||CS 9604||take 5, complete
+T|146|NCO 120958|I Pity The Poor Immigrant|Bob Dylan||||take 1, short false start
+T|147||I Pity The Poor Immigrant|Bob Dylan||||take 2, complete
+T|148||I Pity The Poor Immigrant|Bob Dylan||||take 3, short false start
+T|149||I Pity The Poor Immigrant|Bob Dylan|||Travelin' Thru: 1/6|take 4, complete
+T|150||I Pity The Poor Immigrant|Bob Dylan||||take 5, long false start
+T|151||I Pity The Poor Immigrant|Bob Dylan||||take 6, long false start
+T|152||I Pity The Poor Immigrant|Bob Dylan||||take 7, short false start
+T|153||I Pity The Poor Immigrant|Bob Dylan||||take 8, long false start
+T|154||I Pity The Poor Immigrant|Bob Dylan||||take 9, long false start
+T|155||I Pity The Poor Immigrant|Bob Dylan||CS 9604||take 10, complete
+T|156|NCO 120959|I Am A Lonesome Hobo|Bob Dylan||||take 1, complete
+T|157||I Am A Lonesome Hobo|Bob Dylan||||take 2, short false start
+T|158||I Am A Lonesome Hobo|Bob Dylan||||take 3, complete
+T|159||I Am A Lonesome Hobo|Bob Dylan|||Travelin' Thru: 1/7|take 4, complete
+T|160||I Am A Lonesome Hobo|Bob Dylan||CS 9604||take 5, complete
+E|Björner gives the hours as 6–9 pm.
+S|November 29, 1967|6–9 pm and 9 pm–midnight|Studio A, Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/harmonica; Charlie McCoy: bass; Kenneth Buttrey: drums; Pete Drake: steel guitar (9 pm–midnight)
+B|6–9 pm|The Wicked Messenger; I’ll Be Your Baby Tonight
+B|9 pm–midnight|Down Along The Cove; Dear Landlord
+N|The takes are not known: the tape was not available to Krogsgaard.
+T|161|NCO 120960|The Wicked Messenger|Bob Dylan||CS 9604||
+T|162|NCO 120961|I'll Be Your Baby Tonight|Bob Dylan||CS 9604; KG 31120; C5X 38830||
+T|163|NCO 120962|Down Along The Cove|Bob Dylan||CS 9604||
+T|164|NCO 120963|Dear Landlord|Bob Dylan||CS 9604; C5X 38830||
+H|Nashville Skyline and the sessions with Johnny Cash, 1969|Nashville Skyline
+S|February 12, 1969|6–10:30 pm|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Charlie McCoy: bass; Kelton D. Herston: guitar?; Kenneth Buttrey: drums
+B|6–10:30 pm|titles not known
+N|No recording sheets and no titles are known for this session.
+S|February 13, 1969|6–9 pm and 9 pm–midnight|Studio A, Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/harmonica; Charlie Daniels: guitar/dobro; Norman Blake: guitar; Kelton D. Herston: guitar?; Wayne Moss: guitar (9 pm–midnight); Pete Drake: steel guitar (9 pm–midnight); Bob Wilson: piano/organ; Charlie McCoy: bass; Kenneth Buttrey: drums
+B|6–9 pm|To Be Alone With You; I Threw It All Away; One More Night
+B|9 pm–midnight|Lay Lady Lay; Western Road
+N|Herston, Moss and Drake are in the musicians’ contracts but not on the track charts of the tape. Björner does not list Drake.
+T|165|NCO 98922|To Be Alone With You|Bob Dylan|||Travelin' Thru: 1/9|take 1, complete
+T|166||To Be Alone With You|Bob Dylan||||take 2, short false start
+T|167||To Be Alone With You|Bob Dylan||||take 3, short false start
+T|168||To Be Alone With You|Bob Dylan||KCS 9825||take 4, complete
+T|169||To Be Alone With You|Bob Dylan||||take 5, short false start
+T|170||To Be Alone With You|Bob Dylan||||take 6, complete
+T|171||To Be Alone With You|Bob Dylan||||take 7, long false start
+T|172||To Be Alone With You|Bob Dylan||||take 8, complete
+T|173|NCO 98923|I Threw It All Away|Bob Dylan|||Travelin' Thru: 1/8; Another Self Portrait: 1/10|take 1, complete
+T|174||I Threw It All Away|Bob Dylan||||take 2, long false start
+T|175||I Threw It All Away|Bob Dylan||||take 3, short false start
+T|176||I Threw It All Away|Bob Dylan|Co 4-44826|KCS 9825||take 4, complete
+T|177|NCO 98926|Western Road|Bob Dylan|||Travelin' Thru: 1/12|take 1, complete
+E|Krogsgaard has this title as “Blues”. Björner has “Blues” and “Western Road” as two entries and says that they are probably the same.
+T|178|NCO 98924|One More Night|Bob Dylan||||take 1, complete
+T|179||One More Night|Bob Dylan|||Travelin' Thru: 1/11|take 2, long false start
+T|180||One More Night|Bob Dylan||||take 3, long false start
+T|181||One More Night|Bob Dylan||||take 4
+T|182||One More Night|Bob Dylan||||take 5, long false start
+T|183||One More Night|Bob Dylan||KCS 9825||take 6, complete
+T|184|NCO 98925|Lay Lady Lay|Bob Dylan||||take 1, complete
+T|185||Lay Lady Lay|Bob Dylan|||Travelin' Thru: 1/10|take 2, complete
+T|186||Lay Lady Lay|Bob Dylan||||take 3, long false start
+T|187||Lay Lady Lay|Bob Dylan||||take 4, complete
+E|The digital set 50th Anniversary 1969 has ten tracks from this session (1/1–1/10). They are not tied to takes here, because its take numbers and Krogsgaard’s do not agree.
+S|February 14, 1969|6–9 pm and 9 pm–midnight|Studio A, Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/harmonica; Charlie Daniels: guitar/dobro; Norman Blake: guitar; Kelton D. Herston: guitar?; Wayne Moss: guitar (9 pm–midnight); Pete Drake: steel guitar; Bob Wilson: piano/organ; Charlie McCoy: bass; Kenneth Buttrey: drums
+B|6–9 pm|Peggy Day; Tell Me That It Isn’t True; Country Pie
+B|9 pm–midnight|Lay Lady Lay
+N|Herston and Moss are in the musicians’ contracts but not on the track charts of the tape.
+T|188|NCO 98927|Peggy Day|Bob Dylan|||Travelin' Thru: 1/13|take 1, complete
+T|189||Peggy Day|Bob Dylan||||take 2, long false start
+T|190||Peggy Day|Bob Dylan|Co 4-44926|KCS 9825||take 3, complete
+T|191|NCO 98928|Tell Me That It Isn't True|Bob Dylan||||take 1, false start
+T|192||Tell Me That It Isn't True|Bob Dylan|||Travelin' Thru: 1/14|take 2, complete
+T|193||Tell Me That It Isn't True|Bob Dylan||KCS 9825||take 3, complete
+T|194||Tell Me That It Isn't True|Bob Dylan||||take 4, false start
+T|195||Tell Me That It Isn't True|Bob Dylan||||take 5, false start
+T|196||Tell Me That It Isn't True|Bob Dylan||||take 6, complete
+T|197||Tell Me That It Isn't True|Bob Dylan||||take 7, false start
+T|198||Tell Me That It Isn't True|Bob Dylan||||take 8
+E|The take on Nashville Skyline is 3, 6 or 8; the sources do not say which. The LP number is shown at take 3 only to give it a place.
+T|199|NCO 98929|Country Pie|Bob Dylan|||Another Self Portrait: 2/6|take 1, complete
+T|200||Country Pie|Bob Dylan|Co 4-45004|KCS 9825|Travelin' Thru: 1/15|take 2, complete
+E|Krogsgaard and Björner give take 2 as the album version; Travelin’ Thru has a take 2 that it calls an alternate version.
+T|201|NCO 98930|Lay Lady Lay|Bob Dylan||||take 1, complete
+T|202||Lay Lady Lay|Bob Dylan||||take 2, breakdown
+T|203||Lay Lady Lay|Bob Dylan||||take 3, breakdown
+T|204||Lay Lady Lay|Bob Dylan||||take 4, complete
+T|205||Lay Lady Lay|Bob Dylan|Co 4-44926|KCS 9825; KG 31120; C5X 38830||take 5, complete
+E|The digital set 50th Anniversary 1969 has six tracks from this session (1/11–1/16), not tied to takes here.
+S|February 17, 1969|2–5 pm|Studio A, Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/harmonica; Johnny Cash: vocal (3–5 pm); Charlie Daniels: guitar; Norman Blake: guitar; Pete Drake: steel guitar; Bob Wilson: piano; Hargus Robbins: piano; Charlie McCoy: bass; Kenneth Buttrey: drums
+B|2–5 pm|Nashville Skyline Rag; Tonight I’ll Be Staying Here With You; One Too Many Mornings; I Still Miss Someone; Don’t Think Twice, It’s All Right / Understand Your Man
+B|3–5 pm|Johnny Cash present
+N|The hours of Johnny Cash are from Krogsgaard (“3 - 5: Johnny Cash (shared vocals)”), who does not say which titles were recorded in them.
+T|206|NCO 98931|Nashville Skyline Rag|Bob Dylan||||take 1, complete
+T|207||Nashville Skyline Rag|Bob Dylan||KCS 9825||take 2, complete
+T|208|NCO 98932|Tonight I'll Be Staying Here With You|Bob Dylan||||take 1, complete
+T|209||Tonight I'll Be Staying Here With You|Bob Dylan||||take 2, complete
+T|210||Tonight I'll Be Staying Here With You|Bob Dylan||||take 3, short false start
+T|211||Tonight I'll Be Staying Here With You|Bob Dylan||||take 4, short false start
+T|212||Tonight I'll Be Staying Here With You|Bob Dylan|Co 4-45004|KCS 9825; KG 31120||take 5, complete
+T|213||Tonight I'll Be Staying Here With You|Bob Dylan||||take 6, long false start
+T|214||Tonight I'll Be Staying Here With You|Bob Dylan||||take 7, short false start
+T|215||Tonight I'll Be Staying Here With You|Bob Dylan||||take 8, complete
+T|216||Tonight I'll Be Staying Here With You|Bob Dylan||||take 9, short false start
+T|217||Tonight I'll Be Staying Here With You|Bob Dylan||||take 10, short false start
+T|218||Tonight I'll Be Staying Here With You|Bob Dylan||||take 11, complete
+T|219|NCO 98933|One Too Many Mornings|Bob Dylan||||take 1, long false start
+T|220||One Too Many Mornings|Bob Dylan||||take 2, complete
+T|221||One Too Many Mornings|Bob Dylan||||take 3, short false start
+T|222||One Too Many Mornings|Bob Dylan||||take 4, short false start
+T|223||One Too Many Mornings|Bob Dylan||||take 5, short false start
+T|224||One Too Many Mornings|Bob Dylan||||take 1 again, complete
+T|225||One Too Many Mornings|Bob Dylan||||take 2 again, short false start
+T|226||One Too Many Mornings|Bob Dylan||||take 3 again, short false start
+T|227||One Too Many Mornings|Bob Dylan||||take 4 again, long false start
+T|228||One Too Many Mornings|Bob Dylan||||take 5 again, complete
+T|229||One Too Many Mornings|Bob Dylan||||take 6 again, complete
+E|Krogsgaard: take 5 or 6 of the second series was released in the video “Johnny Cash, The Man And His Music”.
+T|230|NCO 98934|I Still Miss Someone|Johnny Cash - Roy Cash Jr.||||take 1, long false start
+T|231||I Still Miss Someone|Johnny Cash - Roy Cash Jr.||||take 2, short false start
+T|232||I Still Miss Someone|Johnny Cash - Roy Cash Jr.||||take 3, short false start
+T|233||I Still Miss Someone|Johnny Cash - Roy Cash Jr.||||take 4, short false start
+T|234||I Still Miss Someone|Johnny Cash - Roy Cash Jr.|||Travelin' Thru: 2/1|take 5, complete
+T|235||I Still Miss Someone|Johnny Cash - Roy Cash Jr.||||take 6, complete
+T|236||I Still Miss Someone|Johnny Cash - Roy Cash Jr.||||take 7, complete
+T|237||Don't Think Twice, It's All Right / Understand Your Man|Bob Dylan - Johnny Cash|||Travelin' Thru: 2/2|rehearsal
+T|238|NCO 98935|Don't Think Twice, It's All Right / Understand Your Man|Bob Dylan - Johnny Cash||||take 1, short false start
+T|239||Don't Think Twice, It's All Right / Understand Your Man|Bob Dylan - Johnny Cash||||take 2, short false start
+T|240||Don't Think Twice, It's All Right / Understand Your Man|Bob Dylan - Johnny Cash||||take 3, complete
+E|Dylan sings Don’t Think Twice, It’s All Right and Cash sings Understand Your Man. The rehearsal is on Travelin’ Thru but not in Krogsgaard’s list; its place in the session is not known.
+E|One Too Many Mornings (take 3) on Travelin' Thru, 2/3, is from this session or the next one. The digital set 50th Anniversary 1969 has eleven tracks from this session (1/17–1/27). None of these are tied to takes here.
+S|February 18, 1969|hours not known|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/harmonica; Johnny Cash: vocal/guitar; Carl Perkins: guitar; Bob Wootton: guitar; Marshall Grant: bass; W.S. Holland: drums
+N|Krogsgaard has no musicians and no hours for this session. The musicians are from Björner, who took them from the booklet of Travelin’ Thru and ties Perkins to nos. 250–255, 269 and 279–281, and Wootton, Grant and Holland to Girl From The North Country. The Johnny Cash page here, from the Bear Family book, has all four for the whole session, and Norman Blake on dobro.
+T|241|NCO 98938|One Too Many Mornings|Bob Dylan||||take 1, complete
+T|242||One Too Many Mornings|Bob Dylan||||take 2, complete
+T|243|NCO 98939|Mountain Dew|Bascom Lamar Lunsford - Scott Wiseman|||Travelin' Thru: 2/4|take 1, short false start
+T|244||Mountain Dew|Bascom Lamar Lunsford - Scott Wiseman|||Travelin' Thru: 2/5|take 2, complete
+T|245|NCO 98940|I Still Miss Someone|Johnny Cash - Roy Cash Jr.||||take 1, short false start
+T|246||I Still Miss Someone|Johnny Cash - Roy Cash Jr.|||Travelin' Thru: 2/6|take 2, short false start
+T|247||I Still Miss Someone|Johnny Cash - Roy Cash Jr.||||take 3, short false start
+T|248||I Still Miss Someone|Johnny Cash - Roy Cash Jr.||||take 4, complete
+T|249|NCO 98941|Careless Love|Traditional|||Travelin' Thru: 2/7|take 1, complete
+T|250|NCO 98942|Matchbox|Carl Perkins|||Travelin' Thru: 2/8|take 1, short false start
+T|251||Matchbox|Carl Perkins||||take 2, short false start
+T|252||Matchbox|Carl Perkins||||take 3, complete
+T|253|NCO 98943|That's All Right, Mama|Arthur Crudup|||Travelin' Thru: 2/9|take 1, short false start
+T|254||That's All Right, Mama|Arthur Crudup||||take 2, complete
+T|255||Mystery Train / This Train Is Bound For Glory|Junior Parker; Traditional|||Travelin' Thru: 2/10|take 1, short false start
+T|256|NCO 98944|Big River|Johnny Cash|||Travelin' Thru: 2/11|take 1, complete
+T|257||Big River|Johnny Cash||||take 2, complete
+T|258||Girl From The North Country|Bob Dylan|||Travelin' Thru: 2/12|rehearsal
+T|259|NCO 98945|Girl From The North Country|Bob Dylan|||Travelin' Thru: 2/13|take 1, complete
+T|260||Girl From The North Country|Bob Dylan||||take 2, short false start
+T|261||Girl From The North Country|Bob Dylan||KCS 9825||take 3, complete
+E|Krogsgaard has take 1 or 3 on Nashville Skyline, Björner take 3; take 1 is on Travelin’ Thru as another version.
+T|262|NCO 98946|I Walk The Line|Johnny Cash||||take 1, short false start
+T|263||I Walk The Line|Johnny Cash|||Travelin' Thru: 2/14|take 2, complete
+T|264||Five Feet High And Rising|Johnny Cash|||Travelin' Thru: 2/17|take 1, short false start
+E|“How Highs The Water Mo...d” on the recording sheet.
+T|265|NCO 98947|You Are My Sunshine|Jimmie Davis - Charles Mitchell|||Travelin' Thru: 2/18|take 1, complete
+T|266|NCO 98948|Ring Of Fire|June Carter - Merle Kilgore|||Travelin' Thru: 2/19|take 1, short false start
+T|267||Ring Of Fire|June Carter - Merle Kilgore||||take 2, short false start
+T|268||Ring Of Fire|June Carter - Merle Kilgore||||take 3, complete
+T|269||Wanted Man|Bob Dylan|||Travelin' Thru: 3/2|take 1, short false start
+T|270||Guess Things Happen That Way|Jack Clement|||Travelin' Thru: 2/15|rehearsal
+T|271|NCO 98949|Guess Things Happen That Way|Jack Clement||||take 1, short false start
+T|272||Guess Things Happen That Way|Jack Clement||||take 2, complete
+T|273||Guess Things Happen That Way|Jack Clement|||Travelin' Thru: 2/16|take 3, short false start
+T|274||Guess Things Happen That Way|Jack Clement||||take 4, short false start
+T|275||Guess Things Happen That Way|Jack Clement||||take 5, complete
+T|276||Amen|Jester Hairston|||Travelin' Thru: 3/3|rehearsal
+T|277||Amen|Jester Hairston||||take 1, short false start
+T|278||Amen|Jester Hairston||||take 2, short false start
+T|279|NCO 98950|Just A Closer Walk With Thee|Traditional|||Travelin' Thru: 3/4|take 1, complete
+T|280|NCO 98951|Jimmie Rodgers Medley No. 1|Jimmie Rodgers|||Travelin' Thru: 3/5|take 1, complete
+E|“T For Texas” on the recording sheet; Blue Yodel # 1 in Krogsgaard.
+T|281|NCO 98952|Jimmie Rodgers Medley No. 2|Jimmie Rodgers|||Travelin' Thru: 3/6|take 1, complete
+E|“Blue Youdle 4” on the recording sheet; Blue Yodel # 5 in Krogsgaard. The CD set calls it take 2.
+E|Many takes that Krogsgaard marks as short false starts are tracks of 1:37 to 3:11 on Travelin’ Thru (Mountain Dew, I Still Miss Someone, Matchbox, That’s All Right, Mama, Mystery Train, Five Feet High And Rising, Ring Of Fire, Wanted Man, Guess Things Happen That Way). The CD positions here follow the take numbers of the set, which may not be those of the recording sheets.
+E|The digital set 50th Anniversary 1969 has twelve tracks from this session (2/1–2/12), not tied to takes here. Travelin’ Thru 3/1 is studio talk.
+S|February 19, 1969|6–10:30 pm|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/harmonica; Charlie Daniels: guitar; Norman Blake: guitar; Pete Drake: steel guitar; Bob Wilson: piano; Hargus Robbins: piano; Charlie McCoy: bass; Kenneth Buttrey: drums
+B|6–10:30 pm|titles not known
+N|No recording sheets and no titles are known for this session.
+S|February 20, 1969|1:45–4:45 pm and 6–10:30 pm|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/harmonica; Pete Drake: steel guitar (1:45–4:45 pm and 6–10:30 pm); Charlie Daniels: guitar (6–10:30 pm); Norman Blake: guitar (6–10:30 pm); Wayne Moss: guitar (6–10:30 pm); Hargus Robbins: piano (6–10:30 pm); Bob Wilson: piano (6–10:30 pm); Charlie McCoy: bass (6–10:30 pm); Kenneth Buttrey: drums (6–10:30 pm)
+B|1:45–4:45 pm|Lay Lady Lay (Pete Drake only)
+B|6–10:30 pm|titles not known
+N|Probably an overdub session.
+T|282|NCO 98930|Lay Lady Lay|Bob Dylan||||probably overdub
+S|February 21, 1969|2–6 pm and 6–10:30 pm|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/harmonica; Kenneth Buttrey: drums (2–6 pm and 6–10:30 pm); Charlie Daniels: guitar (6–10:30 pm); Norman Blake: guitar (6–10:30 pm); Wayne Moss: guitar (6–10:30 pm); Pete Drake: steel guitar (6–10:30 pm); Hargus Robbins: piano (6–10:30 pm); Bob Wilson: piano (6–10:30 pm); Charlie McCoy: bass (6–10:30 pm)
+B|2–6 pm|titles not known (Kenneth Buttrey only)
+B|6–10:30 pm|titles not known
+N|No recording sheets and no titles are known for this session.
+H|Self Portrait and The Johnny Cash Show, 1969|Self Portrait
+S|April 24, 1969|6–9 pm and 10 pm–1 am|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/piano; Charlie McCoy: guitar; Charlie Daniels: guitar; Fred Carter Jr.: guitar (10 pm–1 am); Pete Drake: steel guitar; Bob Wilson: piano; Kenneth Buttrey: drums
+N|Charlie McCoy: Krogsgaard has guitar, Björner has bass.
+T|283|NCO 99064|Living The Blues|Bob Dylan||||take 1, short false start
+T|284||Living The Blues|Bob Dylan||||take 2, complete
+T|285||Living The Blues|Bob Dylan||||take 3, complete
+T|286||Living The Blues|Bob Dylan||||take 1 again, long false start
+T|287||Living The Blues|Bob Dylan||||take 2 again, short false start
+T|288||Living The Blues|Bob Dylan||C2X 30050||take 3 again, complete
+T|289|NCO 99065|Spanish Is The Loving Tongue|Charles Badger Clark - Billy Simon||||take 1, complete
+T|290||Spanish Is The Loving Tongue|Charles Badger Clark - Billy Simon||||take 2, short false start
+T|291||Spanish Is The Loving Tongue|Charles Badger Clark - Billy Simon||||take 3, short false start
+T|292||Spanish Is The Loving Tongue|Charles Badger Clark - Billy Simon||||take 4, short false start
+T|293||Spanish Is The Loving Tongue|Charles Badger Clark - Billy Simon||||take 5, complete
+T|294||Spanish Is The Loving Tongue|Charles Badger Clark - Billy Simon||||take 6, short false start
+T|295||Spanish Is The Loving Tongue|Charles Badger Clark - Billy Simon||PC 32747||take 7
+E|Take 7 is “probably” the one on PC 32747, according to both sources.
+E|The versions on Self Portrait and Dylan are overdubbed.
+S|April 26, 1969|6–9 pm and 10 pm–1 am|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/piano; Charlie Daniels: guitar; Norman Blake: guitar; Fred Carter Jr.: guitar; Pete Drake: steel guitar; Bob Wilson: piano; Charlie McCoy: bass; Kenneth Buttrey: drums
+N|The takes are not known.
+T|296|NCO 99066|Take Me As I Am (Or Let Me Go)|Boudleaux Bryant||C2X 30050||
+T|297|NCO 99067|A Fool Such As I|Bill Trader|Co 4-45982|PC 32747||
+T|298|NCO 99068|I Forgot More Than You'll Ever Know|Cecil A. Null||C2X 30050||
+T|299|NCO 99069|Let It Be Me|Pierre Delanoë - Gilbert Bécaud - Mann Curtis||C2X 30050||
+T|300|NCO 99070|Running||||50th Anniversary 1969: 2/13|
+E|The versions on Self Portrait and Dylan are overdubbed. Neither source has a songwriter for Running.
+S|May 1, 1969|The Johnny Cash Show; hours not known|Ryman Auditorium, Nashville, Tennessee|
+P|Bob Dylan: vocal/guitar; Johnny Cash: vocal/guitar (on Girl From The North Country); Charlie Daniels: guitar; Norman Blake: guitar; Pete Drake: steel guitar; Bob Wilson: piano; Charlie McCoy: bass; Kenneth Buttrey: drums
+N|Television show, broadcast by ABC on June 7, 1969. From Björner; Krogsgaard covers studio sessions only.
+T|301||I Threw It All Away|Bob Dylan|||Travelin' Thru: 3/7|live
+T|302||Living The Blues|Bob Dylan|||Travelin' Thru: 3/8|live
+T|303||Girl From The North Country|Bob Dylan|||Travelin' Thru: 3/9|live, with Johnny Cash
+S|May 3, 1969|4–7 pm and 7–10 pm|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Bob Dylan: vocal/guitar/piano; Charlie McCoy: guitar/bass/harmonica; Charlie Daniels: guitar/bass; Norman Blake: guitar; Fred Carter Jr.: guitar; Pete Drake: steel guitar; Bob Wilson: piano; Doug Kershaw: violin; Kenneth Buttrey: drums; Dolores Edgin: vocal chorus; Dottie Dillard: vocal chorus
+N|The takes are not known. From Björner only: the singers; Charlie McCoy on harmonica and Charlie Daniels on bass on Ring Of Fire; McCoy on bass on Folsom Prison Blues.
+T|304|NCO 99083|Take A Message To Mary|Felice Bryant - Boudleaux Bryant||C2X 30050|50th Anniversary 1969: 2/14|
+T|305|NCO 99084|Blue Moon|Lorenz Hart - Richard Rodgers||C2X 30050|50th Anniversary 1969: 2/15; 50th Anniversary 1969: 2/16|
+T|306|NCO 99085|Ring Of Fire|June Carter - Merle Kilgore|||Travelin' Thru: 3/10; 50th Anniversary 1969: 2/17|
+T|307|NCO 99086|Folsom Prison Blues|Johnny Cash|||Travelin' Thru: 3/11|
+E|The versions on Self Portrait are overdubbed. The 50th Anniversary set has two takes of Blue Moon.
+H|Overdub sessions, 1970|Overdubs, 1970
+S|March 11, 1970|overdub session; 10 am–1:30 pm and 2–5 pm|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Charlie McCoy: guitar; Kenneth Buttrey: drums; Bob Moore: bass (2–5 pm)
+B|10 am–1:30 pm|Alberta; All The Tired Horses
+B|2–5 pm|Days Of ’49; Little Sadie
+N|Overdubs on recordings made in New York on March 3–5, 1970. Björner also has strings.
+T|308|CO 106648|Alberta|Traditional||C2X 30050||overdub
+T|309|CO 106649|All The Tired Horses|Bob Dylan||C2X 30050||overdub
+T|310|CO 106642|Days Of '49|Alan Lomax - John Lomax - Frank Warner||C2X 30050||overdub
+T|311|CO 106643|Little Sadie|Traditional||C2X 30050||overdub
+E|It is not known whether Alberta is Alberta #1 or #2, or whether Little Sadie is Little Sadie or In Search Of Little Sadie; the LP has all four.
+S|March 12, 1970|overdub session; 10 am–1 pm|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Fred Carter Jr.: electric guitar; Kenneth Buttrey: drums
+T|312|CO 106644|Belle Isle|Traditional||C2X 30050||overdub
+T|313|CO 106645|The Boxer|Paul Simon||C2X 30050||overdub
+S|March 13, 1970|overdub session; 10 am–2 pm and 2–5 pm|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Kenneth Buttrey: bongos/congas; Charlie McCoy: upright bass/harmonica (10 am–2 pm)
+B|10 am–2 pm|Early Morning Rain; Woogie Boogie
+B|2–5 pm|Copper Kettle; Gotta Travel On
+T|314|CO 106646|Early Morning Rain|Gordon Lightfoot||C2X 30050||overdub
+T|315|CO 106647|Woogie Boogie|Bob Dylan||C2X 30050||overdub
+T|316|CO 106640|Copper Kettle|Albert Frank Beddoe|Co 4-45199|C2X 30050||overdub
+T|317|CO 106641|Gotta Travel On|Paul Clayton - Larry Ehrlich - David Lazar - Tom Six||C2X 30050||overdub
+S|March 17, 1970|overdub session; 9 pm–1:30 am|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Charlie Daniels: guitar (9 pm–1 am); Bubba Fowler: guitar (9 pm–1 am); Ron Cornelius: guitar (9 pm–1 am); Karl T. Himmel: saxophone/clarinet/trombone (9 pm–1 am); Bill Walker: leader/arranger (10 pm–1:30 am); William Pursell: piano (10 pm–1:30 am); Gene Mullins: baritone horn (10 pm–1:30 am); Rex Peer: trombone (10 pm–1:30 am); Dennis A. Good: trombone (10 pm–1:30 am); Frank C. Smith: trombone (10 pm–1:30 am); Martha McCrory: cello (10 pm–1:30 am); Byron T. Bach: cello (10 pm–1:30 am); Gary Van Osdale: viola (10 pm–1:30 am); Lillian V. Hunt: violin (10 pm–1:30 am); Sheldon Kurland: violin (10 pm–1:30 am); Martin Katahn: violin (10 pm–1:30 am); Marvin D. Chantry: violin (10 pm–1:30 am); Brenton B. Banks: violin (10 pm–1:30 am); George Binkley: violin (10 pm–1:30 am); Solie I. Fott: violin/viola (10 pm–1:30 am); Barry McDonald: violin (10 pm–1:30 am); poss. Carol Montgomery: vocal chorus; poss. Dolores Edgin: vocal chorus; poss. June Page: vocal chorus
+B|9 pm–1 am|Early Morning Rain; Woogie Boogie
+B|10 pm–1:30 am|Copper Kettle; Belle Isle; All The Tired Horses
+N|Björner also has Kenneth Buttrey on drums, and gives other hours (10 am–2 pm and 2–5 pm), which are those of March 13.
+T|318|CO 106646|Early Morning Rain|Gordon Lightfoot||C2X 30050||overdub
+T|319|CO 106647|Woogie Boogie|Bob Dylan||C2X 30050||overdub
+T|320|CO 106640|Copper Kettle|Albert Frank Beddoe|Co 4-45199|C2X 30050||overdub
+T|321|CO 106644|Belle Isle|Traditional||C2X 30050||overdub
+T|322|CO 106649|All The Tired Horses|Bob Dylan||C2X 30050||overdub
+S|March 30, 1970|overdub session; 7–10 am|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Charlie Daniels: guitar; Karl T. Himmel: saxophone/clarinet/trombone; Bob Moore: bass
+N|Björner also has Bubba Fowler on guitar, and gives the hours as 7 am–10 pm.
+T|323|CO 106640|Copper Kettle|Albert Frank Beddoe|Co 4-45199|C2X 30050||overdub
+T|324|CO 106644|Belle Isle|Traditional||C2X 30050||overdub
+T|325|CO 106649|All The Tired Horses|Bob Dylan||C2X 30050||overdub
+S|April 2, 1970|overdub session; 6–9 pm and 10 pm–1 am|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Charlie McCoy: guitar/vibes; Kenneth Buttrey: drums
+N|Björner has Charlie Daniels, not Charlie McCoy, on guitar and vibes.
+T|326|CO 106645|The Boxer|Paul Simon||C2X 30050||overdub
+T|327|CO 106642|Little Sadie|Traditional||C2X 30050||overdub
+E|“Ball And Strike” in the contract. CO 106642 is the number of Days Of ’49 at the session of March 11; Little Sadie has CO 106643 there. It is not known whether this is Little Sadie or In Search Of Little Sadie.
+S|April 3, 1970|overdub session; 10 am–1 pm|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Charlie Daniels: guitar; Albert W. Butler: saxophone/clarinet
+T|328|CO 106648|Alberta|Traditional||C2X 30050||overdub
+E|Björner gives the hours as 10 pm–1 am. It is not known whether this is Alberta #1 or #2.
+S|July 23, 1970|overdub session; 2–5 pm|Columbia Recording Studios, Nashville, Tennessee|Bob Johnston
+P|Charlie McCoy: bass; Charlie Daniels: guitar/dobro; Lloyd Green: pedal steel guitar; Buddy Spicher: violin
+N|Overdubs for New Morning, not used on that album. Krogsgaard has “Norman K. Spicher (?), Lloyd Green (?)”; the instruments are from Björner, who took them from the booklet of Nashville Cats. Björner has Daniels on bass and does not list McCoy.
+T|329|CO 107276|Went To See The Gypsy|Bob Dylan||||overdub
+T|330|NCO 99065|Spanish Is The Loving Tongue|Charles Badger Clark - Billy Simon||||overdub
+T|331|CO 104590|If Not For You|Bob Dylan|||Nashville Cats: 2/10|overdub
+A|C2S 841|Blonde On Blonde
+A|CS 9604|John Wesley Harding
+A|KCS 9825|Nashville Skyline
+A|C2X 30050|Self Portrait
+A|PC 32747|Dylan
+A|KCL 2663|Bob Dylan's Greatest Hits
+A|KG 31120|Bob Dylan's Greatest Hits Vol. II
+A|C5X 38830|Biograph
+A|Cutting Edge 18CD|The Cutting Edge 1965–1966, Collector’s Edition (Bootleg Series 12, 88875124401)
+A|Cutting Edge 6CD|The Cutting Edge 1965–1966, Deluxe Edition (Bootleg Series 12, 88875124412)
+A|Cutting Edge 2CD|The Best Of The Cutting Edge 1965–1966 (Bootleg Series 12, 88875124422)
+A|Travelin' Thru|Travelin’ Thru, 1967–1969 (Bootleg Series 15, 19075981932)
+A|50th Anniversary 1969|50th Anniversary Collection 1969 (digital, 19075996512)
+A|Another Self Portrait|Another Self Portrait, 1969–1971, Deluxe Edition (Bootleg Series 10, 88883 73488 2)
+A|No Direction Home|No Direction Home: The Soundtrack (Bootleg Series 7, 520358 2)
+A|Nashville Cats|Dylan, Cash and the Nashville Cats (88875066552)
+</script>
+
+<script>
+const ALIAS = {};
+const SAME = {};
+const isEP = r => false;
+const cdSet = c => c.split(": ")[0];
+const VIEWS = {sessions:"Sessions", hours:"Hours", singles:"Singles", albums:"Albums", box:"CDs", songs:"Songs A–Z", people:"People", notes:"Notes"};
+
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;")
+  .replace(/'(?=\d\d\b|Cause|Bout|Em\b|Gator|[Nn]\b|Tis\b)/g,"’").replace(/(^|[\s(/])'/g,"$1‘").replace(/'/g,"’").replace(/(^|[\s(/])"/g,"$1“").replace(/"/g,"”")
+  .replace(/ - /g," – ").replace(/(:\d\d|\b19\d\d)-(?=\d\d?:|19\d\d)/g,"$1–");
+const norm = s => s.toLowerCase().replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/–/g,"-");
+const split = s => s ? s.split(";").map(x => x.trim()) : [];
+
+const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g,"-");
+const issued = s => !/unissued|rejected|see note|lost/.test(s);
+const plural = (n,w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+
+// ---- parse ----
+let head = null;
+const sessions = [], tracks = [], albumTitle = {};
+for (const line of $("#data").textContent.trim().split("\n")) {
+  const [k, ...f] = line.split("|"), s = sessions[sessions.length-1];
+  if (k === "H") head = {title:f[0], short:f[1]};
+  else if (k === "S") { sessions.push({head, id:"s"+(sessions.length+1), date:f[0], num:f[1], place:f[2], prod:f[3], pers:"", over:[], blocks:[], items:[],
+    year:(f[0].match(/\d{4}s?/)||[""])[0]}); head = null; }
+  else if (k === "P") s.pers = f[0];
+  else if (k === "B") s.blocks.push({hours:f[0], what:f[1]});
+  else if (k === "O") s.over.push({head:f[0], pers:f[1]});
+  else if (k === "T") {
+    const t = {kind:"T", id:"t"+(tracks.length+1), no:f[0], master:f[1], title:f[2], writers:f[3] ? f[3].split(" - ") : [], s45:split(f[4]), lp:split(f[5]), cds:split(f[6]), by:f[7], s};
+    s.items.push(t); tracks.push(t);
+  }
+  else if (k === "A") albumTitle[f[0]] = f[1];
+  else s.items.push({kind:k, text:f[0]});
+}
+const cleanTitle = t => t.title.replace(/ \((no fiddle|Seckler|Rainwater).*\)$/,"").replace(/[*#]+(\/[*#]+)*(?= \()/,"").replace(/ ?\(or \*+\)$/,"").replace(/ \[[12]\]$/,"").replace(/[*#+]+(\/[*#+]+)*$|( -\d(-\d)*)$/,"").replace(/[*]$/,"");
+
+// Two titles are the same song if they match without bracketed text, punctuation and a leading "The"
+const songKey = t => { const k = norm(cleanTitle(t)).replace(/(?!^)\s*[(\[].*?[)\]]/g,"").replace(/^\(.*?\) (?=.)/,m => /afraid|i'm so/i.test(m) ? "" : m).replace(/[.,?!'()#*]/g,"").replace(/-/g," ").replace(/ing\b/g,"in").replace(/^(the|a) /,"").trim(); return SAME[k] || k; };
+
+const side = n => n.replace(/\*$/, "");
+
+function releases(key) {
+  const m = new Map();
+  for (const t of tracks) for (const n of t[key]) if (issued(n)) {
+    const k = side(n), r = m.get(k) || {nums:[], ts:[]};
+    if (!r.nums.includes(k)) r.nums.push(k);
+    r.ts.push(t); m.set(k, r);
+  }
+  return [...m.values()];
+}
+const singles = releases("s45").sort((a,b) => isEP(a.nums[0]) - isEP(b.nums[0])), albums = releases("lp");
+const relId = {};
+for (const [p, list] of [["r45-",singles],["lp-",albums]]) for (const r of list) { r.id = p + slug(r.nums[0]); r.nums.forEach(n => relId[p+n] = r.id); }
+
+function people() {
+  const m = new Map();
+  const add = (name, role, s, q) => {
+    name = name.trim().replace(/^\*|^(with )?(poss\.|prob\.|probably|possibly) |\*+$/g,"");
+    name = ALIAS[name] || name;
+    if (!m.has(name)) m.set(name, {name, roles:new Set(), ss:new Map()});
+    const p = m.get(name);
+    role.replace(/ ?\(.*?\)/g,"").replace("lead & rhythm guitar","lead guitar/rhythm guitar").split(/\/| & /).forEach(r => p.roles.add(r.replace(/ on chorus|,|[?*#+]| -\d$|^(poss|prob)\. | on (the )?[A-Z‘'].*/g,"").replace(/^(vocal|cello|viola|saxophone|trombone|trumpet)s$/,"$1").replace("duet vocal","vocal duet").replace("frh","French horn").trim()));
+    p.ss.set(s, p.ss.has(s) ? p.ss.get(s) && q : q);
+  };
+  for (const s of sessions) {
+    for (const seg of [...split(s.pers), ...s.over.flatMap(o => split(o.pers))].flatMap(x => x.replace(/^(.*Orchestra) featuring (.*)$/,"$1: group;$2").replace(/^Vocal trio: (.*?)(\**)$/,"$1: vocal trio$2").split(";"))) {
+      const i = seg.lastIndexOf(": ");
+      if (i < 0 || /^(unknown|(2 )?unidentified|\?)/i.test(seg)) continue;
+      let names = seg.slice(0,i), role = seg.slice(i+2);
+      const g = names.lastIndexOf(": "), members = (names.match(/\((.*, .*)\)/)||["",""])[1].split(", ").filter(n => / /.test(n) && !/&/.test(n));
+      if (g > 0) { add(names.slice(0,g).replace(/^with (his )?|^'|'$| \(.*\)/g,""), "group", s, false); names = names.slice(g+2); }
+      if (/^(unidentified|band)$/i.test(names)) continue;
+      for (const n of [...names.replace(/ \(.*\)/,"").split(/, (?!Jr|Sr)| or | & |\//), ...members]) add(n, role, s, /^pro?b|^(with )?poss| or /.test(names) || /^(poss|prob)/.test(n) || /^poss|if present|\?$/.test(role));
+    }
+    if (s.prod) s.prod.split(/ & | or /).forEach(n => add(n, "producer", s, / or /.test(s.prod)));
+  }
+  const last = n => n.replace(/,? Jr\.?/i,"").replace(/^The /,"").split(" ").pop();
+  return [...m.values()].sort((a,b) => b.ss.size - a.ss.size || last(a.name).localeCompare(last(b.name)));
+}
+const musicians = people();
+const writers = (() => {
+  const m = new Map();
+  for (const t of tracks) for (const w of new Set(t.writers.flatMap(w => w.split(/; | ?\/ ?/)).map(w => w.replace(/^(trad(itional|\.)?,? )?arr\.:? /i,"")))) if (!/^(trad\.|traditional|public domain|p\.?d\.?)$/i.test(w)) m.set(w, [...(m.get(w)||[]), t]);
+  return [...m].map(([name, ts]) => ({name, ts, n:new Set(ts.map(songKey)).size}))
+    .sort((a,b) => b.n - a.n || a.name.localeCompare(b.name));
+})();
+
+// ---- render ----
+const link = (view, id, text) => `<a href="#${view}/${id}">${text}</a>`;
+const rel = (prefix, view) => r => `<span class="r">${issued(r) ? link(view, relId[prefix+side(r)], esc(r)) : esc(r)}</span>`;
+const trackText = t => norm([t.no, t.master, t.title, t.by || "", t.writers.join(" - "), t.s45.join(" "), t.lp.join(" "), t.cds.join(" "), [...t.lp, ...t.cds.map(cdSet)].map(l => albumTitle[side(l)]||"").join(" ")].join(" "));
+const trackRow = t => `<div class="t" id="sessions/${t.id}"><div class="num">${t.no}</div>
+<div><div class="title">${esc(t.title)}${t.by ? ` <span class="by">(${esc(t.by)})</span>` : ""}</div><div class="w">${esc(t.writers.join(" - "))}</div></div>
+<div class="m">${split(t.master).map(m => `<span class="r">${esc(m)}</span>`).join("")}</div><div class="s">${t.s45.map(rel("r45-","singles")).join("")}</div><div class="l">${t.lp.map(rel("lp-","albums")).join("")}</div><div class="cd">${t.cds.map(c => `<span class="r">${link("box", slug(c)+"-"+t.id, c)}</span>`).join("")}</div></div>`;
+const itemRow = i => i.kind === "T" ? trackRow(i) : i.kind === "N" ? `<p class="note">Note: ${esc(i.text)}</p>` : `<p class="ed">Editor’s note: ${esc(i.text)}</p>`;
+const persHtml = p => split(p).map(x => { const i = x.lastIndexOf(": "); return i < 0 ? esc(x) : `<b>${esc(x.slice(0,i))}</b>: ${esc(x.slice(i+2))}`; }).join("; ");
+const blockHtml = s => s.blocks.map(b => `<b>${esc(b.hours)}</b>: ${esc(b.what)}`).join("<br>");
+const none = `<p>No matches.</p>`;
+const li = (n, t, by) => `<li><span class="num">${n}</span><span>${link("sessions", t.id, esc(cleanTitle(t)))}${by ? ` <span class="by">(${esc(by)})</span>` : ""}<br><span class="w">${esc(t.writers.join(" - "))}</span></span></li>`;
+const recorded = ts => { const y = ts.flatMap(t => t.s.date.match(/[0-9]{4}/g) || []).sort(); return !y.length ? "date unknown" : y[0] === y[y.length-1] ? y[0] : y[0] + "–" + y[y.length-1]; };
+
+const render = {
+  sessions(q) {
+    let n = 0, seen = "", years = [], out = "";
+    for (const s of sessions) {
+      const whole = !q || norm([s.date, s.num, s.place, s.prod, s.pers, ...s.blocks.map(b => b.hours+" "+b.what)].join(" ")).includes(q);
+      const items = whole ? s.items : s.items.filter(i => i.kind === "T" && trackText(i).includes(q));
+      if (!items.length) continue;
+      n += items.filter(i => i.kind === "T").length;
+      if (s.head && !q) out += `<h2 class="era">${esc(s.head.title)}</h2>`;
+      if (s.year && !seen.includes(s.year)) { years.push(link("sessions", s.id, s.year)); seen += s.year + " "; }
+      out += `<section class="card" id="sessions/${s.id}"><h2>${esc(s.date)}${s.num ? ` <small>${esc(s.num)}</small>` : ""}</h2>
+${s.place ? `<p class="place">${esc(s.place)}</p>` : ""}${s.prod ? `<p class="sub">Producer: ${esc(s.prod)}</p>` : ""}
+${s.blocks.length ? `<p class="pers">${blockHtml(s)}</p>` : ""}<p class="pers">${persHtml(s.pers)}</p>${s.over.map(o => `<p class="pers"><b>${esc(o.head)}</b><br>${persHtml(o.pers)}</p>`).join("")}
+<div class="tracks"><div class="t head"><div>No.</div><div>Title, writers</div><div>Master</div><div>Single</div><div>LP</div><div>CD</div></div>${items.map(itemRow).join("")}</div></section>`;
+    }
+    return `<p class="status">${plural(n,"entry").replace("entrys","entries")}${q ? " found" : `, ${sessions.length} sessions`}</p><div class="years">${years.join("")}</div>` + (out || none);
+  },
+  hours(q) {
+    const list = sessions.filter(s => !q || norm([s.date, s.num, s.place, s.pers, ...s.blocks.map(b => b.hours+" "+b.what), ...s.items.map(i => i.title || "")].join(" ")).includes(q));
+    const titles = s => [...new Set(s.items.filter(i => i.kind === "T").map(i => i.title))].join("; ");
+    return `<p class="status">${plural(list.length,"session")}. Hours as in Columbia’s files and the musicians’ contracts, from Krogsgaard; see Notes.</p>` + (list.length ? `<div class="rows">${list.map(s =>
+      `<div>${link("sessions", s.id, `<b>${esc(s.date)}</b>`)}: ${esc(s.num)}<br><span class="w">${s.blocks.length ? blockHtml(s) : esc(titles(s))}</span></div>`).join("")}</div>` : none);
+  },
+  releases(list, q, album) {
+    const hit = list.filter(r => !q || norm(r.nums.join(" ") + " " + r.nums.map(n => albumTitle[n]||"").join(" ") + r.ts.map(t => " "+t.title+" "+t.writers.join(" - ")).join("")).includes(q));
+    return `<p class="status">${hit.length} ${album ? "albums" : "singles"}. ${album ? "Tracks are in session order, not LP running order, and only those with work done in Nashville. A title with several overdub sessions is listed once for each." : "In session order of the first title. All are on Columbia."}</p><div class="grid">` +
+      hit.map(r => { const title = album && r.nums.map(n => albumTitle[n]).find(Boolean);
+        const ep = isEP(r.nums[0]);
+        return `<section class="card" id="${album ? "albums" : "singles"}/${r.id}"><h2>${esc(title || r.nums[0])}</h2>
+<p class="sub">${title ? esc(r.nums.join(", ")) : r.nums.length > 1 ? "Also " + esc(r.nums.slice(1).join(", ")) : ""}</p><p class="sub">Recorded ${recorded(r.ts)}${!album && new Set(r.ts.map(songKey)).size === 1 ? ". The other side was not recorded in Nashville." : ""}</p>
+<ol class="list">${r.ts.map(t => li(t.no, t, t.by)).join("")}</ol></section>`; }).join("") + `</div>` + (hit.length ? "" : none);
+  },
+  singles: q => render.releases(singles, q, false),
+  albums: q => render.releases(albums, q, true),
+  box(q) {
+    const g = new Map();
+    for (const t of tracks) for (const c of t.cds) if (!q || trackText(t).includes(q) || norm(albumTitle[cdSet(c)]||"").includes(q)) {
+      const set = cdSet(c), p = (c.split(": ")[1] || "").split("/"), n = p.pop(), disc = p[0], k = set + (disc ? ", disc " + disc : "");
+      if (!g.has(k)) g.set(k, {set, disc, ts:[]});
+      g.get(k).ts.push({t, c, n:n || "–"});
+    }
+    const list = [...g].sort((a,b) => a[0].localeCompare(b[0], "en", {numeric:true}));
+    return `<p class="status">Sets with other takes, in track order. Several short takes can share one track. CDs of the original albums are left out; see Notes.</p><div class="grid">` +
+      list.map(([k,s]) => `<section class="card"><h2>${esc(albumTitle[s.set] || s.set)}</h2><p class="sub">${k}${s.ts[0].n === "–" ? ": track numbers are not known here" : ""}</p><ol class="list">${
+        (s.ts[0].n === "–" ? s.ts : s.ts.sort((a,b) => (a.n === "–") - (b.n === "–") || a.n - b.n)).map(({t,c,n}) => li(n, t, t.by).replace("<li>", `<li id="box/${slug(c)}-${t.id}">`)).join("")}</ol></section>`).join("") + `</div>` + (list.length ? "" : none);
+  },
+  songs(q) {
+    const m = new Map();
+    for (const t of tracks) { const k = songKey(t); m.set(k, [...(m.get(k)||[]), t]); }
+    const list = [...m].filter(([,ts]) => !q || ts.some(t => trackText(t).includes(q))).sort((a,b) => a[0].localeCompare(b[0], "en", {numeric:true}));
+    return `<p class="status">${plural(list.length,"title")}</p>` + (list.length ? `<div class="rows">${list.map(([,ts]) => `<div><b>${esc(cleanTitle(ts[0]))}</b>${ts[0].writers.length ? ` <span class="w">(${esc(ts[0].writers.join(" - "))})</span>` : ""}<br>${ts.map(t => link("sessions", t.id, `no. ${t.no}, ${esc(t.s.date)}`)).join("; ")}</div>`).join("")}</div>` : none);
+  },
+  people(q) {
+    const ms = musicians.filter(p => !q || norm(p.name+" "+[...p.roles].join(" ")).includes(q)), ws = writers.filter(w => !q || norm(w.name).includes(q));
+    return `<h2>Musicians and producers</h2><p class="sub">Select a name to list the sessions. “Possible” marks a credit that a source gives as uncertain. The hours of each player, where known, are in the sessions.</p>` +
+      (ms.length ? `<div class="rows">${ms.map(p => `<details><summary><b>${esc(p.name)}</b> <span class="w">${esc([...p.roles].join(", "))}. ${plural(p.ss.size,"session")}</span></summary><ul class="list">${[...p.ss].map(([s,poss]) => `<li><span>${link("sessions", s.id, esc(s.date))} ${esc(s.place)}${poss ? " (possible)" : ""}</span></li>`).join("")}</ul></details>`).join("")}</div>` : none) +
+      `<h2>Songwriters</h2><p class="sub">Names as in the sources; see Notes.</p>` +
+      (ws.length ? `<div class="rows">${ws.map(w => `<details><summary><b>${esc(w.name)}</b> <span class="w">${plural(w.n,"title")}</span></summary><ol class="list">${w.ts.map(t => li(t.no, t)).join("")}</ol></details>`).join("")}</div>` : none);
+  },
+  notes: () => `<div class="prose"><h2>Sources: web lists, not a book</h2>
+<p>No book or CD booklet was seen. This page was built from these sources:</p>
+<ul><li>Michael Krogsgaard, “Bob Dylan: The Recording Sessions”, from <i>The Telegraph</i>, on punkhart.com: <a href="https://www.punkhart.com/dylan/sessions-1.html">part 1</a> (method), <a href="https://www.punkhart.com/dylan/sessions-2.html">part 2</a> (1966–1970) and <a href="https://www.punkhart.com/dylan/sessions-3.html">part 3</a> (takes of February 1969). He used Columbia’s recording sheets, tape boxes and CO cards and the musicians’ contracts. The studio hours, most musicians and the takes of 1967–1970 are from him.</li>
+<li>Olof Björner, <i>Still On The Road</i>, on bobserve.com: <a href="https://bobserve.com/olof/DSN01225%20(66).htm">1966</a>, <a href="https://bobserve.com/olof/DSN01620%201967.htm">1967</a>, <a href="https://bobserve.com/olof/DSN01679%201969.htm">1969</a> and <a href="https://bobserve.com/olof/DSN01790%201970.htm">1970</a>. The instruments played by Dylan, the musicians of February 18 and May 1, 1969, other musicians as noted, most releases, and the release numbers of the LPs.</li>
+<li>MusicBrainz, track lists: The Cutting Edge, <a href="https://musicbrainz.org/release/9e40249c-bf95-4ec5-aa85-6b34d57511a1">18 CDs</a>, <a href="https://musicbrainz.org/release/e52cc360-43e4-4504-928e-c875e629f258">6 CDs</a> and <a href="https://musicbrainz.org/release/9c6a4c70-4475-4c5e-95b6-3aa4505a4749">2 CDs</a>; <a href="https://musicbrainz.org/release/8bded40e-1f03-4efb-81b3-895df1d26775">Travelin’ Thru</a>; <a href="https://musicbrainz.org/release/760a312e-fe6f-48c2-993f-129ef7dca201">50th Anniversary Collection 1969</a>; <a href="https://musicbrainz.org/release/3ab5df5c-d39e-4278-8032-122f2affabdb">Another Self Portrait</a>; <a href="https://musicbrainz.org/release/b0bb05a0-4b70-3b61-8af2-e6861f03d73d">No Direction Home</a>; <a href="https://musicbrainz.org/release/77ed508a-18d8-4790-9d81-4988cc106e60">Dylan, Cash and the Nashville Cats</a>. The takes of 1966 are as on the 18-CD set.</li>
+<li>Singles of 1966: <a href="https://www.electricdylan.net/Singles/SinglesDiscography.htm">electricdylan.net</a> and MusicBrainz; the couplings of 4-44069 and 4-45199, MusicBrainz.</li>
+<li>Wikipedia: songwriters of <a href="https://en.wikipedia.org/wiki/Self_Portrait_(Bob_Dylan_album)">Self Portrait</a> and <a href="https://en.wikipedia.org/wiki/The_Bootleg_Series_Vol._15:_Travelin%27_Thru,_1967%E2%80%931969">Travelin’ Thru</a>, and the track lists of <a href="https://en.wikipedia.org/wiki/Bob_Dylan%27s_Greatest_Hits">Greatest Hits</a>, <a href="https://en.wikipedia.org/wiki/Bob_Dylan%27s_Greatest_Hits_Vol._II">Greatest Hits Vol. II</a> and <a href="https://en.wikipedia.org/wiki/Biograph_(album)">Biograph</a>.</li></ul>
+<h2>What is covered</h2>
+<p>February 1966 to July 1970: ${tracks.length} entries in ${sessions.length} sessions, all in Nashville. These are the studio sessions for Columbia, with those that have no known titles, the overdub sessions, and the television show at the Ryman Auditorium. Björner’s pages for 1971 to 1979 have no other recording session in Nashville.</p>
+<p>Left out: sessions in other cities, among them One Of Us Must Know, the basic recordings of March 1970 for Self Portrait, and an overdub session in Hollywood; the concert at the Nashville Municipal Auditorium on December 2, 1978; and Dylan as a guest on records by others.</p>
+<h2>Studio hours</h2>
+<p>The hours are those given by Krogsgaard for the session or the musicians. They are booked or paid hours, not playing time. Where he or Björner says which titles were recorded in which hours, this is shown under the heading of the session. Hours in brackets after a musician are those that Krogsgaard gives for that person; a musician without hours is listed for the whole session. Three sessions have no hours in either source: June 16, 1966, February 18, 1969, and May 1, 1969. The Hours view lists all sessions.</p>
+<h2>Reading the entries</h2>
+<p>Each entry is one take, with a number, master number, title, writers, single, LPs and CDs. The entry numbers were added here. The take is in brackets after the title; “rehearsal”, “insert” and so on are the words of the sources. A title without a take is one for which the takes are not known. The master number is shown at the first take. NCO numbers are Columbia’s Nashville numbers; Krogsgaard writes them as CO.</p>
+<p>For 1967–1969 Krogsgaard copies the marks of the recording sheets: C is given here as complete, b as short false start, B as long false start, FS as false start. BD is not explained there and was taken as breakdown. “Take 1 again” marks a second series of the same take numbers. For 1966 the 18-CD set and Krogsgaard differ in some marks; the set is followed.</p>
+<p>LPs: C2S 841 is C2L 41 in mono; CS 9604 is CL 2804 in mono; KCL 2663 and C5X 38830 are Greatest Hits and Biograph. Other compilations, and CDs of the original albums, are left out. The names of the CD sets are shortened: Cutting Edge 18CD: 12/11 is disc 12, track 11.</p>
+<p>“Overdub” marks work on a recording made earlier. For the sessions of March 1970 the basic recordings were made in New York.</p>
+<p>Titles are in one spelling: Krogsgaard has “Lay, Lady, Lay” and “Girl Of The North Country”, and “Blue Yodel” for the two Jimmie Rodgers medleys.</p>
+<h2>Names</h2>
+<p>The names are in these forms: Joe South (Joseph A. Souter Jr. in Krogsgaard, also Souther), Bob Wilson (Robert S. Wilson), Norman Blake (Norman L. Blake), Charlie Daniels (Charles E. Daniels), Bob Moore (Bob L. Moore), Fred Carter Jr. (Fred F. Carter Jr.), Buddy Spicher (Norman K. Spicher), Dolores Edgin (also Delores). “Unknown” means that Krogsgaard has a question mark for the instrument.</p>
+<h2>Checks</h2>
+<p>All 102 tracks from Nashville on the 18-CD set are here, and all tracks of Travelin’ Thru except 2/3 (see February 17, 1969), 3/1 (talk) and 3/12–3/16 (recorded with Earl Scruggs in Carmel, New York). All tracks of Blonde On Blonde but One Of Us Must Know are here, and all of John Wesley Harding and Nashville Skyline. The session of February 18, 1969, is also on the <a href="../johnny_cash/index.html">Johnny Cash page</a>, from another source, with the same master numbers. Björner cites Krogsgaard, so agreement between them is not independent.</p>
+<h2>Discrepancies in the sources</h2>
+<ul>${sessions.flatMap(s => s.items.map((i,n) => i.kind === "E" ? `<li>${link("sessions", s.items.slice(0,n).reverse().find(x => x.kind === "T").id, "No. " + s.items.slice(0,n).reverse().find(x => x.kind === "T").no + " (" + s.date + ")")}: ${esc(i.text)}</li>` : "")).join("")}</ul></div>`
+};
+
+let current = "";
+function show(scroll) {
+  const [v, id] = location.hash.slice(1).split("/"), view = VIEWS[v] ? v : "sessions";
+  if (scroll && (view !== current || id)) $("#q").value = "";
+  const changed = view !== current; current = view;
+  $("nav").innerHTML = Object.entries(VIEWS).map(([k,n]) => `<a href="#${k}"${k === view ? ' aria-current="page"' : ""}>${n}</a>`).join("");
+  $("#q").hidden = view === "notes";
+  $("main").innerHTML = render[view](norm($("#q").value.trim()));
+  if (!scroll) return;
+  const el = id && document.getElementById(view+"/"+id);
+  if (el) { el.scrollIntoView(); el.style.background = "var(--hit)"; } else if (changed || !id) scrollTo(0,0);
+}
+addEventListener("hashchange", () => show(true));
+$("#q").addEventListener("input", () => show(false));
+show(true);
+</script>
+</body>
+</html>
