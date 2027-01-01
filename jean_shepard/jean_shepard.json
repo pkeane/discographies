@@ -1,0 +1,4674 @@
+{
+ "title": "Jean Shepard",
+ "page": "https://pkeane.github.io/discographies/jean_shepard/",
+ "about": "Session discography. Every value is as printed in the sources. \"details\" holds the session number, hours or artist credit. In \"personnel\", signs such as * # -1 tie a role to the tracks whose title has the same sign. Notes from \"source\" are in the discography used; notes from \"editor\" were added for this site. \"singles\" can also say \"unissued\". CDs are written set, disc/track. \"labels\" says what the start of a release number stands for; \"20/47-1234\" means both 20-1234 and 47-1234. What is covered, the outside sources and other abbreviations are in the Notes view of the page.",
+ "sources": [
+  {
+   "title": "Jean Shepard, 4th version",
+   "number": "Praguefrank web list",
+   "period": "1952–1964",
+   "compilers": [
+    "Michel Ruppli",
+    "Praguefrank",
+    "David Epstein",
+    "Walter Gabriel",
+    "Wolf-Ruediger Sommer",
+    "Kittra Moore",
+    "Thieu Van De Vorst",
+    "Bernd Siegemund",
+    "Tom Bourgeois",
+    "Mario Manciotti",
+    "Phil Watson",
+    "Lennart Gustavsson",
+    "Murray Kirch",
+    "Tore Brennodden",
+    "Michal Gololobov",
+    "George Gimarc"
+   ]
+  }
+ ],
+ "labels": {
+  "Cap": "Capitol single",
+  "EAP": "Capitol EP",
+  "T": "Capitol LP",
+  "ST": "Capitol LP",
+  "DT": "Capitol LP",
+  "SM": "Capitol LP",
+  "STBB": "Capitol LP",
+  "STFL": "Capitol LP",
+  "NPB": "Capitol LP",
+  "JS": "Hilltop LP",
+  "MLP": "Masterpiece LP",
+  "CMF": "Country Music Foundation CD",
+  "BCD": "Bear Family CD"
+ },
+ "sessions": [
+  {
+   "date": "September 30, 1952",
+   "details": "no. 2779; 14:45–18:15",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Jimmy Bryant",
+     "role": "guitar"
+    },
+    {
+     "name": "Billy Strange",
+     "role": "guitar"
+    },
+    {
+     "name": "Speedy West",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Cliffie Stone",
+     "role": "bass"
+    },
+    {
+     "name": "Roy Harte",
+     "role": "drums"
+    },
+    {
+     "name": "Billy Liebert",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "001",
+     "masters": [
+      "10697-10"
+     ],
+     "title": "Twice The Lovin' (In Half The Time)",
+     "writers": [
+      "Floyd Huffman"
+     ],
+     "singles": [
+      "Cap F2358"
+     ],
+     "albums": [
+      "MLP 203"
+     ],
+     "cds": [
+      "BCD 15905: 1/1",
+      "CMF-021D: 1"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Praguefrank has Billy Strange on guitar and Billy Liebert on piano. The booklet of CMF-021D says that Strange, “usually a guitarist”, played piano on this session."
+      }
+     ]
+    },
+    {
+     "number": "002",
+     "masters": [
+      "10698-12"
+     ],
+     "title": "Crying Steel Guitar Waltz",
+     "writers": [
+      "Shorty Long",
+      "Susan Heather"
+     ],
+     "singles": [
+      "Cap F2358",
+      "EAP3-1253"
+     ],
+     "albums": [
+      "T 1253"
+     ],
+     "cds": [
+      "BCD 15905: 1/2",
+      "CMF-021D: 2"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "EAP2-1253 in the sessions; the EP part of the list has this title on EAP3-1253."
+      }
+     ]
+    },
+    {
+     "number": "003",
+     "masters": [
+      "10699-5"
+     ],
+     "title": "Keep It A Secret",
+     "writers": [
+      "Jessie Mae Robinson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15905: 1/3"
+     ]
+    },
+    {
+     "number": "004",
+     "masters": [
+      "10700-14"
+     ],
+     "title": "Nobody Else Can Love You Like I Do",
+     "writers": [
+      "Rod Morris"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15905: 1/4"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 19, 1953",
+   "details": "no. 3047; 14:30–17:30",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Ferlin Husky",
+     "role": "vocal*"
+    },
+    {
+     "name": "Fuzzy Owen",
+     "role": "guitar"
+    },
+    {
+     "name": "Tommy Collins",
+     "role": "guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "guitar"
+    },
+    {
+     "name": "Herman The Hermit Snyder",
+     "role": "bass"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "005",
+     "masters": [
+      "11460-15"
+     ],
+     "title": "I'd Rather Die Young",
+     "writers": [
+      "Beasley Smith",
+      "Billy Vaughn",
+      "Randy Wood"
+     ],
+     "singles": [
+      "Cap F2502",
+      "EAP2-1253"
+     ],
+     "albums": [
+      "T 1253"
+     ],
+     "cds": [
+      "BCD 15905: 1/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "EAP1-1253 in the sessions; the EP part of the list has this title on EAP2-1253."
+      }
+     ]
+    },
+    {
+     "number": "006",
+     "masters": [
+      "11461-10"
+     ],
+     "title": "A Dear John Letter*",
+     "writers": [
+      "Billy Barton",
+      "Lewis Talley",
+      "Fuzzy Owen"
+     ],
+     "singles": [
+      "Cap F2502",
+      "Cap 6057",
+      "Cap 6178",
+      "EAP1-609",
+      "EAP3-1179"
+     ],
+     "albums": [
+      "T 1179",
+      "T/DT 1922",
+      "ST 2275",
+      "ST 885",
+      "SM 11888"
+     ],
+     "cds": [
+      "BCD 15905: 1/6",
+      "CMF-021D: 3"
+     ]
+    },
+    {
+     "number": "007",
+     "masters": [
+      "11462-18"
+     ],
+     "title": "My Wedding Ring",
+     "writers": [
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "Cap F2586",
+      "EAP1-1253"
+     ],
+     "albums": [
+      "T 1253"
+     ],
+     "cds": [
+      "BCD 15905: 1/7",
+      "CMF-021D: 4"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Master 11546 in the booklet of CMF-021D."
+      }
+     ]
+    },
+    {
+     "number": "008",
+     "masters": [
+      "11463-4"
+     ],
+     "title": "With All These Memories",
+     "writers": [
+      "Bill Woods",
+      "Jean Shepard"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15905: 1/8"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 20, 1953",
+   "details": "no. 3103; 14:00–17:30",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Ferlin Husky",
+     "role": "vocal*"
+    },
+    {
+     "name": "Fuzzy Owen",
+     "role": "guitar"
+    },
+    {
+     "name": "Tommy Collins",
+     "role": "guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clarence Lee",
+     "role": "bass"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "009",
+     "masters": [
+      "11707-6"
+     ],
+     "title": "Forgive Me, John*",
+     "writers": [
+      "Billy Barton",
+      "Jean Shepard",
+      "Lewis Talley"
+     ],
+     "singles": [
+      "Cap F2586",
+      "EAP1-609"
+     ],
+     "albums": [
+      "T/DT 1922",
+      "SM 11888"
+     ],
+     "cds": [
+      "BCD 15905: 1/9"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The sources differ on the writers. Shown here: Wikipedia’s page of T/DT 1922. Wikipedia’s page of the song has Fuzzy Owen, Shepard and Talley; Deezer has Shepard, John Grimes and Ferlin Husky."
+      }
+     ]
+    },
+    {
+     "number": "010",
+     "masters": [
+      "11708-8"
+     ],
+     "title": "Why Did You Wait",
+     "writers": [
+      "Clyde Wilson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15905: 1/10"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 26, 1953",
+   "details": "no. 3114; 14:00–17:30",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Ferlin Husky",
+     "role": "vocal*"
+    },
+    {
+     "name": "Fuzzy Owen",
+     "role": "guitar"
+    },
+    {
+     "name": "Tommy Collins",
+     "role": "guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Red Murrell",
+     "role": "bass"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "011",
+     "masters": [
+      "11736-7"
+     ],
+     "title": "Why Did You Wait",
+     "writers": [
+      "Clyde Wilson"
+     ],
+     "singles": [
+      "Cap F2791",
+      "EAP2-1253"
+     ],
+     "albums": [
+      "T 1253"
+     ],
+     "cds": [
+      "BCD 15905: 1/11"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Deezer has Bettie Westergard as writer. Clyde Wilson, for this and no. 010, is from 45cat’s track list of BCD 15905."
+      }
+     ]
+    },
+    {
+     "number": "012",
+     "masters": [
+      "11737-6"
+     ],
+     "title": "You'll Come Crawlin'",
+     "writers": [
+      "Leon Smith"
+     ],
+     "singles": [
+      "Cap F2905"
+     ],
+     "albums": [
+      "JS 6049"
+     ],
+     "cds": [
+      "BCD 15905: 1/12"
+     ]
+    },
+    {
+     "number": "013",
+     "masters": [
+      "11738-7"
+     ],
+     "title": "The Mysteries Of Life",
+     "writers": [
+      "Virgil F. Stewart"
+     ],
+     "singles": [
+      "EAP3-728"
+     ],
+     "albums": [
+      "T 728",
+      "JS 6049"
+     ],
+     "cds": [
+      "BCD 15905: 1/13"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "JS 6049 has this title once; the list gives the LP for both this version and no. 085."
+      }
+     ]
+    },
+    {
+     "number": "014",
+     "masters": [
+      "11739-7"
+     ],
+     "title": "Let's Kiss And Try Again*",
+     "writers": [
+      "Clyde Wilson"
+     ],
+     "singles": [
+      "Cap F2706"
+     ],
+     "albums": [
+      "MLP 203"
+     ],
+     "cds": [
+      "BCD 15905: 1/14"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The singles part of the list and the Bear Family web page also give Ferlin Husky on this title."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 17, 1953",
+   "details": "no. 3252; 14:00–17:00",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Ferlin Husky",
+     "role": "guitar/leader"
+    },
+    {
+     "name": "Fuzzy Owen",
+     "role": "guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Skeets McDonald",
+     "role": "bass"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "015",
+     "masters": [
+      "12095"
+     ],
+     "title": "The Glass That Stands Beside You",
+     "writers": [
+      "Webb Pierce",
+      "Tex Grimsley",
+      "Cliff Grimsley"
+     ],
+     "singles": [
+      "Cap F2706"
+     ],
+     "albums": [
+      "MLP 203"
+     ],
+     "cds": [
+      "BCD 15905: 1/15"
+     ]
+    },
+    {
+     "number": "016",
+     "masters": [
+      "12096"
+     ],
+     "title": "Two Whoops And A Holler",
+     "writers": [
+      "Joe Franklin"
+     ],
+     "singles": [
+      "Cap F2791",
+      "EAP1-609",
+      "EAP1-1253"
+     ],
+     "albums": [
+      "T 1253"
+     ],
+     "cds": [
+      "BCD 15905: 1/16",
+      "CMF-021D: 5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“Two Hoops And A Holler” in the sessions, “Two Whoops” in the singles, EP and LP parts of the list."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 12, 1954",
+   "details": "no. 3392; 14:30–17:30",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Ferlin Husky",
+     "role": "vocal*/guitar/leader"
+    },
+    {
+     "name": "Fuzzy Owen",
+     "role": "guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Red Murrell",
+     "role": "bass"
+    },
+    {
+     "name": "Jelly Sanders",
+     "role": "drums"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "017",
+     "masters": [
+      "12535-8"
+     ],
+     "title": "Don't Fall In Love With A Married Man",
+     "writers": [
+      "Joe Penny",
+      "Red Fortner"
+     ],
+     "singles": [
+      "Cap F2905"
+     ],
+     "albums": [
+      "T/DT 1922"
+     ],
+     "cds": [
+      "BCD 15905: 1/17",
+      "CMF-021D: 6"
+     ]
+    },
+    {
+     "number": "018",
+     "masters": [
+      "12536-20"
+     ],
+     "title": "What'll You Have*",
+     "writers": [
+      "Joe Franklin"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15905: 1/18"
+     ]
+    },
+    {
+     "number": "019",
+     "masters": [
+      "12537-12"
+     ],
+     "title": "It Tickles*",
+     "writers": [
+      "Tommy Collins",
+      "Wanda Collins"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15905: 1/19"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“& Simon Crum” on the CD (Bear Family web page)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 19, 1954",
+   "details": "no. 3503; 11:15–14:45",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Tommy Collins",
+     "role": "guitar"
+    },
+    {
+     "name": "Fuzzy Owen",
+     "role": "guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Red Murrell",
+     "role": "bass"
+    },
+    {
+     "name": "Jelly Sanders",
+     "role": "fiddle"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "020",
+     "masters": [
+      "12925-22"
+     ],
+     "title": "Please Don't Divorce Me",
+     "writers": [
+      "Diane Duvall"
+     ],
+     "singles": [
+      "Cap F2994"
+     ],
+     "albums": [
+      "MLP 203"
+     ],
+     "cds": [
+      "BCD 15905: 1/20"
+     ]
+    },
+    {
+     "number": "021",
+     "masters": [
+      "12926-9"
+     ],
+     "title": "Did You Tell Her About Me",
+     "writers": [
+      "Dick Reynolds"
+     ],
+     "singles": [
+      "Cap F3051"
+     ],
+     "albums": [
+      "JS 6049"
+     ],
+     "cds": [
+      "BCD 15905: 1/21"
+     ]
+    },
+    {
+     "number": "022",
+     "masters": [
+      "12927-10"
+     ],
+     "title": "Don't Rush Me",
+     "writers": [
+      "Boyce Hawkins"
+     ],
+     "singles": [
+      "Cap F2994"
+     ],
+     "albums": [
+      "MLP 203"
+     ],
+     "cds": [
+      "BCD 15905: 1/22"
+     ]
+    },
+    {
+     "number": "023",
+     "masters": [
+      "12928-9"
+     ],
+     "title": "You Sent Her An Orchid",
+     "writers": [
+      "Ken Grant",
+      "Jerry Jericho"
+     ],
+     "singles": [
+      "Cap F3051"
+     ],
+     "albums": [
+      "JS 6049"
+     ],
+     "cds": [
+      "BCD 15905: 1/23"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 11, 1955",
+   "details": "no. 3734; 11:15–14:45",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Gene Breeden",
+     "role": "guitar"
+    },
+    {
+     "name": "Fuzzy Owen",
+     "role": "guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bud Dooley",
+     "role": "bass"
+    },
+    {
+     "name": "Alfred Kern",
+     "role": "drums"
+    },
+    {
+     "name": "Jelly Sanders",
+     "role": "fiddle"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "024",
+     "masters": [
+      "13674-7"
+     ],
+     "title": "Take Possession",
+     "writers": [
+      "Helen Martell",
+      "Tom Glazer"
+     ],
+     "singles": [
+      "Cap F3118",
+      "EAP1-687"
+     ],
+     "cds": [
+      "BCD 15905: 1/24"
+     ]
+    },
+    {
+     "number": "025",
+     "masters": [
+      "13675-10"
+     ],
+     "title": "A Satisfied Mind",
+     "writers": [
+      "Red Hayes",
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "Cap F3118",
+      "EAP1-687",
+      "EAP1-1179",
+      "EAP1-1253"
+     ],
+     "albums": [
+      "T 1179",
+      "T 1253",
+      "T/DT 1922",
+      "STBB 402"
+     ],
+     "cds": [
+      "BCD 15905: 1/25",
+      "CMF-021D: 7"
+     ]
+    },
+    {
+     "number": "026",
+     "masters": [
+      "13676-16"
+     ],
+     "title": "Beautiful Lies",
+     "writers": [
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "Cap F3222",
+      "EAP1-687",
+      "EAP3-1253"
+     ],
+     "albums": [
+      "T 1253",
+      "T/DT 1922"
+     ],
+     "cds": [
+      "BCD 15905: 1/26",
+      "CMF-021D: 8"
+     ]
+    },
+    {
+     "number": "027",
+     "masters": [
+      "13677"
+     ],
+     "title": "I Thought Of You",
+     "writers": [
+      "Jimmy Rollins"
+     ],
+     "singles": [
+      "Cap F3222",
+      "EAP1-687"
+     ],
+     "albums": [
+      "MLP 203"
+     ],
+     "cds": [
+      "BCD 15905: 1/27"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "F3122 in the sessions; F3222 in the singles part, as the other side of no. 026."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 27, 1955",
+   "details": "no. 4127; 22:30–02:00",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Fuzzy Owen",
+     "role": "guitar"
+    },
+    {
+     "name": "Buck Owens",
+     "role": "guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clarence Roy Lee",
+     "role": "bass"
+    },
+    {
+     "name": "John Cuviello",
+     "role": "drums"
+    },
+    {
+     "name": "Jelly Sanders",
+     "role": "fiddle"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "028",
+     "masters": [
+      "14866-9"
+     ],
+     "title": "You're Calling Me Sweetheart Again",
+     "writers": [
+      "Gertrude Cox",
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "Cap F3401",
+      "EAP2-1253"
+     ],
+     "albums": [
+      "T 1253"
+     ],
+     "cds": [
+      "BCD 15905: 2/1"
+     ]
+    },
+    {
+     "number": "029",
+     "masters": [
+      "14867-5"
+     ],
+     "title": "He Loved Me Once And He'll Love Me Again",
+     "writers": [
+      "Ruby Glasgow",
+      "Joan Hager"
+     ],
+     "singles": [
+      "Cap F3401"
+     ],
+     "albums": [
+      "MLP 203"
+     ],
+     "cds": [
+      "BCD 15905: 2/2"
+     ]
+    },
+    {
+     "number": "030",
+     "masters": [
+      "14868-9"
+     ],
+     "title": "Girls In Disgrace",
+     "writers": [
+      "Mary McDaniel",
+      "Dan Welch"
+     ],
+     "singles": [
+      "EAP2-728"
+     ],
+     "albums": [
+      "T 728"
+     ],
+     "cds": [
+      "BCD 15905: 2/3"
+     ]
+    },
+    {
+     "number": "031",
+     "masters": [
+      "14869-7"
+     ],
+     "title": "This Has Been Your Life",
+     "writers": [
+      "Ted Edlin",
+      "Harold Hawkins"
+     ],
+     "singles": [
+      "Cap F3340"
+     ],
+     "albums": [
+      "MLP 203"
+     ],
+     "cds": [
+      "BCD 15905: 2/4"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "45worlds has Ted Edlin alone as writer for the 78."
+      }
+     ]
+    },
+    {
+     "number": "032",
+     "masters": [
+      "14874-7"
+     ],
+     "title": "Just Give Me Love",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap F3514"
+     ],
+     "albums": [
+      "JS 6049"
+     ],
+     "cds": [
+      "BCD 15905: 2/5"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Master 14874 is out of order with nos. 028–031, which are 14866–14869."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 28, 1955",
+   "details": "no. 3998; 22:30–02:00",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Fuzzy Owen",
+     "role": "guitar"
+    },
+    {
+     "name": "Buck Owens",
+     "role": "guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clarence Roy Lee",
+     "role": "bass"
+    },
+    {
+     "name": "John Cuviello",
+     "role": "drums"
+    },
+    {
+     "name": "Jelly Sanders",
+     "role": "fiddle"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "033",
+     "masters": [
+      "14549-6"
+     ],
+     "title": "Thank You Just The Same",
+     "writers": [
+      "Joan Hager"
+     ],
+     "singles": [
+      "Cap F3514"
+     ],
+     "albums": [
+      "MLP 203"
+     ],
+     "cds": [
+      "BCD 15905: 2/6"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The session number 3998 and the masters 14549–14552 are lower than those of the day before (no. 4127, 14866). The same is true of nos. 041–044 (no. 3989, 14513–14516). The dates of these two sessions may be wrong; no other source was found."
+      }
+     ]
+    },
+    {
+     "number": "034",
+     "masters": [
+      "14550-6"
+     ],
+     "title": "Over And Over",
+     "writers": [
+      "Mary McDaniel",
+      "Dan Welch"
+     ],
+     "singles": [
+      "EAP2-728"
+     ],
+     "albums": [
+      "T 728"
+     ],
+     "cds": [
+      "BCD 15905: 2/7"
+     ]
+    },
+    {
+     "number": "035",
+     "masters": [
+      "14551-9"
+     ],
+     "title": "Tell Me What I Want To Hear",
+     "writers": [
+      "Gertrude Cox",
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "EAP3-728"
+     ],
+     "albums": [
+      "T 728"
+     ],
+     "cds": [
+      "BCD 15905: 2/8"
+     ]
+    },
+    {
+     "number": "036",
+     "masters": [
+      "14552-4"
+     ],
+     "title": "Shadows On The Wall",
+     "writers": [
+      "Ronnie Badger",
+      "Tommy Reiff"
+     ],
+     "singles": [
+      "EAP1-728"
+     ],
+     "albums": [
+      "T 728"
+     ],
+     "cds": [
+      "BCD 15905: 2/9"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 29, 1955",
+   "details": "no. 4134; 22:30–02:00",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Fuzzy Owen",
+     "role": "guitar"
+    },
+    {
+     "name": "Buck Owens",
+     "role": "guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clarence Roy Lee",
+     "role": "bass"
+    },
+    {
+     "name": "John Cuviello",
+     "role": "drums"
+    },
+    {
+     "name": "Jelly Sanders",
+     "role": "fiddle"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "037",
+     "masters": [
+      "14878-6"
+     ],
+     "title": "I'll Thank You All My Life",
+     "writers": [
+      "Lucille Dean",
+      "Dick Reynolds"
+     ],
+     "singles": [
+      "EAP3-728"
+     ],
+     "albums": [
+      "T 728"
+     ],
+     "cds": [
+      "BCD 15905: 2/10"
+     ]
+    },
+    {
+     "number": "038",
+     "masters": [
+      "14879-8"
+     ],
+     "title": "I Learned It All From You",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap F3340",
+      "EAP1-1253"
+     ],
+     "albums": [
+      "T 1253",
+      "T/DT 1922"
+     ],
+     "cds": [
+      "BCD 15905: 2/11"
+     ]
+    },
+    {
+     "number": "039",
+     "masters": [
+      "14880-9"
+     ],
+     "title": "Hello Old Broken Heart",
+     "writers": [
+      "Audrey Allison",
+      "Joe Allison"
+     ],
+     "singles": [
+      "EAP3-728"
+     ],
+     "albums": [
+      "T 728",
+      "JS 6049"
+     ],
+     "cds": [
+      "BCD 15905: 2/12"
+     ]
+    },
+    {
+     "number": "040",
+     "masters": [
+      "14881-13"
+     ],
+     "title": "Sad Singin' And Slow Ridin'",
+     "writers": [
+      "Curly Fox",
+      "Texas Ruby"
+     ],
+     "singles": [
+      "EAP2-728"
+     ],
+     "albums": [
+      "T 728",
+      "JS 6049"
+     ],
+     "cds": [
+      "BCD 15905: 2/13",
+      "CMF-021D: 9"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Master 14811 in the booklet of CMF-021D, with the same date."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 30, 1955",
+   "details": "no. 3989; 22:30–01:30",
+   "place": "Capitol Recording Studio, 5515 Melrose Ave., Hollywood, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Fuzzy Owen",
+     "role": "guitar"
+    },
+    {
+     "name": "Buck Owens",
+     "role": "guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Clarence Roy Lee",
+     "role": "bass"
+    },
+    {
+     "name": "John Cuviello",
+     "role": "drums"
+    },
+    {
+     "name": "Jelly Sanders",
+     "role": "fiddle"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "041",
+     "masters": [
+      "14513-5"
+     ],
+     "title": "It's Hard To Tell The Married From The Free",
+     "writers": [
+      "Don Helms",
+      "Gene Jackson"
+     ],
+     "singles": [
+      "EAP1-728"
+     ],
+     "albums": [
+      "T 728"
+     ],
+     "cds": [
+      "BCD 15905: 2/14"
+     ]
+    },
+    {
+     "number": "042",
+     "masters": [
+      "14514-3"
+     ],
+     "title": "Did I Turn Down A Better Deal",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "EAP2-728"
+     ],
+     "albums": [
+      "T 728"
+     ],
+     "cds": [
+      "BCD 15905: 2/15"
+     ]
+    },
+    {
+     "number": "043",
+     "masters": [
+      "14515-6"
+     ],
+     "title": "A Passing Love Affair",
+     "writers": [
+      "Jack Rhodes",
+      "Jack Rollings"
+     ],
+     "singles": [
+      "EAP1-728"
+     ],
+     "albums": [
+      "T 728",
+      "JS 6049"
+     ],
+     "cds": [
+      "BCD 15905: 2/16"
+     ]
+    },
+    {
+     "number": "044",
+     "masters": [
+      "14516-5"
+     ],
+     "title": "I Married You For Love",
+     "writers": [
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "EAP1-728"
+     ],
+     "albums": [
+      "T 728",
+      "JS 6049"
+     ],
+     "cds": [
+      "BCD 15905: 2/17"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 5, 1956",
+   "details": "no. 4271",
+   "place": "Music City Recordings, 804 16th Ave. South, Nashville, TN",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Hank Garland",
+     "role": "guitar"
+    },
+    {
+     "name": "Jack Shook",
+     "role": "guitar"
+    },
+    {
+     "name": "Buddy Emmons",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Lightning Chance",
+     "role": "bass"
+    },
+    {
+     "name": "Gordon Terry",
+     "role": "fiddle"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "045",
+     "masters": [
+      "15235-9"
+     ],
+     "title": "I'm Thinking Tonight Of My Blue Eyes",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "singles": [
+      "Pillsbury EP"
+     ],
+     "cds": [
+      "BCD 15905: 2/18"
+     ]
+    },
+    {
+     "number": "046",
+     "masters": [
+      "15236-5"
+     ],
+     "title": "Be Honest With Me",
+     "writers": [
+      "Gene Autry"
+     ],
+     "singles": [
+      "Pillsbury EP"
+     ],
+     "albums": [
+      "JS 6049"
+     ],
+     "cds": [
+      "BCD 15905: 2/19"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 6, 1956",
+   "details": "no. 4595; 19:00–?",
+   "place": "Music City Recordings, 804 16th Ave. South, Nashville, TN",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "unknown",
+     "role": "other musicians"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "047",
+     "masters": [
+      "16010-9"
+     ],
+     "title": "Under Suspicion",
+     "writers": [
+      "Ben Raleigh",
+      "Ira Kosloff"
+     ],
+     "singles": [
+      "Cap F3727",
+      "EAP2-1253"
+     ],
+     "albums": [
+      "T 1253",
+      "T/DT 1922"
+     ],
+     "cds": [
+      "BCD 15905: 2/20",
+      "CMF-021D: 10"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "T 1922 added from the LP part of the list."
+      }
+     ]
+    },
+    {
+     "number": "048",
+     "masters": [
+      "16011-6"
+     ],
+     "title": "I Want To Go Where No One Knows Me",
+     "writers": [
+      "Jerry Jericho",
+      "Ken Grant"
+     ],
+     "singles": [
+      "Cap F4068"
+     ],
+     "cds": [
+      "BCD 15905: 2/21",
+      "CMF-021D: 11"
+     ]
+    },
+    {
+     "number": "049",
+     "masters": [
+      "16012-5"
+     ],
+     "title": "Tomorrow I'll Be Gone",
+     "writers": [
+      "Jewel House",
+      "Eddie Hill"
+     ],
+     "singles": [
+      "Cap F3618"
+     ],
+     "albums": [
+      "MLP 203"
+     ],
+     "cds": [
+      "BCD 15905: 2/22"
+     ]
+    },
+    {
+     "number": "050",
+     "masters": [
+      "16013-5"
+     ],
+     "title": "If You Can Walk Away",
+     "writers": [
+      "Jack Rhodes",
+      "Gertrude Cox"
+     ],
+     "singles": [
+      "Cap F3618"
+     ],
+     "albums": [
+      "MLP 203"
+     ],
+     "cds": [
+      "BCD 15905: 2/23"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 27, 1956",
+   "details": "no. 4717; 10:30–14:00",
+   "place": "Capitol Recording Studio, 1750 North Vine St., Hollywood 28, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Roy Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Fuzzy Owen",
+     "role": "guitar"
+    },
+    {
+     "name": "Buck Owens",
+     "role": "guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bud Dooley",
+     "role": "bass"
+    },
+    {
+     "name": "Jelly Sanders",
+     "role": "fiddle"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "051",
+     "masters": [
+      "16327-14"
+     ],
+     "title": "Go On Go On",
+     "writers": [
+      "Louis Lamb"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15905: 2/24"
+     ]
+    },
+    {
+     "number": "052",
+     "masters": [
+      "16328"
+     ],
+     "title": "I Lost You After All",
+     "writers": [
+      "Ira Louvin",
+      "Helen Carter"
+     ],
+     "albums": [
+      "T/ST 1663"
+     ],
+     "cds": [
+      "BCD 15905: 2/25"
+     ]
+    },
+    {
+     "number": "053",
+     "masters": [
+      "16329"
+     ],
+     "title": "It Scares Me Half To Death",
+     "writers": [
+      "Audrey Allison",
+      "Joe Allison"
+     ],
+     "singles": [
+      "Cap F3796"
+     ],
+     "albums": [
+      "MLP 203"
+     ],
+     "cds": [
+      "BCD 15905: 2/26"
+     ]
+    },
+    {
+     "number": "054",
+     "masters": [
+      "16330-8"
+     ],
+     "title": "You're Just The Kind Of Guy",
+     "writers": [
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "Cap F3881"
+     ],
+     "albums": [
+      "MLP 203"
+     ],
+     "cds": [
+      "BCD 15905: 2/27"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 28, 1956",
+   "details": "no. 4719; 10:30–14:00",
+   "place": "Capitol Recording Studio, 1750 North Vine St., Hollywood 28, CA",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Roy Nichols",
+     "role": "guitar"
+    },
+    {
+     "name": "Fuzzy Owen",
+     "role": "guitar"
+    },
+    {
+     "name": "Buck Owens",
+     "role": "guitar"
+    },
+    {
+     "name": "Lewis Talley",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bud Dooley",
+     "role": "bass"
+    },
+    {
+     "name": "Jelly Sanders",
+     "role": "fiddle"
+    },
+    {
+     "name": "Bill Woods",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "055",
+     "masters": [
+      "16331-3"
+     ],
+     "title": "Too Late With The Roses",
+     "writers": [
+      "Glenn Douglas",
+      "Vic McAlpin"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15905: 2/28"
+     ]
+    },
+    {
+     "number": "056",
+     "masters": [
+      "16332-8"
+     ],
+     "title": "The Other Woman",
+     "writers": [
+      "Beverly Small"
+     ],
+     "singles": [
+      "EAP3-1253",
+      "Cap F3727"
+     ],
+     "albums": [
+      "T 1253",
+      "T/DT 1922"
+     ],
+     "cds": [
+      "BCD 15905: 2/29",
+      "CMF-021D: 12"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "F3727 and T 1922 are missing in the sessions; added from the singles and LP parts of the list. The booklet of CMF-021D also has F3727."
+      }
+     ]
+    },
+    {
+     "number": "057",
+     "masters": [
+      "16333-14"
+     ],
+     "title": "Act Like A Married Man",
+     "writers": [
+      "Jim Odom"
+     ],
+     "singles": [
+      "Cap F3796",
+      "EAP3-1253"
+     ],
+     "albums": [
+      "T 1253"
+     ],
+     "cds": [
+      "BCD 15905: 2/30",
+      "CMF-021D: 13"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The booklet of CMF-021D mentions a harpsichord on this recording."
+      }
+     ]
+    },
+    {
+     "number": "058",
+     "masters": [
+      "16334-6"
+     ],
+     "title": "I Used To Love You",
+     "writers": [
+      "Buck Owens",
+      "Johnny Cuviello"
+     ],
+     "singles": [
+      "Cap F3881"
+     ],
+     "albums": [
+      "MLP 203"
+     ],
+     "cds": [
+      "BCD 15905: 2/31"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 13, 1958",
+   "details": "no. 6850; 14:00–17:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "059",
+     "masters": [
+      "19000-16"
+     ],
+     "title": "The Weak And The Strong",
+     "writers": [
+      "Red Hayes"
+     ],
+     "singles": [
+      "EAP1-1126"
+     ],
+     "albums": [
+      "T 1126"
+     ],
+     "cds": [
+      "BCD 15905: 3/1"
+     ]
+    },
+    {
+     "number": "060",
+     "masters": [
+      "19001-5"
+     ],
+     "title": "You'd Better Go",
+     "writers": [
+      "Harlan Howard",
+      "Wynn Stewart"
+     ],
+     "singles": [
+      "EAP1-1126"
+     ],
+     "albums": [
+      "T 1126"
+     ],
+     "cds": [
+      "BCD 15905: 3/2"
+     ]
+    },
+    {
+     "number": "061",
+     "masters": [
+      "19002-4"
+     ],
+     "title": "A Thief In The Night",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "EAP1-1126"
+     ],
+     "albums": [
+      "T 1126"
+     ],
+     "cds": [
+      "BCD 15905: 3/3",
+      "CMF-021D: 14"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 14, 1958",
+   "details": "no. 6851; 14:00–17:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "062",
+     "masters": [
+      "19003-22"
+     ],
+     "title": "Memory",
+     "writers": [
+      "Gertrude Cox"
+     ],
+     "singles": [
+      "EAP3-1126"
+     ],
+     "albums": [
+      "T 1126"
+     ],
+     "cds": [
+      "BCD 15905: 3/4"
+     ]
+    },
+    {
+     "number": "063",
+     "masters": [
+      "19004-16"
+     ],
+     "title": "I Love You Because",
+     "writers": [
+      "Leon Payne"
+     ],
+     "singles": [
+      "EAP3-1126"
+     ],
+     "albums": [
+      "T 1126"
+     ],
+     "cds": [
+      "BCD 15905: 3/5"
+     ]
+    },
+    {
+     "number": "064",
+     "masters": [
+      "19005-7"
+     ],
+     "title": "You Win Again",
+     "writers": [
+      "Hank Williams"
+     ],
+     "singles": [
+      "EAP2-1126"
+     ],
+     "albums": [
+      "T 1126"
+     ],
+     "cds": [
+      "BCD 15905: 3/6"
+     ]
+    },
+    {
+     "number": "065",
+     "masters": [
+      "19006-5"
+     ],
+     "title": "You Can't Break The Chains Of Love",
+     "writers": [
+      "Lew Porter",
+      "Jimmy Wakely",
+      "Fred Tableporter"
+     ],
+     "singles": [
+      "EAP3-1126"
+     ],
+     "albums": [
+      "T 1126"
+     ],
+     "cds": [
+      "BCD 15905: 3/7"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 15, 1958",
+   "details": "no. 6852; 14:00–17:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "066",
+     "masters": [
+      "19007-17"
+     ],
+     "title": "Secret Of Life",
+     "writers": [
+      "June Webb"
+     ],
+     "singles": [
+      "Cap F4013"
+     ],
+     "cds": [
+      "BCD 15905: 3/8"
+     ]
+    },
+    {
+     "number": "067",
+     "masters": [
+      "19008-9"
+     ],
+     "title": "Jealous Heart",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "albums": [
+      "T/ST 1663"
+     ],
+     "cds": [
+      "BCD 15905: 3/9"
+     ]
+    },
+    {
+     "number": "068",
+     "masters": [
+      "19009"
+     ],
+     "title": "Sweet Temptation",
+     "writers": [
+      "Cliffie Stone",
+      "Merle Travis"
+     ],
+     "singles": [
+      "EAP2-1126"
+     ],
+     "albums": [
+      "T 1126"
+     ],
+     "cds": [
+      "BCD 15905: 3/10"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 16, 1958",
+   "details": "no. 6854; 14:00–17:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "069",
+     "masters": [
+      "19014-17"
+     ],
+     "title": "I'll Take The Blame",
+     "writers": [
+      "Lonzo and Oscar"
+     ],
+     "singles": [
+      "Cap F4129"
+     ],
+     "cds": [
+      "BCD 15905: 3/11"
+     ]
+    },
+    {
+     "number": "070",
+     "masters": [
+      "19015-7"
+     ],
+     "title": "I'll Never Be Free",
+     "writers": [
+      "Bennie Benjamin",
+      "George Weiss"
+     ],
+     "singles": [
+      "EAP2-1126"
+     ],
+     "albums": [
+      "T 1126"
+     ],
+     "cds": [
+      "BCD 15905: 3/12"
+     ]
+    },
+    {
+     "number": "071",
+     "masters": [
+      "19016-4"
+     ],
+     "title": "I'll Hold You In My Heart",
+     "writers": [
+      "Eddy Arnold",
+      "Hal Horton",
+      "Tommy Dilbeck"
+     ],
+     "singles": [
+      "EAP1-1126"
+     ],
+     "albums": [
+      "T 1126"
+     ],
+     "cds": [
+      "BCD 15905: 3/13"
+     ]
+    },
+    {
+     "number": "072",
+     "masters": [
+      "19017-7"
+     ],
+     "title": "I Hate Myself",
+     "writers": [
+      "E.M. Vandall"
+     ],
+     "singles": [
+      "EAP3-1126"
+     ],
+     "albums": [
+      "T 1126"
+     ],
+     "cds": [
+      "BCD 15905: 3/14"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 17, 1958",
+   "details": "no. 6856; 13:00–15:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "073",
+     "masters": [
+      "19021-9"
+     ],
+     "title": "You're Telling Me Sweet Lies Again",
+     "writers": [
+      "Gertrude Cox",
+      "Jack Rhodes"
+     ],
+     "singles": [
+      "EAP2-1126"
+     ],
+     "albums": [
+      "T 1126"
+     ],
+     "cds": [
+      "BCD 15905: 3/15"
+     ]
+    },
+    {
+     "number": "074",
+     "masters": [
+      "19022-9"
+     ],
+     "title": "He's My Baby",
+     "writers": [
+      "Weldon Myrick"
+     ],
+     "singles": [
+      "Cap F4013"
+     ],
+     "cds": [
+      "BCD 15905: 3/16"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The list also gives CMF 021 here. That CD has a radio recording; see X1."
+      }
+     ]
+    },
+    {
+     "number": "075",
+     "masters": [
+      "19023-6"
+     ],
+     "title": "Just Another Girl",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Cap F4068"
+     ],
+     "cds": [
+      "BCD 15905: 3/17"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 18, 1958",
+   "details": "no. 7406; 14:00–18:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "076",
+     "masters": [
+      "30620-10"
+     ],
+     "title": "Jeopardy",
+     "writers": [
+      "Nellie Smith",
+      "Leona Butrum"
+     ],
+     "singles": [
+      "Cap F4191"
+     ],
+     "cds": [
+      "BCD 15905: 3/18"
+     ]
+    },
+    {
+     "number": "077",
+     "masters": [
+      "30621-12"
+     ],
+     "title": "Are You Certain",
+     "writers": [
+      "Bennie Benjamin",
+      "Sol Marcus"
+     ],
+     "albums": [
+      "T/ST 1663"
+     ],
+     "cds": [
+      "BCD 15905: 3/19"
+     ]
+    },
+    {
+     "number": "078",
+     "masters": [
+      "30622-5"
+     ],
+     "title": "Better Love Next Time",
+     "writers": [
+      "Jenny Lou Carson"
+     ],
+     "singles": [
+      "Cap F4191"
+     ],
+     "cds": [
+      "BCD 15905: 3/20"
+     ]
+    },
+    {
+     "number": "079",
+     "masters": [
+      "30623-5"
+     ],
+     "title": "Have Heart, Will Love",
+     "writers": [
+      "Sid Tepper",
+      "Roy C. Bennett"
+     ],
+     "singles": [
+      "Cap F4129"
+     ],
+     "cds": [
+      "BCD 15905: 3/21"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 19, 1958",
+   "details": "no. 7408; 14:00–18:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "080",
+     "masters": [
+      "30628-15"
+     ],
+     "title": "Heartaches, Teardrops And Sorrow",
+     "writers": [
+      "Kid Murdock",
+      "Lila Hargiss"
+     ],
+     "singles": [
+      "Cap 4279"
+     ],
+     "cds": [
+      "BCD 15905: 3/22"
+     ]
+    },
+    {
+     "number": "081",
+     "masters": [
+      "30629-15"
+     ],
+     "title": "I Didn't Mean To Make You Cry",
+     "writers": [
+      "Bobbie Carroll"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15905: 3/23"
+     ]
+    },
+    {
+     "number": "082",
+     "masters": [
+      "30630-11"
+     ],
+     "title": "Sweetheart Don't Come Back",
+     "writers": [
+      "Gertrude Cox"
+     ],
+     "singles": [
+      "Cap 4279"
+     ],
+     "cds": [
+      "BCD 15905: 3/24"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "circa November 1958",
+   "details": "live radio transcription",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "X1",
+     "title": "He's My Baby",
+     "writers": [
+      "Weldon Myrick"
+     ],
+     "cds": [
+      "CMF-021D: 15"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Not in the list, which gives this CD under no. 074. Date and description are from the booklet of the CD, which has “previously unissued”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "November 9, 1959",
+   "details": "no. 9052; 19:00–22:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Junior Huskey",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "083",
+     "masters": [
+      "32657"
+     ],
+     "title": "How Do I Tell It To A Child",
+     "writers": [
+      "Roger Miller"
+     ],
+     "singles": [
+      "Cap 4365"
+     ],
+     "cds": [
+      "BCD 15905: 3/25",
+      "CMF-021D: 16"
+     ]
+    },
+    {
+     "number": "084",
+     "masters": [
+      "32658-7"
+     ],
+     "title": "The One You Slip Around With",
+     "writers": [
+      "Harlan Howard",
+      "Fuzzy Owen"
+     ],
+     "singles": [
+      "Cap 4321"
+     ],
+     "cds": [
+      "BCD 15905: 3/26"
+     ]
+    },
+    {
+     "number": "085",
+     "masters": [
+      "32659-5"
+     ],
+     "title": "The Mysteries Of Life",
+     "writers": [
+      "Virgil F. Stewart"
+     ],
+     "singles": [
+      "Cap 4321"
+     ],
+     "albums": [
+      "JS 6049"
+     ],
+     "cds": [
+      "BCD 15905: 3/27"
+     ]
+    },
+    {
+     "number": "086",
+     "masters": [
+      "32660"
+     ],
+     "title": "Did I Turn Down A Better Deal",
+     "writers": [
+      "Tommy Collins"
+     ],
+     "singles": [
+      "Cap 4365"
+     ],
+     "cds": [
+      "BCD 15905: 3/28"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "March 21, 1960",
+   "details": "no. 9421; 19:00–22:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "087",
+     "masters": [
+      "33752",
+      "MH 1008"
+     ],
+     "title": "The Root Of All Evil (Is A Man)",
+     "writers": [
+      "Jeri Jones"
+     ],
+     "singles": [
+      "Cap 4538"
+     ],
+     "albums": [
+      "ST 1654",
+      "T/DT 1922"
+     ],
+     "cds": [
+      "BCD 15905: 3/29",
+      "CMF-021D: 18"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“The Root Of Evil” in the sessions, “The Root Of All Evil” in the singles and LP parts."
+      }
+     ]
+    },
+    {
+     "number": "088",
+     "masters": [
+      "33753",
+      "MH 1009"
+     ],
+     "title": "I'd Like To Know (Where People Go)",
+     "writers": [
+      "Roy Drusky",
+      "Vic McAlpin"
+     ],
+     "albums": [
+      "T/ST 1663",
+      "JS 6068"
+     ],
+     "cds": [
+      "BCD 15905: 3/30"
+     ]
+    },
+    {
+     "number": "089",
+     "masters": [
+      "33754",
+      "MH 1010"
+     ],
+     "title": "Lonely Little World",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Cap 4423"
+     ],
+     "cds": [
+      "BCD 15905: 3/31"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 4, 1960",
+   "details": "no. 9423; 14:00–17:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "090",
+     "masters": [
+      "33757"
+     ],
+     "title": "I Don't Apologize For Loving You",
+     "writers": [
+      "Velma Burns"
+     ],
+     "albums": [
+      "T/ST 1525"
+     ],
+     "cds": [
+      "BCD 15905: 4/1"
+     ]
+    },
+    {
+     "number": "091",
+     "masters": [
+      "33758"
+     ],
+     "title": "Mockin' Bird Hill",
+     "writers": [
+      "Vaughn Horton"
+     ],
+     "albums": [
+      "T/ST 1525"
+     ],
+     "cds": [
+      "BCD 15905: 4/2"
+     ]
+    },
+    {
+     "number": "092",
+     "masters": [
+      "33759"
+     ],
+     "title": "Another",
+     "writers": [
+      "Roy Drusky",
+      "Vic McAlpin"
+     ],
+     "singles": [
+      "EAP1-1525"
+     ],
+     "albums": [
+      "T/ST 1525"
+     ],
+     "cds": [
+      "BCD 15905: 4/3"
+     ]
+    },
+    {
+     "number": "093",
+     "masters": [
+      "33760"
+     ],
+     "title": "Blues Stay Away From Me",
+     "writers": [
+      "Alton Delmore",
+      "Rabon Delmore",
+      "Wayne Raney",
+      "Henry Glover"
+     ],
+     "singles": [
+      "EAP1-1525"
+     ],
+     "albums": [
+      "T/ST 1525",
+      "JS 6068"
+     ],
+     "cds": [
+      "BCD 15905: 4/4"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 4, 1960",
+   "details": "no. 9424; 19:00–22:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "094",
+     "masters": [
+      "33761"
+     ],
+     "title": "If You Haven't, You Can't Feel The Way That I Do",
+     "writers": [
+      "Bill Carter"
+     ],
+     "albums": [
+      "T/ST 1525",
+      "JS 6068"
+     ],
+     "cds": [
+      "BCD 15905: 4/5"
+     ]
+    },
+    {
+     "number": "095",
+     "masters": [
+      "33762"
+     ],
+     "title": "Under Your Spell Again",
+     "writers": [
+      "Buck Owens",
+      "Dusty Rhodes"
+     ],
+     "singles": [
+      "EAP1-1525"
+     ],
+     "albums": [
+      "T/ST 1525",
+      "JS 6068"
+     ],
+     "cds": [
+      "BCD 15905: 4/6",
+      "CMF-021D: 19"
+     ]
+    },
+    {
+     "number": "096",
+     "masters": [
+      "33763"
+     ],
+     "title": "Waltz Of The Angels",
+     "writers": [
+      "Dick Reynolds",
+      "Jack Rhodes"
+     ],
+     "albums": [
+      "T/ST 1525",
+      "JS 6068"
+     ],
+     "cds": [
+      "BCD 15905: 4/7"
+     ]
+    },
+    {
+     "number": "097",
+     "masters": [
+      "33764"
+     ],
+     "title": "One White Rose",
+     "writers": [
+      "Shorty Long"
+     ],
+     "albums": [
+      "T/ST 1525"
+     ],
+     "cds": [
+      "BCD 15905: 4/8",
+      "CMF-021D: 20"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 6, 1960",
+   "details": "no. 9425; 14:00–17:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "098",
+     "masters": [
+      "33765"
+     ],
+     "title": "Big Midnight Special",
+     "writers": [
+      "Wilma Lee Cooper"
+     ],
+     "singles": [
+      "EAP1-1525"
+     ],
+     "albums": [
+      "T/ST 1525"
+     ],
+     "cds": [
+      "BCD 15905: 4/9"
+     ]
+    },
+    {
+     "number": "099",
+     "masters": [
+      "33766"
+     ],
+     "title": "You're The Only Good Thing",
+     "writers": [
+      "Jack Toombs"
+     ],
+     "albums": [
+      "T/ST 1525"
+     ],
+     "cds": [
+      "BCD 15905: 4/10"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Wikipedia has Chuck Gregory as a second writer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "April 11, 1960",
+   "details": "no. 9420; 19:00–22:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Walter Haynes",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Floyd Cramer",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "100",
+     "masters": [
+      "33750"
+     ],
+     "title": "The Color Song (I Lost My Love)",
+     "writers": [
+      "Dewey Bergman",
+      "Fred Wise",
+      "Milton Leeds"
+     ],
+     "albums": [
+      "T/ST 1525",
+      "JS 6068"
+     ],
+     "cds": [
+      "BCD 15905: 4/11",
+      "CMF-021D: 17"
+     ]
+    },
+    {
+     "number": "101",
+     "masters": [
+      "33751"
+     ],
+     "title": "Got You On My Mind",
+     "writers": [
+      "Howard Biggs",
+      "Joe Thomas"
+     ],
+     "albums": [
+      "T/ST 1525",
+      "SM 11409"
+     ],
+     "cds": [
+      "BCD 15905: 4/12"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "SM-11405 in the sessions, SM-11409 in the LP part of the list."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "July 14, 1960",
+   "details": "no. 9552; 14:00–17:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Ken Nelson",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Ray Edenton",
+     "role": "guitar"
+    },
+    {
+     "name": "Herman Bland",
+     "role": "steel guitar"
+    },
+    {
+     "name": "Bob Moore",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Jerry Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "102",
+     "masters": [
+      "34214",
+      "MH 1040"
+     ],
+     "title": "For The Children's Sake",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Cap 4423"
+     ],
+     "cds": [
+      "BCD 15905: 4/13"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "4425 in the sessions; 4423 in the singles part, as the other side of no. 089."
+      }
+     ]
+    },
+    {
+     "number": "103",
+     "masters": [
+      "34215",
+      "MH 1041"
+     ],
+     "title": "Nobody But Myself",
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15905: 4/14"
+     ]
+    },
+    {
+     "number": "104",
+     "masters": [
+      "34216",
+      "MH 1042"
+     ],
+     "title": "No One Knows",
+     "singles": [
+      "Cap 4538"
+     ],
+     "cds": [
+      "BCD 15905: 4/15"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 8, 1961",
+   "details": "no. 10066; 14:00–17:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Marvin Hughes",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Hal Rugg",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "other musicians"
+    },
+    {
+     "name": "Jordanaires",
+     "role": "vocal group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "105",
+     "masters": [
+      "35801"
+     ],
+     "title": "Would You Be Satisfied",
+     "writers": [
+      "Johnny Mullins"
+     ],
+     "albums": [
+      "T/ST 1663"
+     ],
+     "cds": [
+      "BCD 15905: 4/16"
+     ]
+    },
+    {
+     "number": "106",
+     "masters": [
+      "35802"
+     ],
+     "title": "If You Were Losing Him To Me",
+     "writers": [
+      "Helen Carter"
+     ],
+     "singles": [
+      "Cap 4584"
+     ],
+     "albums": [
+      "T/ST 1663"
+     ],
+     "cds": [
+      "BCD 15905: 4/17"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "4584 added from the singles part of the list, as the other side of no. 112."
+      }
+     ]
+    },
+    {
+     "number": "107",
+     "masters": [
+      "35803"
+     ],
+     "title": "Second Best",
+     "writers": [
+      "Marie Wilson"
+     ],
+     "albums": [
+      "T/ST 1663",
+      "JS 6068"
+     ],
+     "cds": [
+      "BCD 15905: 4/18"
+     ]
+    },
+    {
+     "number": "108",
+     "masters": [
+      "35804-14"
+     ],
+     "title": "Two Voices, Two Shadows, Two Faces",
+     "writers": [
+      "Kurt Hertha",
+      "Ned Miller",
+      "Sue Miller"
+     ],
+     "singles": [
+      "Cap 4719",
+      "Cap 6057"
+     ],
+     "albums": [
+      "ST 1912",
+      "T/DT 1922"
+     ],
+     "cds": [
+      "BCD 15905: 4/19"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 9, 1961",
+   "details": "no. 10067; 13:00–17:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Marvin Hughes",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Hal Rugg",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "other musicians"
+    },
+    {
+     "name": "Jordanaires",
+     "role": "vocal group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "109",
+     "masters": [
+      "35805"
+     ],
+     "title": "Go On With Your Dancing",
+     "writers": [
+      "Jack Rhodes"
+     ],
+     "albums": [
+      "T/ST 1663",
+      "JS 6068"
+     ],
+     "cds": [
+      "BCD 15905: 4/20"
+     ]
+    },
+    {
+     "number": "110",
+     "masters": [
+      "35806-19"
+     ],
+     "title": "I Can't Seem To Say Goodbye",
+     "writers": [
+      "Don Robertson"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15905: 4/21"
+     ]
+    },
+    {
+     "number": "111",
+     "masters": [
+      "35807"
+     ],
+     "title": "So Wrong So Fast",
+     "writers": [
+      "Frankie Walcher"
+     ],
+     "albums": [
+      "T/ST 1663",
+      "JS 6068"
+     ],
+     "cds": [
+      "BCD 15905: 4/22"
+     ]
+    },
+    {
+     "number": "112",
+     "masters": [
+      "35808"
+     ],
+     "title": "How Long Does It Hurt (When A Heart Breaks)",
+     "writers": [
+      "Virginia Midgett",
+      "D.W. Orinich"
+     ],
+     "singles": [
+      "Cap 4584"
+     ],
+     "albums": [
+      "T/ST 1663",
+      "T/DT 1922"
+     ],
+     "cds": [
+      "BCD 15905: 4/23"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 10, 1961",
+   "details": "no. 10068; 10:00–13:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Marvin Hughes",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Hal Rugg",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "other musicians"
+    },
+    {
+     "name": "Jordanaires",
+     "role": "vocal group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "113",
+     "masters": [
+      "35809"
+     ],
+     "title": "I Don't Remember",
+     "writers": [
+      "Marijohn Wilkin"
+     ],
+     "albums": [
+      "T/ST 1663"
+     ],
+     "cds": [
+      "BCD 15905: 4/24"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "BCD 15905 is missing in the list. MusicBrainz and the Bear Family web page have the title on disc 4, between nos. 112 and 114."
+      }
+     ]
+    },
+    {
+     "number": "114",
+     "masters": [
+      "35810"
+     ],
+     "title": "Leave Me Alone",
+     "writers": [
+      "Wayne Walker"
+     ],
+     "albums": [
+      "T/ST 1663"
+     ],
+     "cds": [
+      "BCD 15905: 4/25"
+     ]
+    },
+    {
+     "number": "115",
+     "masters": [
+      "35811-21"
+     ],
+     "title": "The Biggest Cry",
+     "writers": [
+      "Buddy Mize"
+     ],
+     "singles": [
+      "Cap 4640"
+     ],
+     "cds": [
+      "BCD 15905: 4/26"
+     ]
+    },
+    {
+     "number": "116",
+     "masters": [
+      "35812-13"
+     ],
+     "title": "I've Got To Talk To Mary",
+     "writers": [
+      "Jeane Mosher",
+      "Lorraine Wilson"
+     ],
+     "singles": [
+      "Cap 4640"
+     ],
+     "albums": [
+      "T/DT 1922"
+     ],
+     "cds": [
+      "BCD 15905: 4/27"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "4640 added from the singles part of the list, as the other side of no. 115."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 26, 1961",
+   "details": "no. 10307; 13:00–16:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Marvin Hughes",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Hal Rugg",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "other musicians"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "117",
+     "masters": [
+      "36550-3"
+     ],
+     "title": "It's Torture",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "Cap 4915"
+     ],
+     "cds": [
+      "BCD 15905: 4/28"
+     ]
+    },
+    {
+     "number": "118",
+     "masters": [
+      "36551-19"
+     ],
+     "title": "Your Conscience Or Your Heart",
+     "writers": [
+      "Helen Carter"
+     ],
+     "singles": [
+      "Cap 4719"
+     ],
+     "cds": [
+      "BCD 15905: 4/29"
+     ]
+    },
+    {
+     "number": "119",
+     "masters": [
+      "36552-14"
+     ],
+     "title": "I Turned Right Around And Went Home",
+     "writers": [
+      "Harlan Howard"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15905: 4/30"
+     ]
+    },
+    {
+     "number": "120",
+     "masters": [
+      "36553"
+     ],
+     "title": "I've Learned To Live With You",
+     "writers": [
+      "Ira Louvin",
+      "Charlie Louvin"
+     ],
+     "singles": [
+      "Cap 4915"
+     ],
+     "cds": [
+      "BCD 15905: 5/1",
+      "CMF-021D: 21"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 28, 1962",
+   "details": "no. 10750; 13:00–16:00",
+   "place": "Columbia Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Marvin Hughes",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Hal Rugg",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "other musicians"
+    },
+    {
+     "name": "Anita Kerr Singers",
+     "role": "vocal group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "121",
+     "masters": [
+      "38104-12"
+     ],
+     "title": "Nobody Like You",
+     "writers": [
+      "Cindy Walker"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15905: 5/2"
+     ]
+    },
+    {
+     "number": "122",
+     "masters": [
+      "38105-5"
+     ],
+     "title": "Lake Lonely",
+     "writers": [
+      "Justin Tubb"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15905: 5/3"
+     ]
+    },
+    {
+     "number": "123",
+     "masters": [
+      "38106"
+     ],
+     "title": "It's Never Too Late",
+     "writers": [
+      "Sol Quasha"
+     ],
+     "singles": [
+      "Cap 4858"
+     ],
+     "cds": [
+      "BCD 15905: 5/4"
+     ]
+    },
+    {
+     "number": "124",
+     "masters": [
+      "38107-7"
+     ],
+     "title": "One Less Heartache",
+     "writers": [
+      "Demetriss Tapp",
+      "Bob Tubert"
+     ],
+     "singles": [
+      "Cap 4858"
+     ],
+     "cds": [
+      "BCD 15905: 5/5"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "August 29, 1963",
+   "details": "no. 11210; 13:00–16:00",
+   "place": "Columbia Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Marvin Hughes",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Hal Rugg",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Jerry Smith",
+     "role": "piano"
+    },
+    {
+     "name": "Anita Kerr Singers",
+     "role": "vocal group"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "125",
+     "masters": [
+      "39736"
+     ],
+     "title": "A Tear Dropped By",
+     "writers": [
+      "Larry Lee",
+      "Rusty Adams"
+     ],
+     "singles": [
+      "Cap 5304"
+     ],
+     "albums": [
+      "ST 2538",
+      "T/ST 2690",
+      "STFL 295"
+     ],
+     "cds": [
+      "BCD 15905: 5/6"
+     ]
+    },
+    {
+     "number": "126",
+     "masters": [
+      "39737"
+     ],
+     "title": "When Your House Is Not A Home",
+     "writers": [
+      "Roger Miller"
+     ],
+     "singles": [
+      "Cap 5062"
+     ],
+     "albums": [
+      "T/ST 2690"
+     ],
+     "cds": [
+      "BCD 15905: 5/7"
+     ]
+    },
+    {
+     "number": "127",
+     "masters": [
+      "39738-12"
+     ],
+     "title": "I Can't Cry Him Away",
+     "writers": [
+      "Neal Merritt"
+     ],
+     "albums": [
+      "T/ST 2765"
+     ],
+     "cds": [
+      "BCD 15905: 5/8"
+     ]
+    },
+    {
+     "number": "128",
+     "masters": [
+      "39739-17"
+     ],
+     "title": "That's What Lonesome Is",
+     "writers": [
+      "Bill Anderson"
+     ],
+     "singles": [
+      "Cap 5062"
+     ],
+     "cds": [
+      "BCD 15905: 5/9",
+      "CMF-021D: 22"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "Deezer has Roger Miller as writer. Bill Anderson is from the booklet of CMF-021D."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "September 12, 1963",
+   "details": "no. 11425; live, Country Music Hootenanny",
+   "place": "Civic Auditorium, Bakersfield, CA",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "12801",
+     "masters": [
+      "50755"
+     ],
+     "title": "Foggy Mountain Top",
+     "writers": [
+      "A.P. Carter"
+     ],
+     "albums": [
+      "ST 2009"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "“Foggy Mountain” in the list. ST 2009 has “Foggy Mountain Top” (45worlds, Both Sides Now Publications). Rose Maddox and Tommy Collins were recorded at the same concert: see their pages."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 17, 1963",
+   "details": "no. 11220; 14:00–17:00",
+   "place": "Columbia Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Marvin Hughes",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Pete Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "Hal Rugg",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Jerry Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "129",
+     "masters": [
+      "39771"
+     ],
+     "title": "Foggy River",
+     "writers": [
+      "Fred Rose"
+     ],
+     "albums": [
+      "T/ST 2187"
+     ],
+     "cds": [
+      "BCD 15905: 5/10"
+     ]
+    },
+    {
+     "number": "130",
+     "masters": [
+      "39772"
+     ],
+     "title": "When Two Worlds Collide",
+     "writers": [
+      "Roger Miller",
+      "Bill Anderson"
+     ],
+     "albums": [
+      "T/ST 2187"
+     ],
+     "cds": [
+      "BCD 15905: 5/11"
+     ]
+    },
+    {
+     "number": "131",
+     "masters": [
+      "39773"
+     ],
+     "title": "Loose Talk",
+     "writers": [
+      "Freddie Hart",
+      "Ann Lucas"
+     ],
+     "albums": [
+      "T/ST 2187"
+     ],
+     "cds": [
+      "BCD 15905: 5/12"
+     ]
+    },
+    {
+     "number": "132",
+     "masters": [
+      "39774"
+     ],
+     "title": "I Can't Stop Loving You",
+     "writers": [
+      "Don Gibson"
+     ],
+     "albums": [
+      "T/ST 2187"
+     ],
+     "cds": [
+      "BCD 15905: 5/13"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "December 18, 1963",
+   "details": "no. 11221; 14:00–17:00",
+   "place": "Columbia Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Marvin Hughes",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Pete Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "Hal Rugg",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Jerry Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "133",
+     "masters": [
+      "39775"
+     ],
+     "title": "The Big Wheel",
+     "writers": [
+      "C. Chenier"
+     ],
+     "albums": [
+      "T/ST 2187"
+     ],
+     "cds": [
+      "BCD 15905: 5/14"
+     ]
+    },
+    {
+     "number": "134",
+     "masters": [
+      "39776"
+     ],
+     "title": "Born To Lose",
+     "writers": [
+      "Ted Daffan"
+     ],
+     "albums": [
+      "T/ST 2187"
+     ],
+     "cds": [
+      "BCD 15905: 5/15"
+     ]
+    },
+    {
+     "number": "135",
+     "masters": [
+      "39777"
+     ],
+     "title": "If You've Got The Money, I've Got The Time",
+     "writers": [
+      "Lefty Frizzell",
+      "Jim Beck"
+     ],
+     "albums": [
+      "T/ST 2187"
+     ],
+     "cds": [
+      "BCD 15905: 5/16"
+     ]
+    },
+    {
+     "number": "136",
+     "masters": [
+      "39778"
+     ],
+     "title": "Half A Mind",
+     "writers": [
+      "Roger Miller"
+     ],
+     "albums": [
+      "T/ST 2187"
+     ],
+     "cds": [
+      "BCD 15905: 5/17"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 24, 1964",
+   "details": "no. 11226; 14:00–17:00",
+   "place": "Bradley Film and Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Marvin Hughes",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Pete Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "Hal Rugg",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Jerry Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "137",
+     "masters": [
+      "39791"
+     ],
+     "title": "Cigarettes And Coffee Blues",
+     "writers": [
+      "Marty Robbins"
+     ],
+     "albums": [
+      "T/ST 2187"
+     ],
+     "cds": [
+      "BCD 15905: 5/18",
+      "CMF-021D: 23"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "December 19, 1963, in the booklet of CMF-021D, with the same master number."
+      }
+     ]
+    },
+    {
+     "number": "138",
+     "masters": [
+      "39792"
+     ],
+     "title": "That's What It's Like To Be Lonesome",
+     "writers": [
+      "Bill Anderson"
+     ],
+     "albums": [
+      "T/ST 2187"
+     ],
+     "cds": [
+      "BCD 15905: 5/19"
+     ]
+    },
+    {
+     "number": "139",
+     "masters": [
+      "39793"
+     ],
+     "title": "The Violet And A Rose",
+     "writers": [
+      "Auge",
+      "Little Jimmy Dickens",
+      "Reinfield",
+      "Mel Tillis"
+     ],
+     "albums": [
+      "T/ST 2187"
+     ],
+     "cds": [
+      "BCD 15905: 5/20"
+     ]
+    },
+    {
+     "number": "140",
+     "masters": [
+      "39794"
+     ],
+     "title": "Just Call Me Lonesome",
+     "writers": [
+      "Rex Griffin"
+     ],
+     "albums": [
+      "T/ST 2187"
+     ],
+     "cds": [
+      "BCD 15905: 5/21"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "January 27, 1964",
+   "details": "no. 11227; 14:00–17:00",
+   "place": "Columbia Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Marvin Hughes",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Grady Martin",
+     "role": "guitar"
+    },
+    {
+     "name": "Harold Bradley",
+     "role": "guitar"
+    },
+    {
+     "name": "Pete Wade",
+     "role": "guitar"
+    },
+    {
+     "name": "Hal Rugg",
+     "role": "steel guitar"
+    },
+    {
+     "name": "unknown",
+     "role": "bass"
+    },
+    {
+     "name": "Buddy Harman",
+     "role": "drums"
+    },
+    {
+     "name": "Jerry Smith",
+     "role": "piano"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "141",
+     "masters": [
+      "39795-14"
+     ],
+     "title": "Two Little Boys",
+     "writers": [
+      "Don Hawkins",
+      "Harold F. Hawkins"
+     ],
+     "singles": [
+      "Cap 5169"
+     ],
+     "cds": [
+      "BCD 15905: 5/22"
+     ]
+    },
+    {
+     "number": "142",
+     "masters": [
+      "39796-9"
+     ],
+     "title": "He Plays The Bongo (I Play The Banjo)",
+     "writers": [
+      "Betty Amos"
+     ],
+     "singles": [
+      "Cap 5304"
+     ],
+     "cds": [
+      "BCD 15905: 5/23"
+     ]
+    },
+    {
+     "number": "143",
+     "masters": [
+      "39797-6"
+     ],
+     "title": "Second Fiddle (To An Old Guitar)",
+     "writers": [
+      "Betty Amos"
+     ],
+     "singles": [
+      "Cap 5169"
+     ],
+     "albums": [
+      "T/ST 2690",
+      "NPB 5"
+     ],
+     "cds": [
+      "BCD 15905: 5/24",
+      "CMF-021D: 24"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "5168 in the sessions; 5169 in the singles part, as the other side of no. 141. The booklet of CMF-021D has 5169 and says that Jerry Kennedy played twelve-string guitar on this recording; the list does not have him."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "May 12, 1964",
+   "details": "no. 11242",
+   "place": "Columbia Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Marvin Hughes",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "Cal Smith",
+     "role": "vocal"
+    },
+    {
+     "name": "unknown",
+     "role": "musicians"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "144",
+     "masters": [
+      "51444-7"
+     ],
+     "title": "Nobody's Business",
+     "writers": [
+      "Axel Christensen"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15905: 5/25"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "The writers of nos. 144 and 145 are those of the 1966 recordings with Ray Pillow on ST 2537 (Wikipedia)."
+      }
+     ]
+    },
+    {
+     "number": "145",
+     "masters": [
+      "51445-16"
+     ],
+     "title": "It Was Too Late",
+     "writers": [
+      "Shirley Collie"
+     ],
+     "singles": [
+      "unissued"
+     ],
+     "cds": [
+      "BCD 15905: 5/26"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 13, 1964",
+   "details": "no. 11865",
+   "place": "Columbia Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Marvin Hughes",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "unknown",
+     "role": "musicians"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "146",
+     "masters": [
+      "51517-8"
+     ],
+     "title": "Someone's Gotta Cry",
+     "writers": [
+      "Don Bowman"
+     ],
+     "singles": [
+      "Cap 5392"
+     ],
+     "albums": [
+      "T/ST 2690"
+     ],
+     "cds": [
+      "BCD 15905: 5/27"
+     ]
+    },
+    {
+     "number": "147",
+     "masters": [
+      "51518-6"
+     ],
+     "title": "Ain't You Ashamed",
+     "writers": [
+      "Johnny Cash",
+      "June Carter"
+     ],
+     "singles": [
+      "Cap 5508"
+     ],
+     "albums": [
+      "T/ST 2416"
+     ],
+     "cds": [
+      "BCD 15905: 5/28"
+     ]
+    },
+    {
+     "number": "148",
+     "masters": [
+      "51519-1"
+     ],
+     "title": "Don't Take Advantage Of Me",
+     "writers": [
+      "Bobby Morris",
+      "Bonnie Owens"
+     ],
+     "singles": [
+      "Cap 5392"
+     ],
+     "albums": [
+      "T/ST 2690"
+     ],
+     "cds": [
+      "BCD 15905: 5/29"
+     ],
+     "notes": [
+      {
+       "from": "editor",
+       "text": "5391 in the sessions; 5392 in the singles part, as the other side of no. 146."
+      }
+     ]
+    },
+    {
+     "number": "149",
+     "masters": [
+      "51520-19"
+     ],
+     "title": "Let Me Be The Judge",
+     "writers": [
+      "Conway Twitty"
+     ],
+     "albums": [
+      "T/ST 2416"
+     ],
+     "cds": [
+      "BCD 15905: 5/30"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "October 15, 1964",
+   "details": "no. 11866",
+   "place": "Columbia Recording Studio, 804 16th Ave. South, Nashville, TN",
+   "producer": "Marvin Hughes",
+   "personnel": [
+    {
+     "name": "Jean Shepard",
+     "role": "vocal"
+    },
+    {
+     "name": "unknown",
+     "role": "musicians"
+    }
+   ],
+   "tracks": [
+    {
+     "number": "150",
+     "masters": [
+      "51521-26"
+     ],
+     "title": "More To Love Than This",
+     "writers": [
+      "Hank Mills"
+     ],
+     "albums": [
+      "T/ST 2416"
+     ],
+     "cds": [
+      "BCD 15905: 5/31"
+     ]
+    },
+    {
+     "number": "151",
+     "masters": [
+      "51522-16"
+     ],
+     "title": "Franklin County Moonshine",
+     "writers": [
+      "Betty Amos"
+     ],
+     "albums": [
+      "T/ST 2416"
+     ],
+     "cds": [
+      "BCD 15905: 5/32"
+     ]
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "CMF-021D": "Honky Tonk Heroine: Classic Capitol Recordings, 1952–1964",
+  "BCD 15905": "The Melody Ranch Girl",
+  "JS 6049": "Hello Old Broken Heart",
+  "JS 6068": "Under Your Spell Again",
+  "MLP 203": "First Lady Of Country Music",
+  "NPB 5": "The World Of Country Music (various artists)",
+  "SM 11409": "For The Good Times",
+  "SM 11888": "The Best Of Jean Shepard (reissue)",
+  "ST 1654": "Best Of The Best (various artists)",
+  "ST 1912": "Country Hits By Country Stars (various artists)",
+  "ST 2009": "Country Music Hootenanny (various artists)",
+  "ST 2275": "First Of The Famous (various artists)",
+  "ST 2538": "Who's Who Of Country And Western Music (various artists)",
+  "STBB 402": "Country Special (various artists)",
+  "T 1126": "Lonesome Love",
+  "T 1179": "The Country's Best (various artists)",
+  "T 1253": "This Is Jean Shepard",
+  "T 728": "Songs Of A Love Affair",
+  "T/DT 1922": "The Best Of Jean Shepard",
+  "T/ST 1525": "Got You On My Mind",
+  "T/ST 1663": "Heartaches And Tears",
+  "T/ST 2187": "Lighthearted And Blue",
+  "T/ST 2416": "It's A Man Every Time",
+  "T/ST 2690": "Heart, We Did All That We Could",
+  "T/ST 2765": "Your Forevers Don't Last Very Long"
+ }
+}

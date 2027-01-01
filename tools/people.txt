@@ -41,7 +41,7 @@ Billy Liebert||William Edward 'Billy' Liebert; Billy Liebert; William 'Billy' Li
 Jerry Kennedy||Jerry Glenn Kennedy; Jerry Kennedy; Jerry G. Kennedy
 Leon Rhodes||Leon Rhodes
 Lloyd Green||Lloyd Green; Lloyd Lamar Green; Lloyd L. Green; Lloyyd Green
-Lightnin' Chance||Lightnin Chance; Floyd T. 'Lightnin' Chance; Floyd T. 'Lightnin'' Chance; Floyd Taylor 'Lightnin'' Chance; Floyd 'Lightning' Chance; Floyd T. Chance; Lightnin' Chance; Floyd 'Lightnin'' Chance; Floyd D. 'Lightnin'' Chance
+Lightnin' Chance||Lightnin Chance; Lightning Chance; Floyd T. 'Lightnin' Chance; Floyd T. 'Lightnin'' Chance; Floyd Taylor 'Lightnin'' Chance; Floyd 'Lightning' Chance; Floyd T. Chance; Lightnin' Chance; Floyd 'Lightnin'' Chance; Floyd D. 'Lightnin'' Chance
 Jerry Carrigan||Jerry Carrigan; Jerry K. Carrigan
 Bill Pursell||William Whitney 'Bill' Pursell; William Whitney Pursell; William Pursell; William Whitley Pursell; Bill Pursell; William W. Pursell; William Purcell; William W. Purcell
 Harold Hensley||Harold Glenn Hensley; Harold Glen Hensley; Harold Hensley
@@ -108,7 +108,7 @@ Tommy Collins|tommy_collins|Tommy Collins; Leonard R. 'Tommy Collins' Sipes; Leo
 Eddie Hill||Eddie Hill; Edward 'Eddie' Hill; 'Eddie' Hill
 Reggie Young||Reggie Young; Reggie G. Young
 Walter Haynes||Walter Haynes; Walter R. Haynes
-Fuzzy Owen||Charles Lee 'Fuzzy' Owen; Charles 'Fuzzy' Owen
+Fuzzy Owen||Charles Lee 'Fuzzy' Owen; Charles 'Fuzzy' Owen; Fuzzy Owen
 Earl Palmer||Earl Palmer; Earl Cyril Palmer Jr.; Earl Cyril Palmer, Jr
 Mike Leech||Mike Leech; Mike Leach; Michael A. Leech
 Larry Knechtel||Lawrence 'Larry' Knechtel; Larry Knechtel
@@ -123,7 +123,7 @@ Merle Travis||Merle Travis
 Jerry Reed||Jerry Reed; Jrry Reed; Jerry Hubbard; Jerry Reed Hubbard
 Roger Miller|roger_miller|Roger Miller
 Wynn Stewart|wynn_stewart|Wynn Stewart
-Skeets McDonald|skeets_mcdonald|Enos 'Skeets' McDonald
+Skeets McDonald|skeets_mcdonald|Enos 'Skeets' McDonald; Skeets McDonald
 Red Simpson|red_simpson|Red Simpson; Joe Cecil 'Red' Simpson; Joe 'Red' Simpson
 Eddie Cochran|eddie_cochran|Eddie Cochran; Edward R. 'Eddie' Cochran; Edward 'Eddie' Ray Cochran; Edward Ray Cochran
 Hank Thompson|hank_thompson|Hank Thompson
